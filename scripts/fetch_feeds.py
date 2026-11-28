@@ -58,8 +58,13 @@ def extract_first_para(raw: str) -> str:
     return strip_tags(raw)
 
 
+def sanitize_xml(xml_text: str) -> str:
+    # NASA's science.nasa.gov RSS occasionally omits spaces before xmlns attributes
+    return re.sub(r'"(xmlns(?::[a-zA-Z0-9_-]+)?=)', r'" \1', xml_text)
+
+
 def parse_rss(xml_text: str, limit: int = 10) -> list[dict]:
-    root = ET.fromstring(xml_text)
+    root = ET.fromstring(sanitize_xml(xml_text))
     items = []
 
     ns = {
@@ -120,7 +125,7 @@ def fetch_apod() -> dict | None:
     # Fallback: NASA's official APOD RSS feed (science.nasa.gov)
     try:
         xml_text = fetch_text("https://apod.nasa.gov/apod.rss")
-        root = ET.fromstring(xml_text)
+        root = ET.fromstring(sanitize_xml(xml_text))
         ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
         for el in root.findall(".//item"):
             title = (el.findtext("title") or "").strip()
