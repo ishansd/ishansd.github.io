@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>National Geographic Photo of the Day</title>
+    <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
+    <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
+    <lastBuildDate>Sat, 28 Nov 2026 16:22:52 +0000</lastBuildDate>
+    <item>
+      <title>Two baby cheetahs cuddle close to their mother.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/28</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18301.ThumbL.jpg</guid>
+      <pubDate>28 NOVEMBER 2026</pubDate>
+      <description>Two baby cheetahs cuddle close to their mother. (National Geographic/Tom Walker)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18301.ThumbL.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Kasteel de Haar is the largest and most opulent...</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/28</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18299.ThumbL.jpg</guid>
+      <pubDate>27 NOVEMBER 2026</pubDate>
+      <description>The Kasteel de Haar is the largest and most opulent... (National Geographic)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18299.ThumbL.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>The Iguaçu Falls at dawn.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/28</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18297.ThumbL.jpg</guid>
+      <pubDate>26 NOVEMBER 2026</pubDate>
+      <description>The Iguaçu Falls at dawn. (National Geographic for Disney+/Freddie Claire)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18297.ThumbL.jpg" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>

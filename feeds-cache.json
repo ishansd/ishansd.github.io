@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:20:30.059221+00:00",
+  "updatedAt": "2026-11-28T16:22:43.380495+00:00",
   "hero": {
     "apod": {
       "title": "Apollo 17 VIP Site Anaglyph",
@@ -428,6 +428,32 @@
         "pubDate": "2026-11-21",
         "image": "https://www.bing.com/th?id=OHR.RedNice_EN-US9978351403_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)"
+      }
+    ],
+    "natgeo": [
+      {
+        "title": "Two baby cheetahs cuddle close to their mother.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/28",
+        "pubDate": "28 NOVEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18301.ThumbL.jpg",
+        "summary": "Two baby cheetahs cuddle close to their mother. (National Geographic/Tom Walker)",
+        "credit": "National Geographic/Tom Walker"
+      },
+      {
+        "title": "The Kasteel de Haar is the largest and most opulent...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/28",
+        "pubDate": "27 NOVEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18299.ThumbL.jpg",
+        "summary": "The Kasteel de Haar is the largest and most opulent... (National Geographic)",
+        "credit": "National Geographic"
+      },
+      {
+        "title": "The Iguaçu Falls at dawn.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/28",
+        "pubDate": "26 NOVEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18297.ThumbL.jpg",
+        "summary": "The Iguaçu Falls at dawn. (National Geographic for Disney+/Freddie Claire)",
+        "credit": "National Geographic for Disney+/Freddie Claire"
       }
     ]
   },
