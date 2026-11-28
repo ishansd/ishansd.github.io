@@ -8,9 +8,6 @@ window.DAILY_DEFAULTS = {
   nasaApiKey: "DEMO_KEY",
 
   quickLinks: [
-    { label: "GitHub", url: "https://github.com/ishansd" },
-    { label: "arXiv CS", url: "https://arxiv.org/list/cs.AI/recent" },
-    { label: "Google Scholar", url: "https://scholar.google.com/" },
     { label: "Hacker News", url: "https://news.ycombinator.com/" },
     { label: "NASA APOD", url: "https://apod.nasa.gov/apod/astropix.html" },
     { label: "Wikipedia", url: "https://en.wikipedia.org/wiki/Main_Page" }
