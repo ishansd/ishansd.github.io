@@ -1,15 +1,7 @@
 {
-  "updatedAt": "2026-11-28T15:11:26.756545+00:00",
+  "updatedAt": "2026-11-28T16:02:07.192290+00:00",
   "hero": {
-    "apod": {
-      "date": "2026-11-28",
-      "explanation": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon.Tomorrow's picture: dark cloud\t\t\t\t\t\t",
-      "hdurl": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
-      "media_type": "image",
-      "service_version": "v1",
-      "title": "NASA Science",
-      "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png"
-    },
+    "apod": null,
     "iotd": [
       {
         "title": "Artemis III Astronaut Andre Douglas Visits VAB",
@@ -82,7 +74,79 @@
         "summary": "Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star."
       }
     ],
-    "earth": []
+    "earth": [],
+    "astronomy": [
+      {
+        "title": "Nitrogen boost",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/nitrogen-boost/",
+        "pubDate": "2026-11-27",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Krisztian-Fekete-Pacman-Nebula-NGC-281.jpg",
+        "summary": "The Pacman Nebula (NGC 281) is an emission nebula about 9,600 light-years away in Cassiopeia, lit by the star cluster IC 1590 at its center. Dark dust lanes cut across its glowing gas, shown here primarily in Hubble-palette colors — with a subtle enhancement."
+      },
+      {
+        "title": "Light trails",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/light-trails/",
+        "pubDate": "2026-11-26",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Egidio-Vergani-North-Star-Polaris.jpg",
+        "summary": "Star trails wheel around Polaris, the famed North Star that sits less than 1 degree from the north celestial pole. The imager captured this scene from Campo Cecina, near Carrara, Italy, where fireflies left yellow-green streaks across the hillside."
+      },
+      {
+        "title": "The Seagull’s wingspan",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/the-seagulls-wingspan/",
+        "pubDate": "2026-11-25",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Aquib-Ali-Ansari-Seagull-Nebula-IC-2177.jpg",
+        "summary": "IC 2177, the Seagull Nebula , is a wide complex of ionized hydrogen straddling Monoceros and Canis Major roughly 3,600 light-years away. In this HOO-palette image, its hydrogen-filled wings appear reddish, while its teal-tinted core is oxygen gas excited by young, hot stars."
+      },
+      {
+        "title": "Ghostly Gamma",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/ghostly-gamma/",
+        "pubDate": "2026-11-24",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Ghost_of_Cassiopeia_2350x3100.jpg",
+        "summary": "The bright, rapidly rotating star Gamma (γ) Cassiopeiae illuminates two nearby nebula: the reflection nebula IC 59 (below and to the left of the star) and the emission nebula IC 63 (directly below). The latter is sometimes called the Ghost of Cassiopeia . Both lie roughly 550 light-years away, and are slowly being eroded by Gamma’s harsh ultraviolet glow."
+      },
+      {
+        "title": "Stellar nurseries next door",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/stellar-nurseries-next-door/",
+        "pubDate": "2026-11-23",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Clement-Daniel-Small-Magellanic-Cloud-NGC-292.jpg",
+        "summary": "The Small Magellanic Cloud (NGC 292), a dwarf satellite galaxy of the Milky Way about 200,000 light-years away, appears to the naked eye like a fuzzy white patch, comprising billions of stars. But narrowband filters reveal it is also studded with glowing clouds of hydrogen, oxygen, and sulfur gas, many of them stellar nurseries."
+      },
+      {
+        "title": "An asteroid sprouts a tail",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/an-asteroid-sprouts-a-tail/",
+        "pubDate": "2026-11-20",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Dan-Bartlett-Asteroid-6993-1995-BJ4-e1795169201133.jpg",
+        "summary": "Asteroid 6993 (1995 BJ4), a small body 7 miles (11 kilometers) across, orbits in the main belt between Mars and Jupiter. In August 2026, astronomers spotted a faint tail, making it candidate for the largest known main-belt comet . However, the tail has been gradually fading through 2026, which hints at it being caused by debris from a one-time impact rather than ongoing outgassing, astronomers reported last month in a paper accepted in The Astrophysical Journal Letters . In this image, the tail spans more than 35′, or wider than the Full Moon."
+      },
+      {
+        "title": "Nocturnal hunter",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/nocturnal-hunter/",
+        "pubDate": "2026-11-19",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Ondrej-Kralik-Orion-Nebula-M42.jpg",
+        "summary": "Orion the Hunter rises over a fog-filled valley, with ruddy Betelgeuse visible at left and the Orion Nebula (M42) just poking above the horizon. The latter, appearing as a reddish patch just beneath the Hunter’s belt, is stellar nursery about 1,270 light-years away."
+      },
+      {
+        "title": "The Cigar’s fireworks",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/the-cigars-fireworks/",
+        "pubDate": "2026-11-18",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Adriano-Anfuso-Cigar-Galaxy-M82.jpg",
+        "summary": "The Cigar Galaxy (M82), an edge-on galaxy about 12 million light-years away in Ursa Major, features red filaments of superheated gas blasted out by furious star formation. This starburst was triggered by a gravitational interaction with its neighbor, Bode’s Galaxy (M81). The imager took 20½ hours of exposure on a 4-inch f/7 astrograph with a one-shot color camera and light-pollution filter."
+      },
+      {
+        "title": "Deep-sky fishing",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/deep-sky-fishing/",
+        "pubDate": "2026-11-17",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Massimo-Di-Fusco-Fish-Head-Nebula-IC-1795.jpg",
+        "summary": "The Fish Head Nebula (IC 1795), whose brightest knot is cataloged as NGC 896, lies about 13,000 light-years away in Cassiopeia. Radiation from young, massive stars ionizes surrounding hydrogen gas into a glowing cavity ringed by dark dust lanes. The imager used an 8-inch f/4.8 reflector to capture 43.8 hours of exposure in the Hubble palette."
+      },
+      {
+        "title": "Stars and satellites",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/stars-and-satellites/",
+        "pubDate": "2026-11-16",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Jose-Zarcos-Palma-The-Clarke-Belt.jpg",
+        "summary": "Stars and airplanes leave long trails above this stacked-exposure nightscape, but the band of criss-crossing streaks just left of center is caused by sunlight glinting off satellites. The photographer combined 120 consecutive 30-second exposures at f/2.8 and ISO 800, shot with a Sony mirrorless camera and a Tamron zoom lens at 28mm."
+      }
+    ]
   },
   "wildlife": {
     "guardian": [
@@ -330,8 +394,8 @@
       {
         "title": "Pensions and benefits services still down after 'cyber incident'",
         "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 28 Nov 2026 13:02:10 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ac8/live/f4dc2df0-eafa-11f1-83de-2b6b9d423090.jpg",
+        "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
         "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
       },
       {
