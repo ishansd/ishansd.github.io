@@ -2,7 +2,7 @@
   "use strict";
 
   const STORAGE_KEYS = {
-    config: "ishansd_daily_config_v3",
+    config: "ishansd_daily_config_v4",
     theme: "ishansd_daily_theme_v1",
     cachePrefix: "ishansd_daily_cache_v3:"
   };

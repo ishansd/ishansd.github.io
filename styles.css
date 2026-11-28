@@ -306,8 +306,13 @@ button, input, select {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 14px 0 22px;
+  padding: 12px 0 18px;
   flex-wrap: wrap;
+}
+
+.quick-links-bar:has(.quick-links-list:empty) {
+  justify-content: flex-end;
+  padding: 8px 0 12px;
 }
 
 .quick-links-list {

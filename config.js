@@ -7,11 +7,7 @@ window.DAILY_DEFAULTS = {
   ownerName: "Ishan",
   nasaApiKey: "DEMO_KEY",
 
-  quickLinks: [
-    { label: "Hacker News", url: "https://news.ycombinator.com/" },
-    { label: "NASA APOD", url: "https://apod.nasa.gov/apod/astropix.html" },
-    { label: "Wikipedia", url: "https://en.wikipedia.org/wiki/Main_Page" }
-  ],
+  quickLinks: [],
 
   feeds: [
     {
