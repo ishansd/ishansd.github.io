@@ -194,21 +194,40 @@
     );
     if (!res.ok) throw new Error("APOD RSS unavailable");
     const json = await res.json();
-    const item = json.items?.[0];
+    const items = Array.isArray(json.items) ? json.items : [];
+    const item = items.find((it) => /^APOD\b/i.test(it.title || "")) || items[0];
     if (!item) throw new Error("Empty APOD RSS");
-    const desc = item.description || item.content || "";
-    const imgMatch = desc.match(/<img[^>]+src=["']([^"']+)["']/i);
-    const cleanText = desc.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-    const rawImg = imgMatch?.[1] || item.thumbnail || item.enclosure?.link || "";
-    const imgUrl = rawImg.replace(/^http:\/\//i, "https://");
+
+    const html = item.content || item.description || "";
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const imgEl = doc.querySelector("img");
+    const rawImg = imgEl?.getAttribute("src") || item.thumbnail || item.enclosure?.link || "";
+    const imgUrl = rawImg.replace(/&amp;/g, "&").replace(/^http:\/\//i, "https://");
+
+    const paragraphs = Array.from(doc.querySelectorAll("p"))
+      .map((p) => p.textContent.replace(/\s+/g, " ").trim())
+      .filter(Boolean);
+    const expPara =
+      paragraphs.find((t) => /^Explanation:/i.test(t)) ||
+      paragraphs.find((t) => t.length > 120) ||
+      "";
+    const explanation = expPara
+      .replace(/^Explanation:\s*/i, "")
+      .replace(/Tomorrow[’']s picture:.*$/i, "")
+      .trim();
+
+    const cleanTitle = (item.title || "Astronomy Picture of the Day")
+      .replace(/^APOD:\s*\d{4}\s+\w+\s+\d{1,2}\s*[–—-]\s*/i, "")
+      .trim();
+
     return {
-      title: item.title || "Astronomy Picture of the Day",
+      title: cleanTitle || item.title || "Astronomy Picture of the Day",
       date: item.pubDate ? item.pubDate.slice(0, 10) : formatYMD(new Date()),
-      explanation: cleanText || "View the full explanation on NASA APOD.",
+      explanation: explanation || "View the full explanation on NASA APOD.",
       media_type: "image",
       url: imgUrl,
-      hdurl: item.link || imgUrl || "https://apod.nasa.gov/apod/astropix.html",
-      copyright: "NASA APOD (via RSS)"
+      hdurl: imgUrl || item.link || "https://apod.nasa.gov/apod/astropix.html",
+      copyright: "NASA APOD"
     };
   }
 
