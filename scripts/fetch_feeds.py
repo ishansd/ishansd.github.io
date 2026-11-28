@@ -110,12 +110,14 @@ def fetch_apod() -> dict | None:
     try:
         raw = fetch_text(f"https://api.nasa.gov/planetary/apod?api_key={api_key}&thumbs=true")
         data = json.loads(raw)
-        if data.get("url"):
+        url = data.get("url", "")
+        title = (data.get("title") or "").strip()
+        if url and "nasa-logo" not in url.lower() and title.lower() != "nasa science":
             return data
     except Exception:
         pass
 
-    # Fallback: NASA's official APOD RSS feed
+    # Fallback: NASA's official APOD RSS feed (science.nasa.gov)
     try:
         xml_text = fetch_text("https://apod.nasa.gov/apod.rss")
         root = ET.fromstring(xml_text)
@@ -148,6 +150,26 @@ def fetch_apod() -> dict | None:
     return None
 
 
+def fetch_astronomy_potd() -> list[dict]:
+    raw = fetch_text("https://www.astronomy.com/wp-json/wp/v2/potd?per_page=10&_embed=1")
+    posts = json.loads(raw)
+    items = []
+    for post in posts:
+        media = (post.get("_embedded") or {}).get("wp:featuredmedia") or []
+        img = media[0].get("source_url", "") if media else ""
+        content_html = (post.get("content") or {}).get("rendered") or ""
+        excerpt_html = (post.get("excerpt") or {}).get("rendered") or ""
+        summary = extract_first_para(content_html) or strip_tags(excerpt_html)
+        items.append({
+            "title": html.unescape((post.get("title") or {}).get("rendered") or "Picture of the Day"),
+            "link": post.get("link") or "https://www.astronomy.com/picture-of-the-day/",
+            "pubDate": (post.get("date") or "")[:10],
+            "image": img,
+            "summary": summary,
+        })
+    return items
+
+
 def fetch_bing_daily() -> list[dict]:
     raw = fetch_text("https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=8&mkt=en-US")
     data = json.loads(raw)
@@ -174,6 +196,7 @@ def main() -> None:
             "apod": fetch_apod(),
             "iotd": [],
             "earth": [],
+            "astronomy": [],
         },
         "wildlife": {
             "guardian": [],
@@ -192,6 +215,12 @@ def main() -> None:
             print(f"Hero {key}: {len(payload['hero'][key])} items")
         except Exception as e:
             print(f"Hero {key} failed: {e}")
+
+    try:
+        payload["hero"]["astronomy"] = fetch_astronomy_potd()
+        print(f"Hero astronomy: {len(payload['hero']['astronomy'])} items")
+    except Exception as e:
+        print(f"Hero astronomy failed: {e}")
 
     for key, url in [
         ("guardian", "https://www.theguardian.com/environment/wildlife/rss"),

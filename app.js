@@ -30,13 +30,22 @@
       badge: "NASA Image of the Day",
       url: "https://www.nasa.gov/feeds/iotd-feed/",
       siteUrl: "https://www.nasa.gov/image-of-the-day/",
-      credit: "NASA Image of the Day"
+      credit: "NASA Image of the Day",
+      linkLabel: "Open on NASA ↗"
     },
     earth: {
       badge: "NASA Earth Observatory",
       url: "https://earthobservatory.nasa.gov/feeds/image-of-the-day.rss",
       siteUrl: "https://earthobservatory.nasa.gov/topic/image-of-the-day",
-      credit: "NASA Earth Observatory"
+      credit: "NASA Earth Observatory",
+      linkLabel: "Open on NASA ↗"
+    },
+    astronomy: {
+      badge: "Astronomy.com POD",
+      url: "",
+      siteUrl: "https://www.astronomy.com/picture-of-the-day/",
+      credit: "Astronomy.com",
+      linkLabel: "Open on Astronomy.com ↗"
     }
   };
 
@@ -68,8 +77,8 @@
   let wikiData = null;
   let activeHeroSource = "apod"; // "apod" | "iotd" | "earth"
   let apodOffsetDays = 0; // 0 = today, -1 = yesterday, etc.
-  let heroRssIndex = { iotd: 0, earth: 0 };
-  let heroRssItems = { iotd: null, earth: null };
+  let heroRssIndex = { iotd: 0, earth: 0, astronomy: 0 };
+  let heroRssItems = { iotd: null, earth: null, astronomy: null };
   let currentHeroItem = null;
   let activeWildlifeSource = "guardian"; // "guardian" | "mongabay" | "bing"
   let wildlifeIndex = { guardian: 0, mongabay: 0, bing: 0 };
@@ -344,7 +353,11 @@
         const url = `https://api.nasa.gov/planetary/apod?api_key=${apiKey}&thumbs=true${dateParam}`;
         const res = await fetch(url);
         if (!res.ok) throw new Error(`NASA API HTTP ${res.status}`);
-        data = await res.json();
+        const candidate = await res.json();
+        if (!candidate.url || /nasa-logo/i.test(candidate.url) || /^nasa science$/i.test(candidate.title || "")) {
+          throw new Error("NASA API returned placeholder logo");
+        }
+        data = candidate;
         writeCache(cacheKey, data);
       } catch (primaryErr) {
         if (apodOffsetDays === 0) {
@@ -406,7 +419,7 @@
 
     badgeEl.textContent = meta.badge;
     sourceLinkEl.href = meta.siteUrl;
-    sourceLinkEl.textContent = "Open on NASA ↗";
+    sourceLinkEl.textContent = meta.linkLabel || "Open source ↗";
 
     let items = !force ? heroRssItems[sourceKey] : null;
     if (!items) {
@@ -416,36 +429,39 @@
         heroRssItems[sourceKey] = items;
       }
     }
-    if (!items) {
+    if (!items && meta.url) {
       mediaWrap.innerHTML = `<div class="skeleton skeleton-media"></div>`;
       dateEl.textContent = "Loading…";
       titleEl.textContent = meta.badge;
-      expEl.textContent = "Loading latest NASA imagery…";
+      expEl.textContent = "Loading latest imagery…";
       creditEl.textContent = "";
       hdBtn.hidden = true;
       expandBtn.hidden = true;
       try {
         items = await fetchRssFeed({ url: meta.url, limit: 10 }, force);
         heroRssItems[sourceKey] = items;
-      } catch (err) {
-        if (activeHeroSource !== sourceKey) return;
-        mediaWrap.innerHTML = `
-          <div class="feed-error apod-error-box">
-            <p>Could not load ${escapeHtml(meta.badge)} (${escapeHtml(err.message)}).</p>
-            <a class="btn-secondary btn-sm" href="${escapeHtml(meta.siteUrl)}" target="_blank" rel="noopener noreferrer">Open on NASA.gov ↗</a>
-          </div>
-        `;
-        dateEl.textContent = "Unavailable";
-        titleEl.textContent = meta.badge;
-        expEl.textContent = "";
-        creditEl.textContent = "";
-        hdBtn.hidden = true;
-        expandBtn.hidden = true;
-        prevBtn.disabled = true;
-        nextBtn.disabled = true;
-        todayBtn.hidden = true;
-        return;
+      } catch {
+        // Fall through to unavailable UI
       }
+    }
+    if (!items || items.length === 0) {
+      if (activeHeroSource !== sourceKey) return;
+      mediaWrap.innerHTML = `
+        <div class="feed-error apod-error-box">
+          <p>Could not load ${escapeHtml(meta.badge)} right now.</p>
+          <a class="btn-secondary btn-sm" href="${escapeHtml(meta.siteUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(meta.linkLabel || "Open site ↗")}</a>
+        </div>
+      `;
+      dateEl.textContent = "Unavailable";
+      titleEl.textContent = meta.badge;
+      expEl.textContent = "";
+      creditEl.textContent = "";
+      hdBtn.hidden = true;
+      expandBtn.hidden = true;
+      prevBtn.disabled = true;
+      nextBtn.disabled = true;
+      todayBtn.hidden = true;
+      return;
     }
 
     if (activeHeroSource !== sourceKey) return;
