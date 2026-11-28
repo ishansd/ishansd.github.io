@@ -106,12 +106,13 @@ button, input, select {
 
 /* Top Bar */
 .topbar {
-  display: grid;
-  grid-template-columns: auto minmax(260px, 460px) auto;
+  display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 20px;
   padding-bottom: 18px;
   border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
 }
 
 .date-label {

@@ -1246,16 +1246,6 @@
   // =========================================================================
 
   function initEvents() {
-    // Search
-    document.getElementById("search-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const q = document.getElementById("search-input").value.trim();
-      if (!q) return;
-      const engine = document.getElementById("search-engine").value;
-      const url = (SEARCH_URLS[engine] || SEARCH_URLS.google)(q);
-      window.open(url, "_blank", "noopener,noreferrer");
-    });
-
     // Theme & Refresh
     document.getElementById("theme-toggle-btn").addEventListener("click", toggleTheme);
     document.getElementById("refresh-all-btn").addEventListener("click", () => refreshAll(true));
@@ -1467,10 +1457,7 @@
       }
       if (inInput) return;
 
-      if (e.key === "/") {
-        e.preventDefault();
-        document.getElementById("search-input").focus();
-      } else if (e.key === "r" || e.key === "R") {
+      if (e.key === "r" || e.key === "R") {
         refreshAll(true);
       } else if (e.key === "t" || e.key === "T") {
         toggleTheme();
