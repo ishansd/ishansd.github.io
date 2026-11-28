@@ -122,17 +122,18 @@ def fetch_apod() -> dict | None:
     except Exception:
         pass
 
-    # Fallback: NASA's official APOD RSS feed (science.nasa.gov)
+    # Primary reliable source: NASA Science WP JSON API for APOD image-articles
     try:
-        xml_text = fetch_text("https://apod.nasa.gov/apod.rss")
-        root = ET.fromstring(sanitize_xml(xml_text))
-        ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
-        for el in root.findall(".//item"):
-            title = (el.findtext("title") or "").strip()
+        raw = fetch_text("https://science.nasa.gov/wp-json/wp/v2/image-article?search=APOD&per_page=5")
+        posts = json.loads(raw)
+        for post in posts:
+            title = html.unescape((post.get("title") or {}).get("rendered") or "").strip()
             if not re.match(r"^APOD\b", title, re.I):
                 continue
-            content = el.findtext("content:encoded", namespaces=ns) or el.findtext("description") or ""
+            content = (post.get("content") or {}).get("rendered") or ""
             img = extract_img(content)
+            if not img or "nasa-logo" in img.lower():
+                continue
             exp = ""
             for m in re.finditer(r"<p[^>]*>(.*?)</p>", content, re.I | re.S):
                 t = strip_tags(m.group(1))
@@ -143,7 +144,7 @@ def fetch_apod() -> dict | None:
             clean_title = re.sub(r"^APOD:\s*\d{4}\s+\w+\s+\d{1,2}\s*[–—-]\s*", "", title).strip()
             return {
                 "title": clean_title or title,
-                "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                "date": (post.get("date") or "")[:10] or datetime.now(timezone.utc).strftime("%Y-%m-%d"),
                 "explanation": exp or extract_first_para(content),
                 "media_type": "image",
                 "url": img,
@@ -151,7 +152,7 @@ def fetch_apod() -> dict | None:
                 "copyright": "NASA APOD",
             }
     except Exception as e:
-        print(f"APOD fallback error: {e}")
+        print(f"APOD WP-JSON fallback error: {e}")
     return None
 
 
