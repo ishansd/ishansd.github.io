@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishan's Daily</title>
+  <meta name="description" content="Personal daily startpage — NASA APOD, Wikipedia Daily, Hacker News, and curated RSS feeds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0d12'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23e5a95d' stroke-width='6'/><circle cx='50' cy='50' r='8' fill='%23e5a95d'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <p class="date-label" id="date-label">Loading date…</p>
+        <h1 class="greeting" id="greeting">Good day, Ishan</h1>
+      </div>
+
+      <form class="search-bar" id="search-form" role="search" autocomplete="off">
+        <select id="search-engine" class="search-engine" aria-label="Search engine">
+          <option value="google">Google</option>
+          <option value="ddg">DuckDuckGo</option>
+          <option value="arxiv">arXiv</option>
+          <option value="scholar">Scholar</option>
+          <option value="github">GitHub</option>
+          <option value="wiki">Wikipedia</option>
+        </select>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search the web… (press /)"
+          aria-label="Search query"
+        />
+        <button type="submit" class="search-submit" aria-label="Submit search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+      </form>
+
+      <div class="topbar-right">
+        <div class="clock-pill" id="clock" aria-live="off">--:--</div>
+        <button class="icon-btn" id="refresh-all-btn" title="Refresh all feeds (r)" aria-label="Refresh all feeds">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-toggle-btn" title="Toggle light/dark theme (t)" aria-label="Toggle theme">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button class="btn-secondary" id="open-settings-btn" title="Customize feeds & links">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>Customize</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Quick Links Strip -->
+    <nav class="quick-links-bar" aria-label="Quick links">
+      <div class="quick-links-list" id="quick-links-list"></div>
+      <span class="sync-status" id="sync-status"></span>
+    </nav>
+
+    <!-- Main Bento Grid -->
+    <main class="main-content">
+      <!-- Hero Row: NASA APOD + Daily Pulse -->
+      <section class="hero-grid" aria-label="Daily highlights">
+        <!-- NASA APOD Card -->
+        <article class="card apod-card" id="apod-card">
+          <div class="apod-media-wrap" id="apod-media-wrap">
+            <div class="skeleton skeleton-media"></div>
+          </div>
+          <div class="apod-body">
+            <div class="apod-meta-row">
+              <span class="badge badge-amber">NASA APOD</span>
+              <span class="mono-meta" id="apod-date">Loading…</span>
+              <div class="apod-nav">
+                <button class="chip-btn" id="apod-prev" title="Previous day">← Prev</button>
+                <button class="chip-btn" id="apod-today" title="Jump to today" hidden>Today</button>
+                <button class="chip-btn" id="apod-next" title="Next day" disabled>Next →</button>
+                <button class="chip-btn" id="apod-hd-btn" title="View full image" hidden>HD ↗</button>
+              </div>
+            </div>
+            <h2 class="apod-title" id="apod-title">Astronomy Picture of the Day</h2>
+            <p class="apod-explanation clamped" id="apod-explanation">Fetching today's cosmos from NASA…</p>
+            <div class="apod-footer-row">
+              <button class="text-btn" id="apod-expand-btn" hidden>Read more</button>
+              <span class="mono-meta" id="apod-credit"></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Right Column: Wikipedia Daily + Hacker News -->
+        <div class="pulse-column">
+          <!-- Wikipedia Daily -->
+          <article class="card wiki-card" id="wiki-card">
+            <div class="card-header">
+              <div class="card-title-group">
+                <span class="dot dot-indigo"></span>
+                <h2 class="card-title">Wikipedia Daily</h2>
+              </div>
+              <div class="tab-group" role="tablist" aria-label="Wikipedia sections">
+                <button class="tab-btn active" data-wiki-tab="tfa" role="tab" aria-selected="true">Featured</button>
+                <button class="tab-btn" data-wiki-tab="onthisday" role="tab" aria-selected="false">On This Day</button>
+                <button class="tab-btn" data-wiki-tab="mostread" role="tab" aria-selected="false">Trending</button>
+              </div>
+            </div>
+            <div class="card-body" id="wiki-content">
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line short"></div>
+              <div class="skeleton skeleton-line"></div>
+            </div>
+          </article>
+
+          <!-- Hacker News Top -->
+          <article class="card hn-card" id="hn-card">
+            <div class="card-header">
+              <div class="card-title-group">
+                <span class="dot dot-orange"></span>
+                <h2 class="card-title">Hacker News</h2>
+              </div>
+              <a class="mono-link" href="https://news.ycombinator.com/" target="_blank" rel="noopener noreferrer">Front page ↗</a>
+            </div>
+            <div class="card-body" id="hn-content">
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Curated RSS Feeds Section -->
+      <section class="feeds-section" aria-label="RSS Feeds">
+        <div class="section-header">
+          <div class="section-title-row">
+            <h2 class="section-heading">Daily Feeds</h2>
+            <div class="filter-pills" id="category-filters" role="group" aria-label="Filter feeds by category"></div>
+          </div>
+          <button class="btn-secondary btn-sm" id="quick-add-feed-btn">+ Add RSS Feed</button>
+        </div>
+
+        <div class="feeds-grid" id="feeds-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>ishansd.github.io — Personal Daily Briefing</span>
+      <span class="footer-hints">Shortcuts: <kbd>/</kbd> search · <kbd>r</kbd> refresh · <kbd>t</kbd> theme</span>
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal for APOD HD -->
+  <div class="modal-backdrop" id="lightbox-modal" hidden>
+    <div class="lightbox-content" role="dialog" aria-modal="true" aria-label="Full resolution image">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <span id="lightbox-title"></span>
+        <a id="lightbox-source" href="#" target="_blank" rel="noopener noreferrer">Open original ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings / Customize Modal -->
+  <div class="modal-backdrop" id="settings-modal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="modal-header">
+        <h2 id="settings-title">Customize Your Daily Page</h2>
+        <button class="icon-btn" id="settings-close" aria-label="Close settings">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Add New RSS Feed -->
+        <section class="settings-block">
+          <h3>Add RSS / Atom Feed</h3>
+          <form class="inline-form" id="add-feed-form">
+            <input type="text" id="new-feed-name" placeholder="Name (e.g. Quanta)" required />
+            <input type="url" id="new-feed-url" placeholder="RSS / Atom URL (https://…)" required />
+            <input type="text" id="new-feed-category" placeholder="Category (e.g. Science)" value="General" required />
+            <button type="submit" class="btn-primary">Add</button>
+          </form>
+          <p class="helper-text">Saved locally in your browser. Use Export below to back up or commit to <code>config.js</code>.</p>
+          <ul class="manage-list" id="manage-feeds-list"></ul>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="settings-block">
+          <h3>Quick Links</h3>
+          <form class="inline-form inline-form-2" id="add-link-form">
+            <input type="text" id="new-link-label" placeholder="Label (e.g. GitHub)" required />
+            <input type="url" id="new-link-url" placeholder="URL (https://…)" required />
+            <button type="submit" class="btn-primary">Add</button>
+          </form>
+          <ul class="manage-list" id="manage-links-list"></ul>
+        </section>
+
+        <!-- NASA API Key & Preferences -->
+        <section class="settings-block">
+          <h3>NASA APOD API Key (Optional)</h3>
+          <form class="inline-form inline-form-single" id="nasa-key-form">
+            <input type="text" id="nasa-api-key-input" placeholder="DEMO_KEY (default)" />
+            <button type="submit" class="btn-primary">Save</button>
+          </form>
+          <p class="helper-text">
+            Uses NASA's <code>DEMO_KEY</code> by default (cached daily). For higher limits, grab a free key at
+            <a href="https://api.nasa.gov/" target="_blank" rel="noopener noreferrer">api.nasa.gov</a>.
+          </p>
+        </section>
+
+        <!-- Backup / Reset -->
+        <section class="settings-block settings-actions">
+          <div class="action-row">
+            <button type="button" class="btn-secondary" id="export-config-btn">Export Config JSON</button>
+            <label class="btn-secondary file-btn">
+              Import Config JSON
+              <input type="file" id="import-config-input" accept="application/json" hidden />
+            </label>
+            <button type="button" class="btn-danger" id="reset-config-btn">Reset Defaults</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,31 +1,21 @@
-A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+# Ishan's Daily (`ishansd.github.io`)
 
-I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.
+A lightweight, zero-build personal startpage designed for daily visits — featuring **NASA Astronomy Picture of the Day (APOD)**, **Wikipedia Daily**, **Hacker News**, and a customizable **RSS/Atom feed reader**.
 
-### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
+## Features
+- **NASA APOD Hero**: Today's space photo/video with previous/next day browsing, expandable explanation, and HD lightbox.
+- **Wikipedia Daily**: Featured Article, On This Day, and Trending tabs via the Wikimedia REST API.
+- **Hacker News**: Live top front-page stories with points and comment links.
+- **Customizable RSS Reader**: Pre-loaded with arXiv (AI/ML), Hugging Face Blog, Quanta Magazine, MIT Tech Review, Ars Technica, and NASA Breaking News. Add/remove any RSS or Atom feed directly in the browser.
+- **Quick Search & Shortcuts**: Multi-engine search bar (Google, DuckDuckGo, arXiv, Scholar, GitHub, Wikipedia) and keyboard shortcuts (`/` search, `r` refresh, `t` theme).
+- **Dark & Light Themes**: Editorial dark mode and warm-paper light mode.
+- **Zero Build Step**: Pure HTML, CSS, and vanilla JavaScript — drop straight into GitHub Pages.
 
-# Instructions
+## Customizing Your Default Feeds
+- **In the browser**: Click **Customize** in the top-right corner to add/remove feeds, edit quick links, or set your own free [NASA API key](https://api.nasa.gov/). Changes save to `localStorage` and can be exported/imported as JSON.
+- **In GitHub (synced across all devices)**: Edit `config.js` directly in your repository.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
-
-See more info at https://academicpages.github.io/
-
-## To run locally (not on GitHub Pages, to serve on your own computer)
-
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
-
-# Changelog -- bugfixes and enhancements
-
-There is one logistical issue with a ready-to-fork template theme like academic pages that makes it a little tricky to get bug fixes and updates to the core theme. If you fork this repository, customize it, then pull again, you'll probably get merge conflicts. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch. 
-
-To support this, all changes to the underlying code appear as a closed issue with the tag 'code change' -- get the list [here](https://github.com/academicpages/academicpages.github.io/issues?q=is%3Aclosed%20is%3Aissue%20label%3A%22code%20change%22%20). Each issue thread includes a comment linking to the single commit or a diff across multiple commits, so those with forked repositories can easily identify what they need to patch.
+## Deploying to `ishansd.github.io`
+1. Replace the contents of your `ishansd/ishansd.github.io` repository with these files (`index.html`, `styles.css`, `config.js`, `app.js`, `.nojekyll`, `README.md`).
+2. Push to the `main` (or `master`) branch — `.nojekyll` tells GitHub Pages to serve the static files directly without running Jekyll.
+3. Visit `https://ishansd.github.io/`.
