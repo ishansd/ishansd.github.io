@@ -2,9 +2,9 @@
   "use strict";
 
   const STORAGE_KEYS = {
-    config: "ishansd_daily_config_v1",
+    config: "ishansd_daily_config_v2",
     theme: "ishansd_daily_theme_v1",
-    cachePrefix: "ishansd_daily_cache_v1:"
+    cachePrefix: "ishansd_daily_cache_v2:"
   };
 
   const CACHE_TTL_MS = {
@@ -313,19 +313,24 @@
     }
   }
 
-  function openApodLightbox() {
-    if (!currentApod || currentApod.media_type === "video") return;
+  function openImageLightbox(imgUrl, titleText, sourceUrl) {
+    if (!imgUrl) return;
     const modal = document.getElementById("lightbox-modal");
     const img = document.getElementById("lightbox-img");
     const title = document.getElementById("lightbox-title");
     const source = document.getElementById("lightbox-source");
 
-    const fullUrl = currentApod.hdurl || currentApod.url;
-    img.src = fullUrl;
-    img.alt = currentApod.title || "NASA APOD";
-    title.textContent = `${currentApod.title} (${currentApod.date})`;
-    source.href = fullUrl;
+    img.src = imgUrl;
+    img.alt = titleText || "Image preview";
+    title.textContent = titleText || "";
+    source.href = sourceUrl || imgUrl;
     modal.hidden = false;
+  }
+
+  function openApodLightbox() {
+    if (!currentApod || currentApod.media_type === "video") return;
+    const fullUrl = currentApod.hdurl || currentApod.url;
+    openImageLightbox(fullUrl, `${currentApod.title} (${currentApod.date})`, fullUrl);
   }
 
   // =========================================================================
@@ -477,6 +482,21 @@
   // RSS / Atom Feeds (Multi-strategy CORS fetch + XML parser)
   // =========================================================================
 
+  function extractImageAndSummary(htmlStr) {
+    if (!htmlStr) return { image: "", summary: "" };
+    const doc = new DOMParser().parseFromString(htmlStr, "text/html");
+    const imgEl = doc.querySelector("img");
+    const rawImg = imgEl?.getAttribute("src") || "";
+    const image = rawImg.replace(/&amp;/g, "&").replace(/^http:\/\//i, "https://");
+
+    const paragraphs = Array.from(doc.querySelectorAll("p"))
+      .map((p) => p.textContent.replace(/\s+/g, " ").trim())
+      .filter((t) => t.length > 40 && !/^The post\b/i.test(t));
+    const fallbackText = doc.body?.textContent?.replace(/\s+/g, " ").trim() || "";
+    const summary = paragraphs[0] || (fallbackText.length > 20 ? fallbackText : "");
+    return { image, summary };
+  }
+
   function parseRssXml(xmlText) {
     const doc = new DOMParser().parseFromString(xmlText, "text/xml");
     if (doc.querySelector("parsererror")) {
@@ -485,14 +505,31 @@
 
     const rssItems = Array.from(doc.querySelectorAll("item"));
     if (rssItems.length > 0) {
-      return rssItems.map((el) => ({
-        title: el.querySelector("title")?.textContent?.trim() || "Untitled",
-        link: el.querySelector("link")?.textContent?.trim() || "#",
-        pubDate:
-          el.querySelector("pubDate")?.textContent?.trim() ||
-          el.getElementsByTagNameNS("http://purl.org/dc/elements/1.1/", "date")[0]?.textContent?.trim() ||
-          ""
-      }));
+      return rssItems.map((el) => {
+        const contentEncoded =
+          el.getElementsByTagNameNS("http://purl.org/rss/1.0/modules/content/", "encoded")[0]?.textContent || "";
+        const desc = el.querySelector("description")?.textContent || "";
+        const enclosureUrl = el.querySelector("enclosure")?.getAttribute("url") || "";
+        const mediaContent =
+          el.getElementsByTagNameNS("http://search.yahoo.com/mrss/", "content")[0]?.getAttribute("url") ||
+          el.getElementsByTagNameNS("http://search.yahoo.com/mrss/", "thumbnail")[0]?.getAttribute("url") ||
+          "";
+        const parsed = extractImageAndSummary(contentEncoded || desc);
+        const image = (enclosureUrl || mediaContent || parsed.image)
+          .replace(/&amp;/g, "&")
+          .replace(/^http:\/\//i, "https://");
+
+        return {
+          title: el.querySelector("title")?.textContent?.trim() || "Untitled",
+          link: el.querySelector("link")?.textContent?.trim() || "#",
+          pubDate:
+            el.querySelector("pubDate")?.textContent?.trim() ||
+            el.getElementsByTagNameNS("http://purl.org/dc/elements/1.1/", "date")[0]?.textContent?.trim() ||
+            "",
+          image,
+          summary: parsed.summary
+        };
+      });
     }
 
     // Atom fallback
@@ -501,13 +538,17 @@
       return atomEntries.map((el) => {
         const linkEl =
           el.querySelector('link[rel="alternate"]') || el.querySelector("link");
+        const content = el.querySelector("content")?.textContent || el.querySelector("summary")?.textContent || "";
+        const parsed = extractImageAndSummary(content);
         return {
           title: el.querySelector("title")?.textContent?.trim() || "Untitled",
           link: linkEl?.getAttribute("href") || linkEl?.textContent?.trim() || "#",
           pubDate:
             el.querySelector("published")?.textContent?.trim() ||
             el.querySelector("updated")?.textContent?.trim() ||
-            ""
+            "",
+          image: parsed.image,
+          summary: parsed.summary
         };
       });
     }
@@ -530,11 +571,17 @@
       if (res.ok) {
         const json = await res.json();
         if (json.status === "ok" && Array.isArray(json.items) && json.items.length > 0) {
-          const items = json.items.slice(0, limit).map((it) => ({
-            title: it.title,
-            link: it.link,
-            pubDate: it.pubDate
-          }));
+          const items = json.items.slice(0, limit).map((it) => {
+            const parsed = extractImageAndSummary(it.content || it.description || "");
+            const rawImg = it.enclosure?.link || it.thumbnail || parsed.image || "";
+            return {
+              title: it.title,
+              link: it.link,
+              pubDate: it.pubDate,
+              image: rawImg.replace(/&amp;/g, "&").replace(/^http:\/\//i, "https://"),
+              summary: parsed.summary
+            };
+          });
           writeCache(cacheKey, items);
           return items;
         }
@@ -638,6 +685,71 @@
 
     try {
       const items = await fetchRssFeed(feed, force);
+
+      if (feed.visual && items.some((it) => it.image)) {
+        const [lead, ...rest] = items;
+        const leadRel = formatRelativeTime(lead.pubDate);
+        body.innerHTML = `
+          <div class="visual-feed">
+            <div class="visual-lead">
+              ${lead.image ? `
+                <div class="visual-lead-img-wrap">
+                  <img
+                    class="visual-lead-img"
+                    src="${escapeHtml(lead.image)}"
+                    alt="${escapeHtml(lead.title)}"
+                    loading="lazy"
+                    data-lightbox-img="${escapeHtml(lead.image)}"
+                    data-lightbox-title="${escapeHtml(lead.title)}"
+                    data-lightbox-source="${escapeHtml(lead.link)}"
+                  />
+                </div>
+              ` : ""}
+              <a class="visual-lead-title" href="${escapeHtml(lead.link)}" target="_blank" rel="noopener noreferrer">
+                ${escapeHtml(lead.title)}
+              </a>
+              ${lead.summary ? `<p class="visual-lead-summary">${escapeHtml(lead.summary)}</p>` : ""}
+              ${leadRel ? `<div class="feed-article-meta"><span>${escapeHtml(leadRel)}</span></div>` : ""}
+            </div>
+            ${rest.length > 0 ? `
+              <div class="visual-thumbs">
+                ${rest
+                  .map((item) => `
+                    <div class="visual-thumb-card">
+                      ${item.image ? `
+                        <img
+                          class="visual-thumb-img"
+                          src="${escapeHtml(item.image)}"
+                          alt="${escapeHtml(item.title)}"
+                          loading="lazy"
+                          data-lightbox-img="${escapeHtml(item.image)}"
+                          data-lightbox-title="${escapeHtml(item.title)}"
+                          data-lightbox-source="${escapeHtml(item.link)}"
+                        />
+                      ` : ""}
+                      <a class="visual-thumb-title" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">
+                        ${escapeHtml(item.title)}
+                      </a>
+                    </div>
+                  `)
+                  .join("")}
+              </div>
+            ` : ""}
+          </div>
+        `;
+
+        body.querySelectorAll("[data-lightbox-img]").forEach((imgEl) => {
+          imgEl.addEventListener("click", () => {
+            openImageLightbox(
+              imgEl.dataset.lightboxImg,
+              imgEl.dataset.lightboxTitle,
+              imgEl.dataset.lightboxSource
+            );
+          });
+        });
+        return;
+      }
+
       body.innerHTML = `
         <ul class="feed-articles">
           ${items
