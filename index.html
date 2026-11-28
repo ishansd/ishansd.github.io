@@ -64,21 +64,29 @@
     <main class="main-content">
       <!-- Hero Row: NASA APOD + Daily Pulse -->
       <section class="hero-grid" aria-label="Daily highlights">
-        <!-- NASA APOD Card -->
+        <!-- NASA Hero Visual Card (APOD / IOTD / Earth Observatory) -->
         <article class="card apod-card" id="apod-card">
+          <div class="card-header hero-switcher-bar">
+            <div class="tab-group hero-tabs" role="tablist" aria-label="NASA image source">
+              <button class="tab-btn active" data-hero-source="apod" role="tab" aria-selected="true">NASA APOD</button>
+              <button class="tab-btn" data-hero-source="iotd" role="tab" aria-selected="false">NASA IOTD</button>
+              <button class="tab-btn" data-hero-source="earth" role="tab" aria-selected="false">Earth Observatory</button>
+            </div>
+            <div class="apod-nav">
+              <button class="chip-btn" id="apod-prev" title="Previous image">← Prev</button>
+              <button class="chip-btn" id="apod-today" title="Jump to latest" hidden>Latest</button>
+              <button class="chip-btn" id="apod-next" title="Next image" disabled>Next →</button>
+              <button class="chip-btn" id="apod-hd-btn" title="View full image" hidden>HD ↗</button>
+            </div>
+          </div>
           <div class="apod-media-wrap" id="apod-media-wrap">
             <div class="skeleton skeleton-media"></div>
           </div>
           <div class="apod-body">
             <div class="apod-meta-row">
-              <span class="badge badge-amber">NASA APOD</span>
+              <span class="badge badge-amber" id="apod-badge">NASA APOD</span>
               <span class="mono-meta" id="apod-date">Loading…</span>
-              <div class="apod-nav">
-                <button class="chip-btn" id="apod-prev" title="Previous day">← Prev</button>
-                <button class="chip-btn" id="apod-today" title="Jump to today" hidden>Today</button>
-                <button class="chip-btn" id="apod-next" title="Next day" disabled>Next →</button>
-                <button class="chip-btn" id="apod-hd-btn" title="View full image" hidden>HD ↗</button>
-              </div>
+              <a class="mono-link" id="apod-source-link" href="https://apod.nasa.gov/apod/astropix.html" target="_blank" rel="noopener noreferrer" style="margin-left: auto;">Open on NASA ↗</a>
             </div>
             <h2 class="apod-title" id="apod-title">Astronomy Picture of the Day</h2>
             <p class="apod-explanation clamped" id="apod-explanation">Fetching today's cosmos from NASA…</p>

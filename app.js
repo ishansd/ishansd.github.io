@@ -2,9 +2,9 @@
   "use strict";
 
   const STORAGE_KEYS = {
-    config: "ishansd_daily_config_v2",
+    config: "ishansd_daily_config_v3",
     theme: "ishansd_daily_theme_v1",
-    cachePrefix: "ishansd_daily_cache_v2:"
+    cachePrefix: "ishansd_daily_cache_v3:"
   };
 
   const CACHE_TTL_MS = {
@@ -25,13 +25,31 @@
 
   const DOT_COLORS = ["indigo", "amber", "emerald", "sky", "orange", "rose"];
 
+  const HERO_RSS_SOURCES = {
+    iotd: {
+      badge: "NASA Image of the Day",
+      url: "https://www.nasa.gov/feeds/iotd-feed/",
+      siteUrl: "https://www.nasa.gov/image-of-the-day/",
+      credit: "NASA Image of the Day"
+    },
+    earth: {
+      badge: "NASA Earth Observatory",
+      url: "https://earthobservatory.nasa.gov/feeds/image-of-the-day.rss",
+      siteUrl: "https://earthobservatory.nasa.gov/topic/image-of-the-day",
+      credit: "NASA Earth Observatory"
+    }
+  };
+
   // State
   let config = loadConfig();
   let activeCategory = "All";
   let activeWikiTab = "tfa";
   let wikiData = null;
+  let activeHeroSource = "apod"; // "apod" | "iotd" | "earth"
   let apodOffsetDays = 0; // 0 = today, -1 = yesterday, etc.
-  let currentApod = null;
+  let heroRssIndex = { iotd: 0, earth: 0 };
+  let heroRssItems = { iotd: null, earth: null };
+  let currentHeroItem = null;
 
   // =========================================================================
   // Config & Cache Helpers
@@ -247,6 +265,14 @@
     const todayBtn = document.getElementById("apod-today");
     const nextBtn = document.getElementById("apod-next");
 
+    const badgeEl = document.getElementById("apod-badge");
+    const sourceLinkEl = document.getElementById("apod-source-link");
+    const prevBtn = document.getElementById("apod-prev");
+
+    badgeEl.textContent = "NASA APOD";
+    sourceLinkEl.href = "https://apod.nasa.gov/apod/astropix.html";
+    sourceLinkEl.textContent = "Open on NASA ↗";
+    prevBtn.disabled = false;
     todayBtn.hidden = apodOffsetDays === 0;
     nextBtn.disabled = apodOffsetDays === 0;
 
@@ -266,7 +292,6 @@
         data = await res.json();
         writeCache(cacheKey, data);
       } catch (primaryErr) {
-        // Fallback: if NASA API fails for today, pull from NASA's official APOD RSS feed
         if (apodOffsetDays === 0) {
           try {
             data = await fetchApodFallbackFromRss();
@@ -276,6 +301,7 @@
           }
         }
         if (!data || !data.url) {
+          if (activeHeroSource !== "apod") return;
           mediaWrap.innerHTML = `
             <div class="feed-error apod-error-box">
               <p>Could not load NASA APOD (${escapeHtml(primaryErr.message)}).</p>
@@ -293,24 +319,133 @@
       }
     }
 
-    currentApod = data;
-    titleEl.textContent = data.title || "Astronomy Picture of the Day";
-    dateEl.textContent = data.date || dateStr;
-    expEl.textContent = data.explanation || "";
-    expEl.classList.add("clamped");
-    expandBtn.hidden = !(data.explanation && data.explanation.length > 260);
-    expandBtn.textContent = "Read more";
-    creditEl.textContent = data.copyright ? `© ${data.copyright.trim()}` : "Public Domain / NASA";
+    if (activeHeroSource !== "apod") return;
+    renderHeroItem({
+      title: data.title || "Astronomy Picture of the Day",
+      date: data.date || dateStr,
+      explanation: data.explanation || "",
+      media_type: data.media_type || "image",
+      url: data.url || data.hdurl,
+      hdurl: data.hdurl || data.url,
+      sourceUrl: "https://apod.nasa.gov/apod/astropix.html",
+      credit: data.copyright ? `© ${data.copyright.trim()}` : "Public Domain / NASA"
+    });
+  }
 
-    if (data.media_type === "video") {
-      mediaWrap.innerHTML = `<iframe src="${escapeHtml(data.url)}" title="${escapeHtml(data.title)}" allowfullscreen loading="lazy"></iframe>`;
-      hdBtn.hidden = true;
-    } else {
-      const imgUrl = data.url || data.hdurl;
-      mediaWrap.innerHTML = `<img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(data.title)}" id="apod-img" />`;
-      hdBtn.hidden = false;
-      document.getElementById("apod-img").addEventListener("click", openApodLightbox);
+  async function loadHeroRss(sourceKey, force = false) {
+    const meta = HERO_RSS_SOURCES[sourceKey];
+    if (!meta) return;
+
+    const mediaWrap = document.getElementById("apod-media-wrap");
+    const badgeEl = document.getElementById("apod-badge");
+    const dateEl = document.getElementById("apod-date");
+    const titleEl = document.getElementById("apod-title");
+    const expEl = document.getElementById("apod-explanation");
+    const creditEl = document.getElementById("apod-credit");
+    const sourceLinkEl = document.getElementById("apod-source-link");
+    const hdBtn = document.getElementById("apod-hd-btn");
+    const expandBtn = document.getElementById("apod-expand-btn");
+    const prevBtn = document.getElementById("apod-prev");
+    const nextBtn = document.getElementById("apod-next");
+    const todayBtn = document.getElementById("apod-today");
+
+    badgeEl.textContent = meta.badge;
+    sourceLinkEl.href = meta.siteUrl;
+    sourceLinkEl.textContent = "Open on NASA ↗";
+
+    let items = !force ? heroRssItems[sourceKey] : null;
+    if (!items) {
+      mediaWrap.innerHTML = `<div class="skeleton skeleton-media"></div>`;
+      dateEl.textContent = "Loading…";
+      try {
+        items = await fetchRssFeed({ url: meta.url, limit: 10 }, force);
+        heroRssItems[sourceKey] = items;
+      } catch (err) {
+        if (activeHeroSource !== sourceKey) return;
+        mediaWrap.innerHTML = `
+          <div class="feed-error apod-error-box">
+            <p>Could not load ${escapeHtml(meta.badge)} (${escapeHtml(err.message)}).</p>
+            <a class="btn-secondary btn-sm" href="${escapeHtml(meta.siteUrl)}" target="_blank" rel="noopener noreferrer">Open on NASA.gov ↗</a>
+          </div>
+        `;
+        dateEl.textContent = "Unavailable";
+        titleEl.textContent = meta.badge;
+        expEl.textContent = "";
+        creditEl.textContent = "";
+        hdBtn.hidden = true;
+        expandBtn.hidden = true;
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        todayBtn.hidden = true;
+        return;
+      }
     }
+
+    if (activeHeroSource !== sourceKey) return;
+    const maxIdx = Math.max(0, items.length - 1);
+    const idx = Math.min(Math.max(0, heroRssIndex[sourceKey] || 0), maxIdx);
+    heroRssIndex[sourceKey] = idx;
+
+    prevBtn.disabled = idx >= maxIdx;
+    nextBtn.disabled = idx <= 0;
+    todayBtn.hidden = idx === 0;
+
+    const item = items[idx];
+    const dateLabel = item.pubDate ? item.pubDate.slice(0, 16) : "";
+    sourceLinkEl.href = item.link || meta.siteUrl;
+    renderHeroItem({
+      title: item.title || meta.badge,
+      date: dateLabel,
+      explanation: item.summary || "",
+      media_type: "image",
+      url: item.image,
+      hdurl: item.image,
+      sourceUrl: item.link || meta.siteUrl,
+      credit: meta.credit
+    });
+  }
+
+  function renderHeroItem(item) {
+    const mediaWrap = document.getElementById("apod-media-wrap");
+    const titleEl = document.getElementById("apod-title");
+    const dateEl = document.getElementById("apod-date");
+    const expEl = document.getElementById("apod-explanation");
+    const creditEl = document.getElementById("apod-credit");
+    const hdBtn = document.getElementById("apod-hd-btn");
+    const expandBtn = document.getElementById("apod-expand-btn");
+
+    currentHeroItem = item;
+    titleEl.textContent = item.title;
+    dateEl.textContent = item.date;
+    expEl.textContent = item.explanation;
+    expEl.classList.add("clamped");
+    expandBtn.hidden = !(item.explanation && item.explanation.length > 260);
+    expandBtn.textContent = "Read more";
+    creditEl.textContent = item.credit;
+
+    if (item.media_type === "video") {
+      mediaWrap.innerHTML = `<iframe src="${escapeHtml(item.url)}" title="${escapeHtml(item.title)}" allowfullscreen loading="lazy"></iframe>`;
+      hdBtn.hidden = true;
+    } else if (item.url) {
+      mediaWrap.innerHTML = `<img src="${escapeHtml(item.url)}" alt="${escapeHtml(item.title)}" id="apod-img" />`;
+      hdBtn.hidden = false;
+      document.getElementById("apod-img").addEventListener("click", openHeroLightbox);
+    } else {
+      mediaWrap.innerHTML = `
+        <div class="feed-error apod-error-box">
+          <p>No image preview available for this entry.</p>
+          <a class="btn-secondary btn-sm" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">Open on NASA.gov ↗</a>
+        </div>
+      `;
+      hdBtn.hidden = true;
+    }
+  }
+
+  async function loadHero(force = false) {
+    if (activeHeroSource === "apod") {
+      return loadApod(apodOffsetDays, force);
+    }
+    return loadHeroRss(activeHeroSource, force);
   }
 
   function openImageLightbox(imgUrl, titleText, sourceUrl) {
@@ -327,10 +462,11 @@
     modal.hidden = false;
   }
 
-  function openApodLightbox() {
-    if (!currentApod || currentApod.media_type === "video") return;
-    const fullUrl = currentApod.hdurl || currentApod.url;
-    openImageLightbox(fullUrl, `${currentApod.title} (${currentApod.date})`, fullUrl);
+  function openHeroLightbox() {
+    if (!currentHeroItem || currentHeroItem.media_type === "video" || !currentHeroItem.url) return;
+    const fullUrl = currentHeroItem.hdurl || currentHeroItem.url;
+    const label = currentHeroItem.date ? `${currentHeroItem.title} (${currentHeroItem.date})` : currentHeroItem.title;
+    openImageLightbox(fullUrl, label, currentHeroItem.sourceUrl || fullUrl);
   }
 
   // =========================================================================
@@ -793,7 +929,7 @@
     if (force) clearFeedCaches();
 
     await Promise.allSettled([
-      loadApod(apodOffsetDays, force),
+      loadHero(force),
       loadWikipedia(force),
       loadHackerNews(force)
     ]);
@@ -893,13 +1029,44 @@
     document.getElementById("theme-toggle-btn").addEventListener("click", toggleTheme);
     document.getElementById("refresh-all-btn").addEventListener("click", () => refreshAll(true));
 
-    // APOD Controls
-    document.getElementById("apod-prev").addEventListener("click", () => loadApod(apodOffsetDays - 1));
-    document.getElementById("apod-next").addEventListener("click", () => {
-      if (apodOffsetDays < 0) loadApod(apodOffsetDays + 1);
+    // NASA Hero Source Switcher & Controls
+    document.querySelectorAll("[data-hero-source]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeHeroSource = btn.dataset.heroSource;
+        document.querySelectorAll("[data-hero-source]").forEach((b) => {
+          const isAct = b === btn;
+          b.classList.toggle("active", isAct);
+          b.setAttribute("aria-selected", String(isAct));
+        });
+        loadHero(false);
+      });
     });
-    document.getElementById("apod-today").addEventListener("click", () => loadApod(0));
-    document.getElementById("apod-hd-btn").addEventListener("click", openApodLightbox);
+
+    document.getElementById("apod-prev").addEventListener("click", () => {
+      if (activeHeroSource === "apod") {
+        loadApod(apodOffsetDays - 1);
+      } else {
+        heroRssIndex[activeHeroSource] = (heroRssIndex[activeHeroSource] || 0) + 1;
+        loadHeroRss(activeHeroSource, false);
+      }
+    });
+    document.getElementById("apod-next").addEventListener("click", () => {
+      if (activeHeroSource === "apod") {
+        if (apodOffsetDays < 0) loadApod(apodOffsetDays + 1);
+      } else if ((heroRssIndex[activeHeroSource] || 0) > 0) {
+        heroRssIndex[activeHeroSource] -= 1;
+        loadHeroRss(activeHeroSource, false);
+      }
+    });
+    document.getElementById("apod-today").addEventListener("click", () => {
+      if (activeHeroSource === "apod") {
+        loadApod(0);
+      } else {
+        heroRssIndex[activeHeroSource] = 0;
+        loadHeroRss(activeHeroSource, false);
+      }
+    });
+    document.getElementById("apod-hd-btn").addEventListener("click", openHeroLightbox);
     document.getElementById("apod-expand-btn").addEventListener("click", (e) => {
       const exp = document.getElementById("apod-explanation");
       const clamped = exp.classList.toggle("clamped");

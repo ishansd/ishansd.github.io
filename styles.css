@@ -432,6 +432,16 @@ button, input, select {
   flex-direction: column;
 }
 
+.hero-switcher-bar {
+  flex-wrap: wrap;
+  padding: 12px 16px;
+}
+
+.hero-tabs .tab-btn {
+  padding: 5px 11px;
+  font-size: 12px;
+}
+
 .apod-media-wrap {
   position: relative;
   width: 100%;

@@ -15,26 +15,6 @@ window.DAILY_DEFAULTS = {
 
   feeds: [
     {
-      id: "nasa-iotd",
-      name: "NASA Image of the Day",
-      url: "https://www.nasa.gov/feeds/iotd-feed/",
-      siteUrl: "https://www.nasa.gov/image-of-the-day/",
-      category: "NASA & Space",
-      color: "amber",
-      visual: true,
-      limit: 3
-    },
-    {
-      id: "nasa-earth-obs",
-      name: "NASA Earth Observatory",
-      url: "https://earthobservatory.nasa.gov/feeds/image-of-the-day.rss",
-      siteUrl: "https://earthobservatory.nasa.gov/topic/image-of-the-day",
-      category: "NASA & Space",
-      color: "sky",
-      visual: true,
-      limit: 3
-    },
-    {
       id: "bbc-science",
       name: "BBC Science & Environment",
       url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
