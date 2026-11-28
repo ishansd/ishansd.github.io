@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:02:07.192290+00:00",
+  "updatedAt": "2026-11-28T16:03:35.958141+00:00",
   "hero": {
     "apod": null,
     "iotd": [
@@ -74,7 +74,78 @@
         "summary": "Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star."
       }
     ],
-    "earth": [],
+    "earth": [
+      {
+        "title": "Shivelyuch Socked In",
+        "link": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
+        "pubDate": "Fri, 27 Nov 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108.jpg?w=1440&h=960&fit=clip",
+        "summary": "Science Earth Observatory Shivelyuch Socked In Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search In the same way that Shivelyuch (also called Shiveluch) frequently displays volcanic activity, it is also chronically obscured by clouds. When the OLI (Operational Land Imager) on Landsat 9 captured this image on November 8, 2026, clouds encroached on the snowy mountain on Russia’s Kamchatka Peninsula . But they hovered beneath the volcano’s 3,283-meter (10,771-foot) peak, leaving a clear opening over its caldera and northern upper slopes."
+      },
+      {
+        "title": "Seeking Refuge on Resolution Island",
+        "link": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
+        "pubDate": "Thu, 26 Nov 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212.jpg?w=2048&h=1949&fit=clip",
+        "summary": "Science Earth Observatory Seeking Refuge on Resolution… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search In the late 1800s, wildlife conservationists in New Zealand were recognizing how predators such as stoats , brought to the country to control other nonnative animal populations, were becoming a threat to native birds. Naturalists at the time surmised that some of the nation’s islands could serve as sanctuaries where endemic species could persist, free from the voracious newcomers."
+      },
+      {
+        "title": "Georgia’s Pecan Belt",
+        "link": "https://science.nasa.gov/earth/earth-observatory/georgias-pecan-belt/",
+        "pubDate": "Wed, 25 Nov 2026 05:00:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia’s-pecan-belt/georgiapecans_oli_20261023.jpg?w=1440&h=1199&fit=clip",
+        "summary": "Science Earth Observatory Georgia’s Pecan Belt Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Pecan orchards share the landscape of southwest Georgia with fields of peanuts, cotton, and corn. The OLI (Operational Land Imager) on Landsat 8 captured this image of the area around Albany on October 23, 2026, during pecan harvest season. NASA Earth Observatory/Lauren Dauphin From the star of its namesake pie to a supporting player in countless side dishes, the pecan has earned a place on Thanksgiving tables across the United States. But before it becomes candied, chopped, or baked, it hangs from the branches of Carya illinoinensis —a species of hickory in the walnut family native to North America. Many U.S.-grown pecans come from orchards in Georgia, the state that has historically led the nation in production."
+      },
+      {
+        "title": "Eruption Extends Iwo Jima’s Beach",
+        "link": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+        "pubDate": "Tue, 24 Nov 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261026.jpg",
+        "summary": "Science Earth Observatory Eruption Extends Iwo Jima’s… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search October 26 November 11 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison October 26 November 11 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison October 26 November 11 Curtain Toggle 2-Up A volcanic eruption in the shallows near Iwo Jima has extended the Japanese island’s famed black sand beaches, at least temporarily."
+      },
+      {
+        "title": "Laser Focus at the Top of the World",
+        "link": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
+        "pubDate": "Mon, 23 Nov 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730.jpg?w=1440&h=960&fit=clip",
+        "summary": "Science Earth Observatory Laser Focus at the Top of the… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search The Ny-Ålesund Geodetic Observatory is located on the west coast of Spitsbergen, an island in Norway’s Svalbard archipelago, shown in this image acquired with the OLI (Operational Land Imager) on Landsat 9 on July 30, 2026. NASA Earth Observatory/Lauren Dauphin More than 60 years ago, scientists at NASA’s Goddard Space Flight Center aimed a laser skyward and fired a pulse of light at an orbiting satellite equipped with special reflectors. By measuring the time it took for the light to return, they demonstrated a new, more precise method for tracking satellites."
+      },
+      {
+        "title": "Curiosity Spots Drifting Twilight Clouds",
+        "link": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
+        "pubDate": "Fri, 20 Nov 2026 22:27:05 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26805/PIA26805.jpg?w=1536&h=603&fit=clip",
+        "summary": "Science Photojournal Curiosity Spots Drifting… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Curiosity Spots Drifting Twilight Clouds"
+      },
+      {
+        "title": "The Stormy Southwest Pacific",
+        "link": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
+        "pubDate": "Fri, 20 Nov 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116.jpg?w=1440&h=960&fit=clip",
+        "summary": "Science Earth Observatory The Stormy Southwest Pacific Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Even as the unusually quiet 2026 storm season winds down in the North Atlantic, seas have begun to stir on the other side of the world in the Southwest Pacific. On November 15, 2026 , the Fiji Meteorological Service began issuing updates about a slow-moving tropical disturbance northeast of Samoa and the Cook Islands. Within just a few days, it had become one of the most intense November tropical cyclones the region has seen in decades."
+      },
+      {
+        "title": "El Niño Rains Paint the Atacama",
+        "link": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
+        "pubDate": "Thu, 19 Nov 2026 05:00:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/el-niño-rains-paint-the-atacama/atacamabloom_oli_20260914.jpg",
+        "summary": "Science Earth Observatory El Niño Rains Paint the Atacama Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search September 14 October 24 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison September 14 October 24 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison September 14 October 24 Curtain Toggle 2-Up Parts of the Atacama Desert in northern Chile, normally one of the driest places on Earth, turned red-purple, green, and white in austral spring 2026 following an unusually wet winter. The rain woke seeds lying dormant in the soil, setting off what scientists say may be the most extensive desierto florido , or “flowering desert,” of the satellite era."
+      },
+      {
+        "title": "Sierra Snow Season Spins Up",
+        "link": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up/",
+        "pubDate": "Wed, 18 Nov 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg",
+        "summary": "Science Earth Observatory Sierra Snow Season Spins Up Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search November 12 November 14 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison November 12 November 14 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison November 12 November 14 Curtain Toggle 2-Up California’s Sierra Nevada got an early taste of wintry weather when one of the first major snowfalls of the water year arrived on November 13, 2026. A moisture-laden storm delivered heavy rains to lower elevations in the Sacramento area and snow accumulations of around a foot to some mountainous areas. The recent bout of wet weather was the first in a quick succession of Pacific storms bringing rain, snow, and wind to the U.S. West in mid-November."
+      },
+      {
+        "title": "Tossing Fireworks from Cloud to Cloud",
+        "link": "https://science.nasa.gov/earth/earth-observatory/tossing-fireworks-from-cloud-to-cloud/",
+        "pubDate": "Tue, 17 Nov 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/tossing-fireworks-from-cloud-to-cloud/ISS075-E-250951.jpg?w=2048&h=1439&fit=clip",
+        "summary": "Science Earth Observatory Tossing Fireworks from Cloud… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search October 28, 2026 For astronauts on the International Space Station , looking back to Earth at night can be as dazzling as looking outward toward the stars."
+      }
+    ],
     "astronomy": [
       {
         "title": "Nitrogen boost",
