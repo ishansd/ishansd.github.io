@@ -50,6 +50,29 @@
   let heroRssIndex = { iotd: 0, earth: 0 };
   let heroRssItems = { iotd: null, earth: null };
   let currentHeroItem = null;
+  let serverCache = null;
+
+  async function loadServerCache(force = false) {
+    if (serverCache && !force) return serverCache;
+    try {
+      const res = await fetch(`feeds-cache.json?t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) return null;
+      serverCache = await res.json();
+      return serverCache;
+    } catch {
+      return null;
+    }
+  }
+
+  async function fetchWithTimeout(url, timeoutMs = 6000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      return await fetch(url, { signal: ctrl.signal });
+    } finally {
+      clearTimeout(timer);
+    }
+  }
 
   // =========================================================================
   // Config & Cache Helpers
@@ -279,6 +302,13 @@
     const cacheKey = `apod:${apodOffsetDays === 0 ? "latest" : dateStr}`;
     let data = !force ? readCache(cacheKey, CACHE_TTL_MS.apod) : null;
 
+    if (!data && apodOffsetDays === 0) {
+      const sc = await loadServerCache(false);
+      if (sc?.hero?.apod?.url) {
+        data = sc.hero.apod;
+      }
+    }
+
     if (!data) {
       mediaWrap.innerHTML = `<div class="skeleton skeleton-media"></div>`;
       dateEl.textContent = apodOffsetDays === 0 ? "Fetching today…" : dateStr;
@@ -355,8 +385,20 @@
 
     let items = !force ? heroRssItems[sourceKey] : null;
     if (!items) {
+      const sc = await loadServerCache(false);
+      if (Array.isArray(sc?.hero?.[sourceKey]) && sc.hero[sourceKey].length > 0) {
+        items = sc.hero[sourceKey];
+        heroRssItems[sourceKey] = items;
+      }
+    }
+    if (!items) {
       mediaWrap.innerHTML = `<div class="skeleton skeleton-media"></div>`;
       dateEl.textContent = "Loading…";
+      titleEl.textContent = meta.badge;
+      expEl.textContent = "Loading latest NASA imagery…";
+      creditEl.textContent = "";
+      hdBtn.hidden = true;
+      expandBtn.hidden = true;
       try {
         items = await fetchRssFeed({ url: meta.url, limit: 10 }, force);
         heroRssItems[sourceKey] = items;
@@ -701,9 +743,18 @@
 
     const limit = feed.limit || 5;
 
+    // Strategy 0: Same-origin pre-fetched cache (GitHub Action feeds-cache.json)
+    const sc = await loadServerCache(false);
+    if (sc?.feeds?.[feed.url]?.length > 0) {
+      return sc.feeds[feed.url].slice(0, limit);
+    }
+
     // Strategy 1: rss2json (fast JSON conversion)
     try {
-      const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed.url)}`);
+      const res = await fetchWithTimeout(
+        `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed.url)}`,
+        5500
+      );
       if (res.ok) {
         const json = await res.json();
         if (json.status === "ok" && Array.isArray(json.items) && json.items.length > 0) {
@@ -728,13 +779,12 @@
 
     // Strategy 2: AllOrigins raw XML proxy + DOMParser
     const proxies = [
-      (u) => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
-      (u) => `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(u)}`
+      (u) => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`
     ];
 
     for (const makeUrl of proxies) {
       try {
-        const res = await fetch(makeUrl(feed.url));
+        const res = await fetchWithTimeout(makeUrl(feed.url), 6000);
         if (!res.ok) continue;
         const xml = await res.text();
         const items = parseRssXml(xml).slice(0, limit);

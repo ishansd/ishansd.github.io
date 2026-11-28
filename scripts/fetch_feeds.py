@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""
+Fetches NASA hero feeds (APOD, IOTD, Earth Observatory) and all permanent RSS
+feeds from config.js, writing a same-origin feeds-cache.json for GitHub Pages.
+Uses only Python 3 standard library.
+"""
+
+import html
+import json
+import os
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT_FILE = ROOT / "feeds-cache.json"
+
+HEADERS = {
+    "User-Agent": "ishansd-daily-bot/1.0 (+https://ishansd.github.io)"
+}
+
+RSS_FEEDS = [
+    ("bbc-science", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", 5),
+    ("bbc-tech", "https://feeds.bbci.co.uk/news/technology/rss.xml", 5),
+    ("live-science", "https://www.livescience.com/feeds/all", 5),
+    ("ieee-robotics", "https://spectrum.ieee.org/feeds/topic/robotics.rss", 5),
+    ("robot-report", "https://www.therobotreport.com/feed/", 5),
+    ("smithsonian", "https://www.smithsonianmag.com/rss/latest_articles/", 5),
+    ("quanta", "https://api.quantamagazine.org/feed/", 5),
+]
+
+
+def fetch_text(url: str, timeout: int = 15) -> str:
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="replace")
+
+
+def strip_tags(raw: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def extract_img(raw: str) -> str:
+    m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', raw or "", re.I)
+    if not m:
+        return ""
+    return html.unescape(m.group(1)).replace("http://", "https://")
+
+
+def extract_first_para(raw: str) -> str:
+    for m in re.finditer(r"<p[^>]*>(.*?)</p>", raw or "", re.I | re.S):
+        txt = strip_tags(m.group(1))
+        if len(txt) > 50 and not txt.lower().startswith("the post "):
+            return txt
+    return strip_tags(raw)
+
+
+def parse_rss(xml_text: str, limit: int = 10) -> list[dict]:
+    root = ET.fromstring(xml_text)
+    items = []
+
+    ns = {
+        "content": "http://purl.org/rss/1.0/modules/content/",
+        "dc": "http://purl.org/dc/elements/1.1/",
+        "media": "http://search.yahoo.com/mrss/",
+        "atom": "http://www.w3.org/2005/Atom",
+    }
+
+    rss_items = root.findall(".//item")
+    for el in rss_items[:limit]:
+        title = (el.findtext("title") or "Untitled").strip()
+        link = (el.findtext("link") or "#").strip()
+        pub = (el.findtext("pubDate") or el.findtext("dc:date", namespaces=ns) or "").strip()
+        desc = el.findtext("description") or ""
+        content = el.findtext("content:encoded", namespaces=ns) or ""
+
+        enc = el.find("enclosure")
+        enc_url = enc.attrib.get("url", "") if enc is not None else ""
+        media = el.find("media:content", ns) or el.find("media:thumbnail", ns)
+        media_url = media.attrib.get("url", "") if media is not None else ""
+
+        img = enc_url or media_url or extract_img(content) or extract_img(desc)
+        img = html.unescape(img).replace("http://", "https://") if img else ""
+        summary = extract_first_para(content) if content else strip_tags(desc)
+
+        items.append({
+            "title": html.unescape(title),
+            "link": link,
+            "pubDate": pub,
+            "image": img,
+            "summary": summary,
+        })
+
+    return items
+
+
+def fetch_apod() -> dict | None:
+    api_key = os.environ.get("NASA_API_KEY", "DEMO_KEY")
+    try:
+        raw = fetch_text(f"https://api.nasa.gov/planetary/apod?api_key={api_key}&thumbs=true")
+        data = json.loads(raw)
+        if data.get("url"):
+            return data
+    except Exception:
+        pass
+
+    # Fallback: NASA's official APOD RSS feed
+    try:
+        xml_text = fetch_text("https://apod.nasa.gov/apod.rss")
+        root = ET.fromstring(xml_text)
+        ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
+        for el in root.findall(".//item"):
+            title = (el.findtext("title") or "").strip()
+            if not re.match(r"^APOD\b", title, re.I):
+                continue
+            content = el.findtext("content:encoded", namespaces=ns) or el.findtext("description") or ""
+            img = extract_img(content)
+            exp = ""
+            for m in re.finditer(r"<p[^>]*>(.*?)</p>", content, re.I | re.S):
+                t = strip_tags(m.group(1))
+                if re.match(r"^Explanation:", t, re.I):
+                    exp = re.sub(r"^Explanation:\s*", "", t, flags=re.I)
+                    exp = re.sub(r"Tomorrow[’']s picture:.*$", "", exp, flags=re.I).strip()
+                    break
+            clean_title = re.sub(r"^APOD:\s*\d{4}\s+\w+\s+\d{1,2}\s*[–—-]\s*", "", title).strip()
+            return {
+                "title": clean_title or title,
+                "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                "explanation": exp or extract_first_para(content),
+                "media_type": "image",
+                "url": img,
+                "hdurl": img,
+                "copyright": "NASA APOD",
+            }
+    except Exception as e:
+        print(f"APOD fallback error: {e}")
+    return None
+
+
+def main() -> None:
+    payload = {
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "hero": {
+            "apod": fetch_apod(),
+            "iotd": [],
+            "earth": [],
+        },
+        "feeds": {},
+    }
+
+    for key, url in [
+        ("iotd", "https://www.nasa.gov/feeds/iotd-feed/"),
+        ("earth", "https://earthobservatory.nasa.gov/feeds/image-of-the-day.rss"),
+    ]:
+        try:
+            payload["hero"][key] = parse_rss(fetch_text(url), limit=10)
+            print(f"Hero {key}: {len(payload['hero'][key])} items")
+        except Exception as e:
+            print(f"Hero {key} failed: {e}")
+
+    for feed_id, url, limit in RSS_FEEDS:
+        try:
+            payload["feeds"][url] = parse_rss(fetch_text(url), limit=limit)
+            print(f"Feed {feed_id}: {len(payload['feeds'][url])} items")
+        except Exception as e:
+            print(f"Feed {feed_id} failed: {e}")
+
+    OUT_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Wrote {OUT_FILE}")
+
+
+if __name__ == "__main__":
+    main()
