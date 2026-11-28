@@ -79,8 +79,16 @@ def parse_rss(xml_text: str, limit: int = 10) -> list[dict]:
 
         enc = el.find("enclosure")
         enc_url = enc.attrib.get("url", "") if enc is not None else ""
-        media = el.find("media:content", ns) or el.find("media:thumbnail", ns)
-        media_url = media.attrib.get("url", "") if media is not None else ""
+        media_nodes = el.findall("media:content", ns) + el.findall("media:thumbnail", ns)
+        media_url = ""
+        if media_nodes:
+            def _width(node):
+                try:
+                    return int(node.attrib.get("width", "0"))
+                except ValueError:
+                    return 0
+            best = max(media_nodes, key=_width)
+            media_url = best.attrib.get("url", "")
 
         img = enc_url or media_url or extract_img(content) or extract_img(desc)
         img = html.unescape(img).replace("http://", "https://") if img else ""
@@ -140,6 +148,25 @@ def fetch_apod() -> dict | None:
     return None
 
 
+def fetch_bing_daily() -> list[dict]:
+    raw = fetch_text("https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=8&mkt=en-US")
+    data = json.loads(raw)
+    items = []
+    for img in data.get("images", []):
+        rel_url = img.get("url", "")
+        full_url = f"https://www.bing.com{rel_url}" if rel_url.startswith("/") else rel_url
+        sd = img.get("startdate", "")
+        date_str = f"{sd[:4]}-{sd[4:6]}-{sd[6:8]}" if len(sd) == 8 else sd
+        items.append({
+            "title": img.get("title") or "Daily Earth Photo",
+            "link": img.get("copyrightlink") or "https://www.bing.com/",
+            "pubDate": date_str,
+            "image": full_url,
+            "summary": img.get("copyright") or "",
+        })
+    return items
+
+
 def main() -> None:
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
@@ -147,6 +174,11 @@ def main() -> None:
             "apod": fetch_apod(),
             "iotd": [],
             "earth": [],
+        },
+        "wildlife": {
+            "guardian": [],
+            "mongabay": [],
+            "bing": [],
         },
         "feeds": {},
     }
@@ -160,6 +192,22 @@ def main() -> None:
             print(f"Hero {key}: {len(payload['hero'][key])} items")
         except Exception as e:
             print(f"Hero {key} failed: {e}")
+
+    for key, url in [
+        ("guardian", "https://www.theguardian.com/environment/wildlife/rss"),
+        ("mongabay", "https://news.mongabay.com/feed/"),
+    ]:
+        try:
+            payload["wildlife"][key] = parse_rss(fetch_text(url), limit=10)
+            print(f"Wildlife {key}: {len(payload['wildlife'][key])} items")
+        except Exception as e:
+            print(f"Wildlife {key} failed: {e}")
+
+    try:
+        payload["wildlife"]["bing"] = fetch_bing_daily()
+        print(f"Wildlife bing: {len(payload['wildlife']['bing'])} items")
+    except Exception as e:
+        print(f"Wildlife bing failed: {e}")
 
     for feed_id, url, limit in RSS_FEEDS:
         try:

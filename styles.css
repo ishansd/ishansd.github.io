@@ -418,12 +418,25 @@ button, input, select {
   color: var(--accent-text);
 }
 
-/* Hero Grid */
-.hero-grid {
+/* Hero Grids */
+.visual-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(320px, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
   align-items: start;
+}
+
+.pulse-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+  margin-top: 20px;
+}
+
+.badge-emerald {
+  background: rgba(52, 211, 153, 0.14);
+  color: var(--emerald);
 }
 
 /* NASA APOD Card */
@@ -1235,7 +1248,8 @@ kbd {
     grid-column: 1 / -1;
     order: 3;
   }
-  .hero-grid {
+  .visual-hero-grid,
+  .pulse-grid {
     grid-template-columns: 1fr;
   }
 }

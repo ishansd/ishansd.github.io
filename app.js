@@ -40,6 +40,27 @@
     }
   };
 
+  const WILDLIFE_SOURCES = {
+    guardian: {
+      badge: "Guardian Wildlife",
+      url: "https://www.theguardian.com/environment/wildlife/rss",
+      siteUrl: "https://www.theguardian.com/environment/wildlife",
+      credit: "The Guardian Wildlife"
+    },
+    mongabay: {
+      badge: "Mongabay Nature",
+      url: "https://news.mongabay.com/feed/",
+      siteUrl: "https://news.mongabay.com/",
+      credit: "Mongabay Conservation"
+    },
+    bing: {
+      badge: "Daily Earth",
+      url: "",
+      siteUrl: "https://www.bing.com/",
+      credit: "Daily Earth Photo"
+    }
+  };
+
   // State
   let config = loadConfig();
   let activeCategory = "All";
@@ -50,6 +71,10 @@
   let heroRssIndex = { iotd: 0, earth: 0 };
   let heroRssItems = { iotd: null, earth: null };
   let currentHeroItem = null;
+  let activeWildlifeSource = "guardian"; // "guardian" | "mongabay" | "bing"
+  let wildlifeIndex = { guardian: 0, mongabay: 0, bing: 0 };
+  let wildlifeItems = { guardian: null, mongabay: null, bing: null };
+  let currentWildlifeItem = null;
   let serverCache = null;
 
   async function loadServerCache(force = false) {
@@ -509,6 +534,139 @@
     const fullUrl = currentHeroItem.hdurl || currentHeroItem.url;
     const label = currentHeroItem.date ? `${currentHeroItem.title} (${currentHeroItem.date})` : currentHeroItem.title;
     openImageLightbox(fullUrl, label, currentHeroItem.sourceUrl || fullUrl);
+  }
+
+  // =========================================================================
+  // Wildlife & Nature Hero Card
+  // =========================================================================
+
+  async function loadWildlife(force = false) {
+    const sourceKey = activeWildlifeSource;
+    const meta = WILDLIFE_SOURCES[sourceKey];
+    if (!meta) return;
+
+    const mediaWrap = document.getElementById("wildlife-media-wrap");
+    const badgeEl = document.getElementById("wildlife-badge");
+    const dateEl = document.getElementById("wildlife-date");
+    const titleEl = document.getElementById("wildlife-title");
+    const expEl = document.getElementById("wildlife-explanation");
+    const creditEl = document.getElementById("wildlife-credit");
+    const sourceLinkEl = document.getElementById("wildlife-source-link");
+    const hdBtn = document.getElementById("wildlife-hd-btn");
+    const expandBtn = document.getElementById("wildlife-expand-btn");
+    const prevBtn = document.getElementById("wildlife-prev");
+    const nextBtn = document.getElementById("wildlife-next");
+    const todayBtn = document.getElementById("wildlife-today");
+
+    badgeEl.textContent = meta.badge;
+    sourceLinkEl.href = meta.siteUrl;
+    sourceLinkEl.textContent = "Read story ↗";
+
+    let items = !force ? wildlifeItems[sourceKey] : null;
+    if (!items) {
+      const sc = await loadServerCache(false);
+      if (Array.isArray(sc?.wildlife?.[sourceKey]) && sc.wildlife[sourceKey].length > 0) {
+        items = sc.wildlife[sourceKey];
+        wildlifeItems[sourceKey] = items;
+      }
+    }
+    if (!items && meta.url) {
+      mediaWrap.innerHTML = `<div class="skeleton skeleton-media"></div>`;
+      dateEl.textContent = "Loading…";
+      titleEl.textContent = meta.badge;
+      expEl.textContent = "Loading latest wildlife photography…";
+      creditEl.textContent = "";
+      hdBtn.hidden = true;
+      expandBtn.hidden = true;
+      try {
+        items = await fetchRssFeed({ url: meta.url, limit: 10 }, force);
+        wildlifeItems[sourceKey] = items;
+      } catch {
+        // Fall through to unavailable UI
+      }
+    }
+
+    if (activeWildlifeSource !== sourceKey) return;
+
+    if (!items || items.length === 0) {
+      mediaWrap.innerHTML = `
+        <div class="feed-error apod-error-box">
+          <p>Could not load ${escapeHtml(meta.badge)} right now.</p>
+          <a class="btn-secondary btn-sm" href="${escapeHtml(meta.siteUrl)}" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+        </div>
+      `;
+      dateEl.textContent = "Unavailable";
+      titleEl.textContent = meta.badge;
+      expEl.textContent = "";
+      creditEl.textContent = "";
+      hdBtn.hidden = true;
+      expandBtn.hidden = true;
+      prevBtn.disabled = true;
+      nextBtn.disabled = true;
+      todayBtn.hidden = true;
+      return;
+    }
+
+    const maxIdx = Math.max(0, items.length - 1);
+    const idx = Math.min(Math.max(0, wildlifeIndex[sourceKey] || 0), maxIdx);
+    wildlifeIndex[sourceKey] = idx;
+
+    prevBtn.disabled = idx >= maxIdx;
+    nextBtn.disabled = idx <= 0;
+    todayBtn.hidden = idx === 0;
+
+    const item = items[idx];
+    const dateLabel = item.pubDate ? item.pubDate.slice(0, 16) : "";
+    sourceLinkEl.href = item.link || meta.siteUrl;
+    renderWildlifeItem({
+      title: item.title || meta.badge,
+      date: dateLabel,
+      explanation: item.summary || "",
+      url: item.image,
+      sourceUrl: item.link || meta.siteUrl,
+      credit: meta.credit
+    });
+  }
+
+  function renderWildlifeItem(item) {
+    const mediaWrap = document.getElementById("wildlife-media-wrap");
+    const titleEl = document.getElementById("wildlife-title");
+    const dateEl = document.getElementById("wildlife-date");
+    const expEl = document.getElementById("wildlife-explanation");
+    const creditEl = document.getElementById("wildlife-credit");
+    const hdBtn = document.getElementById("wildlife-hd-btn");
+    const expandBtn = document.getElementById("wildlife-expand-btn");
+
+    currentWildlifeItem = item;
+    titleEl.textContent = item.title;
+    dateEl.textContent = item.date;
+    expEl.textContent = item.explanation;
+    expEl.classList.add("clamped");
+    expandBtn.hidden = !(item.explanation && item.explanation.length > 220);
+    expandBtn.textContent = "Read more";
+    creditEl.textContent = item.credit;
+
+    if (item.url) {
+      mediaWrap.innerHTML = `<img src="${escapeHtml(item.url)}" alt="${escapeHtml(item.title)}" id="wildlife-img" />`;
+      hdBtn.hidden = false;
+      document.getElementById("wildlife-img").addEventListener("click", openWildlifeLightbox);
+    } else {
+      mediaWrap.innerHTML = `
+        <div class="feed-error apod-error-box">
+          <p>No image preview available for this story.</p>
+          <a class="btn-secondary btn-sm" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">Read story ↗</a>
+        </div>
+      `;
+      hdBtn.hidden = true;
+    }
+  }
+
+  function openWildlifeLightbox() {
+    if (!currentWildlifeItem || !currentWildlifeItem.url) return;
+    const label = currentWildlifeItem.date
+      ? `${currentWildlifeItem.title} (${currentWildlifeItem.date})`
+      : currentWildlifeItem.title;
+    openImageLightbox(currentWildlifeItem.url, label, currentWildlifeItem.sourceUrl || currentWildlifeItem.url);
   }
 
   // =========================================================================
@@ -980,6 +1138,7 @@
 
     await Promise.allSettled([
       loadHero(force),
+      loadWildlife(force),
       loadWikipedia(force),
       loadHackerNews(force)
     ]);
@@ -1119,6 +1278,40 @@
     document.getElementById("apod-hd-btn").addEventListener("click", openHeroLightbox);
     document.getElementById("apod-expand-btn").addEventListener("click", (e) => {
       const exp = document.getElementById("apod-explanation");
+      const clamped = exp.classList.toggle("clamped");
+      e.target.textContent = clamped ? "Read more" : "Show less";
+    });
+
+    // Wildlife Hero Source Switcher & Controls
+    document.querySelectorAll("[data-wildlife-source]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeWildlifeSource = btn.dataset.wildlifeSource;
+        document.querySelectorAll("[data-wildlife-source]").forEach((b) => {
+          const isAct = b === btn;
+          b.classList.toggle("active", isAct);
+          b.setAttribute("aria-selected", String(isAct));
+        });
+        loadWildlife(false);
+      });
+    });
+
+    document.getElementById("wildlife-prev").addEventListener("click", () => {
+      wildlifeIndex[activeWildlifeSource] = (wildlifeIndex[activeWildlifeSource] || 0) + 1;
+      loadWildlife(false);
+    });
+    document.getElementById("wildlife-next").addEventListener("click", () => {
+      if ((wildlifeIndex[activeWildlifeSource] || 0) > 0) {
+        wildlifeIndex[activeWildlifeSource] -= 1;
+        loadWildlife(false);
+      }
+    });
+    document.getElementById("wildlife-today").addEventListener("click", () => {
+      wildlifeIndex[activeWildlifeSource] = 0;
+      loadWildlife(false);
+    });
+    document.getElementById("wildlife-hd-btn").addEventListener("click", openWildlifeLightbox);
+    document.getElementById("wildlife-expand-btn").addEventListener("click", (e) => {
+      const exp = document.getElementById("wildlife-explanation");
       const clamped = exp.classList.toggle("clamped");
       e.target.textContent = clamped ? "Read more" : "Show less";
     });
