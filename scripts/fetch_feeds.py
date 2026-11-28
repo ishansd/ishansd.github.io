@@ -16,9 +16,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_FILE = ROOT / "feeds-cache.json"
+NATGEO_RSS_FILE = ROOT / "natgeo-pod.xml"
 
 HEADERS = {
-    "User-Agent": "ishansd-daily-bot/1.0 (+https://ishansd.github.io)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
 RSS_FEEDS = [
@@ -195,6 +196,66 @@ def fetch_bing_daily() -> list[dict]:
     return items
 
 
+def fetch_natgeo_pod() -> list[dict]:
+    page_html = fetch_text("https://www.natgeotv.com/ca/photo-of-the-day", timeout=20)
+    pattern = re.compile(
+        r'<a\s+class="image"\s+href="([^"]+)"[^>]*>\s*<img\s+src="([^"]+)"[^>]*>.*?<span\s+class="title">(.*?)</span>\s*<span\s+class="description">(.*?)</span>\s*<span\s+class="duration">(.*?)</span>',
+        re.I | re.S,
+    )
+    items = []
+    seen = set()
+    for m in pattern.finditer(page_html):
+        href, img_url, date_raw, desc_raw, credit_raw = m.groups()
+        img_url = html.unescape(img_url).strip().replace("http://", "https://")
+        if img_url in seen:
+            continue
+        seen.add(img_url)
+        link = f"https://www.natgeotv.com{href}" if href.startswith("/") else href
+        date_str = strip_tags(date_raw)
+        desc_str = strip_tags(desc_raw)
+        credit_str = strip_tags(credit_raw)
+        items.append({
+            "title": desc_str or f"NatGeo Photo of the Day — {date_str}",
+            "link": link,
+            "pubDate": date_str,
+            "image": img_url,
+            "summary": f"{desc_str} ({credit_str})" if credit_str else desc_str,
+            "credit": credit_str or "National Geographic",
+        })
+    return items
+
+
+def write_natgeo_rss(items: list[dict]) -> None:
+    def _x(s: str) -> str:
+        return html.escape(s or "", quote=True)
+
+    rss_items = []
+    for it in items:
+        rss_items.append(
+            f"""    <item>
+      <title>{_x(it['title'])}</title>
+      <link>{_x(it['link'])}</link>
+      <guid isPermaLink="false">{_x(it['image'])}</guid>
+      <pubDate>{_x(it['pubDate'])}</pubDate>
+      <description>{_x(it['summary'])}</description>
+      <enclosure url="{_x(it['image'])}" type="image/jpeg" />
+    </item>"""
+        )
+
+    xml_out = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>National Geographic Photo of the Day</title>
+    <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
+    <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
+    <lastBuildDate>{datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")}</lastBuildDate>
+{chr(10).join(rss_items)}
+  </channel>
+</rss>
+"""
+    NATGEO_RSS_FILE.write_text(xml_out, encoding="utf-8")
+
+
 def main() -> None:
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
@@ -208,6 +269,7 @@ def main() -> None:
             "guardian": [],
             "mongabay": [],
             "bing": [],
+            "natgeo": [],
         },
         "feeds": {},
     }
@@ -243,6 +305,15 @@ def main() -> None:
         print(f"Wildlife bing: {len(payload['wildlife']['bing'])} items")
     except Exception as e:
         print(f"Wildlife bing failed: {e}")
+
+    try:
+        natgeo_items = fetch_natgeo_pod()
+        payload["wildlife"]["natgeo"] = natgeo_items
+        if natgeo_items:
+            write_natgeo_rss(natgeo_items)
+        print(f"Wildlife natgeo: {len(natgeo_items)} items")
+    except Exception as e:
+        print(f"Wildlife natgeo failed: {e}")
 
     for feed_id, url, limit in RSS_FEEDS:
         try:

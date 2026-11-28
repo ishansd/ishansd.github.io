@@ -67,6 +67,12 @@
       url: "",
       siteUrl: "https://www.bing.com/",
       credit: "Daily Earth Photo"
+    },
+    natgeo: {
+      badge: "NatGeo Photo of the Day",
+      url: "",
+      siteUrl: "https://www.natgeotv.com/ca/photo-of-the-day",
+      credit: "National Geographic"
     }
   };
 
@@ -75,14 +81,14 @@
   let activeCategory = "All";
   let activeWikiTab = "tfa";
   let wikiData = null;
-  let activeHeroSource = "apod"; // "apod" | "iotd" | "earth"
+  let activeHeroSource = "apod"; // "apod" | "iotd" | "earth" | "astronomy"
   let apodOffsetDays = 0; // 0 = today, -1 = yesterday, etc.
   let heroRssIndex = { iotd: 0, earth: 0, astronomy: 0 };
   let heroRssItems = { iotd: null, earth: null, astronomy: null };
   let currentHeroItem = null;
-  let activeWildlifeSource = "guardian"; // "guardian" | "mongabay" | "bing"
-  let wildlifeIndex = { guardian: 0, mongabay: 0, bing: 0 };
-  let wildlifeItems = { guardian: null, mongabay: null, bing: null };
+  let activeWildlifeSource = "guardian"; // "guardian" | "mongabay" | "bing" | "natgeo"
+  let wildlifeIndex = { guardian: 0, mongabay: 0, bing: 0, natgeo: 0 };
+  let wildlifeItems = { guardian: null, mongabay: null, bing: null, natgeo: null };
   let currentWildlifeItem = null;
   let serverCache = null;
 
