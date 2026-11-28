@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:22:43.380495+00:00",
+  "updatedAt": "2026-11-28T23:27:59.833170+00:00",
   "hero": {
     "apod": {
       "title": "Apollo 17 VIP Site Anaglyph",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Tarantulas, scorpions and centipedes worth a total of £75,000 found in travellers' luggage – video",
+        "link": "https://www.theguardian.com/environment/video/2026/nov/28/75000-worth-of-tarantulas-scorpions-and-centipedes-found-in-travellers-luggage-video",
+        "pubDate": "Sat, 28 Nov 2026 19:28:50 GMT",
+        "image": "https://i.guim.co.uk/img/media/26f2729a70c0d8a7d0bf9d68d62f6874478717a0/341_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=d2bb87a3a15daf8b0cf9682e50c61b74",
+        "summary": "Peruvian authorities seized 677 live wild animals from the checked luggage of two Chinese nationals at Lima's Jorge Chávez international airport. The haul included 386 tarantulas, 166 centipedes, 112 scorpions and seven lizards, alongside six dead ants. Cora Suarez, a forest and wildlife control technician at Serfor, said the illegal wildlife trade tends to rise before the holidays, as such animals are sold as pets in Asian and European markets. Earlier in November, Peruvian authorities seized 3,000 tarantulas hidden inside socks packed in the suitcases of three people heading on a flight to Germany Continue reading..."
+      },
+      {
         "title": "Young country diary: A special encounter in my granny’s woods | Heidi",
         "link": "https://www.theguardian.com/environment/2026/nov/28/young-country-diary-a-special-encounter-in-my-grannys-woods",
         "pubDate": "Sat, 28 Nov 2026 11:00:38 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Tue, 24 Nov 2026 14:00:47 GMT",
         "image": "https://i.guim.co.uk/img/media/70db042246f7182422a7e0e0e3daa3c5a80b3d3d/306_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=fa368c969d36f1394222656809859775",
         "summary": "Chancellor’s decision to exempt plots up to 1.5 hectares allows developers to dodge rules aiming to reverse wildlife declines An outcry is growing over the UK chancellor’s removal of most brownfield housing plots from a legal requirement for developers to measurably enhance nature. John Healey’s decision in the budget to exempt brownfield plots of up to 1.5 hectares from biodiversity net gain (BNG) laws effectively means housing developers of inner-city, urban and surburban sites will be able to dodge rules designed to reverse steep wildlife declines while also allowing housebuilding growth. According to government data, 86% of brownfield sites currently registered are 1.5ha or under. Continue reading..."
-      },
-      {
-        "title": "Their loss changed Appalachian forests for ever. Now the American chestnut is back",
-        "link": "https://www.theguardian.com/environment/2026/nov/24/american-chestnut-tree-restored-science-persistence-aoe",
-        "pubDate": "Tue, 24 Nov 2026 12:00:44 GMT",
-        "image": "https://i.guim.co.uk/img/media/19d572de0deb744dca26d27c2a0faab8192ac8b0/0_0_2813_2250/master/2813.jpg?width=700&quality=85&auto=format&fit=max&s=7827d0d49b14980ea90af77002a71e07",
-        "summary": "The trees have been functionally extinct in the US for nearly a century. But new techniques are creating plants resistant to the parasitic blight that almost wiped them out Jeff White is starstruck by a tree. The farmer and environmentalist from rural Maryland has an affinity with the American chestnut but has never seen one stretch from root to sky like this one. “About how tall is it?” he asks. “Over 70ft [21 metres],” says Cassie Stark, director of science implementation for the American Chestnut Foundation (TACF). “Just incredible,” White says, his gaze fixed upwards. “I’ve never seen one so tall and so healthy.” ‘Thompson’, above left, is an unusually tall specimen of an American chestnut, a now-rare species once ubiquitous in the US. Jeff White next to ‘Gladys’, a thriving 15-metre-tall pure American Chestnut in Virginia’s Lesesne forest Continue reading..."
       }
     ],
     "mongabay": [
@@ -460,6 +460,27 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 28 Nov 2026 21:24:22 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
+        "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers."
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+        "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 28 Nov 2026 19:54:16 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+        "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
+      },
+      {
+        "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+        "link": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 28 Nov 2026 17:30:49 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a71/live/cf044520-e0fc-11f1-bf0e-b9e6941e1cc7.jpg",
+        "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics."
+      },
+      {
         "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
         "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sat, 28 Nov 2026 01:55:33 GMT",
@@ -472,27 +493,6 @@
         "pubDate": "Fri, 27 Nov 2026 20:34:45 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a324/live/235d3bb0-ea97-11f1-99a1-253766e7ad8b.jpg",
         "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact."
-      },
-      {
-        "title": "New satellite data shows how fast some African cities are sinking",
-        "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 27 Nov 2026 19:03:18 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3110/live/92589920-e988-11f1-9d1c-4dcc8fcde666.jpg",
-        "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows."
-      },
-      {
-        "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-        "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 27 Nov 2026 16:46:47 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8b3/live/b600e9f0-ea81-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday."
-      },
-      {
-        "title": "'Can't control the weather': Sadness as Macy's Thanksgiving parade postponed",
-        "link": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 27 Nov 2026 15:27:00 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/257b/live/9b91c8f0-ea72-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
