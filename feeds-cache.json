@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:29:57.553220+00:00",
+  "updatedAt": "2026-11-29T23:49:29.128840+00:00",
   "hero": {
     "apod": {
       "title": "Barnard 68: Dark Molecular Cloud",
@@ -240,7 +240,7 @@
         "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
         "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
         "pubDate": "Sun, 29 Nov 2026 15:00:12 GMT",
-        "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=2bde400cba204ea5d67b95d771573b3b",
+        "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/1103_587_4206_3365/master/4206.jpg?width=700&quality=85&auto=format&fit=max&s=9a95bd11178abe913220742048317ca8",
         "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds. The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders. Continue reading..."
       },
       {
@@ -460,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Flights delayed across US on one of busiest travel days of the year",
+        "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 29 Nov 2026 23:33:59 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
+        "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays."
+      },
+      {
         "title": "Flood risk and travel warning as heavy rain to hit Scotland",
         "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sun, 29 Nov 2026 15:53:06 GMT",
@@ -486,13 +493,6 @@
         "pubDate": "Sat, 28 Nov 2026 17:30:49 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e651/live/f2b197d0-ebe1-11f1-8b3e-2f7fe53d3e04.jpg",
         "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics."
-      },
-      {
-        "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-        "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 28 Nov 2026 01:55:33 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058e/live/011ab230-eaab-11f1-9d2d-dd9286f639a6.jpg",
-        "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
