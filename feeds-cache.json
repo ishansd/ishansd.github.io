@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:05:23.213437+00:00",
+  "updatedAt": "2026-11-30T22:09:20.483344+00:00",
   "hero": {
     "apod": {
       "title": "Supermoon Before Star Cluster",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Hubble Studies Galaxy Similar to Milky Way",
+        "link": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+        "pubDate": "Mon, 30 Nov 2026 16:17 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+        "summary": "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair)."
+      },
       {
         "title": "Artemis III Astronaut Andre Douglas Visits VAB",
         "link": "https://www.nasa.gov/image-detail/afs-8-101-1328/",
@@ -73,13 +80,6 @@
         "pubDate": "Mon, 16 Nov 2026 18:35 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/11/11072026-ksc-max-power-airdotshow-2orig.jpg",
         "summary": "U.S. Air Force Thunderbirds fighter jets pass overhead during the agency’s MAX POWER expo and air show on Saturday, Nov. 7, 2026, at NASA’s Kennedy Space Center in Florida."
-      },
-      {
-        "title": "Outbursts from a Massive Star",
-        "link": "https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/",
-        "pubDate": "Fri, 13 Nov 2026 16:41 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/at2016blu.jpg",
-        "summary": "Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star."
       }
     ],
     "earth": [
@@ -156,6 +156,13 @@
     ],
     "astronomy": [
       {
+        "title": "Alpine glow",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/alpine-glow/",
+        "pubDate": "2026-11-30",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Radoslav-Zboran-Milky-Way-core.jpg",
+        "summary": "The core of the Milky Way rises above snowcapped peaks and the Durlassboden reservoir in the Austrian Alps. At right glows the orange star Antares, the heart of Scorpius."
+      },
+      {
         "title": "Nitrogen boost",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/nitrogen-boost/",
         "pubDate": "2026-11-27",
@@ -217,18 +224,32 @@
         "pubDate": "2026-11-17",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Massimo-Di-Fusco-Fish-Head-Nebula-IC-1795.jpg",
         "summary": "The Fish Head Nebula (IC 1795), whose brightest knot is cataloged as NGC 896, lies about 13,000 light-years away in Cassiopeia. Radiation from young, massive stars ionizes surrounding hydrogen gas into a glowing cavity ringed by dark dust lanes. The imager used an 8-inch f/4.8 reflector to capture 43.8 hours of exposure in the Hubble palette."
-      },
-      {
-        "title": "Stars and satellites",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/stars-and-satellites/",
-        "pubDate": "2026-11-16",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Jose-Zarcos-Palma-The-Clarke-Belt.jpg",
-        "summary": "Stars and airplanes leave long trails above this stacked-exposure nightscape, but the band of criss-crossing streaks just left of center is caused by sunlight glinting off satellites. The photographer combined 120 consecutive 30-second exposures at f/2.8 and ISO 800, shot with a Sony mirrorless camera and a Tamron zoom lens at 28mm."
       }
     ]
   },
   "wildlife": {
     "guardian": [
+      {
+        "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
+        "link": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
+        "pubDate": "Mon, 30 Nov 2026 11:28:34 GMT",
+        "image": "https://i.guim.co.uk/img/media/5dabb8e84f29acefae411b15fd6e0ee40d95ab91/532_0_7983_6385/master/7983.jpg?width=700&quality=85&auto=format&fit=max&s=ab21cd000072e8070a40cdf4c0640890",
+        "summary": "Garden featuring Scots pine and Highland bothy to be relocated to rewilding centre after 2027 event A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods. Scots pine planted alongside downy birch, rowan, juniper and heather will bring a flavour of the biodiverse Highland forest to Royal Hospital Chelsea. Continue reading..."
+      },
+      {
+        "title": "Shark photographer of the year 2026 – in pictures",
+        "link": "https://www.theguardian.com/environment/gallery/2026/nov/30/shark-photographer-of-the-year-2026-in-pictures",
+        "pubDate": "Mon, 30 Nov 2026 08:40:32 GMT",
+        "image": "https://i.guim.co.uk/img/media/c4c3be3d6f2f7e82360c54364d1bec03b236704c/657_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=db98ae094af4d8cf834dbe039f83ed6c",
+        "summary": "The Shark Trust has announced the winners of its shark photographer of the year 2026 competition, which celebrates the diversity and beauty of sharks, rays and chimaeras through underwater photography. Almost 400 images taken in 39 countries were submitted, with the Bahamas, where the waters are a designated shark sanctuary, featuring most prominently. Other countries represented include the UK, Australia and the Maldives Continue reading..."
+      },
+      {
+        "title": "Country diary: The skies are full of fieldfares – it's an international race for red berries | Ed Douglas",
+        "link": "https://www.theguardian.com/environment/2026/nov/30/country-diary-the-skies-are-full-of-fieldfares-an-international-race-for-red-berries",
+        "pubDate": "Mon, 30 Nov 2026 08:03:11 GMT",
+        "image": "https://i.guim.co.uk/img/media/b37724eaeb7cbd873cb9619a3e67b47e90306568/32_0_2953_2362/master/2953.jpg?width=700&quality=85&auto=format&fit=max&s=057b4aa35f883b51f90bae3c54d9f8b1",
+        "summary": "Blacka Moor, South Yorkshire: They and their daintier cousins, redwings, are always a welcome sight, and this autumn in greater numbers than I remember That’s weird, I thought, spotting an oak sapling. The sapling still had its leaves, which had curled as they dried to become, in the winter sunlight, bronze curios. Deciduous saplings keeping their leaves is called marcescence, and while there are competing theories for why this happens, that wasn’t what was puzzling me. The puzzle was the red berries hanging off it. Of course, oaks do not produce red berries, and their presence was soon explained. I carefully removed a pair of them and saw that they were linked by a gossamer-thin stalk that had caught on a twig, just like the others decorating the oak. They were rowanberries that had fallen from the tree in whose shadow the oak was starting life. The ground beneath was practically carpeted with them, and these weren’t overripe or shrunken. They had been ripped or knocked off and dropped in their prime. Continue reading..."
+      },
       {
         "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
         "link": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
@@ -277,30 +298,44 @@
         "pubDate": "Fri, 27 Nov 2026 08:00:58 GMT",
         "image": "https://i.guim.co.uk/img/media/8330b33753f5283b15dae5d47fc3ad71e8214f96/317_0_4683_3747/master/4683.jpg?width=700&quality=85&auto=format&fit=max&s=5dd9a51864a1f21dddf128d01ccf6db3",
         "summary": "This week’s best wildlife photographs from around the world Continue reading..."
-      },
-      {
-        "title": "‘Disaster’ unfolding as Sydney fire ant outbreak partly blamed on ignored biosecurity recommendations",
-        "link": "https://www.theguardian.com/australia-news/2026/nov/27/sydney-fire-ants-outbreak-biosecurity-experts-ignored",
-        "pubDate": "Thu, 26 Nov 2026 20:33:26 GMT",
-        "image": "https://i.guim.co.uk/img/media/99d2feb195ab09ebe90cf8d6c5c285f643644dc3/159_0_4000_3201/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=c7241f0826dcc4a0b1b2e03f762732a3",
-        "summary": "Farmers’ Federation president says Australia ‘can’t even keep [illicit] cigarettes out of the country … let alone some of these difficult-to-detect pests’ Get our breaking news email , free app or daily news podcast Years-old recommendations by Australia’s biosecurity watchdog have been ignored or not acted on by successive federal governments, increasing the risk of an invasive pest outbreak such as the fire ants discovered in Sydney this week, according to experts. Environmentalists and biosecurity experts warn the large colony of red imported fire ants is a warning sign that the country’s quarantine system is too slow-moving, underfunded and overly concerned with agriculture. Continue reading..."
-      },
-      {
-        "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-        "link": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-        "pubDate": "Wed, 25 Nov 2026 14:03:18 GMT",
-        "image": "https://i.guim.co.uk/img/media/0037435f5e4355439978ba1d085c0c33ea095d64/1338_0_3037_2429/master/3037.jpg?width=700&quality=85&auto=format&fit=max&s=1fa13a8449ca110f79c6faab474b4679",
-        "summary": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American tourists have been injured when a group of hikers encountered a herd of elephants in Cameroon. The group of six tourists, four British, one Swiss and one American, accompanied by local guides, were hiking near the village of Bakingili in the south of the Mount Cameroon national park on 19 November, on a path used by elephants to access a nearby lake, when they encountered the herd of about 15 animals, according to media reports. Continue reading..."
-      },
-      {
-        "title": "What’s the most sustainable way to eat fish? Forget it. There isn’t one | George Monbiot",
-        "link": "https://www.theguardian.com/commentisfree/2026/nov/25/sustainable-fishing-conservation-charities-ecosystems-health",
-        "pubDate": "Wed, 25 Nov 2026 07:00:09 GMT",
-        "image": "https://i.guim.co.uk/img/media/eb4f48c36dc5db2af26e59ea7176d21c78644a62/0_163_5154_4123/master/5154.jpg?width=700&quality=85&auto=format&fit=max&s=d7707d6ada0ea4fbb224402383e894dd",
-        "summary": "Don’t take the bait offered up by ‘conservation’ charities. Fishing is about as good for our ecosystems as tobacco is for our health Drumroll please. I am about to unveil the species of fish that’s best to eat if you want to protect the living seas. Ta-dah! It’s … I hope that clears things up. Unfortunately, over the past few years, a noisy industry has developed to tell you otherwise. You’re doing the planet a favour if you eat mackerel , sorry, cod, I mean haddock, no coley, make that pollack – oh, whoops! These choices might make you feel better about yourself. But they do nothing but harm to marine wildlife. The fish you should choose is none of the above. Cause, could I introduce you to effect? In April, the Marine Conservation Society, through its Good Fish Guide, suggested you stop eating cod and eat hake instead . Six months later, it lamented that hake is now overexploited thanks to “increased fishing pressure” , and downgraded its sustainability ratings. How on earth did that happen? Beats me. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
+        "link": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
+        "pubDate": "30 Nov 2026 21:57:19 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30075953/NKV_4360-Mesoamerican-common-mustached-bat-768x512.jpg",
+        "summary": "There’s a reason they’re called “cryptic.” While visibly indistinguishable from known and named animals, mysterious cryptic species have unique genomes that set them apart from their doppelganger relatives. This means that millions of species have potentially flown under the scientific radar, assumed to be something they’re not. At the same time, describing new species means there are more at risk. With the added pressure of climate change and human activity, researchers say we may lose millions of cryptic species before having the chance to confirm their existence. “So I see that as a race,” said Diego Esquivel, a Ph.D. candidate in the Department of Zoology at the Federal University of Rio Grande do Sul in Brazil. In a study published in November in Nature Communications, Esquivel and his colleagues took a closer look at the nine bat families occurring throughout the neotropical region — the area spanning South and Central America, as well as the Caribbean. Using a combination of available taxonomic research, including genetic data and habitat modeling, the researchers estimated that among 435 of the region’s known bat species, there may be 95 — or more — hidden species. The researchers pinpointed specific geographical regions that may contain particularly high levels of bat biodiversity. These include portions of the Amazon Rainforest in Ecuador and northern Brazil, the plains of Colombia and Venezuela, and the forests of Panama and Costa Rica. They also compiled what they call a “hidden species richness” index, or HSR, which prioritizes known species based…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Liberia lost billions in past mining revenues. Will the next boom benefit local communities? (commentary)",
+        "link": "https://news.mongabay.com/2026/11/liberia-lost-billions-in-past-mining-revenues-will-the-next-boom-benefit-local-communities-commentary/",
+        "pubDate": "30 Nov 2026 21:49:56 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2024/03/28125501/Bong_Mine_Truck-768x512.jpg",
+        "summary": "A recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself reported exporting. A gap of this magnitude raises questions about how Liberia monitors its mineral production, exports, and revenues, and who is benefiting from weaknesses in that system. Applying existing royalty rates to this gap suggests to us that at least $97 million in government revenue has gone uncollected. That’s money that could have helped finance schools, health care, clean water, and local development. These findings come at a critical moment. Liberia is preparing for another mining boom, with international investors eyeing its iron ore, gold, and newly discovered critical minerals. The government is promoting investment opportunities, promising jobs, infrastructure, and economic growth. As the government hosted international investors at the Liberia International Mining and Energy Conference on Oct. 28, one question deserved particular attention: Who will actually benefit from the next mining boom? Global trade, local impacts For many Liberians living near existing mines, these plans have a painfully familiar ring. For decades, Liberia’s mineral wealth has generated billions of dollars in exports while leaving mining-affected communities struggling with environmental damage, lost livelihoods, and promises of development that continually go unfulfilled. Forests, rivers, and farmland bear the costs of extraction, while the economic benefits remain concentrated elsewhere. When expectations are not met, conflicts arise. Communities living alongside mining operations are legally entitled to various forms of…This article was originally published on Mongabay"
+      },
+      {
+        "title": "New-to-science deep-sea shark species found in Indian Ocean",
+        "link": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/",
+        "pubDate": "30 Nov 2026 11:15:08 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30111435/4_20261111151427_e32142-768x512.png",
+        "summary": "Scientists have formally described a new-to-science species of deep-sea shark inhabiting the waters of the Indian Ocean. According to a scientific report published in the Records of the Zoological Survey of India, the newly described Indian bramble shark (Echinorhinus roinee), lives at depths between 350 to 450 meters (1,150 to 1,475 feet) off the southwestern coast of India. Commercial fishing vessels have encountered the shark for more than 40 years as bycatch, where it was caught alongside other target fish. However, researchers note in the report that the species was long misidentified as the endangered Atlantic bramble shark (Echinorhinus brucus), a similar looking shark with thorn or bramble-like scales all over its body. The shark was harvested primarily to meet demand for squalene oil, primarily used in skincare, cosmetics and pharmaceuticals, extracted from its liver, according to report co-author K. K. Bineesh, a scientist at the Zoological Survey of India. Bineesh and his colleagues collected specimens of bramble sharks caught as bycatch by deep-sea trawlers operating in the southeastern Arabian Sea and landed at a fishing harbor in Kerala state on Nov. 20, 2023; March 28, 2025; and April 21, 2026, according to the report. Detailed examination of the sharks’ bodies, as well as DNA analysis confirmed that the shark represents a distinct genetic lineage restricted to the Indian Ocean, separate from the Atlantic bramble shark found in the Atlantic Ocean and the Pacific prickly shark (Echinorhinus cookei) found in the Pacific ocean. “One of the most remarkable aspects of this…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Lear’s macaw recovery may be stalling after two decades of growth in Brazil",
+        "link": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
+        "pubDate": "30 Nov 2026 09:27:43 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30092536/Adobe-Express-file-3-scaled-1-768x512.jpg",
+        "summary": "The population of Lear’s macaw, a rare blue parrot found only in northeastern Brazil, may have stopped growing after two decades of recovery, a new census suggests. A team of biologists, park rangers and volunteers counted 2,476 Lear’s macaws (Anodorhynchus leari) across 15 group roosting sites in the Caatinga dry forest of Bahia state in August 2026. Two years earlier, the same biennial census counted 2,548 individuals, pointing to a slight decrease. “It’s a restricted population, with a small number of individuals, and they’re all part of a single population,” Erica Pacífico, a biologist and coordinator of the Lear’s Macaw Research and Conservation Group, told Mongabay Brasil. “Any severe impact could wipe out the species.” Lear’s macaw is listed as endangered on the IUCN Red List. According to BirdLife International, trapping for the pet trade and clearing of licuri palms (Syagrus coronata), whose nuts make up most of the macaw’s diet, drove the species’ decline. In 1983, researchers estimated that at least 60 birds remained in the wild. The first census, carried out in 2001, recorded 228 macaws. Since then, the census has recorded an increasing population trend, though this is partly due to improvements in survey methods. In 1991, the Brazilian nonprofit Fundação Biodiversitas created the Canudos Biological Station to protect the cliffs where the macaws roost and nest. It also bought about 1,600 hectares (4,000 acres) of macaw habitat and replanted licuri palms, with the support of the American Bird Conservancy. Lear’s macaw’s habitat in northeastern Bahia, Brazil.…This article was originally published on Mongabay"
+      },
+      {
+        "title": "From sky to seabed: Thai scientists harness drones and satellites to help save dugong population",
+        "link": "https://news.mongabay.com/2026/11/from-sky-to-seabed-thai-scientists-harness-drones-and-satellites-to-help-save-dugong-population/",
+        "pubDate": "30 Nov 2026 09:14:38 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30083510/dugong-in-the-sea-cropped-768x512.jpg",
+        "summary": "BANGKOK — A recent study has found that Thailand’s dugongs consistently concentrate their feeding activity within stable and unfragmented seagrass meadows, showing that the survival of the marine mammals depends highly on the health of their foraging habitat. Marine biologists from Prince of Songkla University in Thailand used surveillance drones, satellite imagery, and ground surveys from 2022 to 2025 to observe the feeding behavior of dugongs (Dugong dugon) off Koh Libong, an island in Thailand’s Trang province. In the paper published in the journal Aquatic Conservation: Marine and Freshwater Ecosystems, the researchers wrote that their findings “demonstrate dugong foraging is highly dependent on large, continuous seagrass meadows and that rapid seagrass fragmentation results in a decreased local carrying capacity, more dispersed dugong distribution and greater susceptibility to habitat loss.” Until recently, Koh Libong, in the Andaman Sea, was home to the largest dugong population in Southeast Asia. An estimated 194 dugongs in the waters around the island in 2023, accounting for roughly 80% of Thailand’s Andaman coastal population. The island’s seagrass meadows were also once Thailand’s largest. A lone dugong swims in the sea near Koh Libong, Thailand, August 2022. Dugongs typically live in herds, but the mass die-off of seagrass meadows has scattered the dugong population around the island. Image courtesy of Janmanee Panyawai. A dugong swims in a seagrass meadow in Lesser Sunda Islands, Indonesia, 2026. Image © Anas Louhenapessy via iNaturalist (CC BY-NC 4.0). However, the number of dugongs around Koh Libong has now been reduced to…This article was originally published on Mongabay"
+      },
       {
         "title": "Drought dries up waterways at the heart of life for Papua New Guinea’s Chambri people",
         "link": "https://news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people/",
@@ -313,7 +348,7 @@
         "link": "https://news.mongabay.com/2026/11/in-myanmars-kachin-state-local-red-panda-conservation-faces-trials-and-tribulations/",
         "pubDate": "30 Nov 2026 06:00:01 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2022/11/29054653/red-panda-768x512.jpg",
-        "summary": "Ma Khin, a student representative of the community-based environmental organization Mindful Burma, has found almost no formal research or reports about red pandas in Myanmar to help inform her understanding of the species. But Ma Khin, whose organization uses online platforms to inform the Myanmar public about environmental issues, has noticed a concerning trend in recent months. “Rather than finding systematically documented research on red pandas, what we frequently see are social media posts about selling and buying [them],” she said. Known by the scientific name Ailurus fulgens, red pandas are an endangered species inhabiting high-altitude forests in Nepal, Bhutan, India, China and Myanmar. In Myanmar, they are endemic to the country’s northernmost Kachin state, in areas so remote that their habitat range and prevalence have never been comprehensively mapped. Myanmar has been engulfed in widespread war since the 2021 military coup, making it even more difficult to monitor red pandas or address the threats they face. The endangered red panda (Ailurus fulgens) inhabits high-altitude forests in Nepal, Bhutan, India, China and Myanmar. Image in the public domain. Mongabay’s interviews with local conservationists, governance actors and rare earth mining workers based in the country, however, indicate that efforts are nonetheless underway to protect red pandas in Kachin. These range from awareness campaigns and community-based patrols for removing hunting traps, to wildlife monitoring and developing alternative livelihoods to hunting. At the same time, sources say authorities are not systematically enforcing laws protecting the species, and that conservation groups are struggling amid…This article was originally published on Mongabay"
+        "summary": "Ma Khin, a student representative of the community-based environmental organization Mindful Burma, has found almost no formal research or reports about red pandas in Myanmar to help inform her understanding of the species. But Ma Khin, whose organization uses online platforms to inform the Myanmar public about environmental issues, has noticed a concerning trend in recent months. “Rather than finding systematically documented research on red pandas, what we frequently see are social media posts about selling and buying [them],” she said. Known by the scientific name Ailurus fulgens, red pandas are an endangered species inhabiting high-altitude forests in Nepal, Bhutan, India, China and Myanmar. In Myanmar, they are endemic to the country’s northernmost Kachin state, in areas so remote that their habitat range and prevalence have never been comprehensively mapped. Myanmar has been engulfed in widespread war since the 2021 military coup, making it even more difficult to monitor red pandas or address the threats they face. Mongabay’s interviews with local conservationists, governance actors and rare earth mining workers based in the country, however, indicate that efforts are nonetheless underway to protect red pandas in Kachin. These range from awareness campaigns and community-based patrols for removing hunting traps, to wildlife monitoring and developing alternative livelihoods to hunting. The endangered red panda (Ailurus fulgens) inhabits high-altitude forests in Nepal, Bhutan, India, China and Myanmar. Image in the public domain. At the same time, sources say authorities are not systematically enforcing laws protecting the species, and that conservation groups are struggling amid…This article was originally published on Mongabay"
       },
       {
         "title": "Five new frogs just dropped in the Indian Himalayas. And one of them eats snails whole",
@@ -335,44 +370,16 @@
         "pubDate": "30 Nov 2026 02:01:32 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-768x512.jpg",
         "summary": "Tigers are breeding in Salak Phra Wildlife Sanctuary in western Thailand, 10 years after conservationists began restoring local prey populations, a recent study has found. Camera traps set up in the reserve in 2025 photographed five Indochinese tigers (Panthera tigris corbetti), including two juvenile cubs and three adults that the researchers say had moved into the landscape from neighboring protected areas. The study authors say the evidence of successful breeding and the big cats settling in a former territory they’d long been absent from proves that conservation efforts to protect their habitats and restore key prey species are working. “Many people didn’t believe this area could have tigers again, because there’s lots of human activity nearby,” Rattanawat Chaiyarat, lead author of the study and an associate professor at Mahidol University in Bangkok, told Mongabay in an interview. “But now [that] we protected the area and have enough prey, Salak Phra is ready to be recolonized.” Salak Phra Wildlife Sanctuary lies within the southern part of Thailand’s Western Forest Complex, a network of 17 protected areas at the heart of the country’s successful tiger recovery program. The complex’s tiger population has grown from about 40 in 2007 to more than 140 in 2024. One of three adult Indochinese tigers photographed by camera trap in Salak Phra Wildlife Sanctuary in 2025. Image courtesy of Wildlife and Plant Research Center, Mahidol University. Established in 1965, roughly three hours’ drive west of Bangkok, Salak Phra is Thailand’s oldest wildlife sanctuary. Yet despite its legal…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Will my glacier go extinct? Interview with Lander Van Tricht",
-        "link": "https://news.mongabay.com/2026/11/will-my-glacier-go-extinct-interview-with-lander-van-tricht/",
-        "pubDate": "28 Nov 2026 08:10:22 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25220523/Trail_to_Morteratsch_Glacier_in_2012_July-768x512.jpg",
-        "summary": "In mid-October, Lander Van Tricht received a message from a woman. She had visited a glacier when she was 10 years old and, according to a tool that Van Tricht had developed, that same glacier was now expected to go extinct in less than 40 years. Instances of public engagement like these were exactly what Van Tricht says he wished for while developing the tool. “What I really hoped was that scientific results are shared beyond the academic world,” Van Tricht, a postdoctoral researcher at ETH Zürich and Vrije Universiteit in Brussels, told Mongabay in a video interview. The Global Glacier Extinction Explorer is an interactive platform that allows people to zoom in on glaciers on a map and find out how they’re faring in the face of global warming. The tool is based on the findings from a 2026 study, published in the journal Nature, that looked at the disappearance of individual glaciers. The findings from the study, on which Van Tricht was the lead author, are dire. They show that even in a world where warming is limited to 1.5° Celsius (2.7° Fahrenheit) above the pre-industrial baseline, half of Earth’s glaciers will be lost. “I was surprised by how fast everything is happening,” Van Tricht says. He adds he hopes the tool will help translate the science to the general public, and also help communities around the world prepare for scenarios where glaciers go extinct. “Communities, cities and people have to prepare themselves for a future without glaciers,…This article was originally published on Mongabay"
-      },
-      {
-        "title": "International Jaguar Day: Big cats hold on at the edges of their range",
-        "link": "https://news.mongabay.com/short-article/2026/11/international-jaguar-day-big-cats-hold-on-at-the-edges-of-their-range/",
-        "pubDate": "27 Nov 2026 17:37:23 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/14112946/female-jaguar-was-seized-from-a-businessman-768x512.jpg",
-        "summary": "International Jaguar Day has been marked every Nov. 29 since 2018, to raise awareness of the threats faced by the Americas’ biggest cats and the efforts to protect them. Jaguars (Panthera onca) were once found across some 19 million square kilometers (7.3 million square miles), from what is today the southwestern U.S. to central Argentina. But their range has shrunk by more than half, and today spans about 9 million km² (3.5 million mi²). Most jaguars live in a stronghold ranging from the Amazon Rainforest and stretching into the Pantanal wetlands, the Chaco dry forest and the Llanos grasslands of Colombia and Venezuela. However, recent sightings and reports from outside these core areas highlight that many jaguars are still holding on at the edges of their historical territory. For example, in Brazil’s eastern Atlantic Forest and dry Caatinga, fewer than 250 adult jaguars survive, and researchers have begun banking their genes in an effort to save them through cloning. At the northern edge of the species’ range, a male nicknamed Cinco showed up on camera footage in southern Arizona state in late 2025, becoming the fifth jaguar recorded there in 15 years. Meanwhile, in Honduras’s Sierra del Merendón, a mountain range in the country’s northwest, camera traps recorded a young male at an altitude of about 2,200 meters (7,200 feet) for the first time in a decade. “The fact that they’re able to travel through these high elevation areas also shows how resilient they are,” Allison Devlin, who directs the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Refugee families use agroforestry to restore degraded landscape in Bangladesh camp",
-        "link": "https://news.mongabay.com/2026/11/refugee-families-use-agroforestry-to-restore-degraded-landscape-in-bangladesh-camp/",
-        "pubDate": "27 Nov 2026 15:32:02 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27095943/Photo-11-768x512.jpeg",
-        "summary": "KUTUPALONG REFUGEE CAMP, Bangladesh —”It is like a jail, but it isn’t a jail,” says Roshid Ahamed Bin, a 47-year-old Rohingya farmer, living in what is now a refugee camp in Bangladesh. It is far from the farmland where he used to live in Myanmar, before he and thousands of Rohingya people like him fled persecution eight years ago. Here, amid the world’s largest refugee settlement with over 1.1 million refugees, space is tight and evergreen forests have paid the price. But families are combining NGO-funded farming projects with traditional Rohingya agroecology techniques to create agroforestry plots that are restoring land while helping refugees become self-sufficient in response to deep cuts in international food aid. “I feel so bad here as I have no land, but I am keeping my ancestors’ heritage alive. Growing these crops reminds me of the life we had in Myanmar. Here, life is difficult,” said Amina Khatun, a 58-year-old refugee living in Camp 1W, a sector of the sprawling settlement. Before the 2017 influx, Kutupalong refugee camp in Cox’s Bazar was a tropical evergreen forest, dominated by Dipterocarpus species, and sanctuary for endangered Asian elephants (Elephas maximus). To make way for the massive refugee settlements, the Bangladeshi government allocated roughly 2,500 hectares (6,100 acres) of protected forest land, and refugees and aid agencies cleared the vegetation to build shelters and provide firewood. Over 1,500 hectares of forest were cleared in total. The rain, with nowhere to soak in, ran straight down the slopes. Landslides became…This article was originally published on Mongabay"
-      },
-      {
-        "title": "In Republic of Congo, residents and a scientist take on a fight against lead pollution",
-        "link": "https://news.mongabay.com/2026/11/in-republic-of-congo-residents-and-a-scientist-take-on-a-fight-against-lead-pollution/",
-        "pubDate": "27 Nov 2026 15:19:59 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27095605/Blood-tests-in-2023-768x512.png",
-        "summary": "Nearly 120 residents of Vindoulou, a neighborhood in Pointe-Noire, Republic of Congo, have filed a civil claim before the city’s High Court in relation to pollution allegedly caused by a foundry. “We want tests, but also compensation for damages and losses,” Cyrille Traoré Ndembi, a plaintiff and president of the Vindoulou Residents’ Collective, which represents people living in the working-class neighborhood, told Mongabay on the phone. The civil case, filed in October, is the latest in a series of actions taken against Metssa Congo, a foundry that opened in the neighborhood in 2013.The facility recycled, among other things, car batteries, extracting lead and turning it into lead bars for export. The plant is part of the Metssa Group, an industrial metals trading company based in the United Arab Emirates. The battery recycling process can pose serious health risks. According to the WHO, lead can be released in the form of fumes, particles and dust at every stage of the process, from draining and dismantling to smelting and refining. Environmental contamination from recycling can be substantial, exposing workers and nearby communities to significant levels of lead, the health agency says on its website. According to Traore Ndembi, residents of Vindoulou soon experienced this reality first-hand, complaining about toxic fumes coming from the plant. In 2019, they decided to register their discontent over pollution. “We wrote to the public authorities, to the departmental director of health,” Traoré Ndembi said. “We also wrote to the local environmental authorities but they said there was…This article was originally published on Mongabay"
-      },
-      {
-        "title": "What kind of wealth do Borneo’s ancient rainforests hold?",
-        "link": "https://news.mongabay.com/short-article/2026/11/what-kind-of-wealth-do-borneos-ancient-rainforests-hold/",
-        "pubDate": "27 Nov 2026 14:42:01 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27144121/What-kind-of-wealth-do-Borneos-ancient-rainforests-hold-338x512.png",
-        "summary": "What kind of wealth do Borneo’s ancient rainforests hold? Industries such as logging and palm oil have generated vast monetary wealth for some. But for the Indigenous communities who call the Malaysian Borneo home—its forests, rivers and mountains hold a different kind of value. These forests are interconnected ecosystems that sustain communities with food, medicine and livelihoods, while holding generations of knowledge, traditions and culture. But as industrial pressures continue to pressure these landscapes, some communities are working harder than ever to defend their homes and protect the ecological wealth that exists in these forests. Special thanks to Celine Lim, Boyce Ngau Anyie and @TheBorneoProjectThis article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Skye's sliding landscape",
+        "link": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
+        "pubDate": "2026-11-30",
+        "image": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
+      },
       {
         "title": "Skimming the sea",
         "link": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-11-23",
         "image": "https://www.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Fiddlehead fern (© Reza Saputra/Getty Images)"
-      },
-      {
-        "title": "Shelter among the waves",
-        "link": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22",
-        "pubDate": "2026-11-22",
-        "image": "https://www.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "Aldabra Atoll, the world's second largest coral atoll....",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/30",
+        "pubDate": "30 NOVEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18305.ThumbL.jpg",
+        "summary": "Aldabra Atoll, the world's second largest coral atoll.... (BBC Studios Distribution Ltd)",
+        "credit": "BBC Studios Distribution Ltd"
+      },
+      {
         "title": "A frigid day high up in the mountains near Two Rivers, AK.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/29",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/30",
         "pubDate": "29 NOVEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18303.ThumbL.jpg",
         "summary": "A frigid day high up in the mountains near Two Rivers, AK. (Warm Springs Productions)",
@@ -441,30 +449,36 @@
       },
       {
         "title": "Two baby cheetahs cuddle close to their mother.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/29",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/30",
         "pubDate": "28 NOVEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18301.ThumbL.jpg",
         "summary": "Two baby cheetahs cuddle close to their mother. (National Geographic/Tom Walker)",
         "credit": "National Geographic/Tom Walker"
-      },
-      {
-        "title": "The Kasteel de Haar is the largest and most opulent...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/november/29",
-        "pubDate": "27 NOVEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18299.ThumbL.jpg",
-        "summary": "The Kasteel de Haar is the largest and most opulent... (National Geographic)",
-        "credit": "National Geographic"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "Flood risk and travel warning as heavy rain hits Scotland",
+        "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
         "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 30 Nov 2026 06:11:28 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
-        "summary": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain."
+        "pubDate": "Mon, 30 Nov 2026 22:07:56 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ff/live/0b5abaa0-ed09-11f1-80a2-134e283dd7fd.png",
+        "summary": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock."
+      },
+      {
+        "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 30 Nov 2026 21:46:01 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9967/live/c05e9a70-ed09-11f1-80a2-134e283dd7fd.jpg",
+        "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
+      },
+      {
+        "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+        "link": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 30 Nov 2026 19:38:01 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32bb/live/d6874280-ecf4-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor."
       },
       {
         "title": "Flights delayed across US on one of busiest travel days of the year",
@@ -479,28 +493,21 @@
         "pubDate": "Mon, 30 Nov 2026 00:20:52 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg",
         "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe."
-      },
-      {
-        "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 28 Nov 2026 21:24:22 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
-        "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers."
-      },
-      {
-        "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 28 Nov 2026 19:54:16 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
-        "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "DWP cyber attack likely carried out using AI, says Burnham",
+        "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 30 Nov 2026 18:23:03 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
+        "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday."
+      },
+      {
         "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
         "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 30 Nov 2026 06:02:15 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+        "pubDate": "Mon, 30 Nov 2026 10:17:10 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
         "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
       },
       {
@@ -523,16 +530,23 @@
         "pubDate": "Sat, 28 Nov 2026 01:30:50 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg",
         "summary": "With an official PC version potentially still months away, fans are getting impatient."
-      },
-      {
-        "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-        "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 27 Nov 2026 00:02:19 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c0e/live/0c8a5940-e7e0-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Mokumanamana stone figurines: 500-year-old naked male statues used in mysterious rituals on abandoned Hawaiian island",
+        "link": "https://www.livescience.com/archaeology/americas/mokumanamana-stone-figurines-500-year-old-naked-male-statues-used-in-mysterious-rituals-on-abandoned-hawaiian-island",
+        "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/TRmvASzePrbxkHqpTCm2Sg-1920-80.png",
+        "summary": "Where they are from: Mokumanamana (Necker Island), Hawaii"
+      },
+      {
+        "title": "'It would look like the collapse of civilization': Catastrophic shifts in Earth's frozen regions are here, says climate scientist",
+        "link": "https://www.livescience.com/planet-earth/climate-change/it-would-look-like-the-collapse-of-civilization-catastrophic-shifts-in-earths-frozen-regions-are-here-says-climate-scientist",
+        "pubDate": "Mon, 30 Nov 2026 10:41:40 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/HF6etYusPSaap9aHXqP9tR-1920-80.jpg",
+        "summary": "Earth's frozen regions, collectively known as the cryosphere, are uniquely sensitive to global warming. Ice sheets, glaciers, permafrost and high-latitude ocean currents depend on stable conditions to endure. But now, as the world teeters on the edge of a critical climate threshold, a new report finds that four vital parts of the cryosphere may have already crossed devastating tipping points — with one more barreling toward its limit."
+      },
       {
         "title": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
         "link": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
@@ -553,20 +567,6 @@
         "pubDate": "Sat, 28 Nov 2026 11:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/Cg6tnhRYE4DvPcwif3VH5o-1920-80.jpg",
         "summary": "In the late 19th century, Eugene Schieffelin, an amateur ornithologist, released around 100 European starlings ( Sturnus vulgaris ) in New York City's Central Park. He was chairman of the American Acclimatization Society, a group dedicated to introducing the flora and fauna of Europe to North America. The result was a disaster. Within decades, the birds had established themselves in this new habitat and moved across the country, and by 1970 — less than a century after their introduction — there were 200 million of them."
-      },
-      {
-        "title": "Is it dangerous to mix cleaning products?",
-        "link": "https://www.livescience.com/chemistry/is-it-dangerous-to-mix-cleaning-products",
-        "pubDate": "Sat, 28 Nov 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/FTfcJCTxUxzFeQXd8qug5b-1920-80.jpg",
-        "summary": "Household cleaning is often a straightforward, if tedious, task. But some particularly tough spots take more effort. When a stubborn mess needs some extra work, tackling it by combining multiple kinds of cleaning products might seem like a good idea."
-      },
-      {
-        "title": "Why are we the last humans standing? What interbreeding with Neanderthals reveals about the differences between us.",
-        "link": "https://www.livescience.com/archaeology/neanderthals/why-are-we-the-last-humans-standing-what-interbreeding-with-neanderthals-reveals-about-the-differences-between-us",
-        "pubDate": "Fri, 27 Nov 2026 17:27:33 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/Z8ZijBuhm64NGVLQHocFhg-1920-80.png",
-        "summary": "Across thousands of years, Neanderthals and modern humans ( Homo sapiens ) interbred, leaving traces of Neanderthal DNA in people alive today . But how these encounters happened is a huge unanswered question. Answering it may shed light on what made us different from our close cousins — and why we thrived while Neanderthals died out."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -575,7 +575,7 @@
         "link": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
         "pubDate": "Wed, 25 Nov 2026 15:00:03 +0000",
         "image": "https://spectrum.ieee.org/media-library/a-helmeted-woman-calling-out-to-a-quadruped-robot-during-a-simulated-field-disaster.jpg?id=68752154&width=980",
-        "summary": "On 5 November, 10 teams descended upon a 52-acre mock town in College Station, Texas called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nighttime strike on a military base. At stake? US $2.5 million in prize money. The scenarios were the final of the DARPA Triage Challenge , which the U.S. agency has been running for three years with the goal of saving more lives in urgent mass casualty events. Engineers from academia and industry have competed in elaborately staged mass casualty events , such as simulated combat zones and plane crash scenes. Teams spent years designing systems where autonomous ground robots and drones could help first responders find mock victims and decide the best way to care for them. “Triage is all about resources,” says Jeremy Pamplin , who managed the challenge for DARPA. Pamplin is a critical care physician and retired colonel who spent 28 years in the U.S. Army. In mass casualty events, medics race to assess trauma with finite resources and limited time. Some victims need urgent help that medics can provide immediately, like tourniquets to halt bleeding. Some need evacuation and surgery. Others don’t need immediate help—either because their wounds are minimal enough, or because they’re so severe that a medic’s attention is better served elsewhere. Medics must prioritize who gets what care, but the line between each of these scenarios can be murky amid the rubble, frenzy, and heat of the moment. It’s a difficult problem, and so the technologies developed in this competition could help real-world decisionmaking, says Gabriela Garcia Dolagaray , assistant medical director for emergency preparedness at Massachusetts General Hospital and the Brigham and Women’s Hospital in Boston. “Finding people can sometimes just be dangerous,” she says, “and getting a robust number of people to go out and search in a disaster area will take time.” Trauma Technologies and the DARPA Triage Challenge The Triage Challenge is the latest in a long DARPA legacy of running grand challenges to incentivize proof-of-concept development of important technologies. This particular challenge began as a program to quickly detect signs of trauma. DARPA imagined not only that drones and robots could find casualties, but that machine learning algorithms could assist in triage—which, at its core, is the process of assessing injuries and prioritizing care in a medical emergency. Pamplin took over the competition in May 2025. “I have friends that still wake up in the middle of the night with these types of recollections and wondering if they did the right thing in the moment during a mass casualty incident,” Pamplin says. “That moves me. I would very much like to eliminate that uncertainty for them to the extent possible with this type of technology.” He used his experience to make the competition increasingly elaborate and realistic. Year one featured a simulated convoy attack, and human participants sat in protective enclosures to avoid incidental run-ins with robots. In year two, when Pamplin took over the challenge, his team incorporated a full-size airplane fuselage to simulate a plane crash with dozens of victims. Organizers learned to recreate the physical environment of a disaster, and also the physical signs of injuries, like warm blood. Pamplin’s team visited a slaughterhouse with thermal cameras to study the temperature of blood spilling onto the ground. In the competition, they mimic that effect by heating water in a coffee pot and pouring it beside the body. This lets teams detect bleeding even at night. A man performs a simulated triage as part of DARPA’s Triage Challenge finals. The program was designed to see how robots could assist in making triage decisions during an emergency. Paul Flacks/DARPA “They always are throwing additional challenging things at us that you wouldn’t expect,” says Sam Colachis , a biomedical engineer at Battelle, an applied science and technology nonprofit in Columbus Ohio who led the organization’s DART team —short for “Drone-Assisted Rapid Triage”—in the competition. The tactics required for successful triage are inherently multidisciplinary, says Derek Paley , a professor of aerospace engineering leading the University of Maryland’s team, RoboScout . Before 2022, Paley felt confident in his lab’s skills with autonomous navigation and algorithms, but he knew little about trauma medicine. “I didn’t even know what triage was,” he says. Paley recruited colleagues in emergency medicine to help design his team’s approach and shape their tech. Before the Triage Challenge began, they felt like an underdog. “We kind of have a chip on our shoulder because we think we can play on the same field as these other teams…who’ve done grand challenges before,” Paley told Spectrum before the competition. They finished third in the first year of competition and second last year. Each year’s competition began with four smaller trials that tested specific components of a robotic system. Teams first released their robots to locate as many casualties (a mix of live actors and manikins ) as possible in 15 minutes. Next, they spent five minutes triaging injuries. Another trial presented teams with a fixed number of casualties in known locations to test how they assess trauma. Then, teams had ten minutes to collect vitals like pulse and breathing rate remotely from a few meters away. The top four teams moved into a semi-final where their robots worked with two human medics in simulated emergencies. And the two teams who performed best in four human-machine runs then moved to a 25-minute championship run. Robots, Drones, and Autonomous Triage When the teams arrived at Disaster City, they knew very little about the details of what awaited them. One self-funded team of college students from Delhi Technological University flew from India with 22 checked bags, each containing disembodied drones and wheeled robots they had handbuilt. Their team, Unmanned Aerial Systems , learned in the two prior years of the contest to simply expect the unexpected—from DARPA and their own systems. Upon arrival this year, they unzipped their luggage to find broken motors and chassis, camera parts, and missing screws. “We’re still trying to assemble everything before the competition,” Nishant Chandna calmly told IEEE Spectrum a couple days before the challenge. “It’s just part of it.” Most teams in the challenge designed systems with a mix of ground robots and aerial drones. The student team from India built drones and wheeled robots to search for mock victims with onboard cameras and lidar. But wheeled robots are problematic. They are more stable, cheaper, and easier to control than legged robots, but they struggle with stairs, entryways, and rough terrain littered with rubble. “We really needed a platform that could traverse those obstacles pretty easily,” says Eric Eaton , a machine learning scientist who led the University of Pennsylvania’s team, which began with drones and wheeled robots before expanding their fleet with four-legged Spot robots from Boston Dynamics that make it up stairs. Paley’s RoboScout team opted for a strategy that involved sensing the scene from the ground. Their “dogs,” which were also Spot robots, listen for screaming victims, and help in one of the most difficult challenges in autonomous triage: quickly sensing vitals from with thermal cameras and radar. Millimeter-wave radar can detect the subtle movement of a pulse, and thermal cameras can measure breathing rates based on how breathing changes the temperature around a mouth and nose. Battelle’s team had relied entirely on drones, even for measuring vital signs. Colachis says his team fuses inputs from multiple sensors including thermal, radar, and visual to calculate vitals. The team became almost notorious for their commitment to drones. “They keep threatening to bring a ground robot,” says RoboScout’s Paley, “but they always show up with drones.” For the first two years of the competition, it worked—Battelle won the first two rounds of the competition. Members of the University of Maryland’s RoboScout team (on right) celebrate a successful run during the DARPA Triage Challenge finals. Paul Flacks/DARPA RoboScout Wins DARPA Triage Grand Prize During the final, organizers cast more than 500 actors to simulate casualties throughout the week. DARPA chose these actors to make obstacles like sensing vitals more realistic than previous years. Some were college students instructed to increase their heart and breathing rate on exercise bikes to simulate shock. Endurance athletes were instructed to lower their heart rates, simulating other injuries like airway failures. In the military base simulation, soldiers were running around a compound with alarms blaring. “Some of the explosions caused some of the medics to actually react to it,” Pamplin says, and “pull people to the ground so they didn’t get hit.” Battelle did finally show up with a ground robot to help with measuring vitals remotely. But this time, the twice-champ finished second. The winner of DARPA’s Triage Challenge grand prize was the RoboScout team from the University of Maryland. The grand prize earned them $1.5 million. After a perilous start slowed by software errors relating to the competition’s timer and Wi-Fi RoboScout rallied back through the final human-machine teaming portion. “We got hot at the right time,” Paley says. “It was pretty surreal.” Other teams performed well despite having to improvise through engineering hiccups. Carnegie Mellon’s team, Chiron, struggled with a GPS error. After fixing it, they raced back and nearly made the final. The student team from Delhi didn’t meet a threshold for autonomous control in the competition, but they did earn the highest score in one sub-competition, winning $300,000. “It’s an incredibly exciting challenge,” says Peter Fischer, trauma medical director with Washington Regional Medical Center in Fayetteville, Arkansas. “We struggle, especially with mass casualty incidents, in determining who the sickest patients are. In trauma, especially, you have to make sure that you triage these patients appropriately, so the sickest ones not only get the care the fastest, but get to the right place at the right time.” Fischer was intrigued by a non-robotic branch of the competition, where two new teams excelled in predicting urgent care with the help of AI agents. He imagines these advances in robotics and algorithms could connect with additional data from hospitals. Triage algorithms could suggest where to take them to avoid overloading specific hospitals, he says, “That’s where we can really start to make a big difference.” Although the competition has ended, the work continues. Several participants told IEEE Spectrum they plan to bring their teams’ AI algorithms elsewhere, such as hospital trauma bays, regional medical emergencies, and chemical weapon response. For his part, DARPA’s Pamplin was most eager to compare performance to human medics without robots. A human-only team located 50 percent of casualties on average in daytime simulations; when paired with medics on one run of the same course, Maryland’s robots found every one. “That was the first time we’ve ever seen that,” he says. In the championship run, humans provided life-saving interventions to 25 percent of the mock casualties who needed them—RoboScout treated 74 percent. “That’s a couple lives,” Pamplin says. “That’s a couple humans that didn’t die that day.”"
+        "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nighttime strike on a military base. At stake? US $2.5 million in prize money. The scenarios were the final of the DARPA Triage Challenge , which the U.S. agency has been running for three years with the goal of saving more lives in urgent mass casualty events. Engineers from academia and industry have competed in elaborately staged mass casualty events , such as simulated combat zones and plane crash scenes. Teams spent years designing systems where autonomous ground robots and drones could help first responders find mock victims and decide the best way to care for them. “Triage is all about resources,” says Jeremy Pamplin , who managed the challenge for the Defense Advanced Research Projects Agency . Pamplin is a critical care physician and retired colonel who spent 28 years in the U.S. Army. In mass casualty events, medics race to assess trauma with finite resources and limited time. Some victims need urgent help that medics can provide immediately, like tourniquets to halt bleeding. Some need evacuation and surgery. Others don’t need immediate help—either because their wounds are relatively minimal, or because they’re so severe that a medic’s attention is better served elsewhere. Medics must prioritize who gets what care, but the line between each of these scenarios can be murky amid the rubble, frenzy, and heat of the moment. It’s a difficult problem, and so the technologies developed in this competition could help real-world decision-making, says Gabriela Garcia Dolagaray , assistant medical director for emergency preparedness at Massachusetts General Hospital and the Brigham and Women’s Hospital, both in Boston. “Finding people can sometimes just be dangerous,” she says, “and getting a robust number of people to go out and search in a disaster area will take time.” Trauma Technologies and the DARPA Triage Challenge The Triage Challenge is the latest in a long DARPA legacy of running grand challenges to incentivize proof-of-concept development of important technologies. This particular challenge began as a program to quickly detect signs of trauma. DARPA imagined not only that drones and robots could find casualties, but that machine learning algorithms could assist in triage—which, at its core, is the process of assessing injuries and prioritizing care in a medical emergency. Pamplin took over the competition in May 2025. “I have friends that still wake up in the middle of the night with these types of recollections and wondering if they did the right thing in the moment during a mass casualty incident,” Pamplin says. “That moves me. I would very much like to eliminate that uncertainty for them to the extent possible with this type of technology.” He used his experience to make the competition increasingly elaborate and realistic. Year one featured a simulated convoy attack, and human participants sat in protective enclosures to avoid incidental run-ins with robots. In year two, when Pamplin took over the challenge, his team incorporated a full-size airplane fuselage to simulate a plane crash with dozens of victims. Organizers learned to recreate the physical environment of a disaster and also the physical signs of injuries, like warm blood. Pamplin’s team visited a slaughterhouse with thermal cameras to study the temperature of blood spilling onto the ground. In the competition, they mimic that effect by heating water in a coffee pot and pouring it beside the body. This lets teams detect bleeding even at night. A man performs a simulated triage as part of DARPA’s Triage Challenge finals. The program was designed to see how robots could assist in making triage decisions during an emergency. Paul Flacks/DARPA “They always are throwing additional challenging things at us that you wouldn’t expect,” says Sam Colachis , a biomedical engineer at Battelle, an applied science and technology nonprofit in Columbus, Ohio, who led the organization’s DART team —short for Drone-Assisted Rapid Triage—in the competition. The tactics required for successful triage are inherently multidisciplinary, says Derek Paley , a professor of aerospace engineering leading the University of Maryland’s team, RoboScout . Before 2022, Paley felt confident in his lab’s skills with autonomous navigation and algorithms, but he knew little about trauma medicine. “I didn’t even know what triage was,” he says. Paley recruited colleagues in emergency medicine to help design his team’s approach and shape their tech. Before the Triage Challenge began, they felt like an underdog. “We kind of have a chip on our shoulder because we think we can play on the same field as these other teams…who’ve done grand challenges before,” Paley told IEEE Spectrum before the competition. They finished third in the first year of competition and second last year. Each year’s competition began with four smaller trials that tested specific components of a robotic system. Teams first released their robots to locate as many casualties (a mix of live actors and manikins ) as possible in 15 minutes. Next, they spent five minutes triaging injuries. Another trial presented teams with a fixed number of casualties in known locations to test how they assess trauma. Then, teams had 10 minutes to collect vitals like pulse and breathing rate remotely from a few meters away. The top four teams moved into a semifinal where their robots worked with two human medics in simulated emergencies. And the two teams that performed best in four human-machine runs then moved to a 25-minute championship run. Robots, Drones, and Autonomous Triage When the teams arrived at Disaster City, they knew very little about the details of what awaited them. One self-funded team of college students from Delhi Technological University flew from India with 22 checked bags, each containing disembodied drones and wheeled robots they had handbuilt. Their team, Unmanned Aerial Systems , learned in the two prior years of the contest to simply expect the unexpected—from DARPA and their own systems. Upon arrival this year, they unzipped their luggage to find broken motors and chassis, camera parts, and missing screws. “We’re still trying to assemble everything before the competition,” Nishant Chandna calmly told Spectrum a couple of days before the challenge. “It’s just part of it.” Most teams in the challenge designed systems with a mix of ground robots and aerial drones. The student team from India built drones and wheeled robots to search for mock victims with onboard cameras and lidar. But wheeled robots are problematic. They are more stable, cheaper, and easier to control than legged robots, but they struggle with stairs, entryways, and rough terrain littered with rubble. “We really needed a platform that could traverse those obstacles pretty easily,” says Eric Eaton , a machine learning scientist who led the University of Pennsylvania’s team, which began with drones and wheeled robots before expanding their fleet with four-legged Spot robots from Boston Dynamics that make it up stairs. Paley’s RoboScout team opted for a strategy that involved sensing the scene from the ground. Their “dogs,” which were also Spot robots, listen for screaming victims and help in one of the most difficult challenges in autonomous triage: quickly sensing vitals with thermal cameras and radar. Millimeter-wave radar can detect the subtle movement of a pulse, and thermal cameras can measure breathing rates based on how breathing changes the temperature around a mouth and nose. Battelle’s team had relied entirely on drones, even for measuring vital signs. Colachis says his team fuses inputs from multiple sensors including thermal, radar, and visual to calculate vitals. The team became almost notorious for their commitment to drones. “They keep threatening to bring a ground robot,” says RoboScout’s Paley, “but they always show up with drones.” For the first two years of the competition, it worked—Battelle won the first two rounds of the competition. Members of the University of Maryland’s RoboScout team [right] celebrate a successful run during the DARPA Triage Challenge finals. Paul Flacks/DARPA RoboScout Wins DARPA Triage Grand Prize During the final, organizers cast more than 500 actors to simulate casualties throughout the week. DARPA chose these actors to make obstacles like sensing vitals more realistic than in previous years. Some were college students instructed to increase their heart and breathing rate on exercise bikes to simulate shock. Endurance athletes were instructed to lower their heart rates, simulating other injuries like airway failures. In the military base simulation, soldiers were running around a compound with alarms blaring. “Some of the explosions caused some of the medics to actually react to it,” Pamplin says, and “pull people to the ground so they didn’t get hit.” Battelle did finally show up with a ground robot to help with measuring vitals remotely. But this time, the twice-champ finished second. The winner of DARPA’s Triage Challenge grand prize was the RoboScout team from the University of Maryland. The grand prize earned them $1.5 million. After a perilous start slowed by software errors relating to the competition’s timer and Wi-Fi, RoboScout rallied back through the final human-machine teaming portion. “We got hot at the right time,” Paley says. “It was pretty surreal.” Other teams performed well despite having to improvise through engineering hiccups. Carnegie Mellon’s team, Chiron, struggled with a GPS error. After fixing it, they raced back and nearly made the final. The student team from Delhi didn’t meet a threshold for autonomous control in the competition, but they did earn the highest score in one subcompetition, winning $300,000. “It’s an incredibly exciting challenge,” says Peter Fischer, trauma medical director with Washington Regional Medical Center in Fayetteville, Ark. “We struggle, especially with mass casualty incidents, in determining who the sickest patients are. In trauma, especially, you have to make sure that you triage these patients appropriately, so the sickest ones not only get the care the fastest, but get to the right place at the right time.” Fischer was intrigued by a nonrobotic branch of the competition, where two new teams excelled in predicting urgent care with the help of AI agents. He imagines these advances in robotics and algorithms could connect with additional data from hospitals. Triage algorithms could suggest where to take them to avoid overloading specific hospitals, he says, “That’s where we can really start to make a big difference.” Although the competition has ended, the work continues. Several participants told Spectrum they plan to bring their teams’ AI algorithms elsewhere, such as hospital trauma bays, regional medical emergencies, and chemical weapon response. For his part, DARPA’s Pamplin was most eager to compare performance to that of human medics without robots. A human-only team located 50 percent of casualties on average in daytime simulations; when paired with medics on one run of the same course, Maryland’s robots found every one. “That was the first time we’ve ever seen that,” he says. In the championship run, humans provided lifesaving interventions to 25 percent of the mock casualties who needed them—RoboScout treated 74 percent. “That’s a couple lives,” Pamplin says. “That’s a couple humans that didn’t die that day.”"
       },
       {
         "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
@@ -608,79 +608,86 @@
     ],
     "https://www.therobotreport.com/feed/": [
       {
+        "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+        "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+        "pubDate": "Mon, 30 Nov 2026 21:27:48 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/IMG_3936-1-1500x1000-1-e1796073703231.jpg",
+        "summary": "The Physical AI Fellowship at the 2026 Robotics Summit & Expo."
+      },
+      {
+        "title": "China imposes export controls on robotics",
+        "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+        "pubDate": "Mon, 30 Nov 2026 21:04:29 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/agibot-featured.jpg",
+        "summary": "Humanoid robots from AGIBOT, a prominent Chinese developer, working in manufacturing. | Source: AGIBOT"
+      },
+      {
+        "title": "Why humanoids need more than position feedback",
+        "link": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+        "pubDate": "Mon, 30 Nov 2026 18:22:07 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured.jpg",
+        "summary": "Typical torque and force sensor placement in a humanoid robot. | Source: Texas Instruments"
+      },
+      {
+        "title": "Can robots help America build nuclear reactors faster?",
+        "link": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+        "pubDate": "Mon, 30 Nov 2026 17:35:20 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured.jpg",
+        "summary": "Everstar’s Titan project aims to build an AI and robotic-powered forge for building nuclear reactors. | Source: Everstar"
+      },
+      {
         "title": "GXO doubling down on robotics in 2027",
         "link": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
         "pubDate": "Fri, 27 Nov 2026 13:56:43 +0000",
         "image": "https://www.automatedwarehouseonline.com/wp-content/uploads/2026/11/GXO-robots-featured-1024x665.jpg",
         "summary": "Some of the robots GXO is testing or using in its facilities, including Apptronik’s Apollo humanoid, the Exotec ASRS, Dexory’s inventory robot, and Agility’s Digit humanoid. | Source: Apptronik, Exotec, Dexory, and Agility Robotics"
-      },
-      {
-        "title": "How Vention is cutting factory programming from weeks to minutes",
-        "link": "https://www.therobotreport.com/how-vention-is-cutting-factory-programming-from-weeks-to-minutes/",
-        "pubDate": "Wed, 25 Nov 2026 18:24:42 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/Etienne-Lacroix-headshot.jpg",
-        "summary": "President & Chief Executive Officer, Founder, Vention."
-      },
-      {
-        "title": "FCC should focus on robot security, not country of origin",
-        "link": "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/",
-        "pubDate": "Wed, 25 Nov 2026 17:00:07 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/unitreequadruped-featured.jpg",
-        "summary": "The Go2 quadruped robot from Unitree, a prominent Chinese robot developer. | Source: Unitree"
-      },
-      {
-        "title": "Robotics Summit 2027 opens call for speakers",
-        "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
-        "pubDate": "Tue, 24 Nov 2026 18:03:37 +0000",
-        "image": "",
-        "summary": "The Robot Report invites you to submit a session abstract to be considered for presentation at the 2027 Robotics Summit & Expo , which will be on June 2-3 at the Hynes Convention Center in Boston. The Robotics Summit is the leading event focused on the technical issues involved with developing commercial robots."
-      },
-      {
-        "title": "SoftBank acquires Marc Raibert’s Robotics and AI Institute",
-        "link": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/",
-        "pubDate": "Tue, 24 Nov 2026 14:48:57 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/softbank-acquires-rai.jpg",
-        "summary": "SoftBank has completed its acquisition of the Robotics and AI Institute (RAI) from Hyundai Motor Group, The Robot Report has learned. Financial terms of the deal were not disclosed. SoftBank responded to emailed questions from The Robot Report about the acquisition, but it declined to comment."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "Looking for a Gift for a Curious Kid? These Ten STEM Toys Make Engineering Fun",
-        "link": "https://www.smithsonianmag.com/innovation/looking-for-a-gift-for-a-curious-kid-these-ten-stem-toys-make-engineering-fun-180989948/",
-        "pubDate": "Fri, 27 Nov 2026 12:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/uJLm4NSgqnvRnaKeJuMolxQlIWs=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ad/e7/ade7c7f0-f60e-468d-87c8-e4b105d1e1ae/top10-inspire2026_top-10-group2.jpg",
-        "summary": "A team of students and faculty at Purdue University released their annual gift guide, featuring a range of toys and books that foster creativity and provide hands-on education"
+        "title": "At This German Art Museum, You Can Work Out Your Mind and Your Muscles All at Once",
+        "link": "https://www.smithsonianmag.com/smart-news/at-this-german-art-museum-you-can-work-out-your-mind-and-your-muscles-all-at-once-180989956/",
+        "pubDate": "Mon, 30 Nov 2026 20:47:46 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/apz3T4OunvwxXjehabIc3ZnY3ec=/420x240/filters:focal(1772x1181:1773x1182)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/51/e8/51e88d75-761f-4e65-8884-98a0f78f2606/ao_26-534-92-1jpg.jpg",
+        "summary": "A new project at the Kunstpalast in Düsseldorf lets visitors exercise while admiring its artworks. It's a gambit to draw more young visitors and break down the binary choice between arts and exercise"
       },
       {
-        "title": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
-        "link": "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/",
-        "pubDate": "Wed, 25 Nov 2026 20:44:21 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/DPmrBaB2pOZGwVR9CxX3qyLccpI=/420x240/filters:focal(1500x1000:1501x1001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b5/d4/b5d40f90-0b95-44e9-b2a3-631e9debbff9/medieval_copper_alloy_fine_mail_found_in_context_at_gribshunde-742a0fbc0bead3d0d46458567fd514a2.jpeg",
-        "summary": "\"Gribshunden\" was the \"floating castle\" of King Hans of Denmark and Norway. It exploded and sank in 1495, but the Baltic Sea's low salinity has kept contents remarkably well preserved"
+        "title": "In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid. New Images Reveal the Collision Created a Stadium-Size Crater",
+        "link": "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+        "pubDate": "Mon, 30 Nov 2026 20:18:19 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/U8QEjWvfM-4DJA2CoPj99NKYMwI=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c6/72/c672de8f-07ea-4973-aeca-696129172d51/hera-main.png",
+        "summary": "The European Space Agency's Hera mission is investigating the aftermath of the world's first planetary defense experiment. The data will help researchers better understand the crash site and asteroids in general"
       },
       {
-        "title": "America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps",
-        "link": "https://www.smithsonianmag.com/smart-news/america-thanksgiving-parade-in-detroit-is-celebrating-100-years-of-elaborate-floats-papier-Mache-big-heads-and-a-distinguished-clown-corps-180989943/",
-        "pubDate": "Wed, 25 Nov 2026 18:50:16 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/3NXa0v33jDp78RvOjRjikrInR-g=/420x240/filters:focal(640x512:641x513)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cf/b5/cfb5adb7-44fa-4763-badd-10ffadf2ff21/1280px-2022_americas_thanksgiving_parade_-_big_head_corps_-_6c5a2766.jpg",
-        "summary": "A new exhibition at the Detroit Historical Society looks back at 100 years of the city's Thanksgiving Day parade, which is tied with New York City for the country's second-oldest"
+        "title": "Shuttered for Nearly 20 Years, the Old Acropolis Museum in Athens Just Reopened With Antiquities and Contemporary Art in Time-Transcending Conversation",
+        "link": "https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/",
+        "pubDate": "Mon, 30 Nov 2026 19:07:41 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/R4Yb_KQLoKxFiyr2iCnuGHx4Bag=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ca/93/ca936f43-1ec1-4600-9a55-1348c38640bf/gettyimages-2306017659.jpg",
+        "summary": "The first museum built in modern Greece is open to the public once again in its humble stone structure by the Parthenon. Greece's culture minister calls it \"a space for dialogue between the past and the present\""
       },
       {
-        "title": "Astronomers Accidentally Find a Rare Triple-Star System That They Say Shouldn't Exist. It's Located Just 28 Light-Years From Earth",
-        "link": "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
-        "pubDate": "Wed, 25 Nov 2026 16:37:34 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/QhX_dBAvyYRzPa-VVPNcKDkAY38=/420x240/filters:focal(640x366:641x367)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1f/6e/1f6e62b2-7cca-40c8-aa13-77903f47d9a4/im4k-udem-system_welopoai_0.jpg",
-        "summary": "The system, called Welopō'ai, includes a red dwarf and two white dwarfs. One of the white dwarfs—a dense stellar leftover—is extremely close to the reddish-orange star, and scientists say the progenitor star that died should have engulfed the red dwarf"
+        "title": "An Experimental Combination Therapy Might Be the 'Closest to Cure' Ever Found for Pancreatic Cancer, One of the Deadliest Cancers",
+        "link": "https://www.smithsonianmag.com/smart-news/an-experimental-combination-therapy-might-be-the-closest-to-cure-ever-found-for-pancreatic-cancer-one-of-the-deadliest-cancers-180989946/",
+        "pubDate": "Mon, 30 Nov 2026 18:13:30 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/OVQIZX821zgWIF_BadNMYWI8n9U=/420x240/filters:focal(480x270:481x271)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9b/02/9b02a776-1f91-4176-8cba-2fe5cd361dc3/rasonque_daraxonrasib.jpg",
+        "summary": "A pill developed by biotech company Revolution Medicines, plus standard chemotherapy, showed promising results in an early clinical trial. But more research is needed before the treatment regimen can be given to patients"
       },
       {
-        "title": "Scientists Discover Signs of Explosive Volcanic Eruptions 20,000 Feet Underwater—the Deepest Ever Found—in the Mariana Trench",
-        "link": "https://www.smithsonianmag.com/smart-news/scientists-discover-signs-of-explosive-volcanic-eruptions-20000-feet-underwater-the-deepest-ever-found-in-the-mariana-trench-180989937/",
-        "pubDate": "Wed, 25 Nov 2026 16:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/EYol9JCPNqJYX90D8QqYaKM3LPI=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2b/5b/2b5b0856-d408-41d4-9d07-0b5ca381ef33/pyroclastic-flow-main.png",
-        "summary": "The discovery puzzles researchers because volcanic activity at that depth should produce a goopy, seeping flow due to the immense pressure. Nevertheless, they say they've found evidence of explosive volcanism, thanks to a remotely operated submersible"
+        "title": "The Ten Best Science Books of 2026",
+        "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
+        "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/uZEFhiPWK7jPNzS5M1IGMIjv5OI=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/16/6f/166f0e36-e46d-42d0-b7e3-1db5d696859f/booklist-2026-science_1.jpg",
+        "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
+      {
+        "title": "Does Behavior Emerge From Beyond the Physical World?",
+        "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+        "pubDate": "Mon, 30 Nov 2026 15:14:15 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+        "summary": "“O f all the many unpopular positions I’ve taken over the decades … this one has by far generated the most pushback,” Michael Levin, the prominent synthetic biologist at Tufts University, wrote on X in September 2026, with a link to his new paper in the journal Philosophies. “Kind of amazing to me how incendiary this is. What can I say. … Our job is to call it as we see it, and right now for me…"
+      },
       {
         "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
         "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
@@ -708,13 +715,6 @@
         "pubDate": "Wed, 18 Nov 2026 15:51:40 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2042/11/ImageGallery_EscherMath-crSEENOTES-Default.webp",
         "summary": "Maurits Cornelis Escher didn’t plan on becoming the darling of mathematicians. Born in 1898 in the canal-lined city of Leeuwarden in the Netherlands, Escher struggled with mathematics as a student, once remarking that he “never got a pass mark.” He ended up studying decorative arts and printmaking, and he used his artwork to explore the strange rules of nature that he found operating around him."
-      },
-      {
-        "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-        "link": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-        "pubDate": "Mon, 16 Nov 2026 15:15:33 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DES-cr.CTIO-NOIRLab-NSF-AURA-T.-Matsopoulos-Default.webp",
-        "summary": "Joshua Frieman remembers when the world found out that the universe was made of much more than just matter. For a few years, the scientist had been studying the possibility that the cosmos needed something else — a “missing energy” — to make sense. But it was a niche idea. When he and a colleague started to plan a workshop on the topic in 1997, at first only a few dozen people signed up. Then…"
       }
     ]
   }

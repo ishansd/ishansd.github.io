@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 07:05:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:09:36 +0000</lastBuildDate>
+    <item>
+      <title>Aldabra Atoll, the world&#x27;s second largest coral atoll....</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/30</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18305.ThumbL.jpg</guid>
+      <pubDate>30 NOVEMBER 2026</pubDate>
+      <description>Aldabra Atoll, the world&#x27;s second largest coral atoll.... (BBC Studios Distribution Ltd)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18305.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>A frigid day high up in the mountains near Two Rivers, AK.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/29</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/30</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18303.ThumbL.jpg</guid>
       <pubDate>29 NOVEMBER 2026</pubDate>
       <description>A frigid day high up in the mountains near Two Rivers, AK. (Warm Springs Productions)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Two baby cheetahs cuddle close to their mother.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/29</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/30</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18301.ThumbL.jpg</guid>
       <pubDate>28 NOVEMBER 2026</pubDate>
       <description>Two baby cheetahs cuddle close to their mother. (National Geographic/Tom Walker)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18301.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The Kasteel de Haar is the largest and most opulent...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/november/29</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18299.ThumbL.jpg</guid>
-      <pubDate>27 NOVEMBER 2026</pubDate>
-      <description>The Kasteel de Haar is the largest and most opulent... (National Geographic)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18299.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
