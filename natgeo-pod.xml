@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 15:03:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:58:33 +0000</lastBuildDate>
+    <item>
+      <title>Boat overlooking a sunrise on the Mekong River.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/2</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg</guid>
+      <pubDate>2 DECEMBER 2026</pubDate>
+      <description>Boat overlooking a sunrise on the Mekong River. (NHNZ Worldwide Ltd/Liam Davies)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Polar bear at Hudson Bay.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/1</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/2</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18307.ThumbL.jpg</guid>
       <pubDate>1 DECEMBER 2026</pubDate>
       <description>Polar bear at Hudson Bay. (National Geographic/Bertie Gregory)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Aldabra Atoll, the world&#x27;s second largest coral atoll....</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/1</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/2</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18305.ThumbL.jpg</guid>
       <pubDate>30 NOVEMBER 2026</pubDate>
       <description>Aldabra Atoll, the world&#x27;s second largest coral atoll.... (BBC Studios Distribution Ltd)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18305.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>A frigid day high up in the mountains near Two Rivers, AK.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/1</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18303.ThumbL.jpg</guid>
-      <pubDate>29 NOVEMBER 2026</pubDate>
-      <description>A frigid day high up in the mountains near Two Rivers, AK. (Warm Springs Productions)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18303.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
