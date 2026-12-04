@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 17:11:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:33:53 +0000</lastBuildDate>
+    <item>
+      <title>Specialist guide, Mike Reimer and host, Bertie Gregory,...</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg</guid>
+      <pubDate>4 DECEMBER 2026</pubDate>
+      <description>Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>The Azores, an archipelago of nine lush islands, were...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/3</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg</guid>
       <pubDate>3 DECEMBER 2026</pubDate>
       <description>The Azores, an archipelago of nine lush islands, were... (National Geographic/Light &amp; Shadow GmbH)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Boat overlooking a sunrise on the Mekong River.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/3</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg</guid>
       <pubDate>2 DECEMBER 2026</pubDate>
       <description>Boat overlooking a sunrise on the Mekong River. (NHNZ Worldwide Ltd/Liam Davies)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Polar bear at Hudson Bay.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/3</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18307.ThumbL.jpg</guid>
-      <pubDate>1 DECEMBER 2026</pubDate>
-      <description>Polar bear at Hudson Bay. (National Geographic/Bertie Gregory)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18307.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>

@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-03T17:11:04.929863+00:00",
+  "updatedAt": "2026-12-04T09:33:30.571256+00:00",
   "hero": {
     "apod": {
-      "title": "The Dragon’s Egg",
-      "date": "2026-12-03",
-      "explanation": "Here there be dragons ? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon’s Egg . It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara . What we see as the “ egg ” is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars , possibly the result of an earlier merger in a triple star system . They orbit each other so closely that they can’t be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using spectroscopy allows us to tell them apart. In some East Asian stories, dragons protect treasures of wisdom instead of gold . The Dragon’s Egg is helping us to improve our knowledge of the fates and properties of massive stars.",
+      "title": "Northern Mercury from BepiColombo",
+      "date": "2026-12-04",
+      "explanation": "Mercury’s shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo’s Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System’s innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury’s terminator, the shadow boundary between planetary night and day. Located very near Mercury’s north pole itself , the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun ! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA’s Mercury Planetary Orbiter and JAXA’s Mercury Magnetospheric Orbiter .",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&h=2048&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&h=2048&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -84,6 +84,13 @@
     ],
     "earth": [
       {
+        "title": "Major Storm Soaks Southern California",
+        "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+        "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202.mp4",
+        "summary": "Science Earth Observatory Major Storm Soaks Southern… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video"
+      },
+      {
         "title": "America’s First Homestead Claim",
         "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
         "pubDate": "Thu, 03 Dec 2026 05:01:00 +0000",
@@ -145,13 +152,6 @@
         "pubDate": "Mon, 23 Nov 2026 05:01:00 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730.jpg?w=1440&h=960&fit=clip",
         "summary": "Science Earth Observatory Laser Focus at the Top of the… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search The Ny-Ålesund Geodetic Observatory is located on the west coast of Spitsbergen, an island in Norway’s Svalbard archipelago, shown in this image acquired with the OLI (Operational Land Imager) on Landsat 9 on July 30, 2026. NASA Earth Observatory/Lauren Dauphin More than 60 years ago, scientists at NASA’s Goddard Space Flight Center aimed a laser skyward and fired a pulse of light at an orbiting satellite equipped with special reflectors. By measuring the time it took for the light to return, they demonstrated a new, more precise method for tracking satellites."
-      },
-      {
-        "title": "Curiosity Spots Drifting Twilight Clouds",
-        "link": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
-        "pubDate": "Fri, 20 Nov 2026 22:27:05 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26805/PIA26805.jpg?w=1536&h=603&fit=clip",
-        "summary": "Science Photojournal Curiosity Spots Drifting… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Curiosity Spots Drifting Twilight Clouds"
       }
     ],
     "astronomy": [
@@ -230,6 +230,27 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+        "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+        "pubDate": "Fri, 04 Dec 2026 07:00:39 GMT",
+        "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=f6283bbfc5dc4ae0c4de211b91e72291",
+        "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies. Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed had not been declared to the wildlife authorities . He has not been charged to date and has made no comment on his arrest. Continue reading..."
+      },
+      {
+        "title": "Alien menace or victim of xenophobia? The battle over Britain’s parakeets – podcast",
+        "link": "https://www.theguardian.com/news/audio/2026/dec/04/alien-menace-or-victim-of-xenophobia-the-battle-over-britains-parakeets-podcast",
+        "pubDate": "Fri, 04 Dec 2026 05:00:36 GMT",
+        "image": "https://i.guim.co.uk/img/media/81fb37ba5a4ce9913dcee6a7b66ee755adacf324/251_0_3833_3066/master/3833.jpg?width=700&quality=85&auto=format&fit=max&s=d542c849026c1ff9df7a0400309def9d",
+        "summary": "Established in UK cities for decades and much loved for their green plumage, the Himalayan birds have been recast as an ecological threat. But is the idea of invasive species itself a problem? By David Wingrave. Read by John Robins Complete our survey: theguardian.com/podcastsurvey Read the text version here Support the Guardian today: theguardian.com/longreadpod Continue reading..."
+      },
+      {
+        "title": "World’s largest wildlife bridge opens in Los Angeles – video",
+        "link": "https://www.theguardian.com/us-news/video/2026/dec/03/worlds-largest-wildlife-bridge-opens-in-los-angeles-video",
+        "pubDate": "Thu, 03 Dec 2026 18:09:06 GMT",
+        "image": "https://i.guim.co.uk/img/media/bf9e59feb8ab12af72b4764e038811391504023d/970_0_5411_4333/master/5411.jpg?width=700&quality=85&auto=format&fit=max&s=b07e362dc3ba7f14397cf15b4046876f",
+        "summary": "The Wildlife Crossing Fund has opened the largest wildlife crossing in the world, after four years of construction. The $114m project in California aims to reduce habitat fragmentation and road traffic collisions, and had already been crossed by several animals in the weeks leading up to the ribbon-cutting ceremony Continue reading..."
+      },
+      {
         "title": "Nuisance Bear review – it’s humans v polar bears in emotional film about climate crisis in the Arctic",
         "link": "https://www.theguardian.com/film/2026/dec/03/nuisance-bear-review-its-humans-v-polar-bears-in-emotional-film-about-climate-crisis-in-the-arctic",
         "pubDate": "Thu, 03 Dec 2026 07:00:43 GMT",
@@ -237,11 +258,11 @@
         "summary": "Gabriela Osio Vanden and Jack Weisman’s documentary tracks the bears that are being driven into human settlements as the ice recedes This beautifully photographed documentary from the Canadian husband-and-wife film-makers Gabriela Osio Vanden and Jack Weisman is about a dysfunctional phenomenon in the Canadian Arctic: the “nuisance” polar bear. It is developed from the directors’ earlier award-winning short of the same title. Their film is set partly in the remote town of Churchill, Manitoba – North America’s polar bear capital – and the nearby Inuit community of Arviat. It is narrated by an Inuit local, Mike Tunalaaq Gibbons, who towards the film’s end reveals his own intimately emotional connection to this subject. Polar bears are now the coalmine-canary of global warming. As the ocean temperature climbs, the ice floes are later and later in arriving, and polar bears spend more time on land, hunting for food. So they have more aggressive and/or traumatised encounters with humans; hunting polar bears has long been a fact of life, but this is now more closely restricted by licensing, despite the fact that there seem to be more of them. Eco-tourists in Manitoba who yearn to see one are encouraged to believe in a kind of polar-bear exceptionalism: that the snowy-white bears are exotically different and more to be prized than brown bears or grizzlies, despite being just as dangerous. Continue reading..."
       },
       {
-        "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+        "title": "‘We were told it was impossible’: world’s largest wildlife crossing opens in Los Angeles",
         "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
         "pubDate": "Thu, 03 Dec 2026 01:31:42 GMT",
         "image": "https://i.guim.co.uk/img/media/473ed08fb596f205581cf5febaa7e8577f9b755e/472_0_5413_4333/master/5413.jpg?width=700&quality=85&auto=format&fit=max&s=f6f0b6631ef3568cbde74f1e82883b88",
-        "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of Los Angeles. Though the traffic lay just a few feet below, it was hard to hear the roar of cars. The setting was quiet, even idyllic, as a ribbon was cut to officially open the Wallis Annenberg wildlife crossing. The bridge is the largest and most advanced of its kind in the world. It’s the culmination of a years-long effort to connect two parts of the Santa Monica mountain range bisected by one of the nation’s busiest roadways, allowing wildlife – from the region’s famous mountain lions to coyotes and insects – safe passage across a concrete river of cars. Continue reading..."
+        "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of Los Angeles. Though the traffic lay just a few feet below, it was hard to hear the roar of cars. The setting was quiet, even idyllic, as a ribbon was cut to officially open the Wallis Annenberg wildlife crossing. The bridge is the largest and most advanced wildlife crossing of its kind in the world. It’s the culmination of a years-long effort to connect two parts of the Santa Monica mountain range bisected by one of the nation’s busiest roadways, allowing wildlife – from the region’s famous mountain lions to coyotes and insects – safe passage across a concrete river of cars. Continue reading..."
       },
       {
         "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
@@ -277,30 +298,51 @@
         "pubDate": "Wed, 02 Dec 2026 05:30:21 GMT",
         "image": "https://i.guim.co.uk/img/media/46b6c03f4a35dd213ecbf2926fe49fda73fd7aa8/188_0_3340_2672/master/3340.jpg?width=700&quality=85&auto=format&fit=max&s=a431d9d602f2e4faa4f000565b1ec92c",
         "summary": "Buxton, Derbyshire: Thanks to the wonders of an online community of naturalists, I now know what this speckly creature is A fingernail-sized wedge of stippled grey with two dark transverse lines and purplish specks at each middle forewing (technically called “kidney marks”), my moth is a light feathered rustic . The name may be suggestive, but this isn’t the most glamorous insect you’ve ever seen. Chances are, however, that you haven’t seen one. It’s classified in Britain as “nationally scarce”, meaning it has occurred in fewer than 100 10km tetrads. My moth, with a friend’s earlier six records at Hogshaw, makes my home area the single most productive site for the species in this country. Continue reading..."
-      },
-      {
-        "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
-        "link": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
-        "pubDate": "Mon, 30 Nov 2026 11:28:34 GMT",
-        "image": "https://i.guim.co.uk/img/media/5dabb8e84f29acefae411b15fd6e0ee40d95ab91/532_0_7983_6385/master/7983.jpg?width=700&quality=85&auto=format&fit=max&s=ab21cd000072e8070a40cdf4c0640890",
-        "summary": "Garden featuring Scots pine and Highland bothy to be relocated to rewilding centre after 2027 event A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods. Scots pine planted alongside downy birch, rowan, juniper and heather will bring a flavour of the biodiverse Highland forest to Royal Hospital Chelsea. Continue reading..."
-      },
-      {
-        "title": "Shark photographer of the year 2026 – in pictures",
-        "link": "https://www.theguardian.com/environment/gallery/2026/nov/30/shark-photographer-of-the-year-2026-in-pictures",
-        "pubDate": "Mon, 30 Nov 2026 08:40:32 GMT",
-        "image": "https://i.guim.co.uk/img/media/c4c3be3d6f2f7e82360c54364d1bec03b236704c/657_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=db98ae094af4d8cf834dbe039f83ed6c",
-        "summary": "The Shark Trust has announced the winners of its shark photographer of the year 2026 competition, which celebrates the diversity and beauty of sharks, rays and chimaeras through underwater photography. Almost 400 images taken in 39 countries were submitted, with the Bahamas, where the waters are a designated shark sanctuary, featuring most prominently. Other countries represented include the UK, Australia and the Maldives Continue reading..."
-      },
-      {
-        "title": "Country diary: The skies are full of fieldfares – it's an international race for red berries | Ed Douglas",
-        "link": "https://www.theguardian.com/environment/2026/nov/30/country-diary-the-skies-are-full-of-fieldfares-an-international-race-for-red-berries",
-        "pubDate": "Mon, 30 Nov 2026 08:03:11 GMT",
-        "image": "https://i.guim.co.uk/img/media/b37724eaeb7cbd873cb9619a3e67b47e90306568/32_0_2953_2362/master/2953.jpg?width=700&quality=85&auto=format&fit=max&s=057b4aa35f883b51f90bae3c54d9f8b1",
-        "summary": "Blacka Moor, South Yorkshire: They and their daintier cousins, redwings, are always a welcome sight, and this autumn in greater numbers than I remember That’s weird, I thought, spotting an oak sapling. The sapling still had its leaves, which had curled as they dried to become, in the winter sunlight, bronze curios. Deciduous saplings keeping their leaves is called marcescence, and while there are competing theories for why this happens, that wasn’t what was puzzling me. The puzzle was the red berries hanging off it. Of course, oaks do not produce red berries, and their presence was soon explained. I carefully removed a pair of them and saw that they were linked by a gossamer-thin stalk that had caught on a twig, just like the others decorating the oak. They were rowanberries that had fallen from the tree in whose shadow the oak was starting life. The ground beneath was practically carpeted with them, and these weren’t overripe or shrunken. They had been ripped or knocked off and dropped in their prime. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Amid rapid decline, West Africa’s vultures deserve protection",
+        "link": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/",
+        "pubDate": "04 Dec 2026 06:41:46 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03162821/Image_5-768x512.jpeg",
+        "summary": "“Back then, they were regular visitors in the sky,” Williams, now a researcher and endangered species conservation coordinator with Nigerian NGO Biota Conservation Hub Foundation (BiotaCHF), tells Mongabay in an interview. “Nowadays most children cannot even identify what a vulture is. They see vultures on television or social media and all those things, but not physically.” In 2017, Williams and his team surveyed abattoirs, poultry dumps and other known foraging sites across the whole of Plateau state and recorded only 276 individual vultures, he says. Revisiting the same sites in 2024, he spotted only 18 vultures, including just two immature individuals. That pattern is playing out across West Africa, a region where researchers say populations of some species of vulture have plummeted by up to 97% since the 1980s. Conservationists like Williams say habitat loss, declining availability of food, and both intentional and accidental poisoning are all important factors behind these large declines. But, the experts agree, it is demand for their body parts for belief-based use that is wiping out vultures. And this demand is increasingly reaching beyond West Africa as populations dwindle. “When vultures disappear, the whole ecological balance is disrupted,” says Fidèle Hounnouvi, project officer and conservation biologist at Naben, an NGO based in Benin. “Protecting vultures is not just a matter of biodiversity; it is also a matter of health, ecosystem resilience and sustainable development.” Efforts to conserve vultures, such as the West African Vulture Conservation Action Plan (WAVCAP) adopted by national and international NGOs with…This article was originally published on Mongabay"
+      },
+      {
+        "title": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
+        "link": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/",
+        "pubDate": "04 Dec 2026 05:04:24 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/08102947/Kooshki_the_Cheetah_in_Miandasht_Wildlife_Refuge_27.tiff-enhance-4x-768x512.jpg",
+        "summary": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenges that cheetahs face across their remaining range in Africa and Asia, and the efforts to surmount them. South Africa’s free-roaming cheetahs are in steep decline, the first national census finds Researchers monitoring wild cheetahs (Acinonyx jubatus) living outside protected areas in South Africa have found the population of these free-roaming cheetahs is much smaller than previously thought, Mongabay’s Victoria Schneider reported. Between 2022 and 2026, researchers surveyed almost 100,000 square kilometers (about 38,600 square miles) of habitat across South Africa’s northern border and recorded only 83 mature adults, and 119 individual animals, which is 70% less than previous studies. The researchers say habitat fragmentation due to development and infrastructure, and persecution by landowners who perceive cheetahs as threats to their livestock, are the biggest threats to the free-roaming cheetahs of South Africa. Cheetahs are reintroduced to Zambia’s Greater Luangwa Ecosystem Six cheetahs, three males and three females, were moved from private reserves in South Africa to a remote part of Zambia’s North Luangwa National Park in July 2026. Until the translocation, there hadn’t been confirmed sightings of cheetahs in the Greater Luangwa Ecosystem since 1998, due to successive outbreaks of anthrax disease and habitat disturbance. “Many of the threats that likely contributed to the disappearance of cheetahs from Luangwa in the 1990s have been significantly reduced,” Olivia Sievert, manager for the Cheetah Metapopulation Project at the South Africa-based…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Trump signs controversial BAAJA legislation to speed up energy permitting",
+        "link": "https://news.mongabay.com/short-article/2026/12/trump-signs-controversial-baaja-legislation-to-speed-up-energy-permitting/",
+        "pubDate": "03 Dec 2026 23:19:27 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03231732/AP26337708848531-768x512.jpg",
+        "summary": "On Dec. 3, U.S. President Donald Trump signed into law the Bipartisan American Affordability and Jobs Act (BAAJA). The legislation will speed up the permitting process for new energy initiatives, both renewable energy and transmission lines as well as fossil fuel projects. The legislation passed the Senate on Nov. 19 and the House on Dec. 1, with bipartisan support in both chambers. The White House says the legislation is a win for American consumers concerned with the growing cost of utility bills. In a statement, the White House said BAAJA “advances President Trump’s energy priorities by unleashing domestic energy production and infrastructure, increasing our energy supply, meeting rising demands, and saving Americans hundreds on household electric bills.” In a speech prior to signing the legislation, Trump cited the controversial Keystone XL pipeline as an example of a project that could be quickly approved after years of back-and-forth approval and cancellation from multiple administrations. “With this bill once a project is approved the approval can not be revoked,” Trump said. “I can say with pride the Keystone XL pipeline will now be, very late, but it will now be completed,” he added. The Keystone XL pipeline would bring upwards of 800,000 barrels of crude oil daily from Alberta, Canada, to refineries in the U.S. In 2021, the Keystone XL developer canceled the project after the Biden administration revoked its presidential permit saying the project, “would not serve the national interest.” Public concern over Keystone XL’s impact on climate change, environmental contamination and…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
+        "link": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
+        "pubDate": "03 Dec 2026 22:58:33 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03225628/AP26337582927551-768x512.jpg",
+        "summary": "TORONTO (AP) — Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy superpower. Carney says Canada was on track to reduce emissions by about a quarter from 2005 levels by 2030, short of its target of 40% to 45%. Carney championed climate action as Bank of England governor, as a United Nations climate envoy and in his book “Value(s).” He now faces criticism, including within his own Liberal Party, that he is retreating from climate commitments. By Rob Gillies, Associated Press Banner image: Canada’s Prime Minister Mark Carney attends Question Period on Parliament Hill in Ottawa, Nov. 30, 2026. Image courtesy of Adrian Wyld/The Canadian Press via Associated Press. This article was originally published on Mongabay"
+      },
+      {
+        "title": "Should sacred forests count toward 30×30 global conservation goals?: Study",
+        "link": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
+        "pubDate": "03 Dec 2026 22:51:23 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03091108/AP24016642231613-sacred-forest-768x512.jpg",
+        "summary": "Around the world, patches of forest remain protected not by law, but by belief. In the central and northern highlands of Ethiopia, native forest survives in groves around churches. In India’s Western Ghats, communities have guarded sacred groves for generations, because they believe the trees belong to their deities and ancestors. A new review published in Biodiversity and Conservation examines whether these sacred forests could help countries meet a global pledge to conserve 30% of Earth’s land and sea by 2030, known as 30×30. The researchers asked whether sacred forests could qualify as “other effective area-based conservation measures,” or OECMs, defined as places outside protected areas that protect nature over the long term. According to the Convention of Biological Diversity (CBD), countries can count OECMs toward the 30% goal. Unlike a protected area, an OECM does not need to have conservation as its main purpose, so sacred sites could qualify, the authors write. Cypress trees stand at the Akasawa national forest, where cypress trees are felled for a Shinto ritual, in Agematsu, central Japan, 2025. Image by AP Photo/Hiro Komae. To test the idea, Daniel Chandler and Carly Cook of Monash University in Melbourne, Australia, searched the scientific literature for studies that measured biodiversity in sacred forests and groves. Of the 491 studies they found, 172, from 30 countries, met their research criteria. The researchers checked if the sacred forests matched the criteria for OECMs, including whether it was supporting biodiversity and if they were managed. More than half the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis)",
+        "link": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/",
+        "pubDate": "03 Dec 2026 21:04:15 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03202829/Balekas-five-cubs_Eswatini_Royal-Jozini-Reserve_Braden-Colling-768x512.png",
+        "summary": "When Vincent van der Merwe passed away at age 42 in March 2025, I lost a colleague whose vision had changed my professional life. I had joined him because I believed he understood how cheetah numbers could recover, by managing isolated populations together and finding suitable places for their offspring to live. As we mark International Cheetah Day on Dec. 4, I believe the international conservation community should give greater weight to intensive, coordinated population management as a means of reversing the decline in cheetahs (Acinonyx jubatus). Protecting individual populations is essential, but where habitats are fragmented, managing them collectively can offer a better chance of recovery. And if such efforts are to succeed over generations, we must build conservation programs that can outlast the people who establish them. Against a backdrop of global cheetah decline, the Southern African and Indian metapopulations are, to our knowledge at The Metapopulation Initiative (TMI), the only two cheetah populations living on wild landscapes which are currently increasing in number. Both benefit from coordinated population management. Decades of conservation interventions have not reversed the species’ global decline, but the growth of these two populations warrants a closer look at what is working and why. Female cheetah wearing tracking collar in Royal Jozini Reserve, Eswatini. Image courtesy of Akil Ramcharan / The Metapopulation Initiative. I met Vincent through India’s Project Cheetah. He made me reconsider what recovery could look like. Vincent knew individual cheetahs and their family histories across dozens of reserves. He could explain…This article was originally published on Mongabay"
+      },
       {
         "title": "Snow leopards remain vulnerable to extinction, experts say",
         "link": "https://news.mongabay.com/2026/12/snow-leopards-remain-vulnerable-to-extinction-experts-say/",
@@ -328,51 +370,16 @@
         "pubDate": "03 Dec 2026 15:30:59 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02151542/Drought-affected-corn-crops-in-San-Isidro-Cabanas-768x512.jpg",
         "summary": "EL OCOTE, El Salvador — Cap pulled low against the October sun, Antipaz Zavala picks his way down a steep, shrub-matted slope. He pauses for a moment to rest against a tall stick grasped in his right hand. “It’s all weeds,” he says. “Everything was lost.” Before him sprawls what was once his crop of corn, now just a tangled plain of shin-high bushes. Beyond the hill, mountain peaks covered in greenery stretch across the horizon. “It’s a true crisis, what’s happening with the rain,” he says. Zavala is a lifelong farmer from El Ocote, in El Salvador’s eastern department of La Unión. He belongs to one of more than 13,000 Salvadoran households that have lost corn crops to a historic drought now sweeping across the Central American Dry Corridor, an area that spans six countries and is home to 11.5 million people. Widely attributed to what could become one of the strongest El Niño events on record, the drought saw El Salvador declare a national red alert after the country’s driest August since records began. “It’s unprecedented,” says Alexi Romero, executive director of Fundación Campo, a rural development NGO in eastern El Salvador. “We’ve been through El Niños before, but nothing with the intensity I’ve seen in this one,” he says to Mongabay over a video call. Antipaz Zavala pictured on his farm in the community of El Ocote. Image by Euan Wallace. Agricultural communities have been hit the hardest, with 6.9 million quintals (313,000 tonnes) of corn, beans…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
-        "link": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/",
-        "pubDate": "03 Dec 2026 12:47:26 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03115846/00_Banner-Herpailurus_yagouaroundi_black-jaguarundi_323451602-768x512.jpg",
-        "summary": "The jaguarundi (Herpailurus yagouaroundi) is one of Latin America’s least-studied felines. With an elegant body nearly twice the size of a domestic cat, small ears and a long tail, many people often compare it to an otter. Although its range stretches from northern Argentina to Mexico, much about the species and its threats remain unknown. Earlier this year the species was uplisted from “least concern” to “near threatened” on the International Union for Conservation of Nature (IUCN) Red List. Habitat loss, illegal trafficking and diseases spread by domestic dogs are some of the main dangers to its survival. Exploitation by humans may be one of the main reasons for the decline in populations, with purposes varying across countries. “The most common are medicinal, food, retaliatory killing to poultry depredation, ornamental purposes, or taken as pets,” according to the IUCN Cat Specialist Group. To better understand the jaguarundi’s distribution and behavior, biologist Bart Harmsen led a collaborative study with 17 institutions from 13 countries, compiling 884 records from nearly 4,000 cameras set across more than 650 locations. The results helped researchers characterize the areas where the wildcat is most likely to live. Then, they estimated a population of between 35,000 and 230,000 individuals across its entire range. “They are simply unknown and fascinating felines,” Harmsen says. In Guatemala, the jaguarundi faces illegal wildlife trafficking and habitat loss. Since 2008, nonprofit NGO ARCAS and government agencies have taken in 15 individuals for rehabilitation and successfully released 10 of them. The rescue center…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
-        "link": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
-        "pubDate": "03 Dec 2026 11:47:29 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02135749/BANNER-%C2%A9-owl1031-original-768x512.jpg",
-        "summary": "RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale. She snaps some shots before the tail slips back below the waves. Then the crew resume watching for signs of humpbacks (Megaptera novaeangliae) as their sailboat cruises off the city of Rio de Janeiro. As soon as they spot a blow, they call out its position relative to the boat’s bow using the clock system. Lodi writes everything down in a notebook: the GPS waypoint, the depth of the water, the number of whales in each group and the number of groups, their distance from the coast and their behavior. The crew times the interval from the whale’s blow and everyone stares at the spot where the animal will likely surface after 4 to 12 minutes — the average time researchers found the cetaceans remain underwater in Rio. Lodi prepares her camera to capture what she calls “the most difficult thing for us to achieve, the tail.” “I think I got it!” Lodi tells Mongabay after snapping several photos close to the Cagarras Islands Natural Monument, Rio’s first fully protected marine conservation unit about 5 kilometers (3 miles) south of the world-famous Ipanema beach. “The photo has to be perfect. Perfectly framed, in focus, showing the whole tail. We don’t always manage to get that.” Later, after ensuring the photos of three tails she captured during the outing are of good quality on…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Focus on fossil fuels a ‘diversionary tactic’ at COP 31, Climate Action Network’s Janet Milongo",
-        "link": "https://news.mongabay.com/2026/12/focus-on-fossil-fuels-a-diversionary-tactic-at-cop-31-climate-action-networks-janet-milongo/",
-        "pubDate": "03 Dec 2026 10:30:40 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094148/DSC08565-1-768x512.jpg",
-        "summary": "Janet Milongo, a senior manager for Energy Transition at Climate Action Network International, a coalition of civil society organizations, spoke to Mongabay from Antalya, Turkey where she attended the latest round of climate negotiations, referred to as COP 31. She explained why she considers the talks a flop beyond the failure of parties to take a definitive stand on fossil fuels, and what it means for next year’s climate summit happening in Ethiopia. Milongo said that Turkiye’s push, as COP host, to clinch a “cover decision” that signals the collective direction countries wish to take, distorted negotiations at the COP. At least 32 countries rejected the draft text, dubbed the Antalya Pact, though representatives of the African Group of Negotiators (AGN) which represents 54 African states, indicated they were disappointed with the outcomes but would not block its passage in the interest of multilateralism. The outcomes dealt discussions on adaptation a blow, because the text regarding the global goal on adaptation was incorporated into the Antalya Pact, which did not pass. One of the thorniest issues turned out to be the inclusion of language that explicitly calls for a transition away from fossil fuels. Milongo noted that since the outcome from the 2023 meeting in Dubai already covers the transition away from fossil fuels, what was needed was implementation, not a restatement. The few roadmaps launched so far mostly repackage existing commitments, she said, which she saw as a lack of political will. Developed countries arrived with little to offer,…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Tiny Pacific seabird bounces back 300-fold on vital breeding island after nearly half a century",
-        "link": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
-        "pubDate": "03 Dec 2026 09:53:11 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02154558/Island-Conservation-Peruvian-Diving-Petrel-Choros-Chile-Credit-Ecologia-y-Diversidad-de-Aves-Marinas-2-768x512.jpg",
-        "summary": "Seabirds often conjure images of large birds like seagulls, penguins and albatross with their record wingspans. But not all seabirds are big. Meet the Peruvian diving petrel (Pelecanoides garnotii): Though smaller than an American robin (Turdus migratorius), it deftly hunts the Pacific Ocean off the western coast of South America. “Picture a bird that weighs about as much as a smartphone and ‘flies’ underwater,” lead author of a new study on the species Guillermo Luna, a marine biologist at the Catholic University of the North in Chile, told Mongabay by email. “The Peruvian diving petrel, known in Chile as the yunco, uses its short, stiff wings as paddles to chase krill and tiny fish in the cold, productive waters of the Humboldt Current System, off Peru and Chile, the only place on Earth where it lives.” The species had been declining for decades due to invasive species, guano mining and other human impacts. The IUCN, the global wildlife conservation authority, first listed it as endangered in 1994. But decades of conservation measures appear to have paid off, at least on one important breeding ground. The new study, published in October in the journal Marine Ornithology, finds that the population of Peruvian diving petrel has bounced back on Choros Island in northern Chile, increasing by an astounding 300-fold in the last 44 years. In 1980, only 300 breeding pairs of birds occupied this island. Today, about 90,000 pairs — 180,000 birds in all — nest there. Enclosed in the Humboldt Penguin National…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Often overlooked, oyster reefs offer $12 trillion in ecosystem benefits, study says",
-        "link": "https://news.mongabay.com/short-article/2026/12/often-overlooked-oyster-reefs-offer-12-trillion-in-ecosystem-benefits-study-says/",
-        "pubDate": "03 Dec 2026 09:36:12 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03092053/750x500-restored-oyster-reef-credit-oyster-recovery-partnership.jpg",
-        "summary": "Think of a reef, and you probably won’t picture an oyster reef. Yet these clusters of mollusks that grow on rocks, piers, and piles of old oyster shells contribute up to $12 trillion worth of ecosystem services globally every year, a recent study estimates. “Oyster reefs are much more than collections of shellfish. They are ecosystem engineers that create complex habitats, filter water, remove nutrients, support biodiversity, and modify coastal hydrodynamics,” study co-author Matteo Convertino, a professor at Tsinghua University in China, told Mongabay by email. Oyster reefs grow in salt or brackish water along coastlines all over Earth. Despite their importance, researchers estimate that 85% of oyster reefs have been lost due to human-caused destruction. Yet their ecosystem services hadn’t been quantified beyond local settings, the study authors write. “Our approach begins by asking two questions: where could oyster reefs potentially exist, and what ecological and economic value could they generate?” Convertino said. To find out, the researchers used records of where oyster reefs occur, and various environmental data associated with those locations. They identified some 295,700 square kilometers (114,200 square miles) of potentially suitable coastal habitat for oysters across 10 hotspot countries: the U.S., Australia, Chile, China, Japan, South Korea, Argentina, France, Germany, and Italy. The researchers then estimated how many oysters these areas might have, and calculated their ecosystem services, including how much carbon those oysters might contain in their shells, their capacity for water filtration, nitrogen removal, and oyster production. These components were finally translated into their…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Australia has an invasive fire ant problem. Here’s what to know about the risks and challenges",
-        "link": "https://news.mongabay.com/2026/12/australia-has-an-invasive-fire-ant-problem-heres-what-to-know-about-the-risks-and-challenges/",
-        "pubDate": "03 Dec 2026 08:17:22 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03054540/red-imported-fire-ants-Solenopsis-invicta-768x512.jpg",
-        "summary": "SYDNEY – Australia has been gripped by the discovery of a red imported fire ant nest found in Auburn, a suburb of Australia’s biggest city. On Nov. 21, a member of the public reported the nest. Two days later, biosecurity officers quickly swooped in to eradicate the insects and the nest. On Nov. 25, however, the New South Wales state government announced that after further investigation the ant colony was found to be polygynous, or having multiple queens, and the infestation “larger and more complex” than initially identified. The latest discovery, the second in nearly two months in the Sydney area, has raised the specter of a new threat in the fight against the invasive insect species in the country. New South Wales isn’t the only state battling the spread of the red imported fire ants (Solenopsis invicta). The insects have infested multiple areas in neighboring Queensland. In May, for example, five fire ant nests were found in a Brisbane park, following discoveries in other parts of the city, including in several sporting fields. Here, Mongabay takes a look at the ongoing problem, what Australia has done to stop the invasion and the challenges faced. Native to South America, red imported fire ants have a copper-brown body with a dark abdomen, measuring about 2 to 6 millimeters (0.08 to 0.2 inches). Image via AntWeb (CC BY-SA 3.0). How did the problem start? Native to South America, red imported fire ants (RIFA) have a copper-brown body with a dark abdomen, measuring…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "A lasting spot in the wild",
+        "link": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0800%22",
+        "pubDate": "2026-12-04",
+        "image": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
+      },
       {
         "title": "Rooted in history",
         "link": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-11-27",
         "image": "https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)"
-      },
-      {
-        "title": "Turkey twins",
-        "link": "https://www.bing.com/search?q=Thanksgiving&form=hpcapt&filters=HpDate%3a%2220261126_0800%22",
-        "pubDate": "2026-11-26",
-        "image": "https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Two wild tom turkeys (© davidsdodd/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "Specialist guide, Mike Reimer and host, Bertie Gregory,...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4",
+        "pubDate": "4 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg",
+        "summary": "Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)",
+        "credit": "National Geographic/Rick Smith"
+      },
+      {
         "title": "The Azores, an archipelago of nine lush islands, were...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/3",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4",
         "pubDate": "3 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg",
         "summary": "The Azores, an archipelago of nine lush islands, were... (National Geographic/Light & Shadow GmbH)",
@@ -441,132 +449,124 @@
       },
       {
         "title": "Boat overlooking a sunrise on the Mekong River.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/3",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4",
         "pubDate": "2 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg",
         "summary": "Boat overlooking a sunrise on the Mekong River. (NHNZ Worldwide Ltd/Liam Davies)",
         "credit": "NHNZ Worldwide Ltd/Liam Davies"
-      },
-      {
-        "title": "Polar bear at Hudson Bay.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/3",
-        "pubDate": "1 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18307.ThumbL.jpg",
-        "summary": "Polar bear at Hudson Bay. (National Geographic/Bertie Gregory)",
-        "credit": "National Geographic/Bertie Gregory"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "The project mapping out NI's coastlines for future generations",
-        "link": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 15:32:30 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5547/live/8d6f4610-ef2e-11f1-99b6-a35a62fa4264.jpg",
-        "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts."
+        "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+        "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 06:28:28 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
+        "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas."
       },
       {
-        "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-        "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 13:56:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
-        "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals."
+        "title": "The survivor who still can't go home 100 days after Nepal flood",
+        "link": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 06:01:06 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9c/live/cc90bb70-ef52-11f1-a094-5fdc692f3e33.png",
+        "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August."
       },
       {
-        "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
-        "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 11:53:08 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4687/live/fb477c30-ef0f-11f1-bd44-5519a705eaf5.jpg",
-        "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming."
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
+        "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 01:41:18 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+        "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
       },
       {
-        "title": "Meet the people working to save NI's coastline from climate change",
-        "link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 11:26:27 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b035/live/5acdaa70-ef0c-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change."
+        "title": "How 2026 became one of the most extraordinary weather years on record",
+        "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 00:56:00 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
+        "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains"
       },
       {
-        "title": "Record-breaking El Niño pushes global temperatures to new heights",
-        "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 09:49:12 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
-        "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
+        "title": "How raising cows taught city kids about their food",
+        "link": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 00:00:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a2e/live/8692ab70-ee66-11f1-96aa-933bdc599977.jpg",
+        "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "Tech companies issue urgent call for advanced security over AI threat",
-        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 14:55:41 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 08:48:49 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+        "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
       },
       {
-        "title": "What is the threat to online security and how worried should we be?",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 12:48:28 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
-        "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology."
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
       },
       {
-        "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+        "title": "Why people see totally different social media comments",
+        "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 00:14:54 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+        "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?"
+      },
+      {
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
         "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 09:48:56 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
-        "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
+        "pubDate": "Thu, 03 Dec 2026 22:51:27 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
       },
       {
-        "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-        "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 00:52:38 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
-        "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers."
-      },
-      {
-        "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-        "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 00:31:07 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg",
-        "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month."
+        "title": "China seeks to regulate relationships between humans and robots",
+        "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 03 Dec 2026 18:53:03 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+        "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
       }
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "Cute alert! Check out this adorable rhino calf being born and taking its first steps",
-        "link": "https://www.livescience.com/animals/land-mammals/cute-alert-check-out-this-adorable-rhino-calf-being-born-and-taking-its-first-steps",
-        "pubDate": "Thu, 03 Dec 2026 16:47:22 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/pmJsRx4BbTm9kEtFFNQWuB-1920-80.png",
-        "summary": "New footage captures a rare greater one-horned rhino ( Rhinoceros unicornis ) being born at Chester Zoo in England."
+        "title": "'An episode of immense violence': Nearly 400 human skulls found under ancient Roman amphitheater in Spain may be from Punic Wars",
+        "link": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars",
+        "pubDate": "Thu, 03 Dec 2026 22:18:39 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/zo8rBVH46S8vSmWEbbhAvU-1920-80.png",
+        "summary": "Archaeologists have unearthed the skulls of 390 young men and 22 horses from beneath a Roman amphitheater in Cartagena, Spain. The bones are likely the macabre remains of a battle between the Romans and Carthaginians in the Second Punic War, according to the Cartagena City Council."
       },
       {
-        "title": "Is post-quantum cryptography still 'unhackable'?",
-        "link": "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable",
-        "pubDate": "Thu, 03 Dec 2026 16:11:40 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/Gcefuw8GN5tcMGoUgmRzZA-1920-80.jpg",
-        "summary": "Quantum computers are coming. And before they even arrive, they are threatening to upend the way we protect sensitive data."
+        "title": "The brain cells of baby squid grow in an unexpected place, study finds",
+        "link": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
+        "pubDate": "Thu, 03 Dec 2026 20:41:30 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/oKUSH4TVF6bTJ5i8eGnyfL-1920-80.jpg",
+        "summary": "A mysterious pair of organs located behind baby squid's eyes help their brains grow more than 200-fold within months of hatching, a new study finds."
       },
       {
-        "title": "'Dragon' dinosaur named after a Tolkien character shakes up the tyrannosaur family tree",
-        "link": "https://www.livescience.com/animals/dinosaurs/dragon-dinosaur-named-after-a-tolkien-character-shakes-up-the-tyrannosaur-family-tree",
-        "pubDate": "Thu, 03 Dec 2026 14:26:01 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/z9FTLSTkAq6aXXK65TBnn7-1920-80.jpg",
-        "summary": "Researchers have unveiled a large dinosaur that they've named after Smaug the dragon from J. R. R. Tolkien's book \"The Hobbit.\""
+        "title": "42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal",
+        "link": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal",
+        "pubDate": "Thu, 03 Dec 2026 19:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/7Cj9FNzASSDWLwHdcXZd7a-1920-80.png",
+        "summary": "Around 42,000 years ago, humans transported live wallabies across miles of open sea — likely to provide meaty meals on an Indonesian island that otherwise had no large terrestrial animals, a new study finds."
       },
       {
-        "title": "1,000-year-old 'magic' bowls discovered in Israel are covered with pseudo-Arabic writing meant to ward off the evil eye",
-        "link": "https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye",
-        "pubDate": "Wed, 02 Dec 2026 21:26:21 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/spLGFDv83YJBzmbK3LYXr8-1920-80.png",
-        "summary": "Two nearly intact early Islamic \"magic\" bowls are the first of their kind found in Israel. Also called \"incantation bowls,\" the clay objects are mainly known from the antiquities trade, and it is rare to find them during archaeological digs."
+        "title": "Mars' widest volcano is surrounded by giant, underground glaciers — and they could be vital to future missions",
+        "link": "https://www.livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions",
+        "pubDate": "Thu, 03 Dec 2026 17:43:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/R34JvZp6dCT778LrdEdkh4-1920-80.jpg",
+        "summary": "Dozens of glaciers may be hiding inside craters on Mars, buried beneath layers of rock and soil, according to a new study."
       },
       {
-        "title": "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes",
-        "link": "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before",
-        "pubDate": "Wed, 02 Dec 2026 18:59:43 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/E598KG5DqwNQArz2gVEqbR-1920-80.gif",
-        "summary": "Scientists have just released the largest dataset ever from Gaia, the European Space Agency (ESA)'s galaxy-mapping space observatory — and it's expanded our knowledge of the Milky Way exponentially."
+        "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
+        "link": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried",
+        "pubDate": "Thu, 03 Dec 2026 17:40:05 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/YdByVsGeAkbJ5iCWFSPBvW-1920-80.jpg",
+        "summary": "For years, scientists have been preparing for a future in which quantum computers can crack the encryption that protects everything from our private messages to government secrets. But could artificial intelligence (AI) undermine the technology designed to defend us from these powerful machines? The answer is potentially yes, although the threat remains theoretical for now."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -608,6 +608,20 @@
     ],
     "https://www.therobotreport.com/feed/": [
       {
+        "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+        "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+        "pubDate": "Thu, 03 Dec 2026 22:58:50 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured.jpg",
+        "summary": "Agility says its Digit 5 humanoids can lift up to 50 lbs. | Source: Agility Robotics"
+      },
+      {
+        "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+        "link": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+        "pubDate": "Thu, 03 Dec 2026 20:12:30 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Darsi-Ultra-Launching-in-CES-2027-featured.jpg",
+        "summary": "e-con Systems Darsi Ultra compute platform. | Source: e-con Systems"
+      },
+      {
         "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
         "link": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
         "pubDate": "Wed, 02 Dec 2026 22:37:42 +0000",
@@ -627,57 +641,43 @@
         "pubDate": "Wed, 02 Dec 2026 13:00:33 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image.jpg",
         "summary": "When RealSense spun out of Intel in July 2025, one of the benefits was getting to make its own decisions. The depth-camera team had spent years inside a chipmaker whose biggest bets were elsewhere. As an independent company, RealSense could set its own priorities and move at the pace of its robotics customers."
-      },
-      {
-        "title": "Top 10 robotics stories of November 2026",
-        "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
-        "pubDate": "Tue, 01 Dec 2026 19:59:21 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/03/abb-nvidia-partnership-300x169.jpg",
-        "summary": "November 2026 brought a lot of big developments in the robotics industry. A prominent, U.S.-based humanoid developer debuted on the Nasdaq, while another large acquisition was blocked by Chinese regulators."
-      },
-      {
-        "title": "Proception takes hands-first approach with Pro-1 robot",
-        "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-        "pubDate": "Tue, 01 Dec 2026 17:08:29 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4",
-        "summary": "Dexterous manipulation remains one of the most difficult and expensive challenges in robotics. Proception is looking to make the technology more accessible to developers with the introduction of Pro-1, a two-armed research robot designed to learn from human demonstrations."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "Chimps Seem to Steal Snacks Less Often From Their Friends, Hinting They Have Social Expectations of One Another, Just Like Humans",
-        "link": "https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/",
-        "pubDate": "Thu, 03 Dec 2026 15:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/V1Tf0AfP3_pNfPT4M6rsPtFGBKU=/420x240/filters:focal(2030x1354:2031x1355)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a4/e3/a4e36609-81f7-453c-b92a-4f4d769c3475/common_chimpanzee_pan_troglodytes_schweinfurthii_grooming_kibale.jpg",
-        "summary": "Researchers say the findings shed light on the evolutionary origins of human friendship, suggesting that the primates' social expectations might form the basis of our own moral principles"
+        "title": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
+        "link": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
+        "pubDate": "Thu, 03 Dec 2026 21:01:54 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/D0OsLWIJQ-tTU6WDm6BAZL6LHgo=/420x240/filters:focal(512x344:513x345)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/72/1f/721f5653-133a-40fd-9a00-0b9127ab9897/gettyimages-2303889246.jpg",
+        "summary": "The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum repatriated them to members of the Naga, an Indigenous group from northeast India and Myanmar"
       },
       {
-        "title": "Can Ambitious Public Art Turn Air Travel Into a Joy? This New York City Airport Is Betting $67 Million That It Can",
-        "link": "https://www.smithsonianmag.com/smart-news/can-ambitious-public-art-turn-air-travel-into-a-joy-this-new-york-city-airport-is-betting-67-million-that-it-can-180989973/",
-        "pubDate": "Thu, 03 Dec 2026 13:10:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/sjVUwZig2NtIDWRbFLC9BCIHySY=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/37/b437e9d5-6cc7-4b93-871c-612708917da8/05-haegueyang-0475-2048x1365.jpg",
-        "summary": "John F. Kennedy Airport's brand-new Terminal 6 showcases dozens of site-specific works from internationally acclaimed artists, as well as contributions from some of New York City’s most iconic museums"
+        "title": "Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids",
+        "link": "https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/",
+        "pubDate": "Thu, 03 Dec 2026 20:21:16 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/C90gtMdvwhjZdpdQI6-wISG0X4M=/420x240/filters:focal(2304x1733:2305x1734)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/93/9e/939e0f13-a67b-4b16-9fd0-9549adea3099/mosquito.jpg",
+        "summary": "Mosquitoes spread several viruses, including those that cause dengue, chikungunya and Zika in humans. But infecting the insects with a special bacterium can lower disease transmission"
       },
       {
-        "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
-        "link": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
-        "pubDate": "Thu, 03 Dec 2026 12:45:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/5yjG9y0luB3OqTAaencqhBVM8Z8=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/23/c0/23c0801a-8b15-4d6b-baae-ec2ce9d72930/agatha-christie.png",
-        "summary": "The best-selling fiction author of all time vanished on this day 100 years ago. The simplest explanation may be the correct one: Christie herself maintained that she'd suffered from memory loss at a time of great emotional stress"
+        "title": "Stamps Are Miniature but the Stories They Tell Are Massive. A New Exhibition Puts the Tiny Artworks—and the Fascinating History They Contain—on Display",
+        "link": "https://www.smithsonianmag.com/smithsonian-institution/stamps-are-miniature-but-the-stories-they-tell-are-massive-a-new-exhibition-puts-the-tiny-artworks-and-the-fascinating-history-they-contain-on-display-180989981/",
+        "pubDate": "Thu, 03 Dec 2026 19:45:45 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/M4zDRK3ML-Xu7BW85mZ903x26-k=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b6/3f/b63f0775-0473-4180-8f0e-29b8292ecfca/smithmag-npg-stamp-edit.jpg",
+        "summary": "The National Postal Museum’s “American Stories, American Stamps” celebrates the United States’ 250th birthday by peeling back the process of stamp design"
       },
       {
-        "title": "A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests",
-        "link": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
-        "pubDate": "Wed, 02 Dec 2026 20:26:09 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/ftBc4OMyXcRBGb4Kgu2vSxLZwbM=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/92/9a/929ad920-96da-4012-a49a-d84e04b3eea5/smithsonian_feature_images_34.png",
-        "summary": "Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates"
+        "title": "On These Greek Islands, Cheesemaking Is 'Life Itself.' The Centuries-Old Tradition Just Earned a Spot on UNESCO's Intangible Cultural Heritage List",
+        "link": "https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/",
+        "pubDate": "Thu, 03 Dec 2026 18:51:28 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/teNvcfJYgLuKh_FM7fZ1r-ZesjM=/420x240/filters:focal(500x376:501x377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6c/b8/6cb82477-acda-4447-b8dc-a476da2fb456/18711-hug.webp",
+        "summary": "The number of cheese varieties in the Cyclades likely outnumbers the islands themselves. The UNESCO designation is meant to both honor and safeguard the practices, which are threatened by tourism and climate change"
       },
       {
-        "title": "Pantone's 2027 Color of the Year Is 'Aqua Splash,' a Blue-Green Blast From the Past",
-        "link": "https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/",
-        "pubDate": "Wed, 02 Dec 2026 18:44:12 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/AbFiVgLPPq7Lt7nyO95ykztjbXI=/420x240/filters:focal(600x314:601x315)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d3/79/d3795292-184d-486b-8401-20049ad00687/pantone_aqua_splash_hero_1200x628.jpg",
-        "summary": "The selection, which comes after last year's controversial choice of a white hue called \"Blank Canvas,\" is just one single chroma digit different from the 2003 selection, \"Aqua Sky\""
+        "title": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know",
+        "link": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
+        "pubDate": "Thu, 03 Dec 2026 17:01:14 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/2B108OTU1_K1zINz6ALWUuUcf7w=/420x240/filters:focal(4000x2514:4001x2515)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8e/98/8e988664-7772-4042-bb9f-af747306b5d2/encryption.jpg",
+        "summary": "Encryption protects much of the internet. But the systems that can, in principle, be broken by the A.I. company's algorithm are not widely used, as they're meant for a world that relies on quantum computers"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
