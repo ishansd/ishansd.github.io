@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:33:30.571256+00:00",
+  "updatedAt": "2026-12-04T20:29:52.763398+00:00",
   "hero": {
     "apod": {
       "title": "Northern Mercury from BepiColombo",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Artemis III Crew Inspects Orion",
+        "link": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+        "pubDate": "Fri, 04 Dec 2026 17:21 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+        "summary": "The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026."
+      },
       {
         "title": "Astronaut Installs IROSA",
         "link": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
@@ -73,13 +80,6 @@
         "pubDate": "Fri, 20 Nov 2026 15:54 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
         "summary": "This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026."
-      },
-      {
-        "title": "Lake Pelku",
-        "link": "https://www.nasa.gov/image-detail/iss075e0267074/",
-        "pubDate": "Thu, 19 Nov 2026 15:33 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0267074orig.jpg",
-        "summary": "Lake Pelku (near center), on the Chinese side of the snow-capped Himalayas with Nepal on the adjacent side, is pictured from the International Space Station as it orbited above Asia."
       }
     ],
     "earth": [
@@ -302,74 +302,74 @@
     ],
     "mongabay": [
       {
-        "title": "Amid rapid decline, West Africa’s vultures deserve protection",
-        "link": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/",
-        "pubDate": "04 Dec 2026 06:41:46 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03162821/Image_5-768x512.jpeg",
-        "summary": "“Back then, they were regular visitors in the sky,” Williams, now a researcher and endangered species conservation coordinator with Nigerian NGO Biota Conservation Hub Foundation (BiotaCHF), tells Mongabay in an interview. “Nowadays most children cannot even identify what a vulture is. They see vultures on television or social media and all those things, but not physically.” In 2017, Williams and his team surveyed abattoirs, poultry dumps and other known foraging sites across the whole of Plateau state and recorded only 276 individual vultures, he says. Revisiting the same sites in 2024, he spotted only 18 vultures, including just two immature individuals. That pattern is playing out across West Africa, a region where researchers say populations of some species of vulture have plummeted by up to 97% since the 1980s. Conservationists like Williams say habitat loss, declining availability of food, and both intentional and accidental poisoning are all important factors behind these large declines. But, the experts agree, it is demand for their body parts for belief-based use that is wiping out vultures. And this demand is increasingly reaching beyond West Africa as populations dwindle. “When vultures disappear, the whole ecological balance is disrupted,” says Fidèle Hounnouvi, project officer and conservation biologist at Naben, an NGO based in Benin. “Protecting vultures is not just a matter of biodiversity; it is also a matter of health, ecosystem resilience and sustainable development.” Efforts to conserve vultures, such as the West African Vulture Conservation Action Plan (WAVCAP) adopted by national and international NGOs with…This article was originally published on Mongabay"
+        "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+        "link": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+        "pubDate": "04 Dec 2026 20:12:49 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04190753/01-rare-earth-mining-in-Chile-768x512.jpeg",
+        "summary": "Alexis Castro says he’s supposed to be happy about the new exploration prospects in Cobquecura, a 5,500-people coastal municipality in Chile’s Ñuble region. He is a mining technician, an unusual occupation in his hometown, where most residents work in farming, fishing or tourism. But he is concerned about the local impacts of these mining projects. “I’d have steady work; nobody else around here studied mining,” he says. It is midday on a windy spring Saturday, and Castro is helping his mother open the family food stall on Santa Rita beach. They sell brewed coffee alongside various treats made from local papayas. “These are the southernmost cultivated papayas in the world; there are plantations all along the coast,” Castro says. “What harm is mining going to do?” his mother asks. “To be honest, I don’t really know much about it.” Like her, many Cobquecura residents admit they know little about the mining exploration projects in the surrounding hills, even though exploration requests now cover a third of the municipality’s land. Her son, who has spent much of his career working in mines across the Chilean desert, tells her what to expect: “The land, which is now mostly farmland or forest, will be cleared to extract the superficial layers of soil. They’re going to submerge it in large containers with water and churn it over and over until they wash out all the clays, which contain the fine minerals. Then they’ll treat those clays with acid to separate the minerals they need.”…This article was originally published on Mongabay"
       },
       {
-        "title": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
-        "link": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/",
-        "pubDate": "04 Dec 2026 05:04:24 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/08102947/Kooshki_the_Cheetah_in_Miandasht_Wildlife_Refuge_27.tiff-enhance-4x-768x512.jpg",
-        "summary": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenges that cheetahs face across their remaining range in Africa and Asia, and the efforts to surmount them. South Africa’s free-roaming cheetahs are in steep decline, the first national census finds Researchers monitoring wild cheetahs (Acinonyx jubatus) living outside protected areas in South Africa have found the population of these free-roaming cheetahs is much smaller than previously thought, Mongabay’s Victoria Schneider reported. Between 2022 and 2026, researchers surveyed almost 100,000 square kilometers (about 38,600 square miles) of habitat across South Africa’s northern border and recorded only 83 mature adults, and 119 individual animals, which is 70% less than previous studies. The researchers say habitat fragmentation due to development and infrastructure, and persecution by landowners who perceive cheetahs as threats to their livestock, are the biggest threats to the free-roaming cheetahs of South Africa. Cheetahs are reintroduced to Zambia’s Greater Luangwa Ecosystem Six cheetahs, three males and three females, were moved from private reserves in South Africa to a remote part of Zambia’s North Luangwa National Park in July 2026. Until the translocation, there hadn’t been confirmed sightings of cheetahs in the Greater Luangwa Ecosystem since 1998, due to successive outbreaks of anthrax disease and habitat disturbance. “Many of the threats that likely contributed to the disappearance of cheetahs from Luangwa in the 1990s have been significantly reduced,” Olivia Sievert, manager for the Cheetah Metapopulation Project at the South Africa-based…This article was originally published on Mongabay"
+        "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
+        "link": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary/",
+        "pubDate": "04 Dec 2026 19:48:56 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24165413/AP26037567996653-768x512.jpg",
+        "summary": "We know climate change is happening, and that human activity is driving it. Yet, more than a decade after the world committed to limiting global warming to 1.5°Celsius, we are still falling short. The United Nations Environment Programme’s 2026 Emissions Gap Report highlights the scale of the challenge, as global warming is now reaching that threshold of a 1.5°C (2.7°Fahrenheit) global temperature increase above pre-industrial levels. When governments met for COP31 in Turkey, the climate debate once again focused on emissions targets, energy transitions, technology and finance. These are important, but climate action also depends on deeper changes in how we organize our societies, relate to one another and work toward a common future. Recent research shows no single person or organization can tackle climate change challenges alone. So, making progress requires us to look beyond individual efforts and consider what enables people to come together: The systems that shape our relationships, the values that guide our choices and our ability to work across differences. In an increasingly fragmented and polarized world, where 72% of the world’s population lives in countries where civic space is repressed or closed, could collective innovation be the most effective climate strategy? Experiences from the Global South may offer some clues. Delegates at the COP31 U.N. climate conference in Türkiye. Image by IISD/ENB – Mike Muzurakis. Innovation that connects There are multiple ‘souths’ in the Global South, but from Southeast Asia to the Congo Basin and the Amazon, people are united by shared challenges: Climate…This article was originally published on Mongabay"
       },
       {
-        "title": "Trump signs controversial BAAJA legislation to speed up energy permitting",
-        "link": "https://news.mongabay.com/short-article/2026/12/trump-signs-controversial-baaja-legislation-to-speed-up-energy-permitting/",
-        "pubDate": "03 Dec 2026 23:19:27 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03231732/AP26337708848531-768x512.jpg",
-        "summary": "On Dec. 3, U.S. President Donald Trump signed into law the Bipartisan American Affordability and Jobs Act (BAAJA). The legislation will speed up the permitting process for new energy initiatives, both renewable energy and transmission lines as well as fossil fuel projects. The legislation passed the Senate on Nov. 19 and the House on Dec. 1, with bipartisan support in both chambers. The White House says the legislation is a win for American consumers concerned with the growing cost of utility bills. In a statement, the White House said BAAJA “advances President Trump’s energy priorities by unleashing domestic energy production and infrastructure, increasing our energy supply, meeting rising demands, and saving Americans hundreds on household electric bills.” In a speech prior to signing the legislation, Trump cited the controversial Keystone XL pipeline as an example of a project that could be quickly approved after years of back-and-forth approval and cancellation from multiple administrations. “With this bill once a project is approved the approval can not be revoked,” Trump said. “I can say with pride the Keystone XL pipeline will now be, very late, but it will now be completed,” he added. The Keystone XL pipeline would bring upwards of 800,000 barrels of crude oil daily from Alberta, Canada, to refineries in the U.S. In 2021, the Keystone XL developer canceled the project after the Biden administration revoked its presidential permit saying the project, “would not serve the national interest.” Public concern over Keystone XL’s impact on climate change, environmental contamination and…This article was originally published on Mongabay"
+        "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+        "link": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+        "pubDate": "04 Dec 2026 16:53:20 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03082725/Image-4-Silke_Stuckenbrock_DSC4035-768x512.jpg",
+        "summary": "AUSTRALIA — Roughly 44,000 sable shearwaters breed on Lord Howe Island in Australia’s Tasman Sea, a protected white-sand tropical paradise. The females lay a single egg in an underground burrow, in the island’s banyan tree and Kentia palm forests. For three months, both parents feed their chick underground, regurgitating food gleaned on foraging trips. Then, cued by instinct, the adults leave for their faraway winter habitat in the Sea of Japan. A week or two later, under the cover of darkness, the chicks emerge from their burrows and prepare to fledge. They have never seen the moon, trees, the ocean, or even each other, and they are curious — especially drawn to researchers from the Adrift Lab who have come to the colony as part of a long-term study on this species. Drawn to the researchers’ headlamps, they toddle over to investigate. “They literally bump into me. I’ll be in the middle of processing one bird that’s in a bag, and I’ll have three more lined up,” Jennifer Lavers, a researcher at the Adrift Lab, told Mongabay. “It’s absolutely so heartwarmingly beautiful.” Adrift Lab is a research cooperative that focuses on seabirds and marine plastic pollution. Bird in hand, Lavers and her team take a series of basic measurements, recording the size of each chick’s wings, head and bill, and logging its weight. Then they cinch a numbered metal band around its leg, and, ever so carefully, they slide a flexible silicone tube down its throat, pumping in water until…This article was originally published on Mongabay"
       },
       {
-        "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
-        "link": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
-        "pubDate": "03 Dec 2026 22:58:33 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03225628/AP26337582927551-768x512.jpg",
-        "summary": "TORONTO (AP) — Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy superpower. Carney says Canada was on track to reduce emissions by about a quarter from 2005 levels by 2030, short of its target of 40% to 45%. Carney championed climate action as Bank of England governor, as a United Nations climate envoy and in his book “Value(s).” He now faces criticism, including within his own Liberal Party, that he is retreating from climate commitments. By Rob Gillies, Associated Press Banner image: Canada’s Prime Minister Mark Carney attends Question Period on Parliament Hill in Ottawa, Nov. 30, 2026. Image courtesy of Adrian Wyld/The Canadian Press via Associated Press. This article was originally published on Mongabay"
+        "title": "A family-loving desert lizard finds protection in Indigenous-led conservation",
+        "link": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+        "pubDate": "04 Dec 2026 16:35:30 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
+        "summary": "At sunset in Australia’s western deserts, an orange head pops out of a hole in the red sand. Below it, a tunnel runs about a meter down, some 3 feet, into cooler soil, and somewhere down there are its mate and kids. This orange guy is the great desert skink (Liopholis kintorei), known by many names across the desert, including tjakura, tjalapa, and mulyamiji. It’s listed as vulnerable under Australian law, and nearly all of the roughly 20 places where it’s still known to live are on land managed by Indigenous rangers, according to the NGO Indigenous Desert Alliance (IDA). “It’s a big, chunky, beautiful, orange-colored lizard, the color of the desert sand,” Rachel Paltridge, senior ecologist with the IDA, told Mongabay in a phone call. A family of great desert skinks (Liopholis kintorei), known by many names across the desert, including tjakura, tjalapa, and mulyamiji. Camera trap image courtesy of Indigenous Desert Alliance. The species is unusually social, with a family sharing one communal burrow: mom, dad, and the young from both last year and this year. The skinks come out around sunrise and sunset and feed mostly on termites. When predators come close, the father comes out and chases them off. “He protects his family, which is just really unusual for reptiles,” Paltridge said. The family also shares a latrine on top of the burrow. “You can tell a lot about who lives there from the tracks and scat,” Paltridge said. “The skink is talkedabout now as a…This article was originally published on Mongabay"
       },
       {
-        "title": "Should sacred forests count toward 30×30 global conservation goals?: Study",
-        "link": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
-        "pubDate": "03 Dec 2026 22:51:23 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03091108/AP24016642231613-sacred-forest-768x512.jpg",
-        "summary": "Around the world, patches of forest remain protected not by law, but by belief. In the central and northern highlands of Ethiopia, native forest survives in groves around churches. In India’s Western Ghats, communities have guarded sacred groves for generations, because they believe the trees belong to their deities and ancestors. A new review published in Biodiversity and Conservation examines whether these sacred forests could help countries meet a global pledge to conserve 30% of Earth’s land and sea by 2030, known as 30×30. The researchers asked whether sacred forests could qualify as “other effective area-based conservation measures,” or OECMs, defined as places outside protected areas that protect nature over the long term. According to the Convention of Biological Diversity (CBD), countries can count OECMs toward the 30% goal. Unlike a protected area, an OECM does not need to have conservation as its main purpose, so sacred sites could qualify, the authors write. Cypress trees stand at the Akasawa national forest, where cypress trees are felled for a Shinto ritual, in Agematsu, central Japan, 2025. Image by AP Photo/Hiro Komae. To test the idea, Daniel Chandler and Carly Cook of Monash University in Melbourne, Australia, searched the scientific literature for studies that measured biodiversity in sacred forests and groves. Of the 491 studies they found, 172, from 30 countries, met their research criteria. The researchers checked if the sacred forests matched the criteria for OECMs, including whether it was supporting biodiversity and if they were managed. More than half the…This article was originally published on Mongabay"
+        "title": "Africa’s rarest birds just hatched in UK zoo",
+        "link": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
+        "pubDate": "04 Dec 2026 16:02:29 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160150/Mongabay_Thumbnail_RareChick_Featured-338x512.jpg",
+        "summary": "Five secretary bird chicks just hatched at the UK’s @chesterzoo for the very first time. This highly endangered species is one of Africa’s rarest birds… and this landmark breeding breakthrough is great news for the future of the species.This article was originally published on Mongabay"
       },
       {
-        "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis)",
-        "link": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/",
-        "pubDate": "03 Dec 2026 21:04:15 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03202829/Balekas-five-cubs_Eswatini_Royal-Jozini-Reserve_Braden-Colling-768x512.png",
-        "summary": "When Vincent van der Merwe passed away at age 42 in March 2025, I lost a colleague whose vision had changed my professional life. I had joined him because I believed he understood how cheetah numbers could recover, by managing isolated populations together and finding suitable places for their offspring to live. As we mark International Cheetah Day on Dec. 4, I believe the international conservation community should give greater weight to intensive, coordinated population management as a means of reversing the decline in cheetahs (Acinonyx jubatus). Protecting individual populations is essential, but where habitats are fragmented, managing them collectively can offer a better chance of recovery. And if such efforts are to succeed over generations, we must build conservation programs that can outlast the people who establish them. Against a backdrop of global cheetah decline, the Southern African and Indian metapopulations are, to our knowledge at The Metapopulation Initiative (TMI), the only two cheetah populations living on wild landscapes which are currently increasing in number. Both benefit from coordinated population management. Decades of conservation interventions have not reversed the species’ global decline, but the growth of these two populations warrants a closer look at what is working and why. Female cheetah wearing tracking collar in Royal Jozini Reserve, Eswatini. Image courtesy of Akil Ramcharan / The Metapopulation Initiative. I met Vincent through India’s Project Cheetah. He made me reconsider what recovery could look like. Vincent knew individual cheetahs and their family histories across dozens of reserves. He could explain…This article was originally published on Mongabay"
+        "title": "Lagos data centers tap strained aquifers as millions struggle for clean water",
+        "link": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/",
+        "pubDate": "04 Dec 2026 15:44:45 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04122747/7.-Lagos-ocean-_-Stefan-Lovgren-768x512.jpeg",
+        "summary": "LAGOS — In Lekki Phase 1, one of Lagos’s wealthiest neighborhoods, Kabir Hassan has no public water connection. The borehole in his uncle’s compound, where the 27-year-old policy researcher lives, brings up water with “ground particles moving in it.” He runs it through a filter and adds chlorine to the storage tank twice a month, but still won’t drink this water. Instead, he buys bottled water. “Maybe [the boreholes] don’t go deep enough to give us clean water,” he says. Hassan’s situation is common. Lagos, one of Africa’s most populous cities, isn’t short of freshwater in principle: the Ogun River and others flow through Lagos state toward the coast, and the city sits on top of large groundwater aquifers. But little of that water reaches homes through pipes. Investment in water infrastructure has lagged far behind the city’s growth for decades. Those who can afford it drill boreholes, but the water usually needs treatment, and most people still buy bottled water to drink, or buy from vendors at considerable cost. Along the coast, the sea is a threat rather than a resource: heavy pumping has drawn saltwater into the aquifers beneath the Lekki Peninsula. Now a new and potentially thirsty industry is moving in. Data centers are warehouses of computer servers that store and process the data behind banking apps, streaming, cloud services, and, increasingly, artificial intelligence. Their size is measured in megawatts, the maximum electricity their servers are designed to consume. Nearly all of that electricity ends up as…This article was originally published on Mongabay"
       },
       {
-        "title": "Snow leopards remain vulnerable to extinction, experts say",
-        "link": "https://news.mongabay.com/2026/12/snow-leopards-remain-vulnerable-to-extinction-experts-say/",
-        "pubDate": "03 Dec 2026 16:18:12 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03073508/1.-BANNER-IMAGE-snow-leopards-768x512.jpg",
-        "summary": "Snow leopards remain vulnerable to extinction, according to an updated assessment from the IUCN Red List of Threatened Species released on Thursday. It’s the first time in a decade that the status of this charismatic big cat, which lives in the High Asian mountains and Eurasian steppes of 12 countries, has been examined by scientific experts. When the species (Panthera uncia) was last assessed, in 2016, it was “downlisted” from endangered to vulnerable, owing to improved data collection and population survey methods that helped to combat the cat’s notorious elusive nature. The same goes this time around, with experts noting that the new assessment provides the most robust study of the snow leopard’s numbers to date, finding approximately 6,118 mature individuals spread across Afghanistan, Bhutan, China, India, Kazakhstan, Kyrgyzstan, Mongolia, Nepal, Pakistan, Russia, Tajikistan and Uzbekistan. Six countries have published new population estimates in recent years, including Nepal’s count of 397 individuals in 2025. China, which is home to the majority of the world’s snow leopard population and 60% of its global range, now says it believes it is home to roughly 5,000 of the cats. Though IUCN determined that overall, snow leopards are categorized as vulnerable, there are some populations that are in decline or in danger of blinking out. Image by Steve Winter/National Geographic/Big Cat Voices. IUCN assessors extrapolated national population sizes from camera trap images and field surveys — methods contrary to those used in many previous counts, which relied on expert opinion to provide a best…This article was originally published on Mongabay"
+        "title": "Sri Lanka’s wild elephants’ social networks are fracturing. Researchers say it’s a warning sign",
+        "link": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
+        "pubDate": "04 Dec 2026 15:33:59 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04151220/0.-Elephant-herd-in-scenic-udawalawe-national-park-c-Mevan-Piyasena-2-1-768x512.jpg",
+        "summary": "COLOMBO – Across the windswept grasslands and scrub forests of Sri Lanka’s Udawalawe National Park, small herds of Asian elephants (Elephas maximus) move quietly against the backdrop of the Udawalawe Reservoir. To a visitor driving in a safari jeep, the scene feels timeless as mothers nudge their calves, subadults graze on lush grasses, and solitary bulls move along the reservoir banks. Yet beneath this tranquil appearance, one of Asia’s most closely watched elephant populations has undergone a silent and unprecedented transformation. A landmark 12-year study published in November highlights how the elephant society in Udawalawe has crossed a critical “social tipping point”, describing how accumulated losses of individual females have broken long-established social bonds, causing once expansive, interconnected communities to fragment into smaller, isolated clusters. “On the surface, it would appear nothing had changed,” says study co-author Shermin de Silva, an assistant professor of University of California San Diego and the founder of conservation organization Trunks & Leaves, a conservation organization. “Fast forward a little over a decade later, and we would still see the elephants going about their business as they always had. But looks can be deceptive, and only a long-term perspective would reveal the surprising transformation that had taken place,” de Silva says. Renata, a member of Udawalawe’s once-large group, simultaneously nurses her calves, aged one and four years, in 2016. An unusual and nutritionally demanding behavior, all three appear undernourished and the group has since lost several prime-age adult females. Image courtesy of UWERP. Crossing demographic and…This article was originally published on Mongabay"
       },
       {
-        "title": "Young fur seals are attracted to fishing gear: A Namibian NGO is racing to save them from deadly entanglements",
-        "link": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
-        "pubDate": "03 Dec 2026 15:41:05 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03124836/Copy-of-ND-and-DS-disentangle-a-Cape-fur-seal-at-Pelican-Point_Image-by-Carolyn-Cowan-768x512.jpg",
-        "summary": "WALVIS BAY, Namibia — The Cape fur seal makes a break for the shore. It flaps and flops across the sand, revealing a gleaming band of debris fastened tightly around its neck. Damian Schrieber is in hot pursuit, sprinting to keep up with the muscular marine mammal. In a feat of athletic dexterity, he hoops a long-handled sac around the seal, securing it for rescue. He quickly straddles the sac to steady the seal and carefully unzips the nose-end. A mist of fishy exhalation clears to reveal two panicked shining black eyes amid a tangle of knotted fishing line. “It’s a gillnet,” says Schreiber, wincing with pity at the glistening pink wound just behind the fur seal’s right ear. As a research officer at Ocean Conservation Namibia (OCN), a nonprofit that’s been disentangling seals from fishing gear along this stretch of Namibia’s coastline since it was set up in 2020, Schrieber has seen these types of wounds before. Three mornings a week, the OCN team patrols seal colonies like this one at Pelican Point, a sandy spit jutting into Walvis Bay, Namibia’s primary fishing port and home to up to 100,000 seals at the peak of the breeding season. Hundreds of Cape fur seals (Arctocephalus pusillus pusillus) are entangled in marine debris each year, especially inquisitive young pups. For conservationists, saving each individual is becoming a matter of urgency amid multiple emerging threats from climate change, disease, and proposals for offshore salmon farming and the world’s first marine phosphate mining…This article was originally published on Mongabay"
+        "title": "In search of Iran’s elusive cheetah, author Ric Edelman explores the human side of conservation",
+        "link": "https://news.mongabay.com/2026/12/in-search-of-irans-elusive-cheetah-author-ric-edelman-explores-the-human-side-of-conservation/",
+        "pubDate": "04 Dec 2026 14:47:16 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094703/e.-AP62547418622-cheetah-768x512.jpg",
+        "summary": "Across three trips to Iran, the big cat that conservationist and author Ric Edelman was tracking remained elusive. The Asiatic cheetah (Acinonyx jubatus venaticus) is, after all, an exceptionally rare subspecies. Researchers estimate no more than 30 live in Iran’s wildlife preserves — or anywhere else. So it’s not surprising that Edelman and his partner, Nigel Hughes, only laid eyes on a few signs of the animal — some desiccated droppings and a few golden wisps of fur snatched by a scrubby bush in the stark semidesert of northern Iran where a cheetah had marked its territory. Yet even that affirmation of the cat’s presence “seemed a miracle,” Edelman told Mongabay. Its ghost-like presence infuses the scenes of his recent novel, Cheetah: Caught in Conflict, published March 10 by Softwood Books. On his third visit, Edelman spent time in small communities in Yazd province in central Iran and around Touran Biosphere Reserve in Semnan province farther north. He met the leaders of a poacher-to-ranger program and was guided by a ranger on a foray into what Edelman calls the “Iranian outback.” Through it all, he witnessed the daily lives of people in this harsh landscape as they benefit from a program designed to provide income-generating alternatives to poaching, mostly of the region’s Caspian red deer (Cervus elaphus maral) and other cheetah prey. There aren’t enough of the cats left to be quarry for poachers. But communities also must face the knock-on effects of Western sanctions, Iran’s geopolitical isolation and, now,…This article was originally published on Mongabay"
       },
       {
-        "title": "Spider-tailed vipers concealed by smugglers in sunflower seeds return to the wild in Iran",
-        "link": "https://news.mongabay.com/short-article/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/",
-        "pubDate": "03 Dec 2026 15:35:14 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03153200/P.uraMBerroneau01-2-768x512.jpg",
-        "summary": "Ten spider-tailed horned vipers found hidden in packages of sunflower seeds at an Iranian airport have been safely reintroduced to the wild in western Iran’s semiarid Zagros Mountains. The snakes, which have been targeted by the illegal pet trade, were confiscated from wildlife traffickers in October. Researchers carried out weeks of tests to ensure the well-being of the snakes and estimated their original location using DNA testing. Then on Nov. 3, the team released them back into the wild in Iran’s Ilam province. “The release operation itself was completed successfully,” Behzad Fathinia, a biologist at the University of Ilam who oversaw the release of the snakes, told Mongabay by email. Spider-tailed horned vipers (Pseudocerastes urarachnoides), endemic to western Iran, are named for their spider-shaped tail tip, which they use to lure in prey including birds. Authorities had seized the snakes at Tehran’s Imam Khomeini International Airport in early October. Officials did not release information about the smugglers or where the shipment was headed and did not reply to Mongabay’s request for comment. The vipers were hidden in packages of sunflower seeds. Image courtesy of Iran’s Radio and Television News Agency. In 2019, Iran proposed including the snake under the Convention on International Trade in Endangered Species (CITES) citing concerns that the species is coveted by the illegal pet trade. Photos, surveys and social media posts suggest the vipers have been sold and are kept as pets in Europe. DNA from the vipers helped researchers narrow down where the snakes likely…This article was originally published on Mongabay"
+        "title": "Smoke engulfs Brazilian Amazon as November fires reach two-decade high",
+        "link": "https://news.mongabay.com/short-article/2026/12/smoke-engulfs-brazilian-amazon-as-november-fires-reach-two-decade-high/",
+        "pubDate": "04 Dec 2026 13:54:10 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/26143124/Foto-2-768x512.jpg",
+        "summary": "The Brazilian Amazon has recorded its worst November for fire hotspots since 2004, according to satellite data published on Dec. 1. Dangerous levels of smoke from forest fires have led authorities to temporarily close public schools in at least 25 municipalities in the northwestern state of Amazonas. Brazil’s National Institute for Space Research counted 21,638 hotspots, or heat signals picked up by satellite, across the nation’s Amazon biome in November. Only in 2002 and 2004 did the institute register more hotspots in November, 23,600 and 26,400 respectively. Pará state, in the eastern Brazilian Amazon, accounted for two-thirds of the month’s hotspots, with more than 14,500 hotspots recorded. In the municipality of Santarém, health officials registered 172 cases of smoke inhalation until Nov. 28. Federal prosecutors wrote in a lawsuit filed on Nov. 30 that the vast majority of fires in Pará were criminal and “directly linked” to illegal deforestation for land grabbing in regions where the extractive economic frontier, such as beef and commodity agriculture, is expanding. In Amazonas state, authorities arrested 11 arson suspects in October. The fire-prone conditions in the Amazon have been made worse by the ongoing strong El Niño event, which brings hotter and drier conditions to the region. The current El Niño is on track to be the strongest ever recorded. Scientists suggest it was made roughly 6.5 times more likely because of climate change. Strong El Niño events generally occur about every 15 years, but this is now the third strong El Niño in…This article was originally published on Mongabay"
       },
       {
-        "title": "El Salvador farmers seek solutions as historic drought takes its toll",
-        "link": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/",
-        "pubDate": "03 Dec 2026 15:30:59 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02151542/Drought-affected-corn-crops-in-San-Isidro-Cabanas-768x512.jpg",
-        "summary": "EL OCOTE, El Salvador — Cap pulled low against the October sun, Antipaz Zavala picks his way down a steep, shrub-matted slope. He pauses for a moment to rest against a tall stick grasped in his right hand. “It’s all weeds,” he says. “Everything was lost.” Before him sprawls what was once his crop of corn, now just a tangled plain of shin-high bushes. Beyond the hill, mountain peaks covered in greenery stretch across the horizon. “It’s a true crisis, what’s happening with the rain,” he says. Zavala is a lifelong farmer from El Ocote, in El Salvador’s eastern department of La Unión. He belongs to one of more than 13,000 Salvadoran households that have lost corn crops to a historic drought now sweeping across the Central American Dry Corridor, an area that spans six countries and is home to 11.5 million people. Widely attributed to what could become one of the strongest El Niño events on record, the drought saw El Salvador declare a national red alert after the country’s driest August since records began. “It’s unprecedented,” says Alexi Romero, executive director of Fundación Campo, a rural development NGO in eastern El Salvador. “We’ve been through El Niños before, but nothing with the intensity I’ve seen in this one,” he says to Mongabay over a video call. Antipaz Zavala pictured on his farm in the community of El Ocote. Image by Euan Wallace. Agricultural communities have been hit the hardest, with 6.9 million quintals (313,000 tonnes) of corn, beans…This article was originally published on Mongabay"
+        "title": "New legal model aims to get the crime of ecocide on the statute books in Latin America",
+        "link": "https://news.mongabay.com/2026/12/new-legal-model-aims-to-get-the-crime-of-ecocide-on-the-statute-books-in-latin-america/",
+        "pubDate": "04 Dec 2026 10:00:15 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/07103744/amazon-forest-fire-burning-768x512.jpg",
+        "summary": "A coalition of lawyers, academics and environmental groups launched (Oct. 1) a new Model Ecocide Law for Latin America that they hope will help to halt biodiversity loss across the region. According to Stop Ecocide International, the organization behind the project, offering legislators a ready-to-use framework they can adapt to their own legal systems will make it easier for countries to criminalize environmental harm. However, the framework has been criticized for its use of the concept of “anthropocentric balancing,” that weighs potential human benefits against ecological impacts. Ecocide law is designed to establish a criminal threshold for the most severe forms of environmental destruction, such as deforestation and water pollution. By creating personal criminal liability for senior corporate decision-makers, the law acts as a deterrent, and prevents damage before it happens, rather than simply being a tool to prosecute perpetrators. Since 1990, Latin American and Caribbean has lost approximately 160 million hectares (395 million acres) of forest, while also experiencing the world’s steepest decline in monitored wildlife populations, with an average 95% decline between 1970 and 2022. Despite the figures, the mass destruction of nature is not seen as a stand-alone international crime, Stop Ecocide International argues. The model will also bring some protection to environmental defenders and communities that often face physical risks as they fight to protect their ecosystems; according to a 2025 Global Witness report, 124 environmental defenders were killed in 2025, with 85% of the deaths in Latin America. The Latin American model builds on the…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,6 +460,27 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+        "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 14:52:51 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof."
+      },
+      {
+        "title": "'I can't go home', Nepal flood survivor recalls",
+        "link": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 11:37:49 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28f6/live/286950f0-efd1-11f1-99b6-a35a62fa4264.png",
+        "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home."
+      },
+      {
+        "title": "Dolphin sightings hit record levels off west coast of Scotland",
+        "link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 11:36:23 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba29/live/315c4880-efd5-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides."
+      },
+      {
         "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
         "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 04 Dec 2026 06:28:28 GMT",
@@ -472,69 +493,69 @@
         "pubDate": "Fri, 04 Dec 2026 06:01:06 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9c/live/cc90bb70-ef52-11f1-a094-5fdc692f3e33.png",
         "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August."
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 01:41:18 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-        "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-      },
-      {
-        "title": "How 2026 became one of the most extraordinary weather years on record",
-        "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 00:56:00 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains"
-      },
-      {
-        "title": "How raising cows taught city kids about their food",
-        "link": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 00:00:08 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a2e/live/8692ab70-ee66-11f1-96aa-933bdc599977.jpg",
-        "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "Bitcoin hits two-year low over AI encryption fears",
-        "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 08:48:49 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
-        "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 18:33:59 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+      },
+      {
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 18:26:00 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+        "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
       },
       {
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT",
+        "pubDate": "Fri, 04 Dec 2026 12:41:08 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
         "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
       },
       {
-        "title": "Why people see totally different social media comments",
-        "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 00:14:54 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?"
+        "title": "Game companies told to do more to protect children from loot boxes",
+        "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 10:31:29 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
+        "summary": "The government says agreements with game companies are not working, but stops short of legislation."
       },
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 22:51:27 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-      },
-      {
-        "title": "China seeks to regulate relationships between humans and robots",
-        "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 03 Dec 2026 18:53:03 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-        "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 04 Dec 2026 10:09:32 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg",
+        "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
       }
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "'An episode of immense violence': Nearly 400 human skulls found under ancient Roman amphitheater in Spain may be from Punic Wars",
+        "title": "Do you need a measles booster? Experts say some adults should get one.",
+        "link": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one",
+        "pubDate": "Fri, 04 Dec 2026 18:20:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/pTimwkXRjWvJmf7r63ffuA-1920-80.jpg",
+        "summary": "Measles is officially back in the United States. The Pan American Health Organization revoked the country's measles elimination status in November , meaning there has been continuous transmission of the virus for at least 12 months."
+      },
+      {
+        "title": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
+        "link": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+        "pubDate": "Fri, 04 Dec 2026 18:14:36 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-1920-80.jpg",
+        "summary": "Physicists working at the Large Hadron Collider (LHC) may have caught the first hint of instantons, quantum events predicted about 50 years ago."
+      },
+      {
+        "title": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
+        "link": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer",
+        "pubDate": "Fri, 04 Dec 2026 11:16:21 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/zZNGcQTHCVNqtXDNyePpuS-1920-80.jpg",
+        "summary": "Meteorologist Reed Timmer has been chasing tornadoes since 1998, when he was a freshman at the University of Oklahoma. Less than a decade later, he was propelled into the spotlight as one of the stars of the TV series \"Storm Chasers.\" Now, his career pursuing the world's most powerful tornadoes is the subject of the new movie \" Never Stop Chasing .\""
+      },
+      {
+        "title": "Hundreds of human skulls discovered at site of ancient Roman battle in Spain",
         "link": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars",
         "pubDate": "Thu, 03 Dec 2026 22:18:39 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/zo8rBVH46S8vSmWEbbhAvU-1920-80.png",
@@ -546,30 +567,16 @@
         "pubDate": "Thu, 03 Dec 2026 20:41:30 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/oKUSH4TVF6bTJ5i8eGnyfL-1920-80.jpg",
         "summary": "A mysterious pair of organs located behind baby squid's eyes help their brains grow more than 200-fold within months of hatching, a new study finds."
-      },
-      {
-        "title": "42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal",
-        "link": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal",
-        "pubDate": "Thu, 03 Dec 2026 19:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/7Cj9FNzASSDWLwHdcXZd7a-1920-80.png",
-        "summary": "Around 42,000 years ago, humans transported live wallabies across miles of open sea — likely to provide meaty meals on an Indonesian island that otherwise had no large terrestrial animals, a new study finds."
-      },
-      {
-        "title": "Mars' widest volcano is surrounded by giant, underground glaciers — and they could be vital to future missions",
-        "link": "https://www.livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions",
-        "pubDate": "Thu, 03 Dec 2026 17:43:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/R34JvZp6dCT778LrdEdkh4-1920-80.jpg",
-        "summary": "Dozens of glaciers may be hiding inside craters on Mars, buried beneath layers of rock and soil, according to a new study."
-      },
-      {
-        "title": "No, Anthropic didn't break encryption. Here's why cryptographers are still worried.",
-        "link": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried",
-        "pubDate": "Thu, 03 Dec 2026 17:40:05 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/YdByVsGeAkbJ5iCWFSPBvW-1920-80.jpg",
-        "summary": "For years, scientists have been preparing for a future in which quantum computers can crack the encryption that protects everything from our private messages to government secrets. But could artificial intelligence (AI) undermine the technology designed to defend us from these powerful machines? The answer is potentially yes, although the threat remains theoretical for now."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
+      {
+        "title": "Video Friday: The Robot You’ll Want to Hug",
+        "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "pubDate": "Fri, 04 Dec 2026 17:00:01 +0000",
+        "image": "https://spectrum.ieee.org/media-library/pink-robot-with-red-arms-sorting-jars-on-shelves-in-a-spice-shop.jpg?id=68826904&width=980",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug”. [ Verne ] Thanks, Simon! From Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot recreates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle wires, we reproduced 30 of 47 target facial action units, including subtle facial movements and wrinkles.” [ JSK Lab ] Thanks, Kento! Watch as the Ultra Mobility Vehicle (UMV) is powered by a perceptive, autonomous racing pipeline. A single reinforcement-learning policy handles control and local navigation, guided by a semantic elevation map (SemMap) that is built in real time from a stereo camera and LiDAR This approach enables the UMV to dynamically balance and navigate sharp curves, rock beds, tabletop drops, and steep mountain bike trail descents. [ Robotics and AI Institute ] Fifty million boxes—that’s how many cases Stretch robots have unloaded from trailers and shipping containers since it first commercially deployed in 2022. Behind that number are thousands of trucks, a lot of hot summer days, and a few years of learnings you can get only on a real dock. [ Boston Dynamics ] I like this Japanese tomato picking robot because it was developed by a company that grows tomatoes in an effort to solve its own problem, and is now expanding to other farms. [ Tokuiten ] Thanks, Martin! Is the real challenge of robots walking on sand the walking, or the getting the sand out of the robot afterwards? [ PAL Robotics ] Thanks, Luca! This fall, Memo moved into homes he’s never seen before and worked out of the box with 99.8% autonomy. [ Sunday Robotics ] Picking up a soft, fragile object, like a strawberry, is very hard for robots—it is difficult to design robot fingertips that have high sensitivity, the ability to sense a broad range of forces, and a flexible surface. A new approach uses inflation to provide the right amount of flex while using a visual trick to measure force with very high sensitivity. The surface of the sensor contains two layers with very fine stripes, oriented at an angle to one another, creating a visual effect called a Moiré pattern—the weird, wavy lines that can appear in a photo or video of someone wearing stripes. The presentation of that pattern enables the team to measure the inner pressure experienced by the sensor and the outline of the contact surface with the object. The prototype robot skin can detect the weight of a sticky note and identify the region in contact with an object, with an error of about the width of a human hair. The team applied their skin to a $50 LEGO robot, enabling it to pick up a strawberry without crushing it. The skin can also sense the growing weight of a glass filling with water, enabling the robot to automatically tighten its grip. [ MoiréSkin ] Thanks, Kate! Enhanced capability through cooperation is something that robots need more of. [ CoTAMP ] from [ KAIST Robotics and Artificial Intelligence Lab ] Here’s a concept for an assistive robot that I’m not sure I’ve seen before: it’s wearable, but also autonomous and mobile once you put it down. [ Twin Star Robotics ] Thanks, Kate! Today, at the AI Journey conference, a performance of “The Frog Princess” premiered, featuring Sber’s robot, Yuni, on the ice alongside Olympic champion Anna Shcherbakova. [ Sber Robotics ] The future of drone delivery . [ UZH RPG ] With SwapBot, we turn everyday tools into portable, sensorized end-effectors, enabling humans to demonstrate skills naturally in the wild. Together with Tactile-as-Action (TAS), we teach robots to predict both tool motion and future tactile interactions, translating these predictions into contact-aware robot actions. [ SwapBot ] Look, bears are SCARY, alright?! [ Unitree ] The world’s first humanoid robot to rappel. Finally! [ UBTECH Robotics ] Andrea Thomaz is the CEO and co-founder of Diligent Robotics, creators of Moxi—a roaming robot designed to navigate crowded hospital hallways and automate routine logistics, giving clinical staff more time for patient care. Each episode, Waymo AI distinguished engineer Vincent Vanhoucke invites a new AI expert to join him for coffee and an insightful backseat conversation in between. [ Waymo ]"
+      },
       {
         "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
         "link": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
@@ -597,16 +604,16 @@
         "pubDate": "Mon, 16 Nov 2026 10:00:01 +0000",
         "image": "https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-massive-swirling-storm-over-a-modern-city-walkway.jpg?id=68562173&width=980",
         "summary": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others. Based on initial validation, all 28 findings are classified as zero-day vulnerabilities. The count may change following vendor and vulnerability-authority review, and some findings do not yet have CVE tracking numbers. Many of these tools help teams train, simulate, test, and operate robots. Weaknesses in them could influence the models teams build, the test results they trust, and the instructions sent to robots. These findings create two demands for robotics teams: responding as AI helps uncover weaknesses faster , and assessing how each one could affect robot safety and operations . What AI changes about vulnerability discovery Vulnerability discovery involves examining code, tracing how systems communicate, and testing whether a suspected weakness can actually be exploited. AI can accelerate parts of this work, helping researchers analyze more software in less time. Attackers could use similar capabilities. When the weakness is a zero-day — previously unknown and without an available fix — faster discovery can leave teams with little time to respond. While that exposure does not necessarily mean an attack has occurred, teams still need to determine whether they use the affected software and what an attacker could access or change. Where the findings sit across the robot lifecycle VicOne’s findings span three stages of the robotics lifecycle: development and training, simulation and validation, and deployment and runtime. Weaknesses at each stage could affect what a robot learns, how it is tested, and how it is controlled. Figure 1. In this research set, 75% of findings involved development, training, simulation, or validation tools, highlighting risks that can arise before a robot is deployed. VicOne The following scenarios show how a compromised component could influence the robot at each stage. Development and training: Hidden changes can reach the finished robot A team downloads a pretrained model to adapt for its robot. Loading a malicious file could give an attacker access to the training system, allowing changes to training data or the model itself. A manipulated model could behave normally during routine testing but respond incorrectly to a particular object, scene, or command after deployment. The risk can enter through a tool the team trusts, before anyone attacks the robot directly. Simulation and validation: A passing test could give false confidence Importing a compromised scene or robot model could give an attacker access to the simulation environment. With sufficient control, the attacker could alter simulated sensor readings, physical conditions, or test results. A robot could then appear to pass tests that should have exposed unsafe behavior, leading the team to approve it for real-world use on the basis of misleading evidence. Deployment and runtime: Operators could lose visibility or control An attacker could exploit weaknesses to change files that influence motion planning or send malicious map data that crashes the operator’s monitoring display. Compromising a remote-operation computer could also put the instructions sent to the robot at risk. Depending on the system and its safeguards, these weaknesses could alter robot movement or leave operators unable to see what is happening and respond promptly. These are potential consequences and not demonstrated outcomes for every finding. Actual effects depend on the attacker’s access, the system’s design, and whether other safeguards prevent the changes from reaching physical behavior. In a separate demonstration, VicOne researchers provide a concrete example of a weakness affecting a protective function. The researchers exploited a vulnerability to prevent a robot’s remote-stop command from working. The case shows why teams need to test whether safeguards remain effective when the software supporting them is compromised. Video 1. VicOne researchers demonstrate a vulnerability that prevents a robot’s remote-stop command from working. VicOne A published patch still needs to be proven safe AI can shorten the search for weaknesses, but a robotics team still needs to determine whether a fix is safe to deploy. Even after a software maintainer releases a patch, teams must identify affected systems, check compatibility, and verify that the update preserves intended behavior. An earlier successful test remains useful evidence. However, a newly discovered weakness may reveal conditions that test never examined. Three questions can help teams respond: Where do we use the affected software? Include training computers, simulation environments, and deployed robots. What could the weakness change? Assess whether it could affect models, test results, operator visibility, or robot behavior. How do we verify protection? Confirm that the fix addresses the weakness and that the updated system still operates as intended. When immediate updating is impractical, teams may need temporary safeguards, such as restricting access to an affected service, while a validated fix is prepared. From discovery to safer deployment As details from the 28 findings become available through coordinated disclosure, the next step is for robotics manufacturers is to connect each finding to its potential effect on development, deployment, and robot behavior. That work also requires understanding how threats could affect robot behavior and how to protect systems already in operation. VicOne Radeis helps teams identify potential zero-day vulnerabilities, assess AI model and system security, and use simulation to evaluate how these risks could affect robot behavior before deployment. VicOne Rthena supports threat detection and responses within approved policies during operation. Figure 2. Cybersecurity strengthens robot safety evidence throughout the lifecycle. VicOne helps teams test safety limits against manipulation before deployment and monitor the conditions behind safe behavior in operation. VicOne Faster vulnerability discovery matters when teams can turn findings into action: identify what needs attention, verify that safeguards still hold, and confirm that a fix does not introduce new risks. That is how cybersecurity strengthens robot safety as systems continue to change. For a deeper look how cybersecurity can affect robot safety, download our white paper, “ Why Robot Safety Depends on Cybersecurity: Protecting the Information That Safety Decisions Rely On .”"
-      },
-      {
-        "title": "Why Skydio Built a Lopsided Drone",
-        "link": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-        "pubDate": "Sun, 15 Nov 2026 14:00:02 +0000",
-        "image": "https://spectrum.ieee.org/media-library/an-asymmetrical-drone-flies-above-a-rural-road-and-farmland.jpg?id=68671751&width=980",
-        "summary": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers , instead focusing on drone platforms for public safety, inspection, and other things that, on a good day, don’t affect me personally. Even so, a new drone from Skydio is worth paying attention to, especially when it’s as weird as this one—the F10 Lightrunner is a fixed-wing camera drone designed for autonomous deployment and high-speed flight, all while looking so lopsided that it’s surprising that it can actually fly. The benefits of asymmetrical aircraft There’s a short rabbit hole you can go down if you start looking for other examples of asymmetrical aircraft. In the 1990s, legendary aircraft designer Burt Rutan and his company Scaled Composites built some decidedly odd airplanes, including the Model 202 Boomerang . But perhaps the most famous asymmetrical aircraft was the Blohm & Voss BV 141 , a World War II-era reconnaissance plane that featured an engine in the middle alongside a crew compartment alarmingly offset out onto the right wing. The unique design was intended to give the crew the best possible view for reconnaissance missions, because in a typical single-engine aircraft, the crew sits right behind the engine, limiting forward visibility. Nearly 90 years later, the Skydio F10 is applying a similar philosophy to fixed-wing reconnaissance drones, which typically track targets by flying around them in circles. “While turning at low altitudes, it becomes very hard to avoid occluding a camera with a wing or a tail,” explains Andrew Goessling , director of engineering at Skydio. “So we were analyzing a lot of these use cases, and one of our engineers just blurted out, ‘What if we put the camera on the wingtip?’ And that’s where it all started, because as long as you only turn left, a lot of these problems just go away.” Of course, putting the camera on the F10’s wingtip creates a bunch of new problems, chief among them that the aircraft is no longer balanced. Not only is the camera payload fairly heavy relative to the total mass of the drone, but its bulk also creates greater drag. This is why the seemingly straightforward solution of putting something else (like a battery) on the other wingtip to rebalance the drone isn’t practical, says Goessling. “The issue there is that the camera represents a substantial portion of the total aircraft drag, so putting something else on the other wing would cut your flight time nearly in half.” The F10’s wing-mounted camera payload necessitated asymmetrical wings and uneven motor placement. Skydio Goessling points out that there’s nothing inherently bad about an asymmetric design like the F10; it just makes the life of engineers either a little more difficult or a little more exciting, depending on your perspective. “There were really two challenges here: What is the optimal design for an aircraft with a wingtip camera, and then once you have the design, how are you going to control it?” Any fixed-wing aircraft design has to consider three factors: distribution of mass, how thrust is distributed between the motors, and how the shape and location of the wings affect the aircraft’s aerodynamics. Once Skydio decided on their requirements for the F10—including the wingtip camera, two motors to enable controllable hovering for takeoff and landing, and a high top speed and long flight time—the engineers used a modeling-and-optimization approach to explore design options. The resulting aircraft compensates for the wing-mounted camera payload by extending just that wing to provide more lift on that side, and repositioning the motors asymmetrically to balance thrust against the added drag of the camera. Maneuvering with MegaDock The MegaDock can autonomously launch, recover, and recharge up to five F10 drones using a robot arm to grab them out of the air. Skydio An added challenge was getting the F10 to launch and recover with a robot arm, using a storage, charging, and deployment system called the MegaDock. That requires the drone to transition from hover to forward flight and then back again—a particularly difficult trick for a flying wing with no tail control surfaces (movable parts of the wing used to steer the aircraft). The F10 uses model predictive control (a control technique based on a detailed physics model of the robot) to accomplish this autonomously, and a single control policy can handle the robot all the way through its entire flight envelope, from a stationary hover to its maximum flight speed of 100 miles per hour. In other words, there’s no “hover mode” or “flight mode,” so the mission planner just tells the drone where it needs to be, and the drone will know how to get itself there. In operation, Skydio’s MegaDock can handle up to five F10s, allowing for continuous flight operations with three drones while two recharge. The entire system is fully autonomous, with humans only needed for remote supervisory control, communicating with the F10 via dual 5G cellular modems. Maximum flight time is 2 hours, and the aircraft is equipped with the same kind of magical obstacle-dodging camera setup as Skydio’s quadrotor drones. If something goes seriously wrong, an integrated parachute in the F10’s butt will deploy, lowering the drone to the ground gently enough to safely fly over people. Goessling is the first to acknowledge that the F10 Lightrunner is an unconventional design, but he’s proud of what he and his team have come up with as a commercially viable solution to the occlusion issue with other fixed-wing drones. “It looks weird, and we got some pushback from some of the less technical parts of the company,” Goessling says. “If there were less crazy ways of doing it, we would have pursued them. But we have the data. We have sound reasons for every decision we’ve made. And the outcome at the end was well worth it.”"
       }
     ],
     "https://www.therobotreport.com/feed/": [
+      {
+        "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+        "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+        "pubDate": "Fri, 04 Dec 2026 19:25:21 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/Inbolt_Bolt_tightening_engine_station_vision_guidance-featured.jpg",
+        "summary": "Inbolt’s 3D vision guidance on a UR collaborative robot arm, aiding in bolt tightening. | Source: Universal Robots"
+      },
       {
         "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
         "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
@@ -634,53 +641,53 @@
         "pubDate": "Wed, 02 Dec 2026 17:34:07 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.15.44-PM.png",
         "summary": "Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it seeks a buyer."
-      },
-      {
-        "title": "RealSense left one big company. Why is it joining another?",
-        "link": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
-        "pubDate": "Wed, 02 Dec 2026 13:00:33 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image.jpg",
-        "summary": "When RealSense spun out of Intel in July 2025, one of the benefits was getting to make its own decisions. The depth-camera team had spent years inside a chipmaker whose biggest bets were elsewhere. As an independent company, RealSense could set its own priorities and move at the pace of its robotics customers."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
-        "link": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
-        "pubDate": "Thu, 03 Dec 2026 21:01:54 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/D0OsLWIJQ-tTU6WDm6BAZL6LHgo=/420x240/filters:focal(512x344:513x345)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/72/1f/721f5653-133a-40fd-9a00-0b9127ab9897/gettyimages-2303889246.jpg",
-        "summary": "The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum repatriated them to members of the Naga, an Indigenous group from northeast India and Myanmar"
+        "title": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
+        "link": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/",
+        "pubDate": "Fri, 04 Dec 2026 20:17:40 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/ruQrFgmqZNHpzTDx09__H_2hiKk=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ed/70/ed70d18b-a53e-4666-9549-f4a568ccd86b/telegram.jpg",
+        "summary": "Ahead of the attack's 85th anniversary, the National Archives has recovered the historic message, which arrived in Washington, D.C. on the afternoon of December 7, 1941"
       },
       {
-        "title": "Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids",
-        "link": "https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/",
-        "pubDate": "Thu, 03 Dec 2026 20:21:16 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/C90gtMdvwhjZdpdQI6-wISG0X4M=/420x240/filters:focal(2304x1733:2305x1734)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/93/9e/939e0f13-a67b-4b16-9fd0-9549adea3099/mosquito.jpg",
-        "summary": "Mosquitoes spread several viruses, including those that cause dengue, chikungunya and Zika in humans. But infecting the insects with a special bacterium can lower disease transmission"
+        "title": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
+        "link": "https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/",
+        "pubDate": "Fri, 04 Dec 2026 20:13:36 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/2GYJwXzwlpCS-HEY-SIQCCIan8E=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e6/52/e6528cea-b762-4c17-9df7-eaa20cf38b16/sculpture-of-woman.jpg",
+        "summary": "A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E."
       },
       {
-        "title": "Stamps Are Miniature but the Stories They Tell Are Massive. A New Exhibition Puts the Tiny Artworks—and the Fascinating History They Contain—on Display",
-        "link": "https://www.smithsonianmag.com/smithsonian-institution/stamps-are-miniature-but-the-stories-they-tell-are-massive-a-new-exhibition-puts-the-tiny-artworks-and-the-fascinating-history-they-contain-on-display-180989981/",
-        "pubDate": "Thu, 03 Dec 2026 19:45:45 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/M4zDRK3ML-Xu7BW85mZ903x26-k=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b6/3f/b63f0775-0473-4180-8f0e-29b8292ecfca/smithmag-npg-stamp-edit.jpg",
-        "summary": "The National Postal Museum’s “American Stories, American Stamps” celebrates the United States’ 250th birthday by peeling back the process of stamp design"
+        "title": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+        "link": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+        "pubDate": "Fri, 04 Dec 2026 18:58:41 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/M_WLIq1XDVgt8dtM0dpza1CZ-AA=/420x240/filters:focal(2640x1986:2641x1987)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ce/6c/ce6cc03c-543c-412f-97d1-0bacbaf58fa1/wildlife-crossing.jpg",
+        "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A."
       },
       {
-        "title": "On These Greek Islands, Cheesemaking Is 'Life Itself.' The Centuries-Old Tradition Just Earned a Spot on UNESCO's Intangible Cultural Heritage List",
-        "link": "https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/",
-        "pubDate": "Thu, 03 Dec 2026 18:51:28 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/teNvcfJYgLuKh_FM7fZ1r-ZesjM=/420x240/filters:focal(500x376:501x377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6c/b8/6cb82477-acda-4447-b8dc-a476da2fb456/18711-hug.webp",
-        "summary": "The number of cheese varieties in the Cyclades likely outnumbers the islands themselves. The UNESCO designation is meant to both honor and safeguard the practices, which are threatened by tourism and climate change"
+        "title": "Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats",
+        "link": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
+        "pubDate": "Fri, 04 Dec 2026 18:25:52 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/m7dz36rn6GMCni0hzGK6ZkoFunE=/420x240/filters:focal(540x391:541x392)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/03/2403bfe4-d24c-43cc-b9f8-d52920f3181f/froggy-crime-14087070-mary-evans-picture-library.jpg",
+        "summary": "A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today"
       },
       {
-        "title": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know",
-        "link": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
-        "pubDate": "Thu, 03 Dec 2026 17:01:14 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/2B108OTU1_K1zINz6ALWUuUcf7w=/420x240/filters:focal(4000x2514:4001x2515)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8e/98/8e988664-7772-4042-bb9f-af747306b5d2/encryption.jpg",
-        "summary": "Encryption protects much of the internet. But the systems that can, in principle, be broken by the A.I. company's algorithm are not widely used, as they're meant for a world that relies on quantum computers"
+        "title": "European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft",
+        "link": "https://www.smithsonianmag.com/smart-news/european-space-agency-unveils-unprecedented-catalog-of-stars-black-holes-and-potential-exoplanets-spotted-by-its-gaia-spacecraft-180989978/",
+        "pubDate": "Fri, 04 Dec 2026 16:59:20 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/zMR3pMj0vLrS1RCtQFgpveFEoeY=/420x240/filters:focal(4000x2000:4001x2001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/16/55/1655d142-5948-424f-92e9-d9c8bbfd4e81/milky-way-lowres.jpg",
+        "summary": "Gaia retired in early 2025, but researchers have just released half the data it captured during its nearly 11-year mission. The observations will help shed light on our galaxy's origin, structure and evolutionary history"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
+      {
+        "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+        "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+        "pubDate": "Fri, 04 Dec 2026 15:16:26 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
+        "summary": "In the early 2000s, Marco Gallio was cross-country skiing in northern Sweden when he noticed tiny black specks scurrying across the snow. They were snow flies, zipping about on spindly legs. He couldn’t believe what he was seeing. “It’s very unusual to see an insect that is very happy to run very fast on top of the snow at subfreezing temperatures where we need big jackets to be around…"
+      },
       {
         "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
         "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
@@ -708,13 +715,6 @@
         "pubDate": "Mon, 23 Nov 2026 15:27:11 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp",
         "summary": "Humans have debated the meaning of life for many millennia, but from evolution’s perspective, it is simple: Preserve the genome. Of course, mutation is allowed, as is the genetic mixing and matching of sexual reproduction, to create variety and evolutionary diversity. But we all exist because a viable lineage of DNA has persisted for 4 billion years. The genome’s policy is typically…"
-      },
-      {
-        "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
-        "link": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
-        "pubDate": "Fri, 20 Nov 2026 14:50:41 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/net-resilience-cr.DVDP-Default.webp",
-        "summary": "One evening in the fall of 1969, a team of researchers sent a historic message from a computer in Los Angeles to one in Menlo Park, California. Or rather, they sent part of the message: the “L” and “O” in “LOGIN.” The first transmission over the first link in Arpanet, the prototype for the modern internet, lasted all of two characters before the network crashed. Computer networks have grown much…"
       }
     ]
   }
