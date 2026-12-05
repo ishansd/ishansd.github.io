@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:38:16.843599+00:00",
+  "updatedAt": "2026-12-05T20:04:24.379581+00:00",
   "hero": {
     "apod": {
       "title": "MESSENGER’s First Day",
@@ -534,6 +534,27 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+        "link": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
+        "pubDate": "Sat, 05 Dec 2026 16:30:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/2A4N5NDfLZe3X7ZLoMaoDE-1920-80.jpg",
+        "summary": "Astronomers have found a supernova so faint that it tests the limits of our best theories about stellar explosions. Called SN 2024vjm, it is likely the faintest supernova ever observed, researchers reported in a new study."
+      },
+      {
+        "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
+        "link": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up",
+        "pubDate": "Sat, 05 Dec 2026 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/vXBur5ecZBykYitJsKTreR-1920-80.jpg",
+        "summary": "An ancient rift system beneath Botswana is being reactivated, a new finds. The rift has been dormant for more than 100 million years and is reawakening in one of the most geologically stable parts of Africa."
+      },
+      {
+        "title": "'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
+        "link": "https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala",
+        "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/iKWzpuj4vmHVBUfPz7U8aT-1920-80.jpg",
+        "summary": "Royal tombs and a cremation shaft at two Maya cities in Guatemala give new indications of their ties to the imperial state of Teotihuacan , hundreds of miles away in what's now central Mexico."
+      },
+      {
         "title": "Why can't rodents vomit?",
         "link": "https://www.livescience.com/animals/land-mammals/why-cant-rodents-vomit",
         "pubDate": "Sat, 05 Dec 2026 10:00:00 +0000",
@@ -541,32 +562,11 @@
         "summary": "In the animal kingdom, vomiting evolved as a way to protect species from harmful substances. Vomiting-like behavior has been seen in fish, frogs, crocodiles, birds and various mammals, including humans, monkeys, dogs, cats and elephants."
       },
       {
-        "title": "Use second half of headline",
+        "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
         "link": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
         "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/gNGvGvkWGrqVQCiZPBWGKW-1920-80.jpg",
         "summary": "Artificial intelligence is remarkable in many ways, but it can't reason or think like a human being. It relies entirely on what we give it — human inputs and training data. Once it gets a prompt, it uses that data to predict patterns and return the most likely response. Give it a small task, and it can break down that goal into smaller subtasks and work through them to reach it."
-      },
-      {
-        "title": "Do you need a measles booster? Experts say some adults should get one.",
-        "link": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one",
-        "pubDate": "Fri, 04 Dec 2026 18:20:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/pTimwkXRjWvJmf7r63ffuA-1920-80.jpg",
-        "summary": "Measles is officially back in the United States. The Pan American Health Organization revoked the country's measles elimination status in November , meaning there has been continuous transmission of the virus for at least 12 months."
-      },
-      {
-        "title": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
-        "link": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
-        "pubDate": "Fri, 04 Dec 2026 18:14:36 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-1920-80.jpg",
-        "summary": "Physicists working at the Large Hadron Collider (LHC) may have caught the first hint of instantons, quantum events predicted about 50 years ago."
-      },
-      {
-        "title": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
-        "link": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer",
-        "pubDate": "Fri, 04 Dec 2026 11:16:21 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/zZNGcQTHCVNqtXDNyePpuS-1920-80.jpg",
-        "summary": "Meteorologist Reed Timmer has been chasing tornadoes since 1998, when he was a freshman at the University of Oklahoma. Less than a decade later, he was propelled into the spotlight as one of the stars of the TV series \"Storm Chasers.\" Now, his career pursuing the world's most powerful tornadoes is the subject of the new movie \" Never Stop Chasing .\""
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -608,6 +608,13 @@
     ],
     "https://www.therobotreport.com/feed/": [
       {
+        "title": "How to choose the right perception for mobile robots",
+        "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+        "pubDate": "Sat, 05 Dec 2026 16:01:05 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg",
+        "summary": "3D lidar can provide a greater range for large warehouses. | Source: Orbbec"
+      },
+      {
         "title": "Put the right intelligence in the right place",
         "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
         "pubDate": "Fri, 04 Dec 2026 23:33:53 +0000",
@@ -634,13 +641,6 @@
         "pubDate": "Thu, 03 Dec 2026 20:12:30 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Darsi-Ultra-Launching-in-CES-2027-featured.jpg",
         "summary": "e-con Systems Darsi Ultra compute platform. | Source: e-con Systems"
-      },
-      {
-        "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-        "link": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-        "pubDate": "Wed, 02 Dec 2026 22:37:42 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/10/output_progressive_2d69179e-46f2-469d-bbfb-1d08190be002.mp4",
-        "summary": "SafeWorld provides automated, generative 3D simulation tools that enable hardware makers and deployers to validate AI-driven machines. | Source: SafeWorld"
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
