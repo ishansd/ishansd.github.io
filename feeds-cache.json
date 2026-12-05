@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T02:49:03.689838+00:00",
+  "updatedAt": "2026-12-05T11:38:16.843599+00:00",
   "hero": {
     "apod": {
-      "title": "Northern Mercury from BepiColombo",
-      "date": "2026-12-04",
-      "explanation": "Mercury’s shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo’s Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System’s innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury’s terminator, the shadow boundary between planetary night and day. Located very near Mercury’s north pole itself , the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun ! On November 21, after an 8 year journey through the inner Solar System, the BepiColombo spacecraft achieved orbit around Mercury. That makes it only the second spacecraft from Earth to do so, following the MESSENGER mission that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the still enigmatic world, ESA’s Mercury Planetary Orbiter and JAXA’s Mercury Magnetospheric Orbiter .",
+      "title": "MESSENGER’s First Day",
+      "date": "2026-12-05",
+      "explanation": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011 , during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet . The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet’s 75 degrees East longitude meridian . After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter’s pioneering exploration of the rocky terrestrial world.",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&h=1280&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Country diary: Dormice v datacentre? I know which side I’m on | Gwyneth Lewis",
+        "link": "https://www.theguardian.com/environment/2026/dec/05/country-diary-dormice-v-datacentre-i-know-which-side-im-on",
+        "pubDate": "Sat, 05 Dec 2026 05:30:17 GMT",
+        "image": "https://i.guim.co.uk/img/media/417a8ef2bfe05cbe757d535e2cbea33ca15ea017/218_0_4292_3433/master/4292.jpg?width=700&quality=85&auto=format&fit=max&s=0c025726065a6fd34525e220ebb4ba9a",
+        "summary": "Llanrumney, Cardiff: People here are fighting back against a proposed development, not least because of the impact on the River Rhymney and its wildlife Cardiff is known for its green spaces, such as Bute Park in the city centre and Roath Park, with its lake, rowing boats and cafe. I prefer the less curated areas, such as the Howardian nature reserve , built on an old rubbish tip and, nearby, the path along the tidal river below the bowling greens of Rumney Hill Gardens . Here, there are scruffy woodlands that harbour rare (and strictly protected) dormice and a surprising variety of birds, including kingfishers and herons. This important stretch of the River Rhymney is now under threat from proposals to build a hyperscale datacentre . It will be run by gas turbines for at least five years, pumping out toxic nitrogen dioxide in a residential area. There are concerns about its water demands, the loss of riverside habitats including ancient woodland, and possible harm to the river and its wildlife. The planning application has been called in by the Senedd. Westminster has decided, without consultation, that north and south Wales are to be datacentre development areas . Continue reading..."
+      },
+      {
         "title": "Dozens of bears were tortured and killed by a father and his sons, US prosecutors say",
         "link": "https://www.theguardian.com/us-news/2026/dec/04/bear-torture-arrests-north-carolina",
         "pubDate": "Fri, 04 Dec 2026 21:08:57 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Wed, 02 Dec 2026 07:00:24 GMT",
         "image": "https://i.guim.co.uk/img/media/061ae794f2e0779ce4e7bd281c222bcd1fc29a59/1703_351_3216_2573/master/3216.jpg?width=700&quality=85&auto=format&fit=max&s=88d519aa2c3bd8a616c78aea40bfdf43",
         "summary": "I used birding and citizen science apps to increase my chances of tracking down an elusive owl in the south of England We sploshed up the muddy hill towards the owl house in torrential rain, on the off-chance a bird was braving the storm. The wind was roaring, and Storm Boelo’s gusts pushed us around while we looked up at the scaled-down barn, perched on wooden stilts. The tiny dwelling may or may not have been sheltering the reason for our trip. But nothing in its right mind would be out in this weather. We gave up and headed back to our own shelter. My partner had never seen an owl in the wild, so for his recent birthday I set out to change that. I knew barn owls were more often seen in the morning and evening, so I thought focusing on that particular species would give us our best chance of an autumnal view. Barn owls’ mainly nocturnal habits mean it’s hard to establish how many there are in the UK. Although officially on the “green list of least conservation concern”, numbers are estimated to have dropped drastically since the early 20th century and there hasn’t been a national barn owl survey since 1997. There are an estimated 10,000 breeding pairs in the UK and RSPB maps suggest they reside across most of England and Wales. Continue reading..."
-      },
-      {
-        "title": "Trees in the wrong places can leave communities short of water",
-        "link": "https://www.theguardian.com/environment/2026/dec/02/specieswatch-trees-wrong-communities-water-peru-polylepis",
-        "pubDate": "Wed, 02 Dec 2026 06:00:22 GMT",
-        "image": "https://i.guim.co.uk/img/media/58496c772cd080909f0a4f453e95b9f3dcfe76cf/390_0_2917_2333/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=11e455e31eb7a471ecd493f940567aea",
-        "summary": "Research from Peru suggests reforestation projects can do more harm than good by displacing native grasslands Planting trees in the wrong places can do more harm than good. A study from the Peruvian Andes shows that reforestation projects could result in less water for communities living downstream. Polylepis forests are some of the world’s highest altitude woodlands, but human actions have decimated them, reducing them to just 10% of their original area in Peru . Continue reading..."
       }
     ],
     "mongabay": [
@@ -374,6 +374,13 @@
     ],
     "bing": [
       {
+        "title": "Life along the water's edge",
+        "link": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0800%22",
+        "pubDate": "2026-12-05",
+        "image": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)"
+      },
+      {
         "title": "A lasting spot in the wild",
         "link": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0800%22",
         "pubDate": "2026-12-04",
@@ -421,19 +428,20 @@
         "pubDate": "2026-11-28",
         "image": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)"
-      },
-      {
-        "title": "Ribbons of gray and gold",
-        "link": "https://www.bing.com/search?q=Lake+Powell&form=hpcapt&filters=HpDate%3a%2220261127_0800%22",
-        "pubDate": "2026-11-27",
-        "image": "https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)"
       }
     ],
     "natgeo": [
       {
+        "title": "Polar bear mom with her cub.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5",
+        "pubDate": "5 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg",
+        "summary": "Polar bear mom with her cub. (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "Specialist guide, Mike Reimer and host, Bertie Gregory,...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5",
         "pubDate": "4 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg",
         "summary": "Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)",
@@ -441,24 +449,23 @@
       },
       {
         "title": "The Azores, an archipelago of nine lush islands, were...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5",
         "pubDate": "3 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg",
         "summary": "The Azores, an archipelago of nine lush islands, were... (National Geographic/Light & Shadow GmbH)",
         "credit": "National Geographic/Light & Shadow GmbH"
-      },
-      {
-        "title": "Boat overlooking a sunrise on the Mekong River.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4",
-        "pubDate": "2 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg",
-        "summary": "Boat overlooking a sunrise on the Mekong River. (NHNZ Worldwide Ltd/Liam Davies)",
-        "credit": "NHNZ Worldwide Ltd/Liam Davies"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
+      {
+        "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+        "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 05 Dec 2026 10:09:33 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg",
+        "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains."
+      },
       {
         "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
         "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
@@ -486,16 +493,30 @@
         "pubDate": "Fri, 04 Dec 2026 06:28:28 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
         "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas."
-      },
-      {
-        "title": "The survivor who still can't go home 100 days after Nepal flood",
-        "link": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 06:01:06 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9c/live/cc90bb70-ef52-11f1-a094-5fdc692f3e33.png",
-        "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+        "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+      },
+      {
+        "title": "Anthropic investor warns of 'human extinction' threat from AI",
+        "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 05 Dec 2026 09:14:54 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg",
+        "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it."
+      },
+      {
+        "title": "Meet the face behind a viral AI chatbot",
+        "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 05 Dec 2026 07:48:33 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
+        "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
+      },
       {
         "title": "The biggest revelations of Jensen Huang's week in Washington",
         "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
@@ -509,30 +530,23 @@
         "pubDate": "Fri, 04 Dec 2026 21:14:42 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
         "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
-      },
-      {
-        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-        "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 18:26:00 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
-        "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
-      },
-      {
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 12:41:08 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
-      },
-      {
-        "title": "Game companies told to do more to protect children from loot boxes",
-        "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 10:31:29 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
-        "summary": "The government says agreements with game companies are not working, but stops short of legislation."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Why can't rodents vomit?",
+        "link": "https://www.livescience.com/animals/land-mammals/why-cant-rodents-vomit",
+        "pubDate": "Sat, 05 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/kepoXfNcu6v5tiRNAvGpeM-1920-80.jpg",
+        "summary": "In the animal kingdom, vomiting evolved as a way to protect species from harmful substances. Vomiting-like behavior has been seen in fish, frogs, crocodiles, birds and various mammals, including humans, monkeys, dogs, cats and elephants."
+      },
+      {
+        "title": "Use second half of headline",
+        "link": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
+        "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/gNGvGvkWGrqVQCiZPBWGKW-1920-80.jpg",
+        "summary": "Artificial intelligence is remarkable in many ways, but it can't reason or think like a human being. It relies entirely on what we give it — human inputs and training data. Once it gets a prompt, it uses that data to predict patterns and return the most likely response. Give it a small task, and it can break down that goal into smaller subtasks and work through them to reach it."
+      },
       {
         "title": "Do you need a measles booster? Experts say some adults should get one.",
         "link": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one",
@@ -553,20 +567,6 @@
         "pubDate": "Fri, 04 Dec 2026 11:16:21 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/zZNGcQTHCVNqtXDNyePpuS-1920-80.jpg",
         "summary": "Meteorologist Reed Timmer has been chasing tornadoes since 1998, when he was a freshman at the University of Oklahoma. Less than a decade later, he was propelled into the spotlight as one of the stars of the TV series \"Storm Chasers.\" Now, his career pursuing the world's most powerful tornadoes is the subject of the new movie \" Never Stop Chasing .\""
-      },
-      {
-        "title": "Hundreds of human skulls discovered at site of ancient Roman battle in Spain",
-        "link": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars",
-        "pubDate": "Thu, 03 Dec 2026 22:18:39 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/zo8rBVH46S8vSmWEbbhAvU-1920-80.png",
-        "summary": "Archaeologists have unearthed the skulls of 390 young men and 22 horses from beneath a Roman amphitheater in Cartagena, Spain. The bones are likely the macabre remains of a battle between the Romans and Carthaginians in the Second Punic War, according to the Cartagena City Council."
-      },
-      {
-        "title": "The brain cells of baby squid grow in an unexpected place, study finds",
-        "link": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
-        "pubDate": "Thu, 03 Dec 2026 20:41:30 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/oKUSH4TVF6bTJ5i8eGnyfL-1920-80.jpg",
-        "summary": "A mysterious pair of organs located behind baby squid's eyes help their brains grow more than 200-fold within months of hatching, a new study finds."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [

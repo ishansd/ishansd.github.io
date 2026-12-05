@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 02:49:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:38:39 +0000</lastBuildDate>
+    <item>
+      <title>Polar bear mom with her cub.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg</guid>
+      <pubDate>5 DECEMBER 2026</pubDate>
+      <description>Polar bear mom with her cub. (National Geographic/Bertie Gregory)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Specialist guide, Mike Reimer and host, Bertie Gregory,...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg</guid>
       <pubDate>4 DECEMBER 2026</pubDate>
       <description>Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>The Azores, an archipelago of nine lush islands, were...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg</guid>
       <pubDate>3 DECEMBER 2026</pubDate>
       <description>The Azores, an archipelago of nine lush islands, were... (National Geographic/Light &amp; Shadow GmbH)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Boat overlooking a sunrise on the Mekong River.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/4</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg</guid>
-      <pubDate>2 DECEMBER 2026</pubDate>
-      <description>Boat overlooking a sunrise on the Mekong River. (NHNZ Worldwide Ltd/Liam Davies)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18309.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
