@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:10:02.960744+00:00",
+  "updatedAt": "2026-12-06T11:33:29.297389+00:00",
   "hero": {
     "apod": {
       "title": "MESSENGER’s First Day",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+        "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+        "pubDate": "Sun, 06 Dec 2026 03:26:31 GMT",
+        "image": "https://i.guim.co.uk/img/media/7b5ad73d48ee55c89601c4c082d1ea5a7b4129ad/582_982_2063_1651/master/2063.jpg?width=700&quality=85&auto=format&fit=max&s=b1dfd0e04f808927f6a72096abf5330d",
+        "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjithkumar said. “Search operations to locate the tiger that went missing ... are being carried out intensively,” he said. Continue reading..."
+      },
+      {
         "title": "Country diary: Dormice v datacentre? I know which side I’m on | Gwyneth Lewis",
         "link": "https://www.theguardian.com/environment/2026/dec/05/country-diary-dormice-v-datacentre-i-know-which-side-im-on",
         "pubDate": "Sat, 05 Dec 2026 05:30:17 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Wed, 02 Dec 2026 19:00:28 GMT",
         "image": "https://i.guim.co.uk/img/media/a7bf1f514c3669088961281a8bbe92202457574e/1017_0_10171_8137/master/10171.jpg?width=700&quality=85&auto=format&fit=max&s=5331d7c55ffa997c0ba0f2a42bc64478",
         "summary": "Nonprofit buys Wooleen Station after biggest sum of money given by UK philanthropy for Australian conservation An area of Australian outback larger than Rome is to become a sanctuary for endangered wildlife after a multimillion dollar donation by a UK-based family. Wooleen Station, a nature-rich expanse of 1,289 sq km (498 sq miles) of red sand, rocks, seasonal wetlands and arid grassland in the Murchison bioregion of Western Australia, has been bought by Australian Wildlife Conservancy (AWC) thanks to the biggest ever sum of money given by UK philanthropy towards Australian conservation. Continue reading..."
-      },
-      {
-        "title": "How embracing my inner data nerd helped me spot barn owls in West Sussex",
-        "link": "https://www.theguardian.com/travel/2026/dec/02/spotting-barn-owls-west-sussex-birding-apps",
-        "pubDate": "Wed, 02 Dec 2026 07:00:24 GMT",
-        "image": "https://i.guim.co.uk/img/media/061ae794f2e0779ce4e7bd281c222bcd1fc29a59/1703_351_3216_2573/master/3216.jpg?width=700&quality=85&auto=format&fit=max&s=88d519aa2c3bd8a616c78aea40bfdf43",
-        "summary": "I used birding and citizen science apps to increase my chances of tracking down an elusive owl in the south of England We sploshed up the muddy hill towards the owl house in torrential rain, on the off-chance a bird was braving the storm. The wind was roaring, and Storm Boelo’s gusts pushed us around while we looked up at the scaled-down barn, perched on wooden stilts. The tiny dwelling may or may not have been sheltering the reason for our trip. But nothing in its right mind would be out in this weather. We gave up and headed back to our own shelter. My partner had never seen an owl in the wild, so for his recent birthday I set out to change that. I knew barn owls were more often seen in the morning and evening, so I thought focusing on that particular species would give us our best chance of an autumnal view. Barn owls’ mainly nocturnal habits mean it’s hard to establish how many there are in the UK. Although officially on the “green list of least conservation concern”, numbers are estimated to have dropped drastically since the early 20th century and there hasn’t been a national barn owl survey since 1997. There are an estimated 10,000 breeding pairs in the UK and RSPB maps suggest they reside across most of England and Wales. Continue reading..."
       }
     ],
     "mongabay": [
@@ -374,6 +374,13 @@
     ],
     "bing": [
       {
+        "title": "Storybook panorama",
+        "link": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
+        "pubDate": "2026-12-06",
+        "image": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)"
+      },
+      {
         "title": "Life along the water's edge",
         "link": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0800%22",
         "pubDate": "2026-12-05",
@@ -421,19 +428,20 @@
         "pubDate": "2026-11-29",
         "image": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)"
-      },
-      {
-        "title": "Bridges through time",
-        "link": "https://www.bing.com/search?q=Prague+bridges&form=hpcapt&filters=HpDate%3a%2220261128_0800%22",
-        "pubDate": "2026-11-28",
-        "image": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "These brown bear cubs are just four months old and for...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6",
+        "pubDate": "6 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18317.ThumbL.jpg",
+        "summary": "These brown bear cubs are just four months old and for... (National Geographic/Light & Shadow GmbH)",
+        "credit": "National Geographic/Light & Shadow GmbH"
+      },
+      {
         "title": "Polar bear mom with her cub.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6",
         "pubDate": "5 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg",
         "summary": "Polar bear mom with her cub. (National Geographic/Bertie Gregory)",
@@ -441,19 +449,11 @@
       },
       {
         "title": "Specialist guide, Mike Reimer and host, Bertie Gregory,...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6",
         "pubDate": "4 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg",
         "summary": "Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)",
         "credit": "National Geographic/Rick Smith"
-      },
-      {
-        "title": "The Azores, an archipelago of nine lush islands, were...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5",
-        "pubDate": "3 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg",
-        "summary": "The Azores, an archipelago of nine lush islands, were... (National Geographic/Light & Shadow GmbH)",
-        "credit": "National Geographic/Light & Shadow GmbH"
       }
     ]
   },
@@ -462,16 +462,23 @@
       {
         "title": "Five celestial events to look out for this winter",
         "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 06 Dec 2026 00:49:54 GMT",
+        "pubDate": "Sun, 06 Dec 2026 09:49:06 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
         "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter."
       },
       {
         "title": "Meet the goats soft-launching Scottish-grown cashmere",
         "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 05 Dec 2026 22:37:56 GMT",
+        "pubDate": "Sun, 06 Dec 2026 08:02:46 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cf/live/21cd1f00-ed7a-11f1-b51d-fbf7c298adc7.jpg",
         "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
+      },
+      {
+        "title": "'An extraordinary year' for UK weather",
+        "link": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 06 Dec 2026 06:25:01 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal."
       },
       {
         "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
@@ -486,20 +493,13 @@
         "pubDate": "Fri, 04 Dec 2026 14:52:51 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
         "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof."
-      },
-      {
-        "title": "'I can't go home', Nepal flood survivor recalls",
-        "link": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 11:37:49 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28f6/live/286950f0-efd1-11f1-99b6-a35a62fa4264.png",
-        "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
         "title": "Hits, misses and hidden gems - the games that made 2026",
         "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 06 Dec 2026 00:37:46 GMT",
+        "pubDate": "Sun, 06 Dec 2026 10:17:43 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
         "summary": "These are the games that caught our attention, and what they told us about the wider video game industry."
       },
@@ -534,6 +534,20 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
+        "link": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
+        "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/HsWSuYG7p4KSPMXMqMHE2b-1920-80.jpg",
+        "summary": "On Wednesday (Dec. 2), the European Space Agency (ESA) released its largest, most comprehensive map of the Milky Way ever — a staggering dataset charting the motions of 2.8 billion stars, courtesy of the Gaia space telescope ."
+      },
+      {
+        "title": "How many black holes are in the Milky Way?",
+        "link": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
+        "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/Nrq9EdQqhYjCe932B7jnnV-1920-80.jpg",
+        "summary": "Black holes are among the most powerful objects sculpting our cosmos, and yet their existence first emerged from a simple pen-and-paper calculation."
+      },
+      {
         "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
         "link": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
         "pubDate": "Sat, 05 Dec 2026 16:30:00 +0000",
@@ -553,20 +567,6 @@
         "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/iKWzpuj4vmHVBUfPz7U8aT-1920-80.jpg",
         "summary": "Royal tombs and a cremation shaft at two Maya cities in Guatemala give new indications of their ties to the imperial state of Teotihuacan , hundreds of miles away in what's now central Mexico."
-      },
-      {
-        "title": "Why can't rodents vomit?",
-        "link": "https://www.livescience.com/animals/land-mammals/why-cant-rodents-vomit",
-        "pubDate": "Sat, 05 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/kepoXfNcu6v5tiRNAvGpeM-1920-80.jpg",
-        "summary": "In the animal kingdom, vomiting evolved as a way to protect species from harmful substances. Vomiting-like behavior has been seen in fish, frogs, crocodiles, birds and various mammals, including humans, monkeys, dogs, cats and elephants."
-      },
-      {
-        "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
-        "link": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
-        "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/gNGvGvkWGrqVQCiZPBWGKW-1920-80.jpg",
-        "summary": "Artificial intelligence is remarkable in many ways, but it can't reason or think like a human being. It relies entirely on what we give it — human inputs and training data. Once it gets a prompt, it uses that data to predict patterns and return the most likely response. Give it a small task, and it can break down that goal into smaller subtasks and work through them to reach it."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [

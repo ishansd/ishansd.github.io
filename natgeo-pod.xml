@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 02:10:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:33:51 +0000</lastBuildDate>
+    <item>
+      <title>These brown bear cubs are just four months old and for...</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18317.ThumbL.jpg</guid>
+      <pubDate>6 DECEMBER 2026</pubDate>
+      <description>These brown bear cubs are just four months old and for... (National Geographic/Light &amp; Shadow GmbH)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18317.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Polar bear mom with her cub.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg</guid>
       <pubDate>5 DECEMBER 2026</pubDate>
       <description>Polar bear mom with her cub. (National Geographic/Bertie Gregory)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Specialist guide, Mike Reimer and host, Bertie Gregory,...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg</guid>
       <pubDate>4 DECEMBER 2026</pubDate>
       <description>Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The Azores, an archipelago of nine lush islands, were...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/5</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg</guid>
-      <pubDate>3 DECEMBER 2026</pubDate>
-      <description>The Azores, an archipelago of nine lush islands, were... (National Geographic/Light &amp; Shadow GmbH)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18311.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
