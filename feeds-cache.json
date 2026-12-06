@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:33:29.297389+00:00",
+  "updatedAt": "2026-12-06T20:03:58.101506+00:00",
   "hero": {
     "apod": {
       "title": "MESSENGER’s First Day",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "‘Dying a silent death’: the lotus flowers are back in Kashmir’s Wular Lake – so why are other species struggling?",
+        "link": "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe",
+        "pubDate": "Sun, 06 Dec 2026 12:00:55 GMT",
+        "image": "https://i.guim.co.uk/img/media/17a3124f5753d2dbd84c8cc99d29bee804b9d7b1/1082_0_4219_3376/master/4219.jpg?width=700&quality=85&auto=format&fit=max&s=6deae751cb52074700b7a653dd86f9f6",
+        "summary": "The return of the plants appeared to herald the success of a programme to restore the lake. But beneath the blooms, a different story is unfolding On summer mornings in Indian-administered Kashmir, Abdul Khaliq, 68, would row his boat across Wular Lake’s lotus covered waters. Pink flowers rose above the water as he navigated between their broad green leaves, heading out to harvest lotus stems. Then the lotus disappeared. So did much of the lake’s open water. Continue reading..."
+      },
+      {
         "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
         "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
         "pubDate": "Sun, 06 Dec 2026 03:26:31 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Wed, 02 Dec 2026 19:18:29 GMT",
         "image": "https://i.guim.co.uk/img/media/d22ff260f7145250cb875b278929b31b370e2dec/974_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=c1d97b2ec039e3a978de2f1a64a8ea64",
         "summary": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourge Get our breaking news email , free app or daily news podcast Beachgoers have long been able to monitor conditions at their favoured splashing grounds. Water quality, wind speed, swell: there’s an app for that. Now, researchers have built another platform to help swimmers predict the painful scourge that is the bluebottle. Continue reading..."
-      },
-      {
-        "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
-        "pubDate": "Wed, 02 Dec 2026 19:00:28 GMT",
-        "image": "https://i.guim.co.uk/img/media/a7bf1f514c3669088961281a8bbe92202457574e/1017_0_10171_8137/master/10171.jpg?width=700&quality=85&auto=format&fit=max&s=5331d7c55ffa997c0ba0f2a42bc64478",
-        "summary": "Nonprofit buys Wooleen Station after biggest sum of money given by UK philanthropy for Australian conservation An area of Australian outback larger than Rome is to become a sanctuary for endangered wildlife after a multimillion dollar donation by a UK-based family. Wooleen Station, a nature-rich expanse of 1,289 sq km (498 sq miles) of red sand, rocks, seasonal wetlands and arid grassland in the Murchison bioregion of Western Australia, has been bought by Australian Wildlife Conservancy (AWC) thanks to the biggest ever sum of money given by UK philanthropy towards Australian conservation. Continue reading..."
       }
     ],
     "mongabay": [
@@ -534,6 +534,13 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
+        "link": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs",
+        "pubDate": "Sun, 06 Dec 2026 13:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/u6TCqA6efLBnYY3Lv5BzjK-1920-80.jpg",
+        "summary": "With age, human eggs become more prone to chromosomal errors, which lower the chances of pregnancy. Now, scientists have invented a molecular \"glue\" that they say could potentially help restore the vitality of aged eggs and thus boost fertility."
+      },
+      {
         "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
         "link": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
         "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
@@ -560,13 +567,6 @@
         "pubDate": "Sat, 05 Dec 2026 14:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/vXBur5ecZBykYitJsKTreR-1920-80.jpg",
         "summary": "An ancient rift system beneath Botswana is being reactivated, a new finds. The rift has been dormant for more than 100 million years and is reawakening in one of the most geologically stable parts of Africa."
-      },
-      {
-        "title": "'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
-        "link": "https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala",
-        "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/iKWzpuj4vmHVBUfPz7U8aT-1920-80.jpg",
-        "summary": "Royal tombs and a cremation shaft at two Maya cities in Guatemala give new indications of their ties to the imperial state of Teotihuacan , hundreds of miles away in what's now central Mexico."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
