@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:04:24.379581+00:00",
+  "updatedAt": "2026-12-06T02:10:02.960744+00:00",
   "hero": {
     "apod": {
       "title": "MESSENGER’s First Day",
@@ -460,6 +460,20 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Five celestial events to look out for this winter",
+        "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 06 Dec 2026 00:49:54 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
+        "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter."
+      },
+      {
+        "title": "Meet the goats soft-launching Scottish-grown cashmere",
+        "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 05 Dec 2026 22:37:56 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cf/live/21cd1f00-ed7a-11f1-b51d-fbf7c298adc7.jpg",
+        "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
+      },
+      {
         "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
         "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sat, 05 Dec 2026 10:09:33 GMT",
@@ -479,23 +493,23 @@
         "pubDate": "Fri, 04 Dec 2026 11:37:49 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28f6/live/286950f0-efd1-11f1-99b6-a35a62fa4264.png",
         "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home."
-      },
-      {
-        "title": "Dolphin sightings hit record levels off west coast of Scotland",
-        "link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 11:36:23 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba29/live/315c4880-efd5-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides."
-      },
-      {
-        "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-        "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 06:28:28 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
-        "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Hits, misses and hidden gems - the games that made 2026",
+        "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 06 Dec 2026 00:37:46 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+        "summary": "These are the games that caught our attention, and what they told us about the wider video game industry."
+      },
+      {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 05 Dec 2026 20:56:26 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+        "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+      },
       {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
@@ -516,20 +530,6 @@
         "pubDate": "Sat, 05 Dec 2026 07:48:33 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
         "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
-      },
-      {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 05 Dec 2026 02:08:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-      },
-      {
-        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 21:14:42 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
       }
     ],
     "https://www.livescience.com/feeds/all": [
