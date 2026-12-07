@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T02:20:48.599549+00:00",
+  "updatedAt": "2026-12-07T12:53:27.855505+00:00",
   "hero": {
     "apod": {
-      "title": "MESSENGER’s First Day",
-      "date": "2026-12-05",
-      "explanation": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011 , during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet . The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet’s 75 degrees East longitude meridian . After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter’s pioneering exploration of the rocky terrestrial world.",
+      "title": "Deep Andromeda",
+      "date": "2026-12-07",
+      "explanation": "What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy . To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core , and spiral arms traced by clouds of bright blue stars . The featured image of Andromeda may look unfamiliar, though, because it is so deep — taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy . Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda.",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -84,6 +84,13 @@
     ],
     "earth": [
       {
+        "title": "A Greener Anatahan",
+        "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+        "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg?w=2048&h=1439&fit=clip",
+        "summary": "Science Earth Observatory A Greener Anatahan Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search December 21, 2025 In May 2003, an astronaut on the International Space Station photographed brown ash pouring from Anatahan, a remote volcano in the Northern Mariana Islands, during its first documented eruption in historical times. More than two decades later, another astronaut aboard the station photographed the island again, this time when it was quiet and green."
+      },
+      {
         "title": "Major Storm Soaks Southern California",
         "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
         "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
@@ -145,13 +152,6 @@
         "pubDate": "Tue, 24 Nov 2026 05:01:00 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima’s-beach/iwojima_oli2_20261026.jpg",
         "summary": "Science Earth Observatory Eruption Extends Iwo Jima’s… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search October 26 November 11 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison October 26 November 11 NASA Earth Observatory/Michala Garrison NASA Earth Observatory/Michala Garrison October 26 November 11 Curtain Toggle 2-Up A volcanic eruption in the shallows near Iwo Jima has extended the Japanese island’s famed black sand beaches, at least temporarily."
-      },
-      {
-        "title": "Laser Focus at the Top of the World",
-        "link": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-        "pubDate": "Mon, 23 Nov 2026 05:01:00 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730.jpg?w=1440&h=960&fit=clip",
-        "summary": "Science Earth Observatory Laser Focus at the Top of the… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search The Ny-Ålesund Geodetic Observatory is located on the west coast of Spitsbergen, an island in Norway’s Svalbard archipelago, shown in this image acquired with the OLI (Operational Land Imager) on Landsat 9 on July 30, 2026. NASA Earth Observatory/Lauren Dauphin More than 60 years ago, scientists at NASA’s Goddard Space Flight Center aimed a laser skyward and fired a pulse of light at an orbiting satellite equipped with special reflectors. By measuring the time it took for the light to return, they demonstrated a new, more precise method for tracking satellites."
       }
     ],
     "astronomy": [
@@ -230,6 +230,20 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Could wild beavers be reintroduced to a post-industrial landscape in Wigan?",
+        "link": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan",
+        "pubDate": "Mon, 07 Dec 2026 06:00:15 GMT",
+        "image": "https://i.guim.co.uk/img/media/ee3d25084c2efbef96d8bf6cdbc811357ec6af5b/710_0_7066_5656/master/7066.jpg?width=700&quality=85&auto=format&fit=max&s=d1551ddc59f11eebafa4fc9b834e86bd",
+        "summary": "Council and conservation bodies say their proposal for former site of Bickershaw colliery would help tackle flooding and encourage biodiversity The small group huddled against the rain in waterproofs and wellies seems out of place on the edge of the neat, modern housing estate. After a brief chat and handshakes, they head down a muddy path, and the houses, driveways and cars give way to an eerie post-industrial landscape. Towering slag heaps are being slowly reclaimed by silver birch; reedbeds colonise long-flooded coalmines and birds flit from tree to tree through the drizzle. Continue reading..."
+      },
+      {
+        "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
+        "link": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe",
+        "pubDate": "Mon, 07 Dec 2026 06:00:18 GMT",
+        "image": "https://i.guim.co.uk/img/media/9536c34af4396b4a3b731e8a1ac1c264d1535ddb/0_7_7796_6237/master/7796.jpg?width=700&quality=85&auto=format&fit=max&s=21ae50c9895bbce21e849e117caf3fe1",
+        "summary": "Every year Oslo fells a giant spruce for Trafalgar Square. But as bark beetles spread through Europe’s warming forests, how long can the tradition survive? A few steps into Oslomarka forest, fresh snow crunching underfoot, nature offers its own gaudy Christmas decoration: bright red guelder rose berries tangled in the needles of a young Norway spruce, sparkling in the low winter sun. Elk tracks vanish between the conifers. Goldcrests call from the treetops, their high-pitched “tse-tse-tse” barely audible, and somewhere out of sight capercaillies roost. Continue reading..."
+      },
+      {
         "title": "‘Dying a silent death’: the lotus flowers are back in Kashmir’s Wular Lake – so why are other species struggling?",
         "link": "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe",
         "pubDate": "Sun, 06 Dec 2026 12:00:55 GMT",
@@ -284,23 +298,44 @@
         "pubDate": "Thu, 03 Dec 2026 07:00:43 GMT",
         "image": "https://i.guim.co.uk/img/media/d37dbe8666c2512bb2f2d66b711c9a0b813e5c69/327_0_1350_1080/master/1350.png?width=700&quality=85&auto=format&fit=max&s=7a4485190e78f3c544cec812e720488c",
         "summary": "Gabriela Osio Vanden and Jack Weisman’s documentary tracks the bears that are being driven into human settlements as the ice recedes This beautifully photographed documentary from the Canadian husband-and-wife film-makers Gabriela Osio Vanden and Jack Weisman is about a dysfunctional phenomenon in the Canadian Arctic: the “nuisance” polar bear. It is developed from the directors’ earlier award-winning short of the same title. Their film is set partly in the remote town of Churchill, Manitoba – North America’s polar bear capital – and the nearby Inuit community of Arviat. It is narrated by an Inuit local, Mike Tunalaaq Gibbons, who towards the film’s end reveals his own intimately emotional connection to this subject. Polar bears are now the coalmine-canary of global warming. As the ocean temperature climbs, the ice floes are later and later in arriving, and polar bears spend more time on land, hunting for food. So they have more aggressive and/or traumatised encounters with humans; hunting polar bears has long been a fact of life, but this is now more closely restricted by licensing, despite the fact that there seem to be more of them. Eco-tourists in Manitoba who yearn to see one are encouraged to believe in a kind of polar-bear exceptionalism: that the snowy-white bears are exotically different and more to be prized than brown bears or grizzlies, despite being just as dangerous. Continue reading..."
-      },
-      {
-        "title": "‘We were told it was impossible’: world’s largest wildlife crossing opens in Los Angeles",
-        "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
-        "pubDate": "Thu, 03 Dec 2026 01:31:42 GMT",
-        "image": "https://i.guim.co.uk/img/media/473ed08fb596f205581cf5febaa7e8577f9b755e/472_0_5413_4333/master/5413.jpg?width=700&quality=85&auto=format&fit=max&s=f6f0b6631ef3568cbde74f1e82883b88",
-        "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of Los Angeles. Though the traffic lay just a few feet below, it was hard to hear the roar of cars. The setting was quiet, even idyllic, as a ribbon was cut to officially open the Wallis Annenberg wildlife crossing. The bridge is the largest and most advanced wildlife crossing of its kind in the world. It’s the culmination of a years-long effort to connect two parts of the Santa Monica mountain range bisected by one of the nation’s busiest roadways, allowing wildlife – from the region’s famous mountain lions to coyotes and insects – safe passage across a concrete river of cars. Continue reading..."
-      },
-      {
-        "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
-        "pubDate": "Wed, 02 Dec 2026 19:18:29 GMT",
-        "image": "https://i.guim.co.uk/img/media/d22ff260f7145250cb875b278929b31b370e2dec/974_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=c1d97b2ec039e3a978de2f1a64a8ea64",
-        "summary": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourge Get our breaking news email , free app or daily news podcast Beachgoers have long been able to monitor conditions at their favoured splashing grounds. Water quality, wind speed, swell: there’s an app for that. Now, researchers have built another platform to help swimmers predict the painful scourge that is the bluebottle. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Photos: Thousands of small fires worsen winter fog in Nepal",
+        "link": "https://news.mongabay.com/short-article/2026/12/photos-thousands-of-small-fires-worsen-winter-fog-in-nepal/",
+        "pubDate": "07 Dec 2026 12:09:59 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07120340/CV_Black_Carbon_Nepal_39_banner-768x512.jpg",
+        "summary": "Every winter, a dense gray fog hangs in the air over Nepali villages along the Indo-Gangetic Plain south of the Himalayas. A naturally occurring humid fog clings to black carbon particles billowing up from thousands of small fires that residents across the region light to keep warm, burn crop residue and fire brickmaking kilns. Over the last several years, the winter fog has lasted longer and become more polluted. Nepal-based photographer Nabin Baral, in collaboration with the Clean Air Fund and Climate Visuals, documented the causes and impacts of the haze in the country’s southern Terai region. Here, the fog has become one of the most urgent health and environmental challenges. Thick fog blocks sunlight, causing temperatures to also drop. Residents then use more fire to keep warm, which causes more polluted fog, fueling a feedback loop. The result is winter days that are increasingly foggy and cold. A 2025 World Bank report found that the Terai region has experienced an increase in the number of days with winter fog that appear to be connected to air pollution. “Before, the fog used to [last a] maximum [of] one week,” Baral told Mongabay by phone, adding that older residents are aware of this change and told him that, decades ago, the fog used to clear away much faster. “But these days, last year, the winter fog remained nearly for one month. So there is no sun for one month.” In winter months, early-morning temperatures can drop to around 5° Celsius (41°…This article was originally published on Mongabay"
+      },
+      {
+        "title": "First GPS-tracked baby condor",
+        "link": "https://news.mongabay.com/short-article/2026/12/first-gps-tracked-baby-condor/",
+        "pubDate": "07 Dec 2026 11:49:44 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07115117/Mongabay_Thumbnail_BbayCondor_Featured-1-338x512.jpg",
+        "summary": "An Andean condor chick researchers have named Uchuy has become the first wild condor in Peru to receive a satellite GPS transmitter while still in its nest. The tracking device will reveal when he takes his first flight, where he travels, and the threats he faces as he learns to survive. Researchers say they hope the data will uncover critical nesting areas, identify dangers like poisoning and power lines, and answer long-standing questions about the early life stages of this enigmatic speciesThis article was originally published on Mongabay"
+      },
+      {
+        "title": "Botswana’s trophy hunting quotas for elephants are unsustainable, new study suggests",
+        "link": "https://news.mongabay.com/2026/12/botswanas-trophy-hunting-quotas-for-elephants-are-unsustainable-new-study-suggests/",
+        "pubDate": "07 Dec 2026 10:11:49 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110202/EWB-BW-ele-bulls7-photo-credit-K.Landen-scaled-1-768x512.jpg",
+        "summary": "Elephant trophy hunting in Botswana is unsustainable because it is leading to the killing of mature male elephants that can only be replaced by animals that migrate into hunting concessions from protected areas, a new study suggests. At 140,000, Botswana’s elephant population is stable and growing. The authorities set the 2026 trophy hunting quota at 415, or 0.3% of the population. But aerial survey data collected in 2018 and 2022 estimated 45,000 elephants – or a third of the total population – were in hunting concessions at the time of the surveys. Researchers say a large proportion of the 415 elephants targeted within those hunting areas will be bulls aged 30 and over – and they are a rare subset of the population that’s hard to replace. “Hunters are not removing animals randomly from a population of 45,000,” veteran elephant biologist and study co-author Mike Chase told Mongabay. “They are selectively removing animals from a limited pool of perhaps only a few thousand mature bulls and from a much smaller pool of exceptional, large-tusked individuals.” In Botswana, 88% of concessions (designated zones where hunting rights are allocated to communities or safari operators) directly border areas where elephant hunting is prohibited, including protected and photographic tourism areas, said the study’s authors. “Most of the boundaries between the hunting areas and the non-hunting areas are just lines on a map, and elephants cross those freely every day,” ecologist Scott Schlossberg, corresponding author of the study published in PeerJ, told Mongabay. Elephants in…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Indonesia’s river dolphins face steep decline, but conservation actions may show promise: Study",
+        "link": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
+        "pubDate": "07 Dec 2026 07:00:31 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04161658/c.-BANNER-%C2%A9-Stephan-Walgenbach-2-original-768x512.jpg",
+        "summary": "In June 2025, while surveying Borneo’s Mahakam River for rare Irrawaddy dolphins, marine biologist Danielle Kreb spotted one hunting. Then, a hulking coal barge passed. The dolphin gave chase, spitting water at the boat. “He seemed kind of pissed off,” Kreb told Mongabay in a video call. “I couldn’t give another explanation for that behavior.” Ship traffic is one of many threats faced by Irrawaddy dolphins (Orcaella brevirostris), called pesut in Indonesian, as their numbers dwindle. In a new study analyzing 18 years of observations, Kreb and her colleagues found that the dolphin population in the Mahakam River, in Indonesian Borneo, declined by a quarter, from 84 individuals in 2005 to just 63 in 2023. Irrawaddy dolphins inhabit coastal areas across the Indo-Pacific as well as three rivers: the Irrawaddy in Myanmar, the Mekong between Cambodia and Laos, and the Mahakam. Across their range, the species is listed as endangered. Isolated riverine populations face an even graver situation. The most recent assessment, in 2008, listed the Mahakam River subpopulation as critically endangered, threatened predominantly by fishing, as well as shipping, mining, agriculture, industrial pollution, dams, and climate change. The new study led by Kreb provides insights into how many remain in the river, and what might help prevent their extinction. “It’s best practice: really, really fine work, and an amazing 20 years of data,” Helene Marsh, a conservation biologist at James Cook University in Australia, who wasn’t involved in the study, told Mongabay over Zoom. “You couldn’t get a better…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+        "link": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+        "pubDate": "07 Dec 2026 03:07:11 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/06164533/IMG_0119-768x512.jpg",
+        "summary": "MAE SAI, Thailand — In an effort to curb the flow of river pollution stemming from unregulated mining sites in Myanmar, the Thai government has announced a ban on the export of four chemicals used in rare earth mining. The ban declared on Dec.1 applies to 15 Thai districts bordering Myanmar. The four chemicals — ammonium nitrate, ammonium sulphate, oxalic acid and sulfuric acid — are among the top ingredients for leachate solutions, which mining companies inject into the ground as part of the in-situ leaching process favored by rare earth miners in Myanmar. Many of these chemicals have other uses, such as in agriculture. Since the February 2021 coup in Myanmar, Thailand has exported mining chemicals to Myanmar including ammonium sulphate worth 631 million baht ($18.6 million), ammonium nitrate worth 478 million baht ($14.1 million), sulfuric acid worth 11.4 million baht (roughly $339,000) and oxalic acid worth 1.3 million baht (almost $39,000), according to data from the Thai Customs Department. The export ban is the latest move from Thailand as it grapples with a steady flow of toxic chemicals from mining sites in Myanmar that have contaminated at least six transboundary rivers: the Kok, Sai and Ruak rivers, which feed into the Mekong; along with the Salween, the Kraburi and the Mekong River itself. Results published by Thailand’s Pollution Control Department on Nov. 6 revealed arsenic levels of 0.25 milligrams per liter in the Sai River which flows into Thailand via Chiang Rai province’s Mae Sai district. The results are…This article was originally published on Mongabay"
+      },
       {
         "title": "World Soil Day: Sustainability for the soil that sustains us",
         "link": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
@@ -335,44 +370,16 @@
         "pubDate": "04 Dec 2026 16:53:20 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03082725/Image-4-Silke_Stuckenbrock_DSC4035-768x512.jpg",
         "summary": "AUSTRALIA — Roughly 44,000 sable shearwaters breed on Lord Howe Island in Australia’s Tasman Sea, a protected white-sand tropical paradise. The females lay a single egg in an underground burrow, in the island’s banyan tree and Kentia palm forests. For three months, both parents feed their chick underground, regurgitating food gleaned on foraging trips. Then, cued by instinct, the adults leave for their faraway winter habitat in the Sea of Japan. A week or two later, under the cover of darkness, the chicks emerge from their burrows and prepare to fledge. They have never seen the moon, trees, the ocean, or even each other, and they are curious — especially drawn to researchers from the Adrift Lab who have come to the colony as part of a long-term study on this species. Drawn to the researchers’ headlamps, they toddle over to investigate. “They literally bump into me. I’ll be in the middle of processing one bird that’s in a bag, and I’ll have three more lined up,” Jennifer Lavers, a researcher at the Adrift Lab, told Mongabay. “It’s absolutely so heartwarmingly beautiful.” Adrift Lab is a research cooperative that focuses on seabirds and marine plastic pollution. Bird in hand, Lavers and her team take a series of basic measurements, recording the size of each chick’s wings, head and bill, and logging its weight. Then they cinch a numbered metal band around its leg, and, ever so carefully, they slide a flexible silicone tube down its throat, pumping in water until…This article was originally published on Mongabay"
-      },
-      {
-        "title": "A family-loving desert lizard finds protection in Indigenous-led conservation",
-        "link": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
-        "pubDate": "04 Dec 2026 16:35:30 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
-        "summary": "At sunset in Australia’s western deserts, an orange head pops out of a hole in the red sand. Below it, a tunnel runs about a meter down, some 3 feet, into cooler soil, and somewhere down there are its mate and kids. This orange guy is the great desert skink (Liopholis kintorei), known by many names across the desert, including tjakura, tjalapa, and mulyamiji. It’s listed as vulnerable under Australian law, and nearly all of the roughly 20 places where it’s still known to live are on land managed by Indigenous rangers, according to the NGO Indigenous Desert Alliance (IDA). “It’s a big, chunky, beautiful, orange-colored lizard, the color of the desert sand,” Rachel Paltridge, senior ecologist with the IDA, told Mongabay in a phone call. A family of great desert skinks (Liopholis kintorei), known by many names across the desert, including tjakura, tjalapa, and mulyamiji. Camera trap image courtesy of Indigenous Desert Alliance. The species is unusually social, with a family sharing one communal burrow: mom, dad, and the young from both last year and this year. The skinks come out around sunrise and sunset and feed mostly on termites. When predators come close, the father comes out and chases them off. “He protects his family, which is just really unusual for reptiles,” Paltridge said. The family also shares a latrine on top of the burrow. “You can tell a lot about who lives there from the tracks and scat,” Paltridge said. “The skink is talkedabout now as a…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Africa’s rarest birds just hatched in UK zoo",
-        "link": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
-        "pubDate": "04 Dec 2026 16:02:29 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160150/Mongabay_Thumbnail_RareChick_Featured-338x512.jpg",
-        "summary": "Five secretary bird chicks just hatched at the UK’s @chesterzoo for the very first time. This highly endangered species is one of Africa’s rarest birds… and this landmark breeding breakthrough is great news for the future of the species.This article was originally published on Mongabay"
-      },
-      {
-        "title": "Lagos data centers tap strained aquifers as millions struggle for clean water",
-        "link": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/",
-        "pubDate": "04 Dec 2026 15:44:45 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04122747/7.-Lagos-ocean-_-Stefan-Lovgren-768x512.jpeg",
-        "summary": "LAGOS — In Lekki Phase 1, one of Lagos’s wealthiest neighborhoods, Kabir Hassan has no public water connection. The borehole in his uncle’s compound, where the 27-year-old policy researcher lives, brings up water with “ground particles moving in it.” He runs it through a filter and adds chlorine to the storage tank twice a month, but still won’t drink this water. Instead, he buys bottled water. “Maybe [the boreholes] don’t go deep enough to give us clean water,” he says. Hassan’s situation is common. Lagos, one of Africa’s most populous cities, isn’t short of freshwater in principle: the Ogun River and others flow through Lagos state toward the coast, and the city sits on top of large groundwater aquifers. But little of that water reaches homes through pipes. Investment in water infrastructure has lagged far behind the city’s growth for decades. Those who can afford it drill boreholes, but the water usually needs treatment, and most people still buy bottled water to drink, or buy from vendors at considerable cost. Along the coast, the sea is a threat rather than a resource: heavy pumping has drawn saltwater into the aquifers beneath the Lekki Peninsula. Now a new and potentially thirsty industry is moving in. Data centers are warehouses of computer servers that store and process the data behind banking apps, streaming, cloud services, and, increasingly, artificial intelligence. Their size is measured in megawatts, the maximum electricity their servers are designed to consume. Nearly all of that electricity ends up as…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Sri Lanka’s wild elephants’ social networks are fracturing. Researchers say it’s a warning sign",
-        "link": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
-        "pubDate": "04 Dec 2026 15:33:59 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04151220/0.-Elephant-herd-in-scenic-udawalawe-national-park-c-Mevan-Piyasena-2-1-768x512.jpg",
-        "summary": "COLOMBO – Across the windswept grasslands and scrub forests of Sri Lanka’s Udawalawe National Park, small herds of Asian elephants (Elephas maximus) move quietly against the backdrop of the Udawalawe Reservoir. To a visitor driving in a safari jeep, the scene feels timeless as mothers nudge their calves, subadults graze on lush grasses, and solitary bulls move along the reservoir banks. Yet beneath this tranquil appearance, one of Asia’s most closely watched elephant populations has undergone a silent and unprecedented transformation. A landmark 12-year study published in November highlights how the elephant society in Udawalawe has crossed a critical “social tipping point”, describing how accumulated losses of individual females have broken long-established social bonds, causing once expansive, interconnected communities to fragment into smaller, isolated clusters. “On the surface, it would appear nothing had changed,” says study co-author Shermin de Silva, an assistant professor of University of California San Diego and the founder of conservation organization Trunks & Leaves, a conservation organization. “Fast forward a little over a decade later, and we would still see the elephants going about their business as they always had. But looks can be deceptive, and only a long-term perspective would reveal the surprising transformation that had taken place,” de Silva says. Renata, a member of Udawalawe’s once-large group, simultaneously nurses her calves, aged one and four years, in 2016. An unusual and nutritionally demanding behavior, all three appear undernourished and the group has since lost several prime-age adult females. Image courtesy of UWERP. Crossing demographic and…This article was originally published on Mongabay"
-      },
-      {
-        "title": "In search of Iran’s elusive cheetah, author Ric Edelman explores the human side of conservation",
-        "link": "https://news.mongabay.com/2026/12/in-search-of-irans-elusive-cheetah-author-ric-edelman-explores-the-human-side-of-conservation/",
-        "pubDate": "04 Dec 2026 14:47:16 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094703/e.-AP62547418622-cheetah-768x512.jpg",
-        "summary": "Across three trips to Iran, the big cat that conservationist and author Ric Edelman was tracking remained elusive. The Asiatic cheetah (Acinonyx jubatus venaticus) is, after all, an exceptionally rare subspecies. Researchers estimate no more than 30 live in Iran’s wildlife preserves — or anywhere else. So it’s not surprising that Edelman and his partner, Nigel Hughes, only laid eyes on a few signs of the animal — some desiccated droppings and a few golden wisps of fur snatched by a scrubby bush in the stark semidesert of northern Iran where a cheetah had marked its territory. Yet even that affirmation of the cat’s presence “seemed a miracle,” Edelman told Mongabay. Its ghost-like presence infuses the scenes of his recent novel, Cheetah: Caught in Conflict, published March 10 by Softwood Books. On his third visit, Edelman spent time in small communities in Yazd province in central Iran and around Touran Biosphere Reserve in Semnan province farther north. He met the leaders of a poacher-to-ranger program and was guided by a ranger on a foray into what Edelman calls the “Iranian outback.” Through it all, he witnessed the daily lives of people in this harsh landscape as they benefit from a program designed to provide income-generating alternatives to poaching, mostly of the region’s Caspian red deer (Cervus elaphus maral) and other cheetah prey. There aren’t enough of the cats left to be quarry for poachers. But communities also must face the knock-on effects of Western sanctions, Iran’s geopolitical isolation and, now,…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "A day of infamy",
+        "link": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
+        "pubDate": "2026-12-07",
+        "image": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
+      },
       {
         "title": "Storybook panorama",
         "link": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-11-30",
         "image": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
-      },
-      {
-        "title": "Skimming the sea",
-        "link": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
-        "pubDate": "2026-11-29",
-        "image": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "Hudson Bay wolf pack howling.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/7",
+        "pubDate": "7 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18319.ThumbL.jpg",
+        "summary": "Hudson Bay wolf pack howling. (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "These brown bear cubs are just four months old and for...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/7",
         "pubDate": "6 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18317.ThumbL.jpg",
         "summary": "These brown bear cubs are just four months old and for... (National Geographic/Light & Shadow GmbH)",
@@ -441,24 +449,30 @@
       },
       {
         "title": "Polar bear mom with her cub.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/7",
         "pubDate": "5 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg",
         "summary": "Polar bear mom with her cub. (National Geographic/Bertie Gregory)",
         "credit": "National Geographic/Bertie Gregory"
-      },
-      {
-        "title": "Specialist guide, Mike Reimer and host, Bertie Gregory,...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6",
-        "pubDate": "4 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg",
-        "summary": "Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)",
-        "credit": "National Geographic/Rick Smith"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
+      {
+        "title": "Otters returning to Welsh rivers after 50 years",
+        "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 10:51:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2834/live/1dfae980-f229-11f1-9783-c7064e7ae82a.jpg",
+        "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says."
+      },
+      {
+        "title": "Otters make 'remarkable' return to rivers after 50 years",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 06:30:24 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cd8/live/5cf90190-f20f-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says."
+      },
       {
         "title": "Five celestial events to look out for this winter",
         "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
@@ -479,28 +493,21 @@
         "pubDate": "Sun, 06 Dec 2026 06:25:01 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
         "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal."
-      },
-      {
-        "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-        "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 05 Dec 2026 10:09:33 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg",
-        "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains."
-      },
-      {
-        "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-        "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 04 Dec 2026 14:52:51 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+        "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+        "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 10:47:52 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+        "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
+      },
+      {
+        "title": "India wants to be a chip powerhouse. What's standing in its way?",
         "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 07 Dec 2026 00:28:13 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg",
         "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
       },
       {
@@ -523,16 +530,23 @@
         "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
         "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-      },
-      {
-        "title": "Anthropic investor warns of 'human extinction' threat from AI",
-        "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 05 Dec 2026 09:14:54 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg",
-        "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Mummy label with drawing of Horus: A 2,000-year-old 'toe tag' that accompanied a mummy from the embalmer to the cemetery",
+        "link": "https://www.livescience.com/archaeology/ancient-egyptians/mummy-label-with-drawing-of-horus-a-2-000-year-old-toe-tag-that-accompanied-a-mummy-from-the-embalmer-to-the-cemetery",
+        "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/E9umKSur2iUNKDTXdepo3U-1920-80.png",
+        "summary": "During the Roman period, Egyptian mummies were often tagged with small, wooden labels for their journey from the embalmer to the cemetery. The equivalent of modern toe tags, these mummy labels included information about the deceased, such as their age, profession, hometown and burial destination, written in Greek or Demotic Egyptian text, according to a 2023 study . Some labels also included a short prayer to accompany the person into the afterlife."
+      },
+      {
+        "title": "What's the difference between a possum and an opossum?",
+        "link": "https://www.livescience.com/animals/land-mammals/whats-the-difference-between-a-possum-and-an-opossum",
+        "pubDate": "Mon, 07 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/rAB7CjnCLTJsodFJPB8qWN-1920-80.jpg",
+        "summary": "The Americas, Australia and Oceania are home to creatures called possums and opossums, both of which are marsupials."
+      },
       {
         "title": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
         "link": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs",
@@ -553,20 +567,6 @@
         "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/Nrq9EdQqhYjCe932B7jnnV-1920-80.jpg",
         "summary": "Black holes are among the most powerful objects sculpting our cosmos, and yet their existence first emerged from a simple pen-and-paper calculation."
-      },
-      {
-        "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
-        "link": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
-        "pubDate": "Sat, 05 Dec 2026 16:30:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/2A4N5NDfLZe3X7ZLoMaoDE-1920-80.jpg",
-        "summary": "Astronomers have found a supernova so faint that it tests the limits of our best theories about stellar explosions. Called SN 2024vjm, it is likely the faintest supernova ever observed, researchers reported in a new study."
-      },
-      {
-        "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
-        "link": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up",
-        "pubDate": "Sat, 05 Dec 2026 14:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/vXBur5ecZBykYitJsKTreR-1920-80.jpg",
-        "summary": "An ancient rift system beneath Botswana is being reactivated, a new finds. The rift has been dormant for more than 100 million years and is reawakening in one of the most geologically stable parts of Africa."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -645,6 +645,13 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
+        "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
+        "link": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+        "pubDate": "Mon, 07 Dec 2026 12:15:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/HgbeI_9bQaX8Vg1CX2_5_qAsF5E=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/95/eb/95ebc686-deab-49c4-acbd-1c1474abd6d7/magdalen-reading.jpg",
+        "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom"
+      },
+      {
         "title": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
         "link": "https://www.smithsonianmag.com/smart-news/while-excavating-the-future-site-of-a-wind-farm-archeologists-in-germany-unearthed-a-bronze-age-skeleton-with-an-arrowhead-embedded-in-his-ribs-180989985/",
         "pubDate": "Fri, 04 Dec 2026 20:24:02 +0000",
@@ -671,13 +678,6 @@
         "pubDate": "Fri, 04 Dec 2026 18:58:41 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/M_WLIq1XDVgt8dtM0dpza1CZ-AA=/420x240/filters:focal(2640x1986:2641x1987)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ce/6c/ce6cc03c-543c-412f-97d1-0bacbaf58fa1/wildlife-crossing.jpg",
         "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A."
-      },
-      {
-        "title": "Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats",
-        "link": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
-        "pubDate": "Fri, 04 Dec 2026 18:25:52 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/m7dz36rn6GMCni0hzGK6ZkoFunE=/420x240/filters:focal(540x391:541x392)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/03/2403bfe4-d24c-43cc-b9f8-d52920f3181f/froggy-crime-14087070-mary-evans-picture-library.jpg",
-        "summary": "A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today"
       }
     ],
     "https://api.quantamagazine.org/feed/": [

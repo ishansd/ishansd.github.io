@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 02:21:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:53:36 +0000</lastBuildDate>
+    <item>
+      <title>Hudson Bay wolf pack howling.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/7</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18319.ThumbL.jpg</guid>
+      <pubDate>7 DECEMBER 2026</pubDate>
+      <description>Hudson Bay wolf pack howling. (National Geographic/Bertie Gregory)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18319.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>These brown bear cubs are just four months old and for...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/7</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18317.ThumbL.jpg</guid>
       <pubDate>6 DECEMBER 2026</pubDate>
       <description>These brown bear cubs are just four months old and for... (National Geographic/Light &amp; Shadow GmbH)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Polar bear mom with her cub.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/7</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg</guid>
       <pubDate>5 DECEMBER 2026</pubDate>
       <description>Polar bear mom with her cub. (National Geographic/Bertie Gregory)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18315.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Specialist guide, Mike Reimer and host, Bertie Gregory,...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/6</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg</guid>
-      <pubDate>4 DECEMBER 2026</pubDate>
-      <description>Specialist guide, Mike Reimer and host, Bertie Gregory,... (National Geographic/Rick Smith)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18313.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
