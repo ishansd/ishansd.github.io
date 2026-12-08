@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:53:27.855505+00:00",
+  "updatedAt": "2026-12-08T04:05:25.495180+00:00",
   "hero": {
     "apod": {
       "title": "Deep Andromeda",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "NASA's Roman Space Telescope First Images Revealed",
+        "link": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+        "pubDate": "Mon, 07 Dec 2026 23:13 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+        "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA."
+      },
       {
         "title": "Artemis III Crew Inspects Orion",
         "link": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
@@ -73,13 +80,6 @@
         "pubDate": "Mon, 23 Nov 2026 17:29 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e426880orig.jpg",
         "summary": "The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity."
-      },
-      {
-        "title": "NASA's Curiosity Mars Rover Collects Samples",
-        "link": "https://www.nasa.gov/image-detail/pia26804/",
-        "pubDate": "Fri, 20 Nov 2026 15:54 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
-        "summary": "This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026."
       }
     ],
     "earth": [
@@ -230,11 +230,25 @@
   "wildlife": {
     "guardian": [
       {
-        "title": "Could wild beavers be reintroduced to a post-industrial landscape in Wigan?",
-        "link": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan",
-        "pubDate": "Mon, 07 Dec 2026 06:00:15 GMT",
-        "image": "https://i.guim.co.uk/img/media/ee3d25084c2efbef96d8bf6cdbc811357ec6af5b/710_0_7066_5656/master/7066.jpg?width=700&quality=85&auto=format&fit=max&s=d1551ddc59f11eebafa4fc9b834e86bd",
-        "summary": "Council and conservation bodies say their proposal for former site of Bickershaw colliery would help tackle flooding and encourage biodiversity The small group huddled against the rain in waterproofs and wellies seems out of place on the edge of the neat, modern housing estate. After a brief chat and handshakes, they head down a muddy path, and the houses, driveways and cars give way to an eerie post-industrial landscape. Towering slag heaps are being slowly reclaimed by silver birch; reedbeds colonise long-flooded coalmines and birds flit from tree to tree through the drizzle. Continue reading..."
+        "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+        "link": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+        "pubDate": "Mon, 07 Dec 2026 19:00:38 GMT",
+        "image": "https://i.guim.co.uk/img/media/f1008d8958558ae65d2d9e180b02dc026ecb0cd6/424_0_4079_3264/master/4079.jpg?width=700&quality=85&auto=format&fit=max&s=2d3e9f78c4c149b9f7b6b76a7e682e66",
+        "summary": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North America is nasty, brutish and short. If they’re not shot, trapped or poisoned by humans, they are often killed by another wolf. If they survive that, starvation looms. Few wolves living outside the protection of a national park or forest survive to three years of age . And so Guy Fieri, a rickety sea wolf living on the fringes of a coastal Canadian village, turned heads. Not just because the white tufts of fur on his head shimmered in the morning light like his namesake celebrity chef, but because he just seemed old . The sheen on his nose had dulled, his fur was grey and he walked stiffly with a weighty accumulation of years. Continue reading..."
+      },
+      {
+        "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+        "link": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+        "pubDate": "Mon, 07 Dec 2026 15:00:26 GMT",
+        "image": "https://i.guim.co.uk/img/media/911272babe87ca7f382919864d2b39920867cc44/2511_1009_5569_4455/master/5569.jpg?width=700&quality=85&auto=format&fit=max&s=587d01fa7356c81bb80b1f022505dc5d",
+        "summary": "Attempts by Mowi and Bakkafrost to ban two activists from their sites criticised as new low from ‘a shameless industry’ Fish-farming multinationals in Scotland have been accused of using “bullyboy tactics” to stop two animal rights activists from discovering diseased and injured salmon. Mowi and Bakkafrost, which together own more than half of Scotland’s 208 fish farms, want to ban Don Staniford and Jamie Moyes from boarding any of their sites or entering their buildings onshore. Continue reading..."
+      },
+      {
+        "title": "Labor MPs warn Woodside gas project decision a test of nature laws amid fears of damage to Scott Reef",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
+        "pubDate": "Mon, 07 Dec 2026 14:00:27 GMT",
+        "image": "https://i.guim.co.uk/img/media/1a86bc8117c2bf6e29fcfddb0da5c9cd9d467ac4/7_0_2083_1667/master/2083.jpg?width=700&quality=85&auto=format&fit=max&s=a66ff17f01e5d03d985988005ac70f58",
+        "summary": "Murray Watt expected to make a judgment on Browse gas development, off WA’s Kimberley coast, next year Get our daily political email , free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test” for whether the Albanese government plans to use a revamped national environment law to protect nature. The environment minister, Murray Watt, is expected to make a decision on whether to approve the Browse gas proposal near Scott Reef, about 300km off the Kimberley coast, next year. Continue reading..."
       },
       {
         "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
@@ -242,6 +256,13 @@
         "pubDate": "Mon, 07 Dec 2026 06:00:18 GMT",
         "image": "https://i.guim.co.uk/img/media/9536c34af4396b4a3b731e8a1ac1c264d1535ddb/0_7_7796_6237/master/7796.jpg?width=700&quality=85&auto=format&fit=max&s=21ae50c9895bbce21e849e117caf3fe1",
         "summary": "Every year Oslo fells a giant spruce for Trafalgar Square. But as bark beetles spread through Europe’s warming forests, how long can the tradition survive? A few steps into Oslomarka forest, fresh snow crunching underfoot, nature offers its own gaudy Christmas decoration: bright red guelder rose berries tangled in the needles of a young Norway spruce, sparkling in the low winter sun. Elk tracks vanish between the conifers. Goldcrests call from the treetops, their high-pitched “tse-tse-tse” barely audible, and somewhere out of sight capercaillies roost. Continue reading..."
+      },
+      {
+        "title": "Could wild beavers be reintroduced to a post-industrial landscape in Wigan?",
+        "link": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan",
+        "pubDate": "Mon, 07 Dec 2026 06:00:15 GMT",
+        "image": "https://i.guim.co.uk/img/media/ee3d25084c2efbef96d8bf6cdbc811357ec6af5b/710_0_7066_5656/master/7066.jpg?width=700&quality=85&auto=format&fit=max&s=d1551ddc59f11eebafa4fc9b834e86bd",
+        "summary": "Council and conservation bodies say their proposal for former site of Bickershaw colliery would help tackle flooding and encourage biodiversity The small group huddled against the rain in waterproofs and wellies seems out of place on the edge of the neat, modern housing estate. After a brief chat and handshakes, they head down a muddy path, and the houses, driveways and cars give way to an eerie post-industrial landscape. Towering slag heaps are being slowly reclaimed by silver birch; reedbeds colonise long-flooded coalmines and birds flit from tree to tree through the drizzle. Continue reading..."
       },
       {
         "title": "‘Dying a silent death’: the lotus flowers are back in Kashmir’s Wular Lake – so why are other species struggling?",
@@ -277,30 +298,58 @@
         "pubDate": "Fri, 04 Dec 2026 07:00:39 GMT",
         "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=f6283bbfc5dc4ae0c4de211b91e72291",
         "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies. Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed had not been declared to the wildlife authorities . He has not been charged to date and has made no comment on his arrest. Continue reading..."
-      },
-      {
-        "title": "Alien menace or victim of xenophobia? The battle over Britain’s parakeets – podcast",
-        "link": "https://www.theguardian.com/news/audio/2026/dec/04/alien-menace-or-victim-of-xenophobia-the-battle-over-britains-parakeets-podcast",
-        "pubDate": "Fri, 04 Dec 2026 05:00:36 GMT",
-        "image": "https://i.guim.co.uk/img/media/81fb37ba5a4ce9913dcee6a7b66ee755adacf324/251_0_3833_3066/master/3833.jpg?width=700&quality=85&auto=format&fit=max&s=d542c849026c1ff9df7a0400309def9d",
-        "summary": "Established in UK cities for decades and much loved for their green plumage, the Himalayan birds have been recast as an ecological threat. But is the idea of invasive species itself a problem? By David Wingrave. Read by John Robins Complete our survey: theguardian.com/podcastsurvey Read the text version here Support the Guardian today: theguardian.com/longreadpod Continue reading..."
-      },
-      {
-        "title": "World’s largest wildlife bridge opens in Los Angeles – video",
-        "link": "https://www.theguardian.com/us-news/video/2026/dec/03/worlds-largest-wildlife-bridge-opens-in-los-angeles-video",
-        "pubDate": "Thu, 03 Dec 2026 18:09:06 GMT",
-        "image": "https://i.guim.co.uk/img/media/bf9e59feb8ab12af72b4764e038811391504023d/970_0_5411_4333/master/5411.jpg?width=700&quality=85&auto=format&fit=max&s=b07e362dc3ba7f14397cf15b4046876f",
-        "summary": "The Wildlife Crossing Fund has opened the largest wildlife crossing in the world, after four years of construction. The $114m project in California aims to reduce habitat fragmentation and road traffic collisions, and had already been crossed by several animals in the weeks leading up to the ribbon-cutting ceremony Continue reading..."
-      },
-      {
-        "title": "Nuisance Bear review – it’s humans v polar bears in emotional film about climate crisis in the Arctic",
-        "link": "https://www.theguardian.com/film/2026/dec/03/nuisance-bear-review-its-humans-v-polar-bears-in-emotional-film-about-climate-crisis-in-the-arctic",
-        "pubDate": "Thu, 03 Dec 2026 07:00:43 GMT",
-        "image": "https://i.guim.co.uk/img/media/d37dbe8666c2512bb2f2d66b711c9a0b813e5c69/327_0_1350_1080/master/1350.png?width=700&quality=85&auto=format&fit=max&s=7a4485190e78f3c544cec812e720488c",
-        "summary": "Gabriela Osio Vanden and Jack Weisman’s documentary tracks the bears that are being driven into human settlements as the ice recedes This beautifully photographed documentary from the Canadian husband-and-wife film-makers Gabriela Osio Vanden and Jack Weisman is about a dysfunctional phenomenon in the Canadian Arctic: the “nuisance” polar bear. It is developed from the directors’ earlier award-winning short of the same title. Their film is set partly in the remote town of Churchill, Manitoba – North America’s polar bear capital – and the nearby Inuit community of Arviat. It is narrated by an Inuit local, Mike Tunalaaq Gibbons, who towards the film’s end reveals his own intimately emotional connection to this subject. Polar bears are now the coalmine-canary of global warming. As the ocean temperature climbs, the ice floes are later and later in arriving, and polar bears spend more time on land, hunting for food. So they have more aggressive and/or traumatised encounters with humans; hunting polar bears has long been a fact of life, but this is now more closely restricted by licensing, despite the fact that there seem to be more of them. Eco-tourists in Manitoba who yearn to see one are encouraged to believe in a kind of polar-bear exceptionalism: that the snowy-white bears are exotically different and more to be prized than brown bears or grizzlies, despite being just as dangerous. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
+        "link": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
+        "pubDate": "07 Dec 2026 21:42:41 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07213528/Screenshot-2026-12-07-at-3.34.43-PM-768x512.png",
+        "summary": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canada. The finding may offer researchers insights into wolf longevity and the role older animals play in their packs, according to a new study. The wolf, nicknamed “Guy Fieri” after the famous American restaurateur for the distinctive white hair on the top of his head and neck, was known to researchers from field work in the area and camera traps. “When I first started seeing him … he was visibly old,” study lead author Kyle Artelle, an assistant professor at the State University of New York College of Environmental Science and Forestry, told Mongabay in a video call. Wolves age similarly to dogs, they go gray around the muzzle and move more stiffly with age, Artelle said. However, the only sure way to age a wolf is to analyze a tooth which establishes a new ring each year, much like trees. In August 2023, Guy Fieri was seen near the village of Bella Bella, emaciated and confused, “walking near humans mid-day without exhibiting any caution,” the study authors write. An unknown person shot him, “in all likelihood providing a humane end,” the study notes. Researchers collected his body and took the opportunity to determine his age. They were surprised to find that Guy Fieri was at least 11 years old when he died. Artelle said many other old-looking wolves live in the area, raising the possibility that the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
+        "link": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+        "pubDate": "07 Dec 2026 20:52:40 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07203223/AP26341351578575-768x512.jpg",
+        "summary": "BELGRADE, Serbia (AP) — Many schools and university departments in Serbia canceled classes on Monday after icy weather over the weekend caused hundreds of traffic accidents and filled emergency rooms across the Balkan country. The cold snap also froze a lake in Bosnia and brought snow to the hills around Athens, including to Mount Parnitha and the foothills of Mount Penteli. Drivers needed chains on some roads connecting Athens to central Greece, while schools in several areas north of the capital were closed. In Croatia’s capital, Zagreb, authorities poured tons of salt and sand on ice-covered streets to prevent accidents over the weekend. A thin layer of ice formed on streets across much of Serbia late Friday and lingered through the weekend. Hospitals in Belgrade and elsewhere reported an influx of patients with broken limbs or other injuries caused by falls on slippery streets. Videos on social media showed people struggling to remain on their feet and grabbing lampposts and parked cars to avoid falling. Conditions eased a little Monday, but Serbia’s education ministry advised schools to cancel classes or go online if necessary, especially during the morning hours when temperatures are lowest. Orthopedist Predrag Stefanovic told RTS state television that his Belgrade clinic saw 25 patients in just an hour and a half Monday morning, far more than usual. Stefanovic said that many people injured their arms and hands trying to break their falls. He urged people to walk in “small, sliding steps” without lifting their feet from the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "How one trafficked gorilla shows that wildlife crime is everyone’s business (commentary)",
+        "link": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
+        "pubDate": "07 Dec 2026 19:25:14 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07191533/BJ_Stills_Batch2_-00000007-768x512.jpg",
+        "summary": "“Bili” is a young trafficked gorilla who was only a few months old when Nigerian customs officers seized her in Lagos after investigators posing as buyers caught two men who had brought her from the north of the country. She spent the next three years at Drill Ranch, a primate rescue and rehabilitation sanctuary in the city of Calabar, while the approvals she needed to fly were arranged. In September, she set off on a road journey of about 22 hours from Calabar to Lagos, and the next day a DHL Express cargo flight brought her to the Republic of Congo. Although experts are uncertain where she was born — she could just as well have come from Cameroon or Gabon — she is now being cared for at the Tchimpounga Chimpanzee Rehabilitation Center, and the long-term aim is for her to join the gorilla reintroduction program at the Lesio-Louna Gorilla Reserve. How a trafficked gorilla travels Despite this long-sounding journey, Bili is one of the lucky ones. More than 80% of trafficked gorillas don’t survive, according to primatologist Lindsay Maess. The death toll and repercussions are even more serious when considering that a gorilla’s mother and other family members are usually killed to steal the baby away. “Bili” with caregiver Imelda Effiong at Drill Ranch in Nigeria. Image courtesy of Tom Richards / United for Wildlife. The trade that put Bili in danger depends on a chain of witting and unwitting participants. Moving a live infant ape from a…This article was originally published on Mongabay"
+      },
+      {
+        "title": "80% of all insects are tropical but rarely studied: Why are they so ignored?",
+        "link": "https://news.mongabay.com/2026/12/80-of-all-insects-are-tropical-but-rarely-studied-why-are-they-so-ignored/",
+        "pubDate": "07 Dec 2026 17:08:47 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04120103/Blue_morpho0_butterflies_Belize_treasured_for_iridescent_beauty_Kimon-768x512.jpg",
+        "summary": "Shawan Chowdhury’s favorite insect is tropical Asia’s orange oakleaf butterfly, or Kallima inachus, which he said “looks remarkably like a dried leaf when its wings are closed.” It’s an evolutionary marvel and also one of millions of insects that make the tropics their home — the majority of which are poorly known, or utterly unknown, to science. Chowdhury, a researcher with Monash University in Australia, is the lead author on a new paper in the journal BioScience that proposes solutions for closing this tropical insect gap. It’s estimated that 80% of the world’s insects (somewhere between 13 million and 40 million species) live in the tropics. Yet most insect research, by far, focuses on the 20% inhabiting temperate regions, primarily the Global North. “Tropical regions harbor a vast array of life, and given ongoing global destruction and climate change, much of this biodiversity could be lost before it is even documented,” Andre Freitas, co-author of the study and professor at the University of Campinas in Brazil, told Mongabay by email. Orange oakleaf butterfly (Kallima inachus) in its closed-wing position, camouflaged to look exactly like a leaf. Image by SVKMBFLY via Wikimedia Commons (CC BY-SA 4.0). Orange oakleaf butterfly (Kallima inachus) in its open-wing position revealing its dramatic coloring. This butterfly is found across tropical Asia, from India east to China. Image by gailhampshire via Flickr (CC BY 2.0). Freitas and Chowdhury expressed a sense of urgency to rapidly close the insect gap: Not only are tropical insects incredibly diverse, they…This article was originally published on Mongabay"
+      },
+      {
+        "title": "In India, uncertain fish catch affects fisherwomen’s identity and mental health",
+        "link": "https://news.mongabay.com/short-article/2026/12/in-india-uncertain-fish-catch-affects-fisherwomens-identity-and-mental-health/",
+        "pubDate": "07 Dec 2026 15:41:09 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07154032/Visakhapatnam-fish-harbour-1200x800-1-768x512.jpg",
+        "summary": "Along India’s southeastern coast, environmental changes and declining fish catches are driving women from fishing communities to work as babysitters, housemaids and cooks. This shift is affecting the women’s social and cultural identity and mental health, reports contributor Shradha Triveni for Mongabay India. For years, fisherwomen like Pottu Lakshmi purchased fresh catch at local harbors to sell door-to-door. However, shrinking fish stocks has forced her to take up domestic work. “I start at seven in the morning. I sweep and mop the floor in four houses, wash dishes, and sometimes cook,” Lakshmi said. “If I say no, or take leave, the landlords will replace me.” Marine fish landings from the Bay of Bengal coast in Andhra Pradesh state dropped to 152,000 metric tons in 2025, representing a 13% decline from 2024 and a 20% drop compared to 2023, according to data from the ICAR-Central Marine Fisheries Research Institute (CMFRI). Healthcare professionals said that the loss of their traditional source of income through fishing has inflicted a psychological impact on fisherwomen that extends beyond economic loss. Under the United Nations Framework Convention on Climate Change (UNFCCC), these cultural and social changes fall under “non-economic loss and damage” (NELD), which existing environmental policy frameworks routinely overlook. Vivek Belhekar, professor and head of the Department of Applied Psychology at the University of Mumbai, India, said that women in fishing communities operate in a collective, high-strategy trade. Transitioning to an isolated domestic setup strips workers of their self-worth. “In a relatively low-strategy, individual worker…This article was originally published on Mongabay"
+      },
+      {
+        "title": "The mine that helped plunge Bougainville into war could now fund its self-governance",
+        "link": "https://news.mongabay.com/2026/12/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance/",
+        "pubDate": "07 Dec 2026 15:04:27 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07144827/IMG_9730-2-768x512.jpg",
+        "summary": "PANGUNA, Papua New Guinea — Where a mountain once stood, a crater now sinks so deep it swallows any sense of scale. Vast terraces cut by miners, now softened by green, descend the chasm to a blue lake as still as the eye of a cyclone. This is Panguna in Bougainville, an autonomous region of Papua New Guinea. Until war shut it down in 1989, it was one of the world’s largest open-pit copper mines. Today, relics of the copper boom and the crisis that ended it still dot the road to the pit, from pylons stripped of their cables to a charred school bus rusting in the grass. Lower down, new machines gleam. They belong to Lloyds Metals & Energy, an Indian mining company preparing to reopen the mine. The region’s leaders are counting on Panguna to fund the independence that Bougainvilleans voted for overwhelmingly in a 2019 referendum. But on Dec. 2, the PNG parliament voted 81 to 25 against ratifying the result. Prime Minister James Marape, who rejected it himself, cited national unity and proposed 15 years of self-government instead — provided the islands fund more of their own budget. Reopening the mine, he said, is “a rightful strategy.” Bougainville’s president, Ishmael Toroama, said the vote was not “the final answer to Bougainville’s destiny,” and vowed to keep pursuing independence. Either way, the road runs through the mine. The scarred walls of the Panguna mine, Bougainville, on Sept. 25, 2026. Image by Thibault Le Pivain for Mongabay.…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Nations shelve landmark shipping climate deal and restart talks ‘at square one’",
+        "link": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/",
+        "pubDate": "07 Dec 2026 14:54:27 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07123608/1-768x512.jpg",
+        "summary": "LONDON — In April 2025, the world’s nations voted to approve a scheme to gradually reduce ships’ carbon dioxide emissions, reaching net zero by around 2050. The approved text, called the net-zero framework, was set to be formally adopted later that year, requiring either consensus or a two-thirds majority vote. But a group of countries, including the U.S. and Saudi Arabia, resisted, and the vote was delayed until late 2026. Now that vote has once again been delayed, and the deal is widely understood to be dead. At an environment committee meeting of the International Maritime Organization (IMO), held Nov. 30-Dec. 4 in London, member countries of the U.N.’s regulatory body for shipping didn’t bring the deal to a vote due to diminishing support. Instead, they started over, ending the week with a “concept note” that sketches the broad contours of a future agreement to reduce shipping emissions with few specifics and a delayed timeline compared to the net-zero framework. “It feels like we’ve moved backwards and taken not just one but a few steps backwards, where the net-zero framework isn’t the basis of negotiations and discussions anymore, and instead what we have is a sort of vague outline of a plan,” Jamie Yates, the climate IMO lead at Pacific Environment, a U.S.-based NGO, told Mongabay. “So it feels like we’re sort of back two years ago at square one.” Cargo ships at the Port of Los Angeles in October 2021. Image by AP Photo/Ringo H.W. Chiu. A deal undone…This article was originally published on Mongabay"
+      },
       {
         "title": "Photos: Thousands of small fires worsen winter fog in Nepal",
         "link": "https://news.mongabay.com/short-article/2026/12/photos-thousands-of-small-fires-worsen-winter-fog-in-nepal/",
@@ -321,55 +370,6 @@
         "pubDate": "07 Dec 2026 10:11:49 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110202/EWB-BW-ele-bulls7-photo-credit-K.Landen-scaled-1-768x512.jpg",
         "summary": "Elephant trophy hunting in Botswana is unsustainable because it is leading to the killing of mature male elephants that can only be replaced by animals that migrate into hunting concessions from protected areas, a new study suggests. At 140,000, Botswana’s elephant population is stable and growing. The authorities set the 2026 trophy hunting quota at 415, or 0.3% of the population. But aerial survey data collected in 2018 and 2022 estimated 45,000 elephants – or a third of the total population – were in hunting concessions at the time of the surveys. Researchers say a large proportion of the 415 elephants targeted within those hunting areas will be bulls aged 30 and over – and they are a rare subset of the population that’s hard to replace. “Hunters are not removing animals randomly from a population of 45,000,” veteran elephant biologist and study co-author Mike Chase told Mongabay. “They are selectively removing animals from a limited pool of perhaps only a few thousand mature bulls and from a much smaller pool of exceptional, large-tusked individuals.” In Botswana, 88% of concessions (designated zones where hunting rights are allocated to communities or safari operators) directly border areas where elephant hunting is prohibited, including protected and photographic tourism areas, said the study’s authors. “Most of the boundaries between the hunting areas and the non-hunting areas are just lines on a map, and elephants cross those freely every day,” ecologist Scott Schlossberg, corresponding author of the study published in PeerJ, told Mongabay. Elephants in…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Indonesia’s river dolphins face steep decline, but conservation actions may show promise: Study",
-        "link": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
-        "pubDate": "07 Dec 2026 07:00:31 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04161658/c.-BANNER-%C2%A9-Stephan-Walgenbach-2-original-768x512.jpg",
-        "summary": "In June 2025, while surveying Borneo’s Mahakam River for rare Irrawaddy dolphins, marine biologist Danielle Kreb spotted one hunting. Then, a hulking coal barge passed. The dolphin gave chase, spitting water at the boat. “He seemed kind of pissed off,” Kreb told Mongabay in a video call. “I couldn’t give another explanation for that behavior.” Ship traffic is one of many threats faced by Irrawaddy dolphins (Orcaella brevirostris), called pesut in Indonesian, as their numbers dwindle. In a new study analyzing 18 years of observations, Kreb and her colleagues found that the dolphin population in the Mahakam River, in Indonesian Borneo, declined by a quarter, from 84 individuals in 2005 to just 63 in 2023. Irrawaddy dolphins inhabit coastal areas across the Indo-Pacific as well as three rivers: the Irrawaddy in Myanmar, the Mekong between Cambodia and Laos, and the Mahakam. Across their range, the species is listed as endangered. Isolated riverine populations face an even graver situation. The most recent assessment, in 2008, listed the Mahakam River subpopulation as critically endangered, threatened predominantly by fishing, as well as shipping, mining, agriculture, industrial pollution, dams, and climate change. The new study led by Kreb provides insights into how many remain in the river, and what might help prevent their extinction. “It’s best practice: really, really fine work, and an amazing 20 years of data,” Helene Marsh, a conservation biologist at James Cook University in Australia, who wasn’t involved in the study, told Mongabay over Zoom. “You couldn’t get a better…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
-        "link": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
-        "pubDate": "07 Dec 2026 03:07:11 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/06164533/IMG_0119-768x512.jpg",
-        "summary": "MAE SAI, Thailand — In an effort to curb the flow of river pollution stemming from unregulated mining sites in Myanmar, the Thai government has announced a ban on the export of four chemicals used in rare earth mining. The ban declared on Dec.1 applies to 15 Thai districts bordering Myanmar. The four chemicals — ammonium nitrate, ammonium sulphate, oxalic acid and sulfuric acid — are among the top ingredients for leachate solutions, which mining companies inject into the ground as part of the in-situ leaching process favored by rare earth miners in Myanmar. Many of these chemicals have other uses, such as in agriculture. Since the February 2021 coup in Myanmar, Thailand has exported mining chemicals to Myanmar including ammonium sulphate worth 631 million baht ($18.6 million), ammonium nitrate worth 478 million baht ($14.1 million), sulfuric acid worth 11.4 million baht (roughly $339,000) and oxalic acid worth 1.3 million baht (almost $39,000), according to data from the Thai Customs Department. The export ban is the latest move from Thailand as it grapples with a steady flow of toxic chemicals from mining sites in Myanmar that have contaminated at least six transboundary rivers: the Kok, Sai and Ruak rivers, which feed into the Mekong; along with the Salween, the Kraburi and the Mekong River itself. Results published by Thailand’s Pollution Control Department on Nov. 6 revealed arsenic levels of 0.25 milligrams per liter in the Sai River which flows into Thailand via Chiang Rai province’s Mae Sai district. The results are…This article was originally published on Mongabay"
-      },
-      {
-        "title": "World Soil Day: Sustainability for the soil that sustains us",
-        "link": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
-        "pubDate": "05 Dec 2026 00:06:38 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160419/Earthhero.jpg",
-        "summary": "Every Dec. 5 World Soil Day is celebrated to “raise awareness of the key role of soils for food production, ecosystem services and human well-being, and to promote the sustainable management of soil resources,” according to the United Nations Food and Agriculture Organization. Soils hold more carbon than the Earth’s atmosphere and terrestrial plants combined and nearly all of our food depends on it. Mongabay has covered efforts of farmers and scientists worldwide to better understand, conserve and restore this critical resource. The Earth Rover Program seeks to track the world’s soil health Mongabay’s John Cannon reported on the Earth Rover Program, a new effort to use tools from seismology, the study of earthquakes and the Earth’s interior, to gather data on soil health. The Earth Rover Program aims to map soils with a cost-effective technology that will help farmers better understand their soil, grow crops more easily and ensure healthy soils for the future. “If we don’t have soil, then we don’t have the wonderful aboveground ecosystems that the vast majority of us enjoy so much,” Simon Jeffery, a professor of soil ecology at Harper Adams University in the U.K., told Mongabay. Dark earth: Study finds that Ancient Amazonian soil can boost forest restoration Amazonian dark earth is an extremely fertile, organic-rich soil formed over centuries with the accumulation of charcoal, organic waste, ceramic artifacts and other residues left by pre-colonial Amazonian Indigenous populations. Mongabay contributor Evanildo da Silveira reported on research showing that pink ipê tree (Handroanthus avellanedae) seedlings grown with Amazonian…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
-        "link": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
-        "pubDate": "04 Dec 2026 20:51:28 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04204829/AP26336510367724-768x512.jpg",
-        "summary": "BENGALURU, India (AP) — Interest in renewable energy is booming, despite failures at recent U.N. climate talks to encourage electrification and prompt the transition away from fossil fuels. Electricity from renewable energy technologies, especially wind and solar, has skyrocketed in the last decade. A report said renewables provided the world with more electricity than coal for the first time in more than a century last year. Climate-polluting fossil fuels still supply most of the world’s energy, but the energy shock from the Iran war is driving a wave of interest in cleaner technology, like solar panels and electric vehicles. By Sibi Arasu and Anton L. Delgado Banner image: A car drives past wind turbines in Balabanli, near Tekirdag, northwestern Turkey, Oct. 9, 2026. Image courtesy of Emrah Gurel, Associated Press This article was originally published on Mongabay"
-      },
-      {
-        "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
-        "link": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
-        "pubDate": "04 Dec 2026 20:12:49 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04190753/01-rare-earth-mining-in-Chile-768x512.jpeg",
-        "summary": "Alexis Castro says he’s supposed to be happy about the new exploration prospects in Cobquecura, a 5,500-people coastal municipality in Chile’s Ñuble region. He is a mining technician, an unusual occupation in his hometown, where most residents work in farming, fishing or tourism. But he is concerned about the local impacts of these mining projects. “I’d have steady work; nobody else around here studied mining,” he says. It is midday on a windy spring Saturday, and Castro is helping his mother open the family food stall on Santa Rita beach. They sell brewed coffee alongside various treats made from local papayas. “These are the southernmost cultivated papayas in the world; there are plantations all along the coast,” Castro says. “What harm is mining going to do?” his mother asks. “To be honest, I don’t really know much about it.” Like her, many Cobquecura residents admit they know little about the mining exploration projects in the surrounding hills, even though exploration requests now cover a third of the municipality’s land. Her son, who has spent much of his career working in mines across the Chilean desert, tells her what to expect: “The land, which is now mostly farmland or forest, will be cleared to extract the superficial layers of soil. They’re going to submerge it in large containers with water and churn it over and over until they wash out all the clays, which contain the fine minerals. Then they’ll treat those clays with acid to separate the minerals they need.”…This article was originally published on Mongabay"
-      },
-      {
-        "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
-        "link": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary/",
-        "pubDate": "04 Dec 2026 19:48:56 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24165413/AP26037567996653-768x512.jpg",
-        "summary": "We know climate change is happening, and that human activity is driving it. Yet, more than a decade after the world committed to limiting global warming to 1.5°Celsius, we are still falling short. The United Nations Environment Programme’s 2026 Emissions Gap Report highlights the scale of the challenge, as global warming is now reaching that threshold of a 1.5°C (2.7°Fahrenheit) global temperature increase above pre-industrial levels. When governments met for COP31 in Turkey, the climate debate once again focused on emissions targets, energy transitions, technology and finance. These are important, but climate action also depends on deeper changes in how we organize our societies, relate to one another and work toward a common future. Recent research shows no single person or organization can tackle climate change challenges alone. So, making progress requires us to look beyond individual efforts and consider what enables people to come together: The systems that shape our relationships, the values that guide our choices and our ability to work across differences. In an increasingly fragmented and polarized world, where 72% of the world’s population lives in countries where civic space is repressed or closed, could collective innovation be the most effective climate strategy? Experiences from the Global South may offer some clues. Delegates at the COP31 U.N. climate conference in Türkiye. Image by IISD/ENB – Mike Muzurakis. Innovation that connects There are multiple ‘souths’ in the Global South, but from Southeast Asia to the Congo Basin and the Amazon, people are united by shared challenges: Climate…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
-        "link": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
-        "pubDate": "04 Dec 2026 16:53:20 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03082725/Image-4-Silke_Stuckenbrock_DSC4035-768x512.jpg",
-        "summary": "AUSTRALIA — Roughly 44,000 sable shearwaters breed on Lord Howe Island in Australia’s Tasman Sea, a protected white-sand tropical paradise. The females lay a single egg in an underground burrow, in the island’s banyan tree and Kentia palm forests. For three months, both parents feed their chick underground, regurgitating food gleaned on foraging trips. Then, cued by instinct, the adults leave for their faraway winter habitat in the Sea of Japan. A week or two later, under the cover of darkness, the chicks emerge from their burrows and prepare to fledge. They have never seen the moon, trees, the ocean, or even each other, and they are curious — especially drawn to researchers from the Adrift Lab who have come to the colony as part of a long-term study on this species. Drawn to the researchers’ headlamps, they toddle over to investigate. “They literally bump into me. I’ll be in the middle of processing one bird that’s in a bag, and I’ll have three more lined up,” Jennifer Lavers, a researcher at the Adrift Lab, told Mongabay. “It’s absolutely so heartwarmingly beautiful.” Adrift Lab is a research cooperative that focuses on seabirds and marine plastic pollution. Bird in hand, Lavers and her team take a series of basic measurements, recording the size of each chick’s wings, head and bill, and logging its weight. Then they cinch a numbered metal band around its leg, and, ever so carefully, they slide a flexible silicone tube down its throat, pumping in water until…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,79 +460,100 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "AI told the BBC how to build and detonate a bomb",
+        "link": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 23:02:57 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5582/live/55698110-f24c-11f1-99b6-a35a62fa4264.jpg",
+        "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
+      },
+      {
+        "title": "AI told the BBC how to build and detonate a bomb",
+        "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 22:59:23 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef4/live/8a80f820-f241-11f1-99a1-253766e7ad8b.png",
+        "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
+      },
+      {
+        "title": "Nasa publishes first images of the Universe from new space telescope",
+        "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 21:42:06 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png",
+        "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
+      },
+      {
+        "title": "Why are data centres such a big deal in Scotland?",
+        "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 15:56:02 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f963/live/d2ae1e10-c0a1-11f1-b72b-c3e328aa18ed.jpg",
+        "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners."
+      },
+      {
         "title": "Otters returning to Welsh rivers after 50 years",
         "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 07 Dec 2026 10:51:08 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2834/live/1dfae980-f229-11f1-9783-c7064e7ae82a.jpg",
         "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says."
-      },
-      {
-        "title": "Otters make 'remarkable' return to rivers after 50 years",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 07 Dec 2026 06:30:24 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cd8/live/5cf90190-f20f-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says."
-      },
-      {
-        "title": "Five celestial events to look out for this winter",
-        "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 06 Dec 2026 09:49:06 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
-        "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter."
-      },
-      {
-        "title": "Meet the goats soft-launching Scottish-grown cashmere",
-        "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 06 Dec 2026 08:02:46 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cf/live/21cd1f00-ed7a-11f1-b51d-fbf7c298adc7.jpg",
-        "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
-      },
-      {
-        "title": "'An extraordinary year' for UK weather",
-        "link": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 06 Dec 2026 06:25:01 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+        "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 08 Dec 2026 01:09:29 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+        "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair."
+      },
+      {
+        "title": "Seven key questions about the UK's social media ban for under-16s",
+        "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 22:30:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5d6/live/3be4a290-f249-11f1-9dd6-fbf6818d6ef3.jpg",
+        "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered."
+      },
+      {
+        "title": "UK social media ban for under-16s to start on 26 May",
+        "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 22:30:03 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
+        "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
+      },
+      {
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 07 Dec 2026 21:16:30 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+      },
       {
         "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
         "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 07 Dec 2026 10:47:52 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
         "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-      },
-      {
-        "title": "India wants to be a chip powerhouse. What's standing in its way?",
-        "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 07 Dec 2026 00:28:13 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
-      },
-      {
-        "title": "Hits, misses and hidden gems - the games that made 2026",
-        "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 06 Dec 2026 10:17:43 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
-        "summary": "These are the games that caught our attention, and what they told us about the wider video game industry."
-      },
-      {
-        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-        "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 05 Dec 2026 20:56:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
-        "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
-      },
-      {
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania",
+        "link": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania",
+        "pubDate": "Mon, 07 Dec 2026 21:29:34 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/pshUSSsKp5Qw8wEtt8PnoW-1920-80.png",
+        "summary": "Archaeologists have unearthed six bronze, wreath-shaped crowns from a massive 2,200-year-old tomb in Romania. The tomb was likely the final resting place for members of a wealthy and influential ancient Greek family."
+      },
+      {
+        "title": "Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe",
+        "link": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
+        "pubDate": "Mon, 07 Dec 2026 21:09:53 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/MqyPJRcxfgCfpGtV324pnK-1920-80.jpg",
+        "summary": "The first images from NASA's Nancy Grace Roman Space Telescope are here — and they're out of this world."
+      },
+      {
+        "title": "Glow-in-the-dark scorpion found in the Atacama Desert is a never-before-seen species",
+        "link": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species",
+        "pubDate": "Mon, 07 Dec 2026 19:20:13 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/vrXpviMNK3xDgn94J9BxV9-1920-80.png",
+        "summary": "Scientists have identified a newfound species of scorpion in Chile's Atacama Desert, a feat they accomplished after using ultraviolet lights to find these glowing arachnids during nighttime missions."
+      },
       {
         "title": "Mummy label with drawing of Horus: A 2,000-year-old 'toe tag' that accompanied a mummy from the embalmer to the cemetery",
         "link": "https://www.livescience.com/archaeology/ancient-egyptians/mummy-label-with-drawing-of-horus-a-2-000-year-old-toe-tag-that-accompanied-a-mummy-from-the-embalmer-to-the-cemetery",
@@ -546,30 +567,16 @@
         "pubDate": "Mon, 07 Dec 2026 10:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/rAB7CjnCLTJsodFJPB8qWN-1920-80.jpg",
         "summary": "The Americas, Australia and Oceania are home to creatures called possums and opossums, both of which are marsupials."
-      },
-      {
-        "title": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
-        "link": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs",
-        "pubDate": "Sun, 06 Dec 2026 13:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/u6TCqA6efLBnYY3Lv5BzjK-1920-80.jpg",
-        "summary": "With age, human eggs become more prone to chromosomal errors, which lower the chances of pregnancy. Now, scientists have invented a molecular \"glue\" that they say could potentially help restore the vitality of aged eggs and thus boost fertility."
-      },
-      {
-        "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
-        "link": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
-        "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/HsWSuYG7p4KSPMXMqMHE2b-1920-80.jpg",
-        "summary": "On Wednesday (Dec. 2), the European Space Agency (ESA) released its largest, most comprehensive map of the Milky Way ever — a staggering dataset charting the motions of 2.8 billion stars, courtesy of the Gaia space telescope ."
-      },
-      {
-        "title": "How many black holes are in the Milky Way?",
-        "link": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
-        "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/Nrq9EdQqhYjCe932B7jnnV-1920-80.jpg",
-        "summary": "Black holes are among the most powerful objects sculpting our cosmos, and yet their existence first emerged from a simple pen-and-paper calculation."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
+      {
+        "title": "The Ups and Downs of Robot Sounds",
+        "link": "https://spectrum.ieee.org/robot-sounds",
+        "pubDate": "Sat, 05 Dec 2026 14:00:01 +0000",
+        "image": "https://spectrum.ieee.org/media-library/pink-robotic-arm-reaching-toward-pixelated-speech-bubble-on-purple-background.jpg?id=68563172&width=980",
+        "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or, do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the tradeoff between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
+      },
       {
         "title": "Video Friday: The Robot You’ll Want to Hug",
         "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
@@ -597,16 +604,23 @@
         "pubDate": "Mon, 16 Nov 2026 14:00:02 +0000",
         "image": "https://spectrum.ieee.org/media-library/remedy-robotics-n1-prototype-console-lower-left-sits-ready-to-guide-a-catheter-through-blood-vessels-using-a-ct-scan-overlai.jpg?id=68671534&width=980",
         "summary": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up through the patient’s blood vessels. I head for what I believe to be the brain, tracking my progress on the live X-ray feed. As I imagine finding a blood clot, David Bell , the surgeon seated to my right, helpfully reminds me that every minute a stroke goes untreated, millions of brain cells suffocate, swell, and die . The patient under the X-ray in Bell’s office is not flesh and blood, but a plastic container holding long branches of silicone tubing. The controller I hold comes from an Xbox. But the surgical robot is real. The Remedy N1 is designed for emergency operations, including thrombectomies , the standard brain operation for acute ischemic strokes caused by blood clots. Ischemia, a restriction of blood flow, is the most common cause of stroke. “We want it to feel a bit like a video game—a bit easy,” Bell says. “But we don’t want to dehumanize it as if there’s just another ‘game over.’ ” Bell, a clinician and former cardiac-surgery trainee from Australia, cofounded Remedy Robotics , based in San Francisco. With a team of engineers, he developed this robotic catheter and its related software to help ischemic stroke patients in remote and rural places, who lose crucial hours while being transferred away from hospitals incapable of providing care. According to 2025 data, at least 5 million people around the world suffer ischemic strokes every year. In the United States, stroke is the fourth leading cause of death. When Remedy Robotics cofounders Jake Sganga [left] and David Bell initially met, they matched each other’s energy right away. Christie Hemm Klok The screen shows my catheter at a fork in the narrowing road, and I decide to take a sharp right; I think I can make it. This device feels easier to drive than a typical robotic instrument that I controlled on a hospital tour the summer prior. I say to Bell that here my movements are smoother, more precise—exactly the talking point you’d expect to hear from a surgical robotics company. Never mind that, Bell corrects me: “Smoothness and precision are not clinical outcomes. Neither is a surgeon’s ergonomics.” For Bell, the outcome that matters is whether the robot can get stroke treatment to patients who otherwise wouldn’t receive it in time. Today, only about 1 in 10 patients eligible for thrombectomy receive one. That’s where the long-unrealized promise of telesurgery is meeting an urgent problem: providing access to thrombectomies before life-threatening damage takes hold. But can putting a robot in one hospital and a surgeon somewhere else actually close that gap? Remedy has already taken a first step, remotely testing its system on a small group of patients. “The remote stroke need is well known,” says Jake Sganga , who cofounded Remedy with Bell and leads the technology side. “It’s just a hard problem to take on.” Making telesurgery a practical part of stroke care will require more than a capable robot: It will depend on communications infrastructure, hospital resources and workflows, and ultimately, evidence that patients actually benefit. Why Telesurgery Starts With Stroke As recently as the early ’90s , physicians who treated stroke struggled with “ therapeutic nihilism .” A 1991 editorial by two lamenting neurologists expressed hope that a successful drug therapy for stroke would emerge that would “reverse the trend of nihilism.” Five years later, clot-busting drugs revolutionized stroke treatment, followed about a decade later by mechanical thrombectomy, in which a blood clot is physically removed from an artery . In a standard thrombectomy a surgeon snakes a flexible wire through a small opening in the patient’s groin. This guide wire sets the route for a fine hollow tube around it, the catheter, to travel through the blood vessels to the brain, where instruments remove the clot. Suddenly a stroke was no longer a sentence of profound disability or death but a treatable event. Yet decades later, thrombectomies remain inherently blind expeditions. The surgeon stands beside the patient, physically pushing these lines up, inch by inch. The only view comes from a live X-ray, which can’t see soft tissues like blood vessels. The surgeon shoots brief puffs of contrast dye through the catheter to illuminate the path ahead. A nimble operator can avoid scraping or piercing artery walls while bending the guide wire’s rounded tip around corners. But even these left or right turns are not intuitive. The guide wire can twist inside the body, and because the surgeon sees only a flat silhouette, steering it left may actually rotate the guidewire to the right. The N1 robot feeds the catheter along a rail lined with seven modules, using a thin wire that allows precise control through a patient’s vascular system, even from kilometers away. Christie Hemm Klok If all goes as planned, the doctor reaches the brain and pushes instruments through the catheter to dislodge the clot, then carefully pulls everything back out. Bell remembers how thrombectomies felt when he performed them. “I’m one and a half meters away from my catheter tip. I’m not in control of it. I can’t see where the blood vessels are. I thought, what is the ideal way to do these procedures? It’s certainly not what I’m doing now.” Sganga and Bell want their robots to do two things: see what surgeons can’t see and be where surgeons can’t be. When I visited Remedy’s office in January, the team showed me their robotic arm and instruments that snap onto it. Motorized cartridges live on the robotic arm, one containing several actuators that use small gears to grip the threadlike instruments to move them in and out of a body. The instruments include a stent, an expandable wire-mesh tube used to pierce, grab, and yank a clot back out. It’s all typical stroke operation equipment—except for the catheter. Remedy’s catheter is steerable, so it doesn’t need a guide wire to pave its path. Outside the body, a robotic arm advances the catheter while tiny wires tug its leading tip in any direction, as if an inquisitive worm is navigating the narrow branches of a bloodstream. As I maneuver the catheter with the Xbox controller, Bell and Sganga tell me they made wayfinding a priority. Sganga toggles on a CT scan to overlay on the X-ray feed. Suddenly I see the bright three-dimensional routes of blood vessels along a path that had been invisible on X-ray. I noticed a pattern of small markings on the catheter. Sganga tells me they’re not for the surgeon, but for a computer-vision algorithm that tracks the catheter’s rotation inside the body. If an operator wants to steer right, Remedy’s software automatically translates that intention into the correct action. Instead of squinting at a 2D silhouette on an X-ray and mentally compensating for every twist in the catheter, the surgeon simply toggles to the right on the X-ray image, the Remedy system adjusts, and the catheter moves in the correct direction. This system grew out of ideas that Bell and Sganga were pursuing when they met at Stanford in 2019. Already a physician, Bell was completing an MBA and enrolled in a robotics class in hopes of meeting an engineer who might share his interest in creating a medical robot. The professor connected him to Sganga, a bioengineering doctoral student who was developing pathfinding algorithms for an FDA-approved robotic bronchoscope to navigate the lungs. Outside the body, a robotic arm advances the catheter while tiny wires tug its leading tip in any direction, as if an inquisitive worm is navigating the narrow branches of a bloodstream. Sganga’s engineering work had exposed him to surgical robotics companies that failed because they hadn’t chosen a valuable enough problem to solve. He sought a medical problem where a robot could prove its worth well before human trials, and stroke stood out. “It’s an already verified clinical need,” Sganga says, “Time.” When he and Bell met for coffee, they matched each other’s energy right away: “It was like ‘Hey how you doing?’ and then we were looking at medical images of blood vessels together off of his phone,” Sganga says. About a year after they both left Stanford, Bell and Sganga rented a two-car garage in Southern California and X-ray-proofed it with lead lining. “We called it the bunker because it had exposed lead on all sides, including the ceiling,” Sganga says. “It was just big enough to fit a bed and this rickety old C-arm [X-ray].” There they test-drove a prototype of their steerable catheter through silicone arteries—first controlling the robot on-site from another room, and then from a laptop hundreds of kilometers away. “We were trying to get an initial sign of life,” Sganga says. “And it was that moment that we realized that this could work.” Telesurgery’s Second Act Dreams of remote surgery predate modern stroke care. In the 1980s and 1990s, the companies Computer Motion and Intuitive developed bedside robots to assist surgeons. Then, in 2001, French surgeon Jacques Marescaux and Canadian surgeon Michel Gagner removed a patient’s gallbladder from more than 6,000 km away. In New York City, Marescaux used a computer connected via high-speed fiber optics to control a Computer Motion robot in Strasbourg, France. The milestone, known as the Lindbergh Operation, was completed safely with no complications. But telesurgery did not take off after Lindbergh. Instead, companies invested in robots operated by surgeons in the same room. Computer Motion and Intuitive merged in 2003, more companies sprang up, and robotic surgery steadily entered the mainstream. Today thousands of surgical robots operate in hospitals around the country, assisting in roughly 22 percent of surgeries . In 2023 alone, more than 2 million surgeries were performed with da Vinci, Intuitive’s flagship platform. Remedy mechanical engineer Chris Hapstack [left] and software engineer Campbell Crowley adjust the N1 robot. Christie Hemm Klok In the summer of 2025, telesurgery appeared to regain momentum when surgeons near Orlando, Fla., removed the prostate from a man 11,000 km away in Luanda, Angola. Around the same time, Intuitive demonstrated what it called “ telecollaboration ,” in which two surgeons on different continents operated together on a tissue model. Meanwhile, India-based SS Innovations has been testing cardiac telesurgery ; in Panama, the Texas-based medical robotics company XCath has tested a steerable guide wire for thrombectomies. These companies are building on advances in computer vision and machine learning, yet remote robotics is hardly a sure bet. “The first procedures are going to be those procedures where time is critical,” says Brad Nelson, who develops surgical robots at ETH Zurich and is not affiliated with Remedy. Last year, Nelson coauthored a report in Science Robotics arguing that telesurgery’s future success hinges on finding emergency operations where patients can’t always reach specialists in time, including stroke, heart attack, and fetal operations. Surgeries that occur within blood vessels seem an attractive proving ground for teleoperation in emergencies. “If you have a hiccup, the nice thing about vascular procedures is nothing bad can happen other than the thing stops moving,” Nelson says. There’s neither a large open cavity to tend to, nor the urgent choreography one might need in organ transplants. If the surgeon loses connection to the robot while the catheter is inside a blood vessel, the operation can pause in place without damage. Nelson’s lab is also working on a stroke solution. He has partnered with the Mayo Clinic in Arizona to build microscopic robots—the size of a coffee grain— steered with magnets to dissolve a clot. When Surgery Depends on the Network After preliminary success in the garage, Sganga and Bell turned their focus to the environment where the Remedy N1 would live. Doctors and nurses advised them to improve the live audio-video feed, as any surgery is a coordinated team effort requiring constant communication. They were told to improve setup time, maintenance, cleaning, and began a series of conversations about secure communication and cybersecurity. In 2021, CEO David Bell naps next to Remedy’s first X-ray machine in a lead-lined garage in Venice, Calif. Remedy Robotics Absent a cyberattack, the elephant in the room for any telesurgery hopeful is latency. Experts speak about latency, or lag, in terms of how many thousandths of a second it takes for a small packet of data to reach a destination then ping back to its original source. In a major city with strong 5G or fiber-optic internet, latency might measure in the tens of milliseconds . In rural areas, even in the United States, lag can drag above 100. Noticeable lag may not be a dealbreaker. When researchers in Japan analyzed five years of surgical simulations and demonstrations , they reported surgeons adapting to the connection speed. They paused. They moved more slowly. Remedy has noticed similar behavior in test runs. “We’ve actually found that operators are quite resilient to latency,” Sganga says. Still, Remedy targets a round-trip latency of no more than 150 milliseconds, below the average human reaction time of 200 milliseconds. Whenever latency sneaks above that threshold, the system pauses all surgical action. Bell and Sganga say they’ve tailored their system to work with the slower internet speeds common in rural areas that would benefit from better access to stroke care, claiming they recently operated their system from across the Pacific using a mobile hotspot. But sorting out the engineering details raises more questions about how telesurgery might change surgical practice. Bell told me he worries about what a telesurgical future could bring. What if surgeons’ skills erode? What if trainees become dependent on specific platforms? What if two patients need care from the same remote surgeon at the same time? “Is the person suffering a stroke in America necessarily more important than the person suffering a stroke in India? No,” Bell says. “So how do you figure that out? That’s something I think about a lot.” Where Telesurgery Could Work Best During a stroke, a blockage in the brain triggers symptoms within seconds or minutes. The following hour is the so-called golden period for saving the brain before the risk of permanent damage grows. “Every minute wasted or delayed, 2 million brain cells are going to die,” says neurologist Archit Bhatt of Providence Medical Group in Portland, Oregon. “You really need to act fast.” Yet decades after the advent of thrombectomies, one in five Americans lives more than an hour from a hospital that offers the procedure. Medium and small hospitals often lack the 24-hour surgical team, experience, or equipment for thrombectomies, so they must transfer stroke patients to large hospitals. As a result, standard stroke care is concentrated in urban areas. For example, Alaska’s only two thrombectomy center s serving the 739,000 people who live or work in the state are both in Anchorage, leaving more than half of residents out of range. But the places most in need of telesurgery may also be the hardest places to deploy it. For starters, they may not have the high-quality network connections that remote surgery requires. Last June, experts from five major robotic corporations coauthored a list of technical standards for what they called “surgical-grade networks.” Mike Teodorescu , an information systems researcher with the University of Washington, says experts usually consider 100 milliseconds a safe threshold, but his team recently reported that many rural communities—and even most countries—struggle to meet it. Neuroradiologist Hal Rice of the Australian Stroke Alliance remotely operates Remedy’s N1 System. Remedy Robotics And connectivity is only part of the problem. The smallest and most remote hospitals may lack other support needed for thrombectomy, including neurologists, catheterization teams, CT scanners, and specialized intensive care units. “It’s an infrastructure problem,” Teodorescu says. Medium-size regional hospitals may be a better target. Although they rarely offer thrombectomies, many already have the right support, experience, and patient volume. “There is a window for a thrombectomy center in a reasonably sized town where there is a stable economy,” says neurologist Bhatt. “Every minute wasted or delayed, 2 million brain cells are going to die.” –neurologist Archit Bhatt Telesurgery could do more than bring a distant specialist into the operating room. Jasdeep Bahra , an emergency medicine physician and lecturer in Kilifi, Kenya, worries that telerobotics could concentrate expertise in cities—widening the skill gap between rich cities and poor towns. The thrombectomy access problem is real, Bahra says, but lower income communities might benefit more if a system like Remedy’s could both treat patients and help train clinicians on-site. Sganga says Bahra’s idea fits Remedy’s mission. “Digital operating rooms where you have surgeons that are over your shoulder as a mentor,” Bahra says. “If that’s what we’re talking about in telesurgery, that is the future for me.” Measures of Success If smoothness and precision aren’t clinical outcomes, as Bell told me, what would count as success? One target is safety. In more than 1 percent of thrombectomy operations, surgeons unintentionally slice open a blood vessel, a feared and sometimes fatal occurrence that Bell believes robots can prevent. In September 2025, Bell flew to Toronto for Remedy’s first test in human patients. Ten patients had consented to nonemergency procedures with Remedy’s robot. A neurosurgeon with a laptop would operate on six patients in an adjoining room; two elsewhere in the hospital; and two at an entirely different hospital across town. The Remedy team had experimented for years on silicone models, like the one I test-drove. Tests on lab animals suggested that, compared with a human, their robot collided less often with blood vessels and finished procedures faster. Neurosurgeon Vitor Mendes Pereira pilots the N1 system in 2024 for its first in-person robotic procedure, in Toronto. Remedy Robotics In the run-up to the Toronto procedures, the team measured internet latencies meticulously. Now they could only hope that their results would translate to human patients. “You’re never sure of how that leap is going to look, and it’s actually really hard to test,” Bell says. The night before the first operation, Bell barely slept. The procedures—recording images called angiograms from within patients’ blood vessels— were a success , and were completed nearly twice as quickly as the current standard. “I cannot explain the relief,” Bell says. Remedy considers speed one measure of success because it can allow doctors to treat more people. In 2025, neurosurgeon Vitor Mendes Pereira and his team at Unity Health Toronto perform the first fully remote robotic neurointerventional procedures. Remedy Robotics A few months after my visit, Remedy announced US $62 million in new funding to support upcoming clinical trials. A portion of that investment came from the University of California system, which will host the clinical studies within a year, according to Bell. Remedy’s first trials will be on-site elective procedures, such as treating unruptured aneurysms, before expanding to remote surgeries in Australia or within the University of California system, near the end of 2027. Sganga emphasizes that the on-site trials are not just a stepping stone. He’s come to believe that Remedy’s success depends on improving operations even when the surgeon is in the room. “The remote solution—it’s very flashy, it’s very obvious what that patient need is—but in order to get there, we believe you have to solve a meaningful problem on-premise,” he says. “Otherwise, doctors simply won’t use the system, and if they don’t use the system, they’re not going to gain the expertise required to operate remotely.” The steerable catheter and computer-vision algorithm are two features he claims will improve thrombectomies, remote or not. And as trials ramp up, Sganga says they will look at factors beyond safety and surgical speed. “How quickly are doctors picking up on this new technique? How smoothly are the bedside interactions going? How quickly are folks able to set up the draping and interact with the tools?” he says. Bell has wondered whether to add a photo or video of the patient’s face to the surgeon’s display to preserve the emotional stakes of surgery. These ambitions draw Bell and Sganga’s 25-person company into uncharted waters. Beyond one-time demonstrations, no robotics company has earned full regulatory approval for telesurgery, and no patient has been operated on remotely in the United States. Remedy hopes to change that. Decades after stroke research conquered the “therapeutic nihilism” that once defined the field, Remedy hopes telesurgery can bring thrombectomy to everyone who needs it, no matter where they might be. This article appears in the December 2026 print issue as “The Long-Distance Surgeon.”"
-      },
-      {
-        "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-        "link": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-        "pubDate": "Mon, 16 Nov 2026 10:00:01 +0000",
-        "image": "https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-massive-swirling-storm-over-a-modern-city-walkway.jpg?id=68562173&width=980",
-        "summary": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others. Based on initial validation, all 28 findings are classified as zero-day vulnerabilities. The count may change following vendor and vulnerability-authority review, and some findings do not yet have CVE tracking numbers. Many of these tools help teams train, simulate, test, and operate robots. Weaknesses in them could influence the models teams build, the test results they trust, and the instructions sent to robots. These findings create two demands for robotics teams: responding as AI helps uncover weaknesses faster , and assessing how each one could affect robot safety and operations . What AI changes about vulnerability discovery Vulnerability discovery involves examining code, tracing how systems communicate, and testing whether a suspected weakness can actually be exploited. AI can accelerate parts of this work, helping researchers analyze more software in less time. Attackers could use similar capabilities. When the weakness is a zero-day — previously unknown and without an available fix — faster discovery can leave teams with little time to respond. While that exposure does not necessarily mean an attack has occurred, teams still need to determine whether they use the affected software and what an attacker could access or change. Where the findings sit across the robot lifecycle VicOne’s findings span three stages of the robotics lifecycle: development and training, simulation and validation, and deployment and runtime. Weaknesses at each stage could affect what a robot learns, how it is tested, and how it is controlled. Figure 1. In this research set, 75% of findings involved development, training, simulation, or validation tools, highlighting risks that can arise before a robot is deployed. VicOne The following scenarios show how a compromised component could influence the robot at each stage. Development and training: Hidden changes can reach the finished robot A team downloads a pretrained model to adapt for its robot. Loading a malicious file could give an attacker access to the training system, allowing changes to training data or the model itself. A manipulated model could behave normally during routine testing but respond incorrectly to a particular object, scene, or command after deployment. The risk can enter through a tool the team trusts, before anyone attacks the robot directly. Simulation and validation: A passing test could give false confidence Importing a compromised scene or robot model could give an attacker access to the simulation environment. With sufficient control, the attacker could alter simulated sensor readings, physical conditions, or test results. A robot could then appear to pass tests that should have exposed unsafe behavior, leading the team to approve it for real-world use on the basis of misleading evidence. Deployment and runtime: Operators could lose visibility or control An attacker could exploit weaknesses to change files that influence motion planning or send malicious map data that crashes the operator’s monitoring display. Compromising a remote-operation computer could also put the instructions sent to the robot at risk. Depending on the system and its safeguards, these weaknesses could alter robot movement or leave operators unable to see what is happening and respond promptly. These are potential consequences and not demonstrated outcomes for every finding. Actual effects depend on the attacker’s access, the system’s design, and whether other safeguards prevent the changes from reaching physical behavior. In a separate demonstration, VicOne researchers provide a concrete example of a weakness affecting a protective function. The researchers exploited a vulnerability to prevent a robot’s remote-stop command from working. The case shows why teams need to test whether safeguards remain effective when the software supporting them is compromised. Video 1. VicOne researchers demonstrate a vulnerability that prevents a robot’s remote-stop command from working. VicOne A published patch still needs to be proven safe AI can shorten the search for weaknesses, but a robotics team still needs to determine whether a fix is safe to deploy. Even after a software maintainer releases a patch, teams must identify affected systems, check compatibility, and verify that the update preserves intended behavior. An earlier successful test remains useful evidence. However, a newly discovered weakness may reveal conditions that test never examined. Three questions can help teams respond: Where do we use the affected software? Include training computers, simulation environments, and deployed robots. What could the weakness change? Assess whether it could affect models, test results, operator visibility, or robot behavior. How do we verify protection? Confirm that the fix addresses the weakness and that the updated system still operates as intended. When immediate updating is impractical, teams may need temporary safeguards, such as restricting access to an affected service, while a validated fix is prepared. From discovery to safer deployment As details from the 28 findings become available through coordinated disclosure, the next step is for robotics manufacturers is to connect each finding to its potential effect on development, deployment, and robot behavior. That work also requires understanding how threats could affect robot behavior and how to protect systems already in operation. VicOne Radeis helps teams identify potential zero-day vulnerabilities, assess AI model and system security, and use simulation to evaluate how these risks could affect robot behavior before deployment. VicOne Rthena supports threat detection and responses within approved policies during operation. Figure 2. Cybersecurity strengthens robot safety evidence throughout the lifecycle. VicOne helps teams test safety limits against manipulation before deployment and monitor the conditions behind safe behavior in operation. VicOne Faster vulnerability discovery matters when teams can turn findings into action: identify what needs attention, verify that safeguards still hold, and confirm that a fix does not introduce new risks. That is how cybersecurity strengthens robot safety as systems continue to change. For a deeper look how cybersecurity can affect robot safety, download our white paper, “ Why Robot Safety Depends on Cybersecurity: Protecting the Information That Safety Decisions Rely On .”"
       }
     ],
     "https://www.therobotreport.com/feed/": [
+      {
+        "title": "AMD acquires robotics simulation developer Robotec.ai",
+        "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+        "pubDate": "Mon, 07 Dec 2026 22:08:42 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d-e1796681252184.avif",
+        "summary": "Chipmaker Advanced Micro Devices (AMD) has acquired Robotec.ai, a Warsaw, Poland-based developer of simulation software for robots. AMD did not disclose the terms of the deal."
+      },
+      {
+        "title": "Inside Motional’s road to driverless robotaxis with Uber",
+        "link": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+        "pubDate": "Mon, 07 Dec 2026 18:53:47 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured.jpg",
+        "summary": "The IONIQ 5 robotaxi was co-developed by Motional and Hyundai Motor Group. | Source: Motional"
+      },
       {
         "title": "How to choose the right perception for mobile robots",
         "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
@@ -627,60 +641,53 @@
         "pubDate": "Fri, 04 Dec 2026 19:25:21 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/Inbolt_Bolt_tightening_engine_station_vision_guidance-featured.jpg",
         "summary": "Inbolt’s 3D vision guidance on a UR collaborative robot arm, aiding in bolt tightening. | Source: Universal Robots"
-      },
-      {
-        "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-        "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-        "pubDate": "Thu, 03 Dec 2026 22:58:50 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-asylon-featured.jpg",
-        "summary": "Agility says its Digit 5 humanoids can lift up to 50 lbs. | Source: Agility Robotics"
-      },
-      {
-        "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
-        "link": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
-        "pubDate": "Thu, 03 Dec 2026 20:12:30 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Darsi-Ultra-Launching-in-CES-2027-featured.jpg",
-        "summary": "e-con Systems Darsi Ultra compute platform. | Source: e-con Systems"
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
-        "link": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
-        "pubDate": "Mon, 07 Dec 2026 12:15:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/HgbeI_9bQaX8Vg1CX2_5_qAsF5E=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/95/eb/95ebc686-deab-49c4-acbd-1c1474abd6d7/magdalen-reading.jpg",
-        "summary": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom"
+        "title": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+        "link": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/",
+        "pubDate": "Mon, 07 Dec 2026 22:08:03 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/GebzS0086GTxzLmtBWCxqXyhKb4=/420x240/filters:focal(2856x2149:2857x2150)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/be/58be56cf-c4f4-4f41-8aca-8946353f6cf4/nasa_astronaut_anil_menon_swaps_sample-containing_cassettes_and_hard_drives_iss075e0267082.jpg",
+        "summary": "NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet"
       },
       {
-        "title": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
-        "link": "https://www.smithsonianmag.com/smart-news/while-excavating-the-future-site-of-a-wind-farm-archeologists-in-germany-unearthed-a-bronze-age-skeleton-with-an-arrowhead-embedded-in-his-ribs-180989985/",
-        "pubDate": "Fri, 04 Dec 2026 20:24:02 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/11VVGLEVrEmSuf1jG-WsSwB4C4M=/420x240/filters:focal(600x400:601x401)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b5/d4/b5d49a41-491a-4060-b007-12340d3ac22c/new_cover_skeleton.jpeg",
-        "summary": "The remains of a possible murder mystery were among several unusual discoveries at the excavation site in central Germany, including a rare \"antenna sword\" that may have belonged to a warrior and elaborate jewelry"
+        "title": "Decades After Looters Ransacked These Ancient Maya Sites in Guatemala, Archaeologists Are Using the Same Tunnels to Reach Untouched Royal Tombs",
+        "link": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/",
+        "pubDate": "Mon, 07 Dec 2026 22:00:38 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/q9zRI6pXztxAEUNMUs3VI7YSkwc=/420x240/filters:focal(800x533:801x534)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/18/7b/187b4f32-e580-4e53-a987-71265ebe3a23/m4.jpeg",
+        "summary": "Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world"
       },
       {
-        "title": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
-        "link": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/",
-        "pubDate": "Fri, 04 Dec 2026 20:17:40 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/ruQrFgmqZNHpzTDx09__H_2hiKk=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ed/70/ed70d18b-a53e-4666-9549-f4a568ccd86b/telegram.jpg",
-        "summary": "Ahead of the attack's 85th anniversary, the National Archives has recovered the historic message, which arrived in Washington, D.C. on the afternoon of December 7, 1941"
+        "title": "See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination",
+        "link": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
+        "pubDate": "Mon, 07 Dec 2026 21:50:14 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/9ASgAdvchK5sOfqNXtKlujbL9ec=/420x240/filters:focal(1000x624:1001x625)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/eb/e5eb358b-d171-43f0-9a84-037dc76f8084/carina-nebula.jpg",
+        "summary": "Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy"
       },
       {
-        "title": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
-        "link": "https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/",
-        "pubDate": "Fri, 04 Dec 2026 20:13:36 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/2GYJwXzwlpCS-HEY-SIQCCIan8E=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e6/52/e6528cea-b762-4c17-9df7-eaa20cf38b16/sculpture-of-woman.jpg",
-        "summary": "A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E."
+        "title": "The 2026 Words of the Year Are Here. From Doomscrolling to Maxxing, the Choices Highlight Angst in the Age of A.I.",
+        "link": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-doomscrolling-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/",
+        "pubDate": "Mon, 07 Dec 2026 19:36:34 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/iZySFEW5Zok9FBnF6Y6NfL9Bo5g=/420x240/filters:focal(1920x1280:1921x1281)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9d/b7/9db70e68-e861-47ca-83dd-8b2455f059ee/3840px-camera_zoom_burst_on_a_microsoft_computer_keyboard_in_tuntorp_8.jpg",
+        "summary": "The words selected by major English-language dictionaries overwhelmingly reflect an online and anxious world hyper-focused on the future. But one dark-horse pick, \"human,\" might point to a way out of our digital doom loop"
       },
       {
-        "title": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
-        "link": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
-        "pubDate": "Fri, 04 Dec 2026 18:58:41 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/M_WLIq1XDVgt8dtM0dpza1CZ-AA=/420x240/filters:focal(2640x1986:2641x1987)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ce/6c/ce6cc03c-543c-412f-97d1-0bacbaf58fa1/wildlife-crossing.jpg",
-        "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A."
+        "title": "How Are Bird Eggs Breakable From the Inside Yet Strong Enough to Protect Developing Chicks? Scientists Finally Crack the Paradox",
+        "link": "https://www.smithsonianmag.com/smart-news/how-are-bird-eggs-breakable-from-the-inside-yet-strong-enough-to-protect-developing-chicks-scientists-finally-crack-the-paradox-180989987/",
+        "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/aTWEVUmDtlCQ9DorZYG-j13QNk0=/420x240/filters:focal(1724x969:1725x970)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b8/85/b885f3f1-3433-4d84-b878-b3b33acb2d62/eggs.jpg",
+        "summary": "A team analyzed softball-size emu eggs and found that the stretchy inner membrane and a layer of odd microstructures in the rigid, calcified shell play important roles"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
+      {
+        "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+        "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+        "pubDate": "Mon, 07 Dec 2026 15:30:54 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
+        "summary": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare."
+      },
       {
         "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
         "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
@@ -708,13 +715,6 @@
         "pubDate": "Wed, 25 Nov 2026 14:00:49 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/UltralightDarkMatter-crCelsiusPictor-Default.webp",
         "summary": "For the most part, we are blind to the universe. Almost a century ago — in 1933, to be exact — Fritz Zwicky’s studies of distant galaxies led him to suggest that “dark matter is present in very much greater density than luminous matter.” Observations by the astronomer Vera Rubin would later substantiate the case for the intangible, leading her to write in 1980 that “the conclusion is inescapable…"
-      },
-      {
-        "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-        "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-        "pubDate": "Mon, 23 Nov 2026 15:27:11 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp",
-        "summary": "Humans have debated the meaning of life for many millennia, but from evolution’s perspective, it is simple: Preserve the genome. Of course, mutation is allowed, as is the genetic mixing and matching of sexual reproduction, to create variety and evolutionary diversity. But we all exist because a viable lineage of DNA has persisted for 4 billion years. The genome’s policy is typically…"
       }
     ]
   }
