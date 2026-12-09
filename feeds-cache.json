@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:53:14.553849+00:00",
+  "updatedAt": "2026-12-09T03:27:38.755993+00:00",
   "hero": {
     "apod": {
       "title": "Carina Nebula Complex from Roman Space Telescope",
@@ -84,6 +84,13 @@
     ],
     "earth": [
       {
+        "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+        "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+        "pubDate": "Tue, 08 Dec 2026 18:04:11 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1536&h=1536&fit=clip",
+        "summary": "Science Photojournal NASA’s Perseverance Views… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’"
+      },
+      {
         "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
         "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
         "pubDate": "Tue, 08 Dec 2026 17:50:34 +0000",
@@ -145,16 +152,16 @@
         "pubDate": "Tue, 08 Dec 2026 17:43:43 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26806/PIA26806.png?w=1280&h=700&fit=clip",
         "summary": "Science Photojournal Curiosity Views Crystal Forms… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Curiosity Views Crystal Forms at ‘Chiu Chiu’"
-      },
-      {
-        "title": "Flooding Along the Saint Johns River",
-        "link": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-        "pubDate": "Tue, 08 Dec 2026 05:00:00 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
-        "summary": "Science Earth Observatory Flooding Along the Saint Johns… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search november 22, 2025 november 27, 2026 november 22, 2025 november 27, 2026 november 22, 2025 november 27, 2026 Curtain Toggle 2-Up A week after two bouts of extreme rain hit Florida in November 2026, parts of the Saint Johns River were still rising. By then, the swollen, overflowing river stood out even in satellite views spanning the width of the peninsula."
       }
     ],
     "astronomy": [
+      {
+        "title": "A blast site in Monoceros",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/a-blast-site-in-monoceros/",
+        "pubDate": "2026-12-08",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Charles-Pevsner-SNR-G206.92.3-2.png",
+        "summary": "Supernova remnant SNR G206.9+2.3 lies about 7,000 light-years away in Monoceros. Its blue arcs mark where the explosion’s blast wave is plowing into surrounding gas, while patches of red hydrogen gas glow nearer its lower edge. THe object spans roughly 50′, meaning it spans a larger region on the sky than the Full Moon."
+      },
       {
         "title": "Eye of the croc",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/eye-of-the-croc/",
@@ -217,25 +224,11 @@
         "pubDate": "2026-11-19",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Ondrej-Kralik-Orion-Nebula-M42.jpg",
         "summary": "Orion the Hunter rises over a fog-filled valley, with ruddy Betelgeuse visible at left and the Orion Nebula (M42) just poking above the horizon. The latter, appearing as a reddish patch just beneath the Hunter’s belt, is stellar nursery about 1,270 light-years away."
-      },
-      {
-        "title": "The Cigar’s fireworks",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/the-cigars-fireworks/",
-        "pubDate": "2026-11-18",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Adriano-Anfuso-Cigar-Galaxy-M82.jpg",
-        "summary": "The Cigar Galaxy (M82), an edge-on galaxy about 12 million light-years away in Ursa Major, features red filaments of superheated gas blasted out by furious star formation. This starburst was triggered by a gravitational interaction with its neighbor, Bode’s Galaxy (M81). The imager took 20½ hours of exposure on a 4-inch f/7 astrograph with a one-shot color camera and light-pollution filter."
       }
     ]
   },
   "wildlife": {
     "guardian": [
-      {
-        "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
-        "link": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
-        "pubDate": "Mon, 07 Dec 2026 19:00:38 GMT",
-        "image": "https://i.guim.co.uk/img/media/f1008d8958558ae65d2d9e180b02dc026ecb0cd6/424_0_4079_3264/master/4079.jpg?width=700&quality=85&auto=format&fit=max&s=2d3e9f78c4c149b9f7b6b76a7e682e66",
-        "summary": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North America is nasty, brutish and short. If they’re not shot, trapped or poisoned by humans, they are often killed by another wolf. If they survive that, starvation looms. Few wolves living outside the protection of a national park or forest survive to three years of age . And so Guy Fieri, a rickety sea wolf living on the fringes of a coastal Canadian village, turned heads. Not just because the white tufts of fur on his head shimmered in the morning light like his namesake celebrity chef, but because he just seemed old . The sheen on his nose had dulled, his fur was grey and he walked stiffly with a weighty accumulation of years. Continue reading..."
-      },
       {
         "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
         "link": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
@@ -263,6 +256,13 @@
         "pubDate": "Tue, 08 Dec 2026 05:30:50 GMT",
         "image": "https://i.guim.co.uk/img/media/4782fa8aacf9ad23ec513bcb1d4a6d999e24f5a9/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=7dd1213bbb6558e1da06c0a76ac5f6c7",
         "summary": "Piddletrenthide, Dorset: Walkers through the Lyscombe reserve may find themselves observed by Konik ponies and English longhorn cattle as they help transform this landscape High above the Little Piddle chalk stream, six ponies stand on a ridge, sunshine silvering their coats. Their bodies are the pale colour of milky tea, lighter than their biscuit-brown manes, legs and tails. Tough and sturdy, they are here as “habitat builders”, helping regenerate the landscape at what was once a farm and is now one of the UK’s newest national nature reserves . These are Koniks, a Polish breed used for conservation grazing, suited to lowland marshy areas where they eat coarse grass and scrub. With their thick jaws, heavy necks and dorsal stripes, they look like prehistoric horses. This resemblance has led to a myth that they are closely related to the tarpan , an extinct wild horse species from eastern Europe. In reality, they are domesticated ponies bred to live outdoors year-round in semi-feral conditions. Continue reading..."
+      },
+      {
+        "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+        "link": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+        "pubDate": "Mon, 07 Dec 2026 19:00:38 GMT",
+        "image": "https://i.guim.co.uk/img/media/f1008d8958558ae65d2d9e180b02dc026ecb0cd6/424_0_4079_3264/master/4079.jpg?width=700&quality=85&auto=format&fit=max&s=2d3e9f78c4c149b9f7b6b76a7e682e66",
+        "summary": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North America is nasty, brutish and short. If they’re not shot, trapped or poisoned by humans, they are often killed by another wolf. If they survive that, starvation looms. Few wolves living outside the protection of a national park or forest survive to three years of age . And so Guy Fieri, a rickety sea wolf living on the fringes of a coastal Canadian village, turned heads. Not just because the white tufts of fur on his head shimmered in the morning light like his namesake celebrity chef, but because he just seemed old . The sheen on his nose had dulled, his fur was grey and he walked stiffly with a weighty accumulation of years. Continue reading..."
       },
       {
         "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
@@ -301,6 +301,34 @@
       }
     ],
     "mongabay": [
+      {
+        "title": "Pakistan’s prized palla: A marine expert on threats to the fish and its future",
+        "link": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
+        "pubDate": "08 Dec 2026 23:25:15 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08101802/Palla-7-768x512.jpeg",
+        "summary": "In southern Pakistan’s Sindh province, few riverine species carry as much cultural and culinary weight as the palla (Tenualosa ilisha), a migratory shad known across India and Bangladesh as hilsa. Every year, adult palla enter the Indus River from the Arabian Sea to swim upstream and spawn in freshwater channels. Historically, that journey stretched more than 1,000 kilometers (620 miles) inland from the Arabian Sea, carrying the silver-bellied fish through central Pakistan past Multan and up toward Kalabagh and Attock in the country’s north. Today, however, a series of massive irrigation barrages, culminating in the Kotri Barrage near Jamshoro, built in the mid-1950s, has cut off roughly 70% of that historic route, confining breeding runs to the lower 300 km (186 mi) of the river. As upstream water diversions intensified alongside unchecked fishing in the lower Indus, annual landings dropped from nearly 13,000 metric tons in 1953 to less than 300 metric tons per year between 2000 and 2012. Although major monsoon floods over the past decade have triggered temporary rebounds, pushing landings back up to 1,540 metric tons in 2023, the fishery remains under severe stress. To understand what is driving the decline of the palla and what it will take to secure its future, Mongabay spoke with Muhammad Moazzam Khan, technical adviser for marine fisheries at WWF-Pakistan and former director general of Pakistan’s Marine Fisheries Department. The following interview has been translated from Urdu and lightly edited for length and clarity. Khan spoke with Mongabay for this article…This article was originally published on Mongabay"
+      },
+      {
+        "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
+        "link": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/",
+        "pubDate": "08 Dec 2026 22:03:27 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08004002/4008934960_62c4b6a992_c-768x492.jpg",
+        "summary": "The global United Nations Water Conference is underway in Abu Dhabi through Dec. 10. While this year’s edition of this gathering won’t produce substantial frameworks, my guest on the Newscast says subsequent gatherings could offer a road map that could pave the way for an internationally binding treaty on water. Luisa Casteneda-Quintana, human rights attorney and executive director of the nonprofit organization Land Is Life, joins the Mongabay Newscast to discuss how the global water conference could be an untapped pathway to bridging the silos of other U.N. gatherings such as the biodiversity and climate summits, which have been frustrating delegates seeking stronger protections for nature and a phaseout of fossil fuels to safeguard the planet’s climate. “We believe that through water is the way that we can bridge these conversations; that’s why we are very much focused on bringing this agenda on Indigenous people’s water governance and how we push more inclusion and more conversation,” Casteneda-Quintana says. In this podcast conversation, she shares examples of how Indigenous water management can help not just safeguard resources and restore ecosystems, but also help reduce conflict. Empirical research already shows that water in protected areas or on Indigenous lands contains lower levels of sediment and dissolved pollutants and significantly improves the quality of water flowing in from unprotected areas. She also explains how and why the conversation on water rights intersects with the growing demand for minerals, many of which occur on or around Indigenous lands. These mining projects often contaminate waterways…This article was originally published on Mongabay"
+      },
+      {
+        "title": "New ‘blind snake’ species honors an enslaved woman who helped restore Rio’s forest",
+        "link": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+        "pubDate": "08 Dec 2026 20:38:13 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08202312/c2-768x512.jpg",
+        "summary": "Under the soil of Rio de Janeiro’s mountains lives an animal that looks like an earthworm, has a skeleton, and can barely see. Scientists have named it Maria. Siphonops maria is a new species of caecilian, a group of legless, burrowing amphibians sometimes referred to as “blind snakes.” Researchers describe it in a study published in September in the Zoological Journal of the Linnean Society. The species appears to live only in the state of Rio de Janeiro, according to the study. The creature’s name honors one particular Maria. She was one of 11 enslaved people who planted more than 100,000 trees in the Tijuca Forest between 1861 and 1874, according to FAPESP, the public research agency of São Paulo state. That land later became part of Tijuca National Park, which the agency describes as the world’s largest replanted urban forest. As far as the public record goes, she’s known only as Maria. Environmental historians who have studied the reforestation say few details survive about the lives of the original 11 workers, Maria among them. The name also nods to the millions of women called Maria in Brazil, home to the world’s largest Catholic population. “It also ended up being a tribute to the women of Brazil since Maria is the most popular name in the country and one of the most common in the world,” Adriano Oliveira Maciel, the study’s lead author and a researcher at the Emílio Goeldi Museum of Pará in Belém, told Agência FAPESP. “There are…This article was originally published on Mongabay"
+      },
+      {
+        "title": "As the Caspian Sea shrinks, conservation alone won’t save its seals (commentary)",
+        "link": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/",
+        "pubDate": "08 Dec 2026 17:55:07 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08170020/caspian-seal-ogurchinsky-island-january-02-004-768x512.jpg",
+        "summary": "We can spend decades trying to save the endangered Caspian seal and still lose the sea beneath the species. A 2025 study projects that a 5-meter (16-foot) fall in sea level could make 57-81% of the seal’s current breeding area inaccessible. We can reduce bycatch, curb hunting, and protect breeding sites, but what happens when the greatest threat to a species lies far beyond the reach of species conservation? The Caspian Sea has already lost nearly 24,000 square kilometers (almost 9,300 square miles) of surface area since 1996. Calling this simply a consequence of climate change is too convenient. A 2026 study estimated that increased evaporation explains 37-40% of the observed volume loss, while river inflows have also fallen sharply. The Volga River’s average annual discharge dropped by 31.9 cubic kilometers (almost 8 cubic miles) between the study’s two comparison periods, despite no significant downward trend in precipitation over its basin. Human pressures are strongly implicated, though their precise share remains uncertain. Here is why I am not optimistic: Around 80% of the Caspian’s river inflow comes from the Volga, overwhelmingly within Russia. Water has immediate economic value upstream for agriculture, industry, navigation, and energy systems, which all depend on how the river is managed. Keeping more water flowing into the Caspian may require Russia to sacrifice benefits at home for ecological gains shared with four other countries. Why should one assume that choice will be made? The Caspian Sea is shrinking but also contains other hazards for species like…This article was originally published on Mongabay"
+      },
       {
         "title": "Why India’s monsoon heat can be dangerous even when temperatures fall",
         "link": "https://news.mongabay.com/short-article/2026/12/why-indias-monsoon-heat-can-be-dangerous-even-when-temperatures-fall/",
@@ -342,34 +370,6 @@
         "pubDate": "08 Dec 2026 08:26:27 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08082401/51975545832_54de54b80c_k-768x512.jpg",
         "summary": "Kenyan wildlife conservancy Ol Pejeta has appointed its corporate affairs director Ken Kimani as interim leader, two weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried lion’s skin and two elephant tusks were seized at the Ol Pejeta’s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay’s request for comment. “I recognize the uncertainty of the past few days for our staff and everyone who cares deeply about Ol Pejeta. My immediate priority is to support our teams and provide the clarity they need to continue their vital work,” Kimani said in a statement posted on Pejeta’s X handle on Dec. 4. The Ol Pejeta Conservancy, home to the world’s last two northern white rhinos (Ceratotherium simum cottoni), is among the most popular of Kenya’s dozens of private game reserves, attracting 116,000 visitors in 2025, according to its latest annual report. On Nov. 24, KWS Director General Erustus Kanga launched a rhino audit at the conservancy, with the focus on records and management systems, after Ol Pejeta reported that 17 black rhinos (Diceros bicornis) had died between February and November, citing natural causes…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Mongabay’s Amazon microplastics series wins UN correspondents’ silver award",
-        "link": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/",
-        "pubDate": "08 Dec 2026 08:14:27 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/17154508/AP23279763823430-768x512.jpg",
-        "summary": "When Mongabay contributor Tiago da Mota e Silva received an email requesting his banking information, telling him that he’d won a United Nations journalism prize, he assumed it was a scam. He spent about 10 minutes verifying that he had indeed won the silver prize for the Prince Albert II of Monaco U.N. Correspondents Association Global Prize for coverage of climate change. Only then did he call his father to share the news. Then, on Dec. 3, he received the award at a New York Public Library gala that also honored actors Michelle Yeoh and Mark Ruffalo. Mota e Silva’s three-part Mongabay series traced microplastics and plastic pollution from Amazonian cities to their impact on fish and wildlife. “Environmental reporting on the Amazon usually turns to the forest and to environmental crimes linked to the forest. Of course that is very important, but this story talked about the cities of the Amazon,” Mota e Silva told Mongabay by phone. “I had a lot of difficulty getting stories like this into the press, so recognition like this gives me a huge boost.” Mongabay contributor Tiago da Mota e Silva accepts his silver medal for coverage of water and sanitation in New York on Dec. 3. Image courtesy of the UNCA Awards. In his first piece, Mota e Silva exposes how deeply microplastics have permeated the Amazon biome, a region most people don’t associate with plastic pollution. In a lake in the eastern part of Manaus, the Amazon’s largest city, home to…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Public health and ecological concerns rise as West Africa’s vultures fall",
-        "link": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall/",
-        "pubDate": "08 Dec 2026 07:14:38 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07145803/Image_3-768x512.jpeg",
-        "summary": "Butchers in the Ethiopian capital, Addis Ababa, have typically left unusable parts of carcasses out in the open. Flocks of vultures would then descend on them daily for an easy meal, consuming meat, skin and internal organs that couldn’t be sold. But many of the vultures providing this efficient sanitation service have vanished, amidst a region-wide decline in vulture numbers. “We saw the decline of vultures, we saw increases in feral dogs, we saw the abattoirs struggling to figure out what do we do with all this meat,” says Evan Buechley, vice president of conservation at The Peregrine Fund, who led a study of vultures’ presence around abattoirs in Ethiopia published in 2022. “There were more carcasses building up that weren’t being consumed.” In the period studied, 2014 to 2019, abattoirs faced higher costs to dispose of carcasses manually and by truck. The researchers say residents complained about foul smells from carcasses left rotting in the open and concerns about the risk of rabies from the rising number of feral dogs squabbling over the decomposing waste. Feral dogs at an abattoir in Addis Ababa, Ethiopia. Researchers found that feral dogs numbers increased as vultures declined. Image courtesy of Evan Buechley. “Vultures are by far the most efficient mechanism to consume and reduce the potential human disease burden of carcasses,” Buechley told Mongabay in an interview. The researchers estimated that with fewer vultures, nearly 20,000 kilograms (44,100 pounds) of meat was left unconsumed per year during the period studied. Similar trends…This article was originally published on Mongabay"
-      },
-      {
-        "title": "How Mongabay became more than I imagined",
-        "link": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
-        "pubDate": "08 Dec 2026 04:28:34 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08042630/mongabay-staff-2026-768x512.jpg",
-        "summary": "I grew up in a family that prioritized travel. It was by no means extravagant: my mother was a travel agent, enabling us to have opportunities that we wouldn’t otherwise have had. My favorite places tended to be the ones with lots of frogs and lizards, though the garden pots on our porch were where I first started to explore my love of wildlife. One trip that shaped my thinking came when I was a middle schooler. We’d just returned from time in an Indigenous community in Ecuador when I saw a story in the San Francisco Chronicle about an oil spill upriver from the community we’d visited. I wondered what had happened to my friends in the forest and the animals. After reading that story, I started paying much closer attention to what was happening in tropical forests. The article turned me from a kid who was interested in tree frogs to someone who tracked environmental issues in the news. The trip that led me to action came a few years later when I visited a forest in Sabah, Malaysia. After a morning of hiking, I sat with my feet in a stream, picking leeches off my clothes and watching a male orangutan move through the trees above me. I later learned that the forest was going to be pulped for paper. Today the area is an oil palm plantation. I wanted to raise awareness of what was happening to tropical forests and why it mattered, so I began…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
-        "link": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
-        "pubDate": "08 Dec 2026 04:00:58 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-768x512.jpg",
-        "summary": "SEOUL — On a winter night in February 2025, Kate and her husband took an evening stroll along the South Korean capital’s snow-covered Seongnae Creek, a tributary that flows into the Han River. But their saunter was disrupted by abrupt splashes in the water. Upon further investigation, the couple learned that there was an innocuous explanation. Out and about was a small pack of Eurasian otters (Lutra lutra), an endangered species in South Korea that is listed as “near threatened” by the International Union for Conservation of Nature (IUCN), the wildlife conservation authority. “It was really magical,” said Kate, a 33-year-old Australian working in Seoul, who preferred not to disclose her full name for privacy reasons. That night, she was nine months pregnant, and her son would be born the next day. Otters have now become a lucky charm of sorts for her and her family. The otters’ return to this bustling Asian metropolis of nine million people has likewise enthralled South Korean conservationists and ecologists. The furry, semi-aquatic nocturnal mammals were considered extinct in Seoul due to habitat destruction and water pollution. An otter carcass, found on the banks of the Han River in 1986, was the last recorded trace of the animal in the city. Otters have continued to be spotted in other parts of the country, however. The species’ return was first detected more than a decade ago, when a lone otter was seen in the capital in 2016. Four otters were documented the following year, while…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,6 +460,27 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+        "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 09 Dec 2026 01:21:51 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ee/live/cc7d2460-f32c-11f1-bdf3-0bcad70d3196.jpg",
+        "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year."
+      },
+      {
+        "title": "A resurgence for the soap that grows on trees",
+        "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
+      },
+      {
+        "title": "Why are data centres such a big deal in Scotland?",
+        "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 08 Dec 2026 18:33:33 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f963/live/d2ae1e10-c0a1-11f1-b72b-c3e328aa18ed.jpg",
+        "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners."
+      },
+      {
         "title": "AI told the BBC how to build and detonate a bomb",
         "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Tue, 08 Dec 2026 15:35:55 GMT",
@@ -467,72 +488,72 @@
         "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
       },
       {
-        "title": "Why are data centres such a big deal in Scotland?",
-        "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 08 Dec 2026 06:08:56 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f963/live/d2ae1e10-c0a1-11f1-b72b-c3e328aa18ed.jpg",
-        "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners."
-      },
-      {
         "title": "AI told the BBC how to build and detonate a bomb",
         "link": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 07 Dec 2026 23:02:57 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5582/live/55698110-f24c-11f1-99b6-a35a62fa4264.jpg",
         "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
-      },
-      {
-        "title": "Nasa publishes first images of the Universe from new space telescope",
-        "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 07 Dec 2026 21:42:06 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
-        "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
-      },
-      {
-        "title": "Otters returning to Welsh rivers after 50 years",
-        "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 07 Dec 2026 10:51:08 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2834/live/1dfae980-f229-11f1-9783-c7064e7ae82a.jpg",
-        "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+        "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 09 Dec 2026 02:45:21 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+        "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'."
+      },
+      {
+        "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 09 Dec 2026 01:52:49 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+        "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+      },
+      {
+        "title": "A resurgence for the soap that grows on trees",
+        "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
+      },
+      {
+        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+        "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 08 Dec 2026 23:21:10 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+        "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
+      },
       {
         "title": "World on borrowed time with AI safety, Microsoft warns",
         "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Tue, 08 Dec 2026 17:47:05 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
         "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
-      },
-      {
-        "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-        "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 08 Dec 2026 17:14:28 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
-        "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube."
-      },
-      {
-        "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-        "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 08 Dec 2026 11:35:44 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
-        "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
-      },
-      {
-        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-        "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 08 Dec 2026 10:17:17 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
-        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
-      },
-      {
-        "title": "Seven key questions about the UK's social media ban for under-16s",
-        "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 08 Dec 2026 09:59:39 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14e9/live/a2dfedd0-f300-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage",
+        "link": "https://www.livescience.com/animals/fish/watch-a-deep-sea-black-devil-anglerfish-slurp-up-its-prey-in-first-of-its-kind-footage",
+        "pubDate": "Tue, 08 Dec 2026 22:11:20 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/VG5G4VtL5rc5T82jG6Nb9L-1920-80.gif",
+        "summary": "With its needlelike teeth, disproportionately large mouth and glowing lure dangling from its head, deep-sea anglerfish are some of the ocean's most eccentric creatures. But until recently, scientists had never recorded one eating."
+      },
+      {
+        "title": "NASA's Europa Clipper spacecraft makes final flyby of Earth, locking in 2030 arrival at Jupiter",
+        "link": "https://www.livescience.com/space/jupiter/nasas-europa-clipper-spacecraft-makes-final-flyby-of-earth-locking-in-2030-arrival-at-jupiter",
+        "pubDate": "Tue, 08 Dec 2026 19:15:59 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/bydwXEZnT5TWaLxcPk73Ce-1920-80.jpg",
+        "summary": "NASA's Europa Clipper mission has made one last pass by Earth on its way to Jupiter. On Dec. 3, the probe whizzed by our planet at around 27,000 mph (43,500 km/h), coming near enough to be seen through hobbyist telescopes ."
+      },
+      {
+        "title": "Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule'",
+        "link": "https://www.livescience.com/health/medicine-drugs/scientists-invent-an-experimental-pill-that-breaks-down-alcohol-in-the-body",
+        "pubDate": "Tue, 08 Dec 2026 18:20:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/s4xJxiiBFKBLeHt4vRB4t3-1920-80.jpg",
+        "summary": "Scientists have invented a new \"pill\" that could break down alcohol in the body more quickly, thus speeding up people's recovery from intoxication and reducing alcohol's harmful effects on the liver."
+      },
       {
         "title": "Fearsome Velociraptor may actually be 4 different dinosaur species, study suggests",
         "link": "https://www.livescience.com/animals/dinosaurs/fearsome-velociraptor-may-actually-be-4-different-dinosaur-species-study-suggests",
@@ -546,27 +567,6 @@
         "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/G7f623fUQG95qNan6fFo3b-1920-80.jpg",
         "summary": "China's secretive Tianwen-2 probe has successfully scooped up its first samples from one of Earth's mysterious \"quasi-moons ,\" bringing scientists one step closer to determining whether the peculiar space rock is a lost chunk of our moon."
-      },
-      {
-        "title": "Near-identical twin spirals spin side by side in Canadian fjord",
-        "link": "https://www.livescience.com/planet-earth/near-identical-twin-spirals-spin-side-by-side-in-canadian-fjord-earth-from-space",
-        "pubDate": "Tue, 08 Dec 2026 08:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/s5zyDngrgZwTn9jxC74EQL-1920-80.jpg",
-        "summary": "Where is it? Cañon Fiord, Ellesmere Island, Canada [ 79.86784148, -82.25050561 ]"
-      },
-      {
-        "title": "Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania",
-        "link": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania",
-        "pubDate": "Mon, 07 Dec 2026 21:29:34 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/pshUSSsKp5Qw8wEtt8PnoW-1920-80.png",
-        "summary": "Archaeologists have unearthed six bronze, wreath-shaped crowns from a massive 2,200-year-old tomb in Romania. The tomb was likely the final resting place for members of a wealthy and influential ancient Greek family."
-      },
-      {
-        "title": "NASA's brand new Roman telescope shows off its 'superpowers' in stunning debut photos of the universe",
-        "link": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
-        "pubDate": "Mon, 07 Dec 2026 21:09:53 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/MqyPJRcxfgCfpGtV324pnK-1920-80.jpg",
-        "summary": "The first images from NASA's Nancy Grace Roman Space Telescope are here — and they're out of this world."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -608,6 +608,20 @@
     ],
     "https://www.therobotreport.com/feed/": [
       {
+        "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+        "link": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+        "pubDate": "Wed, 09 Dec 2026 00:01:30 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg",
+        "summary": "Using X-ray view within the command center, an operator can view the underlying physics of the simulation, include forces and vectors. | Credit: 1HMX"
+      },
+      {
+        "title": "Burro’s mobile robots finding new fields of work",
+        "link": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+        "pubDate": "Tue, 08 Dec 2026 18:44:41 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured.jpg",
+        "summary": "A Burro Grande 44 mobile robot pulls a trailer of wood on a farm. | Credit: Burro"
+      },
+      {
         "title": "AMD acquires robotics simulation developer Robotec.ai",
         "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
         "pubDate": "Mon, 07 Dec 2026 22:08:42 +0000",
@@ -627,23 +641,30 @@
         "pubDate": "Sat, 05 Dec 2026 16:01:05 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/ME450-page-03-scaled-featured.jpg",
         "summary": "3D lidar can provide a greater range for large warehouses. | Source: Orbbec"
-      },
-      {
-        "title": "Put the right intelligence in the right place",
-        "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-        "pubDate": "Fri, 04 Dec 2026 23:33:53 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala.jpg",
-        "summary": "In Episode 273 of The Robot Report Podcast , we talk with Nagesh Puppala, the general manager of Physical AI & Robotics at Intel Corporation."
-      },
-      {
-        "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-        "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-        "pubDate": "Fri, 04 Dec 2026 19:25:21 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/Inbolt_Bolt_tightening_engine_station_vision_guidance-featured.jpg",
-        "summary": "Inbolt’s 3D vision guidance on a UR collaborative robot arm, aiding in bolt tightening. | Source: Universal Robots"
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
+      {
+        "title": "Thomas H. Begay, One of the Last Surviving World War II Navajo Code Talkers, Dies at 101. His Unbreakable Messages Helped Marines Win Iwo Jima",
+        "link": "https://www.smithsonianmag.com/smart-news/thomas-h-begay-one-of-the-last-surviving-world-war-ii-navajo-code-talkers-whose-unbreakable-messages-helped-marines-win-iwo-jima-dies-at-101-180990003/",
+        "pubDate": "Tue, 08 Dec 2026 21:20:30 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/JoW-Avp5IPidPdXP9XHa-wh9vYA=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8b/1a/8b1a2b2b-0b47-447b-9ded-87ede57ead1b/gettyimages-2245889199.jpg",
+        "summary": "Begay kept his top-secret World War II service hidden from his family for more than 20 years, until the program was declassified. His death leaves Peter MacDonald as the last surviving code talker"
+      },
+      {
+        "title": "After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
+        "link": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
+        "pubDate": "Tue, 08 Dec 2026 19:08:01 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/Ry6C1swbRCVlpFDs_hIwZR4lpRE=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/57/3c/573c2453-01d3-48b4-a547-26e43c889b75/gettyimages-2308127722.jpg",
+        "summary": "The colorful windows replaced 19th-century glasswork that was largely unharmed by the 2019 fire. The decision has drawn castigation from heritage groups and praise for keeping the cathedral's spirit fresh"
+      },
+      {
+        "title": "A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures",
+        "link": "https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/",
+        "pubDate": "Tue, 08 Dec 2026 18:43:18 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/SpTuyW5GES42cFrBKUxg2Pn26LM=/420x240/filters:focal(719x431:720x432)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a4/e8/a4e8f8e7-8ac4-479c-9d2d-e23328b5432b/hydrophis_platurus_32924548.jpg",
+        "summary": "Scientists suspect the animal was drawn north by elevated ocean temperatures linked to the current \"super\" El Niño. They've only documented eight individuals of this species in the state"
+      },
       {
         "title": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
         "link": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
@@ -657,27 +678,6 @@
         "pubDate": "Tue, 08 Dec 2026 15:06:36 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/5Lelu65uGxmN35pK5o-TbxCooFk=/420x240/filters:focal(590x332:591x333)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/c7/5dc72c95-5c4f-4390-bacb-254db1793317/wallaby_-_newsroom.jpg",
         "summary": "Researchers think it's highly unlikely that the wallabies swam to Indonesia's Fordata Island on their own. That would push back the earliest known evidence of humans deliberately transporting animals over water by 20,000 years"
-      },
-      {
-        "title": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
-        "link": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/",
-        "pubDate": "Mon, 07 Dec 2026 22:08:03 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/GebzS0086GTxzLmtBWCxqXyhKb4=/420x240/filters:focal(2856x2149:2857x2150)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/be/58be56cf-c4f4-4f41-8aca-8946353f6cf4/nasa_astronaut_anil_menon_swaps_sample-containing_cassettes_and_hard_drives_iss075e0267082.jpg",
-        "summary": "NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet"
-      },
-      {
-        "title": "Decades After Looters Ransacked These Ancient Maya Sites in Guatemala, Archaeologists Are Using the Same Tunnels to Reach Untouched Royal Tombs",
-        "link": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/",
-        "pubDate": "Mon, 07 Dec 2026 22:00:38 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/q9zRI6pXztxAEUNMUs3VI7YSkwc=/420x240/filters:focal(800x533:801x534)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/18/7b/187b4f32-e580-4e53-a987-71265ebe3a23/m4.jpeg",
-        "summary": "Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world"
-      },
-      {
-        "title": "See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination",
-        "link": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
-        "pubDate": "Mon, 07 Dec 2026 21:50:14 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/9ASgAdvchK5sOfqNXtKlujbL9ec=/420x240/filters:focal(1000x624:1001x625)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/eb/e5eb358b-d171-43f0-9a84-037dc76f8084/carina-nebula.jpg",
-        "summary": "Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
