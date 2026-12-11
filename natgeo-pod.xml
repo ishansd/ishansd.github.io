@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 09:16:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:33:11 +0000</lastBuildDate>
+    <item>
+      <title>Two females of the elephant seal colony sound the alarm...</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/11</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18327.ThumbL.jpg</guid>
+      <pubDate>11 DECEMBER 2026</pubDate>
+      <description>Two females of the elephant seal colony sound the alarm... (National Geographic)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18327.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>A moose at Hudson Bay, challenging prey for the wolves.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/10</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/11</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18325.ThumbL.jpg</guid>
       <pubDate>10 DECEMBER 2026</pubDate>
       <description>A moose at Hudson Bay, challenging prey for the wolves. (National Geographic/Bertie Gregory)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Landscape view of the melting glaciers.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/10</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/11</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18323.ThumbL.jpg</guid>
       <pubDate>9 DECEMBER 2026</pubDate>
       <description>Landscape view of the melting glaciers. (© MMXIX Weather (OHM) Productions Inc.)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18323.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>A glass frog perched on a leaf.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/10</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18321.ThumbL.jpg</guid>
-      <pubDate>8 DECEMBER 2026</pubDate>
-      <description>A glass frog perched on a leaf. (National Geographic/Matt Langbehn)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18321.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
