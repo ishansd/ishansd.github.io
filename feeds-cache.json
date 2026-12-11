@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:32:59.785044+00:00",
+  "updatedAt": "2026-12-11T23:02:25.874516+00:00",
   "hero": {
     "apod": {
       "title": "Galaxies in the Furnace",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Close Black Hole Pair Confirmed by Chandra",
+        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
+        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
+      },
       {
         "title": "Replica Spacesuit at Embassy of Italy",
         "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
@@ -73,13 +80,6 @@
         "pubDate": "Mon, 30 Nov 2026 16:17 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
         "summary": "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair)."
-      },
-      {
-        "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-        "link": "https://www.nasa.gov/image-detail/afs-8-101-1328/",
-        "pubDate": "Fri, 27 Nov 2026 15:02 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
-        "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026."
       }
     ],
     "earth": [
@@ -230,6 +230,27 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
+        "link": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
+        "pubDate": "Fri, 11 Dec 2026 16:00:10 GMT",
+        "image": "https://i.guim.co.uk/img/media/5f98fc499f740dc409fa7f07e4e52660bd44cd00/524_177_1428_1142/master/1428.jpg?width=700&quality=85&auto=format&fit=max&s=4f8c7f80d15be0bbf5010b274afabf11",
+        "summary": "Marsh tit, last seen at Monks Wood national nature reserve last week, is nearly 12 years old and has had 10 mates A marsh tit that has had 10 mates and may have fathered up to 70 chicks has become the oldest bird of any tit species recorded in Britain. The male, aged 11 years and seven months, was last seen on 1 December in the Monks Wood national nature reserve in Cambridgeshire, where researchers first ringed him as a juvenile in 2015. Continue reading..."
+      },
+      {
+        "title": "Escaped tiger evades recapture by drones, elephants and troops in India – video",
+        "link": "https://www.theguardian.com/world/video/2026/dec/11/drones-elephants-and-troops-join-hunt-for-escaped-tiger-in-india-video",
+        "pubDate": "Fri, 11 Dec 2026 14:30:40 GMT",
+        "image": "https://i.guim.co.uk/img/media/1dc643c5524e9243f91a02e13bbd2b177aaf3311/195_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=8e80ab500412c0fe32fc5899f015a32b",
+        "summary": "A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart as officials intensified a search operation. It has been almost a week since the 12-year-old male tiger, known as T37, broke out of its enclosure at Arignar Anna zoological park in Tamil Nadu state. India has deployed drones, elephants and special forces to hunt down the animal, also cordoning off parts of the urban centre and surrounding villages as it tries to recapture the animal – with no success so far Escaped tiger in India evades capture despite being hit by tranquilliser dart Continue reading..."
+      },
+      {
+        "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+        "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+        "pubDate": "Fri, 11 Dec 2026 08:36:51 GMT",
+        "image": "https://i.guim.co.uk/img/media/3a78ff6978665b6b387517cd0941dce782365d3c/68_0_6000_4800/master/6000.jpg?width=700&quality=85&auto=format&fit=max&s=64eb61626fdaf4a2bfdbf5dbe7933d3b",
+        "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading..."
+      },
+      {
         "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
         "link": "https://www.theguardian.com/world/2026/dec/11/brazil-octopus-living-breeding-in-plastic-bottles-ocean-pollution",
         "pubDate": "Fri, 11 Dec 2026 01:48:17 GMT",
@@ -277,30 +298,65 @@
         "pubDate": "Thu, 10 Dec 2026 06:00:19 GMT",
         "image": "https://i.guim.co.uk/img/media/cbc0174f0c10125c307eef272d635cd6f20b07f2/1564_699_1647_1318/master/1647.jpg?width=700&quality=85&auto=format&fit=max&s=97265b8431a80dab57293c3e0361f039",
         "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog. At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-stander”. Fog-basking behaviour is seen in only two species, both endemic to the region. Tiny droplets of water from the fog accumulate on the surface of the beetle’s back. As the droplets grow, they run down channels into the beetle’s mouth. Continue reading..."
-      },
-      {
-        "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
-        "pubDate": "Wed, 09 Dec 2026 07:00:02 GMT",
-        "image": "https://i.guim.co.uk/img/media/fcbe6a8fd002f5ac7731f573e7f3f10b36aabfa3/966_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=bbaf46d05caeb40ac330b6382dade3f6",
-        "summary": "While the homes we need are not materialising, datacentres are being pushed through thanks to new planning rules They don’t build many houses when the price is high, in case it depresses the market and reduces their margins. They don’t build many houses when the price is low, as the profits aren’t big enough. So, as house prices in the UK decline, the “housebuilding” industry is, as usual, busy not building houses. It’s about money: always was, always will be. But because successive governments listen only to the lobbyists, they manage to forget this obvious point. Instead they blame the protection of our landscapes, wildlife, playing fields and green spaces for the failure to deliver. Keir Starmer’s dirty war on our planning system was justified by the need to build more homes. George Monbiot is a Guardian columnist Continue reading..."
-      },
-      {
-        "title": "A rare glimpse of a pallid harrier – a bird with a near-mythical reputation",
-        "link": "https://www.theguardian.com/environment/2026/dec/09/pallid-harrier-rare-bird-watching",
-        "pubDate": "Wed, 09 Dec 2026 06:00:04 GMT",
-        "image": "https://i.guim.co.uk/img/media/3f5a7e2964dd87ed96277634274d83f8310956c1/0_88_8584_6865/master/8584.jpg?width=700&quality=85&auto=format&fit=max&s=3053141e3751bf33abfdb4f948f52168",
-        "summary": "Birders have learned how to distinguish these birds from other harrier species, leading to more sightings in Britain My birding buddy Graeme spotted it first: a slender-winged, long-tailed raptor flying purposefully in the distance, across the river at our coastal patch in Somerset. It was clearly not a marsh harrier, which always appear bulkier than their relatives. But was it a hen harrier, a scarce winter visitor, or the much rarer pallid harrier, which had been seen here several times during the previous week? A scan through the telescope revealed warm, gingery underparts, a narrow white rump, and a characteristic dark collar – confirming that this was, indeed, a pallid harrier. Continue reading..."
-      },
-      {
-        "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
-        "link": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
-        "pubDate": "Tue, 08 Dec 2026 14:43:44 GMT",
-        "image": "https://i.guim.co.uk/img/media/30cea46199476722f0a61f23df97ce5252f67230/3_0_1280_1024/master/1280.jpg?width=700&quality=85&auto=format&fit=max&s=db153389c155ab629e70dc11a9e06599",
-        "summary": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as he struggles to free it from a swamp where it is trapped alongside its herd. The dramatic photo of Jacek Więckowski, a member of the West Pomeranian Nature Society (ZTP) conservation group, which saved the herd of nine bison on Monday, went viral overnight in Poland. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Finding sharks unknown to science but familiar to fishers",
+        "link": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
+        "pubDate": "11 Dec 2026 21:23:07 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11095559/471087462_1142466224042093_3318422168217877150_n-768x512.jpg",
+        "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that if he came back the next morning, he would have a particular shark waiting for him. Ebert, a Californian marine biologist from the U.S., had shown the fisherman a photograph of a shark he suspected belonged to a species he was in the process of describing. Sure enough, there it was in the boat the following day. The fisherman caught the shark from time to time but generally threw it back. Its meat was not particularly good. The episode, recounted by Ebert in an interview with Mongabay’s Philip Jacobson, illustrates his approach to studying sharks. Why spend a day at sea looking for an elusive species when 100 fishing boats might unload their catches in a single village? Much of Ebert’s fieldwork takes place at fish markets and landing sites, where he photographs specimens and keeps an inventory of the species brought ashore. Over four decades, Ebert has cultivated a network of collaborators around the world. He runs workshops for local researchers, government officials and others, teaching them how to distinguish between species and photograph specimens of scientific interest. Some subsequently contact him when they come across something unusual. There is much to be learned. Of the roughly 550 known species of shark, many have received scant attention from scientists. For some, even elementary information about their biology, such as how long they…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+        "link": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/",
+        "pubDate": "11 Dec 2026 20:50:48 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11204748/AP26343334856124-768x512.jpg",
+        "summary": "NEW DELHI (AP) — Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again. The 12-year-old tiger escaped from a rescue center in Chennai, Tamil Nadu, last Saturday. Rescuers are using elephants, thermal imaging drones and live bait to track the tiger. The search has sparked social media interest, with AI-generated memes and posts from local brands and even the state police. While some criticize the humor, others hope it raises awareness about wildlife conservation. The tiger was captured in September after being blamed for two deaths and transferred to the rescue center. Banner image: This screengrab taken from a video provided by Tamil Nadu Forest Department shows a 12-year-old male tiger that escaped from Vandalur Zoo, which borders a sprawling city forest area, in Chennai, India, Monday, Dec. 7, 2026. Image courtesy of Tamil Nadu Forest Department via Associated Press. This article was originally published on Mongabay"
+      },
+      {
+        "title": "700,000-year-old poop reveals the Arctic’s lost world",
+        "link": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
+        "pubDate": "11 Dec 2026 14:25:05 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11142343/Mongabay_Thumbnail_Poop_Featured-338x512.jpg",
+        "summary": "Scientists found DNA from woolly mammoths, ancient predators, and more than 200 groups of plants and other organisms … in the 700,000-year-old poop of a ground squirrel. Preserved in Canada’s permafrost, these fossilized droppings are revealing an Arctic ecosystem that disappeared hundreds of thousands of years ago. The research was published in Nature Communications (2026).This article was originally published on Mongabay"
+      },
+      {
+        "title": "Investigators deploy AI and covert teams to outsmart wildlife syndicates in Brazil",
+        "link": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
+        "pubDate": "11 Dec 2026 13:52:24 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10174115/10-768x512.jpg",
+        "summary": "In June 2023, nearly 29 tons of shark fins were seized at a company on the coast of Santa Catarina state and at São Paulo’s Guarulhos International Airport. The shipment was bound for Asia, and the seizure was considered the largest ever carried out worldwide. Three months later, in September 2023, authorities seized a puma cub (Puma concolor) in Rio de Janeiro that reportedly was ready to be sold for about $4,000. Fast-forward to October 2025 when a Swiss passenger was caught at Rio de Janeiro’s Galeão International Airport with 24 bird eggs hidden under her clothes. The eggs belonged to two Brazilian bird species: The red-browed Amazon parrot (Amazona brasiliensis) and the endangered red-spectacled Amazon parrot (Amazona pretrei). Although Brazil has no official data on wildlife seizures and crimes, experts say these cases illustrate only a small sample of the wildlife seized each year by law enforcement agencies and environmental authorities in Brazil, with help from nongovernmental organizations. Shark fins seized in 2023 and later destroyed. The seizure was considered the largest confiscation ever carried out worldwide. Image courtesy of IBAMA. In 2025 alone, Brazil’s environmental agency, IBAMA, for instance, received 23,575 animals at its Wildlife Screening Centers (CETAS) following anti-trafficking operations. Nearly 85% were birds, with reptiles, mammals and other species accounting for smaller numbers. Estimates, however, suggest that the actual volume of wildlife trafficking is significantly higher. In 2001, a report produced by the National Network to Combat Wildlife Trafficking (Renctas) — the first and only study…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Mining lobby pushed to weaken Canadian watchdog before government shut it down, records show",
+        "link": "https://news.mongabay.com/2026/12/mining-lobby-pushed-to-weaken-canadian-watchdog-before-government-shut-it-down-records-show/",
+        "pubDate": "11 Dec 2026 13:00:35 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10194938/c.-2026-11-14-9-LH-Manila-20_0-768x512.jpg",
+        "summary": "For years, Canada’s leading national mining organization argued the country’s government should limit a watchdog agency’s powers to probe alleged human rights violations and environmental damage linked to Canadian corporations’ work overseas. Then it shifted focus, urging the government to close the agency. That closure happened this summer, when Prime Minister Mark Carney’s government shuttered the office of the Canadian Ombudsperson for Responsible Enterprise (CORE), even as the agency was examining about two dozen alleged abuses around the world. Now, a review of lobbying records and industry documents by Mongabay and Canada’s Investigative Journalism Foundation reveals more than 1,400 lobbying communications between the Mining Association of Canada and federal officials between 2018 and 2026, a period when government decisions to first limit CORE’s powers and ultimately close the office also aligned with the industry association’s preferred outcomes. “I think that there was huge influence by corporate interests to stop the CORE,” said Heather McPherson, a member of parliament representing the western Canadian electoral district of Edmonton Strathcona for the left-leaning New Democratic Party. The communications, which were on a variety of topics, included about 200 sessions with the prime minister’s office and Global Affairs Canada, the country’s foreign ministry, which was responsible for CORE. The discussions included other subjects as well. The Mining Association discounted the importance of the meetings. “We have plenty of issues to discuss with the federal government, and the CORE was a relatively minor one,” said Ben Chalmers, senior vice president of the Mining Association of…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Former egg collectors lead night patrols to save Malaysia’s endangered river turtles",
+        "link": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
+        "pubDate": "11 Dec 2026 12:11:27 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11121059/TCS-Release-malaysia-terrapin-768x512.jpg",
+        "summary": "Along the banks of the Kemaman River on the east coast of Peninsular Malaysia, former turtle egg harvesters now spend their nights guarding rare riverine turtles, reports contributor Ashley Yeong for Mongabay. The men in this 13-member team, who once collected turtle eggs for consumption, are today known as the “Terrapin Guardians”. The guardians patrol riverbanks from January to March, which is the nesting season of the critically endangered southern river terrapins (Batagur affinis). From 10 p.m. until dawn, the men walk the riverbank locating nesting females and securing their eggs. The community initiative, established in 2011 by the Turtle Conservation Society of Malaysia (TCS), has collected and incubated 13,224 eggs and successfully returned more than 8,200 hatchlings to the wild. The southern river terrapin faces an extremely high risk of extinction and has been fully protected under Malaysia’s Wildlife Conservation Act since 2010. Samsul bin Hamid, a 52-year-old factory worker and former-collector-turned-guardian, said villagers have historically collected the eggs of these turtles for consumption rather than for commercial profit. He added that over time, more villagers grew curious about the role of terrapins. “We have a role in protecting the terrapins. Caring for animals is a virtuous act in the eyes of religion,” he said. Community education and patient engagement were vital in convincing residents to abandon harvesting. “We engage with local communities, explain why collecting and eating terrapin eggs is illegal in Malaysia, and encourage people to become part of the conservation solution rather than simply telling them to…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Heat from cities is spilling into protected forests worldwide",
+        "link": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
+        "pubDate": "11 Dec 2026 11:15:20 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10230338/urbanheat_photo3-768x512.jpg",
+        "summary": "Cities are made up of materials that absorb and radiate heat, like concrete and asphalt, which can raise the average air temperature by several degrees relative to the surrounding area. Known as the urban heat island effect, this phenomenon can be deadly for residents, especially in tropical areas that face warmer, more humid climates. But the impact doesn’t stop at the city limits. The heat spills into the natural forests nearby, harming ecosystems and threatening species, according to new research published in Nature Communications. The Pirai River Ecological Protection Park borders the city of Santa Cruz de la Sierra in Bolivia. Photo Credit: EEJCC, via Wikimedia Commons. CC BY-SA 4.0 The impact on protected forests is of particular concern. These areas are intended to conserve biodiversity and act as natural carbon sinks, currently storing an estimated 12% of the world’s terrestrial carbon. “Protecting a forest does not shield it from urban development in the surrounding landscape,” said Carmen Galán Acedo, a landscape ecologist from Carleton University in Canada who was not involved in the new study. To quantify the effect of urban heat islands on protected forests around the world, ecologist Anqi Huang at Jiangsu Second Normal University in China and his colleagues compiled almost three decades worth of data. Using remote sensing of impervious ground cover like asphalt to delineate urban boundaries, they found that the average distance between cities and protected areas decreased by more than one-third, or nearly 13 kilometers (8 miles), between 1990 and 2018. Land…This article was originally published on Mongabay"
+      },
+      {
+        "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
+        "link": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
+        "pubDate": "11 Dec 2026 07:00:30 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10233845/Iesila-Atoll-1-768x512.jpeg",
+        "summary": "Ursula Rakova has been to six U.N. climate summits. She skipped the seventh. As delegates flew to Antalya, Türkiye, in November for the 2026 U.N. climate conference, known as COP31, she stayed home in Bougainville, Papua New Guinea. A seat at the negotiating table would have been worth the trip, she said. Another round of side events, as she was prone to attend, would not. What her community needs is “something tangible,” she tells Mongabay. Rakova leads Tulele Peisa, a community organization that has been moving families from the low-lying Carteret Islands to nearby Bougainville Island since 2009, as rising seas eat away at their land. In 2024, Mongabay reported how, over the years, these families had carried thousands of plants across the sea, rescuing them from the saltwater and planting a piece of home in new ground. Two years on, families are eating from those gardens. They have cleared land for a market, and seedlings are heading back to the atolls. But the people are not moving as fast. Back on the atolls they come from, the main primary school closed in October after running out of drinking water. A boat flying the Bougainville flag speeds across the water off Bougainville, in September 2026. Image by Thibault Le Pivain for Mongabay. The relocation has stalled for lack of money to build homes. Tulele Peisa has resettled 17 families. Others have moved on their own, renting land around the town of Buka, seat of Bougainville’s government, with little support, Rakova…This article was originally published on Mongabay"
+      },
       {
         "title": "International Mountain Day: Celebrating life in the world’s highest places",
         "link": "https://news.mongabay.com/short-article/2026/12/international-mountain-day-celebrating-life-in-the-worlds-highest-places/",
@@ -314,65 +370,16 @@
         "pubDate": "11 Dec 2026 05:09:24 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11050853/RED_PANDA_optimized_4000-768x512.jpeg",
         "summary": "The rapid expansion of unregulated rare earth mining in Myanmar’s northern Kachin state is destroying the fragile habitats of endangered red pandas, report contributors Esther J. Jauman Naw and Emily Fishbein for Mongabay. In Myanmar, red pandas (Ailurus fulgens) are only found in remote, high-elevations areas of Kachin. Mongabay’s investigation suggests that environmental degradation and armed conflict following Myanmar’s 2021 military coup have severed conservation monitoring, leaving the high-elevation forests fragmented and polluted by toxic chemical leaching pools. Myanmar is now likely a top global provider of heavy rare earths, crucial elements used in green technologies such as electric vehicles and wind turbines. But their extraction near the mining hub of Pangwa in Kachin has fragmented the bamboo habitats that red pandas depend on. There’s also a rise in trafficking of the animals, according to research by the independent nonprofit Global Initiative against Transnational Organized Crime (GITOC). Matthew Eiampikul, an analyst at GITOC, said the research shows a distinct surge in online advertisements for live red pandas from Myanmar, often aimed at buyers in neighboring Thailand. Local conservation groups face political and financial barriers to protecting the species. While international NGO Fauna & Flora helped establish the 60,700-hectare (145,000-acre) Imawbum National Park in Kachin in 2020, where red pandas are found, enforcement remains constrained. “The mining threats to red pandas is — to be honest, a bit difficult to be sorted out,” said Ngwe Lwin, a conservation biologist with Fauna & Flora. A freelance researcher who goes by the nickname…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Feared nearly extinct, rare patas monkeys spotted again in western Serengeti",
-        "link": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
-        "pubDate": "11 Dec 2026 04:58:15 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11045413/MatGoodman_Patas-768x512.jpg",
-        "summary": "Scientists in Tanzania have confirmed that southern patas monkeys are alive in the western Serengeti, following fears the critically endangered species was close to extinction in the region. No individual monkey had been spotted in the western Serengeti, the species’ last stronghold, for nearly two years. The southern patas (Erythrocebus baumstarki) is listed as one of the world’s 25 most threatened primates. Researchers told Mongabay that groups of patas monkeys with up to 40 individuals were recorded between May 2025 and November 2026. Six females were spotted carrying babies. “For now, we really don’t know how many individuals we have,” George Lohay, head scientist at the Grumeti Fund, a conservation group operating in the west of Serengeti National Park, told Mongabay. “What we are doing is to make sure we record their presence in the landscape.” Southern patas monkeys once occupied a vast region encompassing parts of southern Kenya, Tanzania’s Mount Kilimanjaro, and other parts of northern, central and western Tanzania. Since the early 20th century, their range has shrunk by around 85% due to habitat loss and competition with people and livestock for land and water. The western Serengeti became its last stronghold. Yet even within this landscape, the last sighting, of a lone male individual, was recorded in June 2023. In 2025, Lohay and a team from Grumeti, along with primatologists and other partners, including the Tanzania Wildlife Research Institute and the national parks authority, TANAPA, began recording the monkeys. By the end of November 2026, they had…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
-        "link": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
-        "pubDate": "11 Dec 2026 03:44:57 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104339/Kukang-bangka-768x512.jpg",
-        "summary": "A wildlife rescue center on Indonesia’s Bangka Island is opening a dedicated rehabilitation facility for a rare venomous primate, following research showing that the species still survives in the wild despite being listed as possibly extinct. The Alobi Wildlife Rescue Center, which has rescued dozens of what it says are likely Bangka slow lorises (Nycticebus bancanus) over the past decade, is set to begin operating the new facility on Dec. 15. The center’s records form the basis of a recently published paper whose authors are calling for the species’ conservation status to be reassessed. The IUCN, the global wildlife conservation authority, listed the Bangka slow loris as “critically endangered (possibly extinct)” in 2015, after its last confirmed record in the wild by scientists in 1937. The new study presents evidence that the species has persisted on the island, although the rescued animals have yet to be genetically confirmed. Since 2015, Alobi has rescued more than 90 slow lorises from backyards, roadsides, plantations, and the wildlife trade. Several had suffered electrical burns from power lines, been struck by vehicles, or attacked by domestic dogs. At least three died, while 86 were released back into the wild. Rescued slow lorises at the Alobi Wildlife Rescue Center on Indonesia’s Bangka Island. Image by Nopri Ismi/Mongabay Indonesia. ‘Compelling evidence’ The scientific study began when Timon Glaw, who works at Haus des Meeres Aqua Terra Zoo in Vienna, visited Taman Safari’s Prigen Conservation Breeding Ark in Indonesia’s East Java province. There, he met its curator…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
-        "link": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
-        "pubDate": "11 Dec 2026 01:00:30 +0000",
-        "image": "https://news.mongabay.com/wp-content/uploads/sites/20/2026/12/Sawit-Rendy-1.jpg",
-        "summary": "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years show that rainfall is the most frequent disaster,” said Berton Panjaitan, a spokesperson for the BNPB, Indonesia’s disaster management agency. Data published by the BNPB showed 457 people were killed by disasters in 2026 through Dec. 8, mostly due to events triggered by rain, such as flash floods and landslides. Floods are also the largest cause of disaster-related displacement in the world’s fourth-most-populous country, where at least one in four people live in areas at high risk of flooding. Indonesia’s state meteorology agency, the BMKG, said on Dec. 8 that more than 60% of the country would enter the rainy season later than normal this year due to El Niño, but that its effect would ease in early 2027. For much of the Indonesian archipelago, that means the main rainy season is set to begin around now. An aerial view shows a fire burning on peatland and forest in Sungai Putri village, Ketapang district, West Kalimantan province, Indonesia, Aug. 19, 2026. Image by Garry Lotulung for Mongabay. An estimated 2.9 million hectares (7.1 million acres) of land burned across Indonesia in the year to end-October, surpassing the 2.6 million hectares (6.4 million acres) recorded in 2019, previously the worst year recorded by independent monitoring platform Nusantara Atlas. The shift…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
-        "link": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
-        "pubDate": "11 Dec 2026 00:46:43 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11001331/JET03283-768x512.jpeg",
-        "summary": "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the mountains where they rebuilt their lives, according to a grassroots environment and community assessment. “Our culture is in the trees and the forest,” Ayta leader Trolie Romualdo said. “That is where we practice the activities that form part of our culture.” The assessment, published on Dec. 2, 2026, was conducted by Indigenous rights group KATRIBU and science advocacy group AGHAM, which took on a three-day mission to examine the project — which so far covers about 200 hectares (494 acres), across four barangays (villages) — and to speak with about 70 residents. According to AboitizPower, the company which develops the Olongapo Solar Power Plant, the project supports the Philippines’ target of increasing renewable energy to 35% of the power-generation mix by 2030 and 50% by 2040. In an emailed response to Mongabay, AboitizPower (which owns the project company AP Renewable Energy Corporation (APREC) through its renewable energy arm, Aboitiz Renewables) said Phase 1 of the project, rated at 221 megawatts, began supplying power in December 2025. The Department of Energy included it among 22 renewable-energy projects being fast-tracked. Now living in the upland villages of Olongapo City in Central Luzon region, Ayta families depend on the nearby forests and farms for food, income, medicine and cultural practices. But fencing and access restrictions around the solar power project have made traditional areas…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Latin American communities bet on growing food without harming the soil",
-        "link": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
-        "pubDate": "11 Dec 2026 00:05:58 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10185313/01-farmers-cecrusco-20230523_123710-1-1-768x512.jpg",
-        "summary": "Thomás de Lara is a young farmer from the state of Rio Grande do Sul in southern Brazil. He inherited 1,100 hectares (about 2,700 acres) of Pampa grasslands that had been in his family for the last 60 years. There, they grazed livestock and grew rice, soybeans, and corn using mechanized plowing and chemical fertilizers. When Thomás took over the farm 10 years ago, he decided to do things differently: reduce the impact on the soil and produce food more sustainably. “The Pampa is the Brazilian natural biome with the least legal protection,” he says. “Everywhere you look there are identical farms, expanding farther and producing with the same methods.” According to the MapBiomas land-use mapping project, the Brazilian Pampa has shrunk by 30% over the past 40 years, with soybean expansion the main driver. “We wanted to restore soil health, to work with living soils. And we became the local weirdos,” Thomás tells Mongabay. His first step was to cut back on synthetic fungicides and insecticides, replacing them with biological inputs. He says that allows insects, microorganisms, and other wildlife to work for the soil and plants. “There are many crops that depend on pollination by bats, bees, and small or large animals. When you use synthetic products, the populations of these species decline. Now we try to protect them and we manufacture our own bio-inputs,” Thomás says. He adds he’s already managed to eliminate nearly 95% of chemical insecticides and fungicides from the farm. He’s also decided to…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
-        "link": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
-        "pubDate": "10 Dec 2026 22:44:15 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10223336/stocksnap-people-2603321-768x512.jpg",
-        "summary": "A new assessment of more than 1,500 plants for the IUCN Red List revealed that many species are threatened with conservation challenges including illegal harvesting and habitat destruction from agricultural expansion and mining. IUCN is the global wildlife conservation authority. Nearly 80,000 plants in total have been assessed for the Red List, of them 30,644, or 38%, are threatened, according to a Dec. 3 press statement by the Royal Botanical Gardens, Kew. Many of the Red List assessments were conducted by scientists at Kew. In an email to Mongabay, Jack Plummer, the plant assessment coordinator at Kew, explained that the IUCN Red List assessment is a “compilation of the conservation status of species at the global level, based on the best scientific information available. Assessments also take into account threats, habitat and ecological preferences, how the species is used, and any ongoing conservation measures.” Each species is assigned to one of nine categories, from least concern through to critically endangered and extinct, he added. The first step in the assessment is to establish where the plant occurs by compiling a distribution map for the species using preserved specimens stored in herbariums and observation records, Plummer said. “Even if the specimens were collected some years ago, plants handily don’t walk off, so if suitable habitat remains, the plant is likely still there.” Merostachys yungasensis, a bamboo species used by Aymara communities in Bolivia to make panpipes, is one of the plants that Kew assessed for the Red List. “It was assessed…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Citizen mapping shows failure to enforce gas flaring ban in Ecuador",
-        "link": "https://news.mongabay.com/2026/12/citizen-mapping-shows-failure-to-enforce-gas-flaring-ban-in-ecuador/",
-        "pubDate": "10 Dec 2026 22:36:33 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10222541/310-768x512.jpg",
-        "summary": "Leonela Moncayo has lived her entire life in the shadow of gas flares, a byproduct of the oil industry. “Imagine a kitchen burner that is 20 times bigger, with much worse heat, affecting you and the surrounding environment … by burning dangerous toxins,” says the 16-year-old from Sucumbíos, a province in northeastern Ecuador, speaking to Mongabay over the phone. Located in the Amazon, Sucumbíos and neighboring Orellana province concentrate most of Ecuador’s oil production. Oil companies use flaring to burn off associated natural gas produced alongside oil exploration and extraction. It’s a widespread practice that contributes to carbon emissions, pollutes the air and the environment and poses a risk to the health of nearby communities. In 2021, Moncayo was one of nine girls to win a court case for the elimination of flaring in the Ecuadorian Amazon. A historic ruling handed down by a provincial court in Sucumbíos capital Nueva Loja ordered the closing off of gas flaring sites near populated centers within 18 months, and the complete cessation of flaring by 2030. But five years later, mapping efforts have identified new gas flaring sites despite the ban, with gas flaring volumes increasing by 22% between 2022 and 2024, according to a recent article published in the Environmental Research Letters journal. There are signs that oil companies are sidestepping the ban, and the lack of transparent public data on gas flares makes it harder to track the practice and ensure compliance, the authors say. Gas venting. Image courtesy of the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "An Asian flying snake turns up in Cameroon, puzzling scientists",
-        "link": "https://news.mongabay.com/short-article/2026/12/an-asian-flying-snake-turns-up-in-cameroon-puzzling-scientists/",
-        "pubDate": "10 Dec 2026 19:54:50 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10194754/Screenshot-2026-12-09-at-3.20.25-PM-768x512.png",
-        "summary": "YAOUNDÉ — Researchers have documented the first record of the ornate flying snake in Africa after a single individual was spotted in a private garden in Cameroon’s capital, Yaoundé. The snake, measuring about 1 meter (3.3 feet) long, was spotted and photographed shortly before dusk on July 22, 2026, in the city’s Mont Fébé neighborhood. Pursued by domestic dogs, it climbed a tree before disappearing into nearby vegetation, according to a study published Nov. 25 in African Herpetology Notes. The ornate flying snake (Chrysopelea ornata), also known as the golden flying snake, is native to South and Southeast Asia, with a natural range extending from India and Sri Lanka across mainland Southeast Asia. The tree-dwelling species is known for its ability to glide through the air. Its sighting in Cameroon marks the first documented record of the species in Africa, the researchers say. Study lead author Matthew LeBreton, a coordinator at the Congo Basin Institute, told Mongabay via WhatsApp that there have been no additional sightings since July. He noted, however, that this isn’t the first known introduction of a snake species to Cameroon, pointing to records of introduced blind snakes around the coastal city of Douala. “What it does make me wonder is how many other species are accidentally introduced without anyone knowing,” LeBreton said. Unable to match the snake with any species known to occur in the region, the researchers uploaded a photograph to iNaturalist, an online citizen science platform for documenting biodiversity. The platform suggested it was…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Celebrating nature's giants",
+        "link": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
+        "pubDate": "2026-12-11",
+        "image": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)"
+      },
       {
         "title": "Breath of the wild",
         "link": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
@@ -421,13 +428,6 @@
         "pubDate": "2026-12-04",
         "image": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
-      },
-      {
-        "title": "Rooted in history",
-        "link": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
-        "pubDate": "2026-12-03",
-        "image": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)"
       }
     ],
     "natgeo": [
@@ -460,6 +460,27 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Rare bats get £260k home renovation to protect species",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 11 Dec 2026 23:01:13 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
+        "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
+      },
+      {
+        "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+        "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 11 Dec 2026 17:06:23 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
+        "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
+      },
+      {
+        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+        "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 11 Dec 2026 06:02:24 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bc1/live/937bcdc0-f54c-11f1-a3b0-edb0cfb0b68a.jpg",
+        "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century."
+      },
+      {
         "title": "Second terminal to reopen at Holyhead Port in the new year",
         "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Thu, 10 Dec 2026 12:09:06 GMT",
@@ -472,101 +493,80 @@
         "pubDate": "Thu, 10 Dec 2026 11:22:42 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
         "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels."
-      },
-      {
-        "title": "Tax rebates to help councils clear up illegal waste sites",
-        "link": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 10 Dec 2026 11:10:54 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502c/live/91803f30-f478-11f1-a84a-317f12e8f123.jpg",
-        "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime."
-      },
-      {
-        "title": "Elephants join search for Indian tiger on the loose for six days",
-        "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 10 Dec 2026 09:53:36 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
-        "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India."
-      },
-      {
-        "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-        "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 10 Dec 2026 00:31:09 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
-        "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+      },
+      {
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 11 Dec 2026 21:22:27 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information."
+      },
+      {
+        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
         "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 05:24:33 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1eb/live/de8566d0-f51c-11f1-837f-0d579f3a0e88.jpg",
-        "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex."
+        "pubDate": "Fri, 11 Dec 2026 20:56:01 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+        "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
       },
       {
-        "title": "Who is Time Person of The Year Dario Amodei?",
-        "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 04:44:15 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
-        "summary": "It comes as advances made by AI are triggering increased concerns about the technology."
+        "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+        "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 11 Dec 2026 16:21:44 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
+        "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
       },
       {
-        "title": "Why packaging is becoming collectable",
-        "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 00:02:31 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg",
-        "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
-      },
-      {
-        "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-        "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 10 Dec 2026 19:28:58 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
-        "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
-      },
-      {
-        "title": "ChatGPT spots man is having stroke in chat about tech support",
-        "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 10 Dec 2026 16:09:02 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
-        "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
+        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+        "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 11 Dec 2026 16:02:35 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3db4/live/37c74ee0-f57a-11f1-bfbb-f7af3aca34ba.png",
+        "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
       }
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "NASA may have just discovered an unknown structure at the edge of the solar system",
-        "link": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space",
-        "pubDate": "Thu, 10 Dec 2026 21:42:20 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/8dSUtwaLB29yauEX4LwB6i-1920-80.gif",
-        "summary": "An ever-changing \"shield\" at the edge of our solar system is likely protecting Earth from the universe's harshest radiation, new NASA findings reveal."
+        "title": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints",
+        "link": "https://www.livescience.com/health/immune-system/inflammation-linked-to-mitochondria-may-explain-lupus-and-crohns-disease-early-study-hints",
+        "pubDate": "Fri, 11 Dec 2026 22:10:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/UcNo7PeqGS6FLRJnnEz5if-1920-80.jpg",
+        "summary": "Mitochondria are known for producing energy for cells, but not so much for keeping rogue molecules and inflammation at bay. Now, a new study finds that a key protein inside mitochondria also keeps the immune system from activating unnecessarily."
       },
       {
-        "title": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
-        "link": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds",
-        "pubDate": "Thu, 10 Dec 2026 21:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/9oAjqcBTahnBbyGs67nyR3-1920-80.jpg",
-        "summary": "When babies suddenly start having seizures, it can be difficult to uncover the underlying cause. But now, a new study suggests that a rapid DNA test could uncover the genetic cause of seizures in nearly half of babies with unexplained epilepsy in three weeks or less."
+        "title": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'",
+        "link": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
+        "pubDate": "Fri, 11 Dec 2026 17:25:54 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/wkgNuPjx9sgvaJGKL5tice-1920-80.jpg",
+        "summary": "Researchers have searched more than 2 trillion stars across 18 galaxy clusters for signs of extraterrestrial intelligence — and finished without a whisper from any advanced alien civilizations, according to a new study. This is the first time that so many stars have been surveyed at once in the search for extraterrestrial intelligence (SETI)."
       },
       {
-        "title": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
-        "link": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
-        "pubDate": "Thu, 10 Dec 2026 19:08:21 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/p4Wd3R5wDJuqK5jXsgbf6T-1920-80.jpg",
-        "summary": "Archaeologists have unearthed rare evidence of the ninth-century military invasions of Charlemagne , the ruler of the Frankish Empire who was also known as Charles the Great. They uncovered traces of two army camps and dozens of metal artifacts in a forest in the Czech Republic. The researchers think the camps were set up so Charlemagne's forces could attack a nearby hillfort built by local Slavic defenders."
+        "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
+        "link": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
+        "pubDate": "Fri, 11 Dec 2026 17:07:15 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/vfiZe5ENG97eRWTbL8mce-1920-80.jpg",
+        "summary": "Archaeologists in China excavating near the first emperor's tomb have discovered the country's oldest known complete suit of iron armor, a new study finds."
       },
       {
-        "title": "November's 2 C of global warming is a 'stark preview of where our climate is heading'",
-        "link": "https://www.livescience.com/planet-earth/climate-change/novembers-2-c-of-global-warming-is-a-stark-preview-of-where-our-climate-is-heading",
-        "pubDate": "Thu, 10 Dec 2026 19:07:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/XVjAmpRkDYm56LHWjMT7Vg-1920-80.jpg",
-        "summary": "Earth has breached 2 degrees Celsius (3.6 degrees Fahrenheit) of global warming across an entire month for the first time in history, shattering previous monthly records and further highlighting humanity's failure to combat climate change."
+        "title": "A new study shows how male hormones protect the prostate — and it may help improve cancer therapy",
+        "link": "https://www.livescience.com/health/cancer/a-new-study-shows-how-male-hormones-protect-the-prostate-and-it-may-help-improve-cancer-therapy",
+        "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/BK7xH2GRP2G4Jy9yhs2nQ9-1920-80.jpg",
+        "summary": "Hormone-blocking therapies are a mainstay of prostate cancer treatment, but scientists didn't know exactly how these therapies killed tumor cells. Now, a new study may reveal the answer."
       },
       {
-        "title": "The Colorado River is vanishing. Can experts save the West's water?",
-        "link": "https://www.livescience.com/planet-earth/rivers-oceans/the-colorado-river-is-vanishing-can-experts-save-the-wests-water",
-        "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/74d6XiA4RkQk2k8EP9XjwK-1920-80.jpg",
-        "summary": "The Colorado River is the lifeblood of the American Southwest, depended upon by tens of millions of people . Its water grows the region's food and sustains its landscapes, while the hydropower it generates helps keep the lights on in major cities like Los Angeles, Phoenix and Denver."
+        "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
+        "link": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
+        "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/7xFcwgf9gJFkx4sJhfeT6L-1920-80.jpg",
+        "summary": "Ancient Egypt has captivated people for millennia; even the ancient Egyptians themselves were entranced by the Egyptians who had come before them. But if you walk into a museum today, you'll probably see exhibits that focus exclusively on the pharaohs. What's often missing is the individual and what their daily life was like."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -608,6 +608,20 @@
     ],
     "https://www.therobotreport.com/feed/": [
       {
+        "title": "The hidden data problem holding back physical AI",
+        "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+        "pubDate": "Fri, 11 Dec 2026 22:37:08 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot.jpg",
+        "summary": "In Episode 274 of The Robot Report Podcast , we talk with Alejandro Daniel Noel, co-founder and CTO of LatentWorlds ."
+      },
+      {
+        "title": "Why cataract surgery is an eye-opening challenge for robots",
+        "link": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+        "pubDate": "Fri, 11 Dec 2026 18:52:13 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg",
+        "summary": "Horizon Surgical Systems designed Polaris to combine robotic instrument control with AI-assisted imaging for cataract surgery. | Source: Horizon Surgical Systems"
+      },
+      {
         "title": "How Hai Robotics doubled its contracted robots in three months",
         "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
         "pubDate": "Thu, 10 Dec 2026 23:49:12 +0000",
@@ -627,60 +641,53 @@
         "pubDate": "Thu, 10 Dec 2026 16:27:27 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured.jpg",
         "summary": "Universal Robots Gen 7 collaborative robot platform launches in September 2026. | Source: Universal Robots"
-      },
-      {
-        "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-        "link": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
-        "pubDate": "Wed, 09 Dec 2026 23:29:14 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot.jpg",
-        "summary": "ARLOG installs a collaborative robot arm in an AutoStore port to pick items from inventory for customer orders. | Credit: ARLOG"
-      },
-      {
-        "title": "Inside Neuralink’s brain-controlled robot arm",
-        "link": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
-        "pubDate": "Wed, 09 Dec 2026 19:41:35 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/CR5_4578-scaled.jpg",
-        "summary": "Neuralink this week announced that users of its brain computer-interface (BCI), the N1 implant, can independently control robot arms."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
-        "link": "https://www.smithsonianmag.com/smart-news/princess-dianas-iconic-revenge-dress-sat-in-a-wooden-chest-in-scotland-for-decades-it-just-sold-for-a-record-7-million-at-auction-180990019/",
-        "pubDate": "Thu, 10 Dec 2026 21:08:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/hekTWugP4WzCNxAfj9DxcQi7C5M=/420x240/filters:focal(3074x2050:3075x2051)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c1/3a/c13a7e89-bb22-4318-b8cf-2b0f515ca9b0/princess_dianas_revenge_dress_sothebys_new_york_luxury_week_-4f151bb365a2663402ddda57b4e505c6.jpg",
-        "summary": "The black silk dress first made headlines as Diana's supposed response to her then-estranged husband's infidelity. Now, it's making history once again as the most expensive fashion garment ever sold at auction"
+        "title": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+        "link": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
+        "pubDate": "Fri, 11 Dec 2026 22:30:01 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/gCSD8GDaKYBDkYlQy_gd9UJM_hM=/420x240/filters:focal(778x459:779x460)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3c/e7/3ce713f7-cd09-49db-a6f5-40d87c37a3d9/screenshot_2026-12-09_at_124740pm.png",
+        "summary": "The government put the system in place to protect both the pinniped and the public"
       },
       {
-        "title": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
-        "link": "https://www.smithsonianmag.com/smart-news/el-nino-has-been-sending-sea-level-raising-kelvin-waves-to-californias-coast-and-another-one-might-arrive-next-week-180990017/",
-        "pubDate": "Thu, 10 Dec 2026 19:45:14 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/iVbP2rVD6x4NLQO3xbUI3kr4qPA=/420x240/filters:focal(2973x2067:2974x2068)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/43/9b/439b8bfc-6de0-45ff-8d94-fae231348094/kelvin-wave.jpg",
-        "summary": "The Golden State has had a rough autumn season, with record-breaking high tides causing damage along its coastline. Unfortunately, there will be more flood-risk events this month"
+        "title": "Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan",
+        "link": "https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/",
+        "pubDate": "Fri, 11 Dec 2026 21:53:29 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/Xc2TU03IdvOR2CzmXFllIo14pSE=/420x240/filters:focal(1400x933:1401x934)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/78/77/78778ea3-51d7-4b92-89ef-70853f82fa97/punch.jpg",
+        "summary": "Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque's feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection"
       },
       {
-        "title": "From 'Finding Nemo' to '9 to 5,' These 25 'Culturally, Historically or Aesthetically' Significant Movies Are Now Joining the National Film Registry for Preservation",
-        "link": "https://www.smithsonianmag.com/smart-news/from-finding-nemo-to-9-to-5-these-25-culturally-historically-or-aesthetically-significant-movies-are-now-joining-the-national-film-registry-for-preservation-180990015/",
-        "pubDate": "Thu, 10 Dec 2026 18:50:34 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/hGPXDjijviCvjUJa_wzdJmZx2H4=/420x240/filters:focal(1484x1004:1485x1005)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/3a/273a8568-2c72-4e12-9f34-6c57b496f09b/738809.jpg",
-        "summary": "The Library of Congress also added a 60-second, hand-colored clip from 1906, several iconic children's movies and just one Best Picture Oscar winner: \"Rain Man\""
+        "title": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+        "link": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
+        "pubDate": "Fri, 11 Dec 2026 21:51:53 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/JsrUeFGaapygM9Zjtq2kPGPRfq4=/420x240/filters:focal(640x424:641x425)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/06/bf/06bf7500-2422-4f8c-9384-20ee78c41ef3/1280px-poste_de_montage_de_microfilms_338-4-004.jpg",
+        "summary": "Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago. It boasts a 500-year lifespan at a time when digital records appear increasingly vulnerable"
       },
       {
-        "title": "These Iconic, Fearsome Velociraptors May Have Belonged to Four Different Species, According to New Research",
-        "link": "https://www.smithsonianmag.com/smart-news/these-iconic-fearsome-velociraptors-may-have-belonged-to-four-different-species-according-to-new-research-180990010/",
-        "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/ThQyl9Pl5GOJQc-gESKS00KiY7s=/420x240/filters:focal(1350x746:1351x747)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/29/c9/29c9caa2-389f-4897-a32b-4b2e59c31c79/velociraptor_final.jpg",
-        "summary": "Scientists first described the most famous species of this turkey-size predator—Velociraptor mongoliensis—around 100 years ago. But a new statistical model trained on crocodile skulls hints that some V. mongoliensis specimens belong to three previously undescribed species"
+        "title": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
+        "link": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
+        "pubDate": "Fri, 11 Dec 2026 21:00:37 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/mi0iYHrCOZ3zw5CkMBxHFNbFFhM=/420x240/filters:focal(1080x802:1081x803)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9e/ad/9ead86d2-38a8-4c89-bf7b-9a7d886a6bbc/twincyclones_vir_20261210.jpg",
+        "summary": "Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth's midline in the Indian Ocean"
       },
       {
-        "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
-        "link": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
-        "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/GqInNjiOKKqWWdEU5ZfPdvVg0BU=/420x240/filters:focal(2322x1548:2323x1549)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/24/58247745-eee3-43e9-95a4-5fa51945e87a/dsc_0255.jpg",
-        "summary": "Every night, countless creatures travel from the deep ocean to the surface to feed. Warming waters and oxygen loss are changing where they can survive, and scientists are racing to understand their movements"
+        "title": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
+        "link": "https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/",
+        "pubDate": "Fri, 11 Dec 2026 19:37:26 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/ma6HgjSj6eeAObrPI9HTk4sJOjU=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/89/ce/89ce57ae-842a-44b7-aa55-b8faee9bf1f3/893113e8-c06a-4b17-b8c3-c9cb1064852a.jpeg",
+        "summary": "While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
+      {
+        "title": "The AI Avalanche Continues to Sweep Over Math",
+        "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "pubDate": "Fri, 11 Dec 2026 16:15:03 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
+        "summary": "In the vast world of mathematics, it now feels as if anything could happen at any time. The pace of AI-generated discovery is so rapid that large companies are releasing significant results without ceremony. Instead of making announcements, both OpenAI and Anthropic frequently and quietly update online code repositories with new proofs. There are so many major results coming out in such quick…"
+      },
       {
         "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
         "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
@@ -708,13 +715,6 @@
         "pubDate": "Wed, 02 Dec 2026 14:55:39 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp",
         "summary": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions. The Book of Genesis describes one of the earliest uses of a “fair division” algorithm: the “I cut, you choose” method that Abraham and Lot employ to divide the land of Canaan. To ensure that neither person will envy the other, Abraham just has to split the land into two pieces that he values equally."
-      },
-      {
-        "title": "Does Behavior Emerge From Beyond the Physical World?",
-        "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-        "pubDate": "Mon, 30 Nov 2026 15:14:15 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
-        "summary": "“O f all the many unpopular positions I’ve taken over the decades … this one has by far generated the most pushback,” Michael Levin, the prominent synthetic biologist at Tufts University, wrote on X in September 2026, with a link to his new paper in the journal Philosophies. “Kind of amazing to me how incendiary this is. What can I say. … Our job is to call it as we see it, and right now for me…"
       }
     ]
   }
