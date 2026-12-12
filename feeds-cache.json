@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11T23:02:25.874516+00:00",
+  "updatedAt": "2026-12-12T14:08:21.785343+00:00",
   "hero": {
     "apod": {
-      "title": "Galaxies in the Furnace",
-      "date": "2026-12-11",
-      "explanation": "An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax , the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope , astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy’s center, and producing far flung star streams in loops and shells. Light from their close encounter would have reached Earth some 100 million years ago. In the sharp Roman image , the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. Complex dust lanes visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the Fornax galaxy cluster , NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission extending well beyond this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman’s characteristic 12 spike diffraction pattern.",
+      "title": "Phaethon’s Brood",
+      "date": "2026-12-12",
+      "explanation": "Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked , its perihelion or closest approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid’s rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower’s very active peak on 2017 December 13. That was just three days before 3200 Phaethon’s historic close approach to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn’t expected until 2093 . Watch: Geminid Meteor Shower",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&h=1320&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&h=1320&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+        "link": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+        "pubDate": "Sat, 12 Dec 2026 07:00:30 GMT",
+        "image": "https://i.guim.co.uk/img/media/11558bedf2dca92292680360dea92b7afeb3621e/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=6241c71342c992da61121ee5c732acb9",
+        "summary": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids The use of bee-killing pesticides in the UK is being approved “in secret” say campaigners, as the number of requests to use them has risen in the last 10 years. When Labour came to power in July 2024, one of its first moves was to issue what it described as a “complete ban” on neonicotinoid pesticides that are toxic to pollinators. The plans were in response to widespread outrage over the previous Conservative government’s decision to authorise one specific pesticide, Cruiser SB, which contains the active ingredient thiamethoxam, for use on sugar beet crops during the preceding four years, via a process known as emergency authorisation. Continue reading..."
+      },
+      {
         "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
         "link": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
         "pubDate": "Fri, 11 Dec 2026 16:00:10 GMT",
@@ -291,16 +298,16 @@
         "pubDate": "Thu, 10 Dec 2026 06:00:20 GMT",
         "image": "https://i.guim.co.uk/img/media/34de1a5bcb6cb6ffc5df5bb9a18e6650cbab8747/0_0_1385_1108/master/1385.jpg?width=700&quality=85&auto=format&fit=max&s=b4eeae2983382a50e0914f0db8834dbf",
         "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry. Continue reading..."
-      },
-      {
-        "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-        "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-        "pubDate": "Thu, 10 Dec 2026 06:00:19 GMT",
-        "image": "https://i.guim.co.uk/img/media/cbc0174f0c10125c307eef272d635cd6f20b07f2/1564_699_1647_1318/master/1647.jpg?width=700&quality=85&auto=format&fit=max&s=97265b8431a80dab57293c3e0361f039",
-        "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog. At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-stander”. Fog-basking behaviour is seen in only two species, both endemic to the region. Tiny droplets of water from the fog accumulate on the surface of the beetle’s back. As the droplets grow, they run down channels into the beetle’s mouth. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
+        "link": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
+        "pubDate": "12 Dec 2026 04:32:46 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/12042714/RS160260_benin_0004-768x512.jpg",
+        "summary": "The West African nation of Benin ranks second only to Finland on the Nature Relationship Index (NRI), a newly developed measure that seeks to capture the conditions under which both people and the natural world can thrive. “Most measures that bring nature into a development framework look at one side of the relationship: the harm people do to nature, or the harm nature’s decline does to people,” said Erle Ellis, an environmental scientist at the University of Maryland in the U.S. and one of the architects of the index. “The Nature Relationship Index looks instead at conditions that let both thrive. It measures national outcomes, not people’s perceptions or intentions.” The index ranks 152 countries and territories on how they interact with and live alongside the other inhabitants of Earth. Benin performs particularly well, because it has an economy that the index’s authors describe as “generally climate-and biodiversity-friendly.” This assessment considers factors such as per capita emissions and the risk of biodiversity loss associated with consumption patterns. Ganvié village in southern Benin. Image by Rhett A. Butler/Mongabay. It also takes into account the protection of high-value habitats. In Benin, more than a third of the terrestrial area is designated as protected, exceeding the 30% land-protection target set for 2030 under the Kunming-Montreal Global Biodiversity Framework. The emphasis on protecting both nature and people, which is central to the goals of the global biodiversity framework, is also at the heart of the new index. “Currently, the way we look at development…This article was originally published on Mongabay"
+      },
       {
         "title": "Finding sharks unknown to science but familiar to fishers",
         "link": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
@@ -363,16 +370,16 @@
         "pubDate": "11 Dec 2026 05:13:52 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/08/13112005/colombia_260721171023_0823z-768x512.jpg",
         "summary": "December 11 is International Mountain Day. Created by the Food and Agriculture Organization of the U.N., the day is intended to raise awareness about mountains, their importance to life, and the challenges they face. Mongabay has extensively covered these themes. These are just some of the stories we reported on this year: Among the sacred hills of Colombia’s Guainía Mongabay founder Rhett Ayers Butler wrote about his journey to the Cerros de Mavicure, three giant monoliths rising above the forest and the Inírida River in eastern Colombia. “The dark rock, exposed against an almost unbroken expanse of green, seemed unlike anywhere else I had visited in the Amazon,” he wrote. Butler was guided by Oilber Díaz, a member of the Puinave people. The three main hills of Mavicure, Mono, and Pajarito are outcrops of the Guiana Shield, a geological formation at the northern edge of the Amazon Rainforest. In Puinave tradition, these hills are connected to stories of creation, animals, family, and the rules governing relations between people and the natural world. Tropical mountain wildlife are at high risk from climate change impacts, study finds Animals living on tropical mountains are particularly at risk from the impacts of climate change when combined with changes in land use and human pressures, reported Mongabay’s Bobby Bascomb. Many mountain-dwelling species are endemic to specific areas, and can only tolerate climatic conditions within narrow limits in those areas. As the planet warms, some may find it increasingly difficult to shift to new areas: Higher…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar",
-        "link": "https://news.mongabay.com/short-article/2026/12/rare-earth-mining-and-conflict-undermine-red-panda-conservation-in-myanmar/",
-        "pubDate": "11 Dec 2026 05:09:24 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11050853/RED_PANDA_optimized_4000-768x512.jpeg",
-        "summary": "The rapid expansion of unregulated rare earth mining in Myanmar’s northern Kachin state is destroying the fragile habitats of endangered red pandas, report contributors Esther J. Jauman Naw and Emily Fishbein for Mongabay. In Myanmar, red pandas (Ailurus fulgens) are only found in remote, high-elevations areas of Kachin. Mongabay’s investigation suggests that environmental degradation and armed conflict following Myanmar’s 2021 military coup have severed conservation monitoring, leaving the high-elevation forests fragmented and polluted by toxic chemical leaching pools. Myanmar is now likely a top global provider of heavy rare earths, crucial elements used in green technologies such as electric vehicles and wind turbines. But their extraction near the mining hub of Pangwa in Kachin has fragmented the bamboo habitats that red pandas depend on. There’s also a rise in trafficking of the animals, according to research by the independent nonprofit Global Initiative against Transnational Organized Crime (GITOC). Matthew Eiampikul, an analyst at GITOC, said the research shows a distinct surge in online advertisements for live red pandas from Myanmar, often aimed at buyers in neighboring Thailand. Local conservation groups face political and financial barriers to protecting the species. While international NGO Fauna & Flora helped establish the 60,700-hectare (145,000-acre) Imawbum National Park in Kachin in 2020, where red pandas are found, enforcement remains constrained. “The mining threats to red pandas is — to be honest, a bit difficult to be sorted out,” said Ngwe Lwin, a conservation biologist with Fauna & Flora. A freelance researcher who goes by the nickname…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Hailing a holiday favorite",
+        "link": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
+        "pubDate": "2026-12-12",
+        "image": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Poinsettia plant (© egiadone/Getty Images)"
+      },
       {
         "title": "Celebrating nature's giants",
         "link": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-05",
         "image": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)"
-      },
-      {
-        "title": "A lasting spot in the wild",
-        "link": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0800%22",
-        "pubDate": "2026-12-04",
-        "image": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
       }
     ],
     "natgeo": [
       {
+        "title": "A Parrot snake on a tree.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/12",
+        "pubDate": "12 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18329.ThumbL.jpg",
+        "summary": "A Parrot snake on a tree. (National Geographic/Matt Langbehn)",
+        "credit": "National Geographic/Matt Langbehn"
+      },
+      {
         "title": "Two females of the elephant seal colony sound the alarm...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/11",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/12",
         "pubDate": "11 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18327.ThumbL.jpg",
         "summary": "Two females of the elephant seal colony sound the alarm... (National Geographic)",
@@ -441,28 +449,20 @@
       },
       {
         "title": "A moose at Hudson Bay, challenging prey for the wolves.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/11",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/12",
         "pubDate": "10 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18325.ThumbL.jpg",
         "summary": "A moose at Hudson Bay, challenging prey for the wolves. (National Geographic/Bertie Gregory)",
         "credit": "National Geographic/Bertie Gregory"
-      },
-      {
-        "title": "Landscape view of the melting glaciers.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/11",
-        "pubDate": "9 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18323.ThumbL.jpg",
-        "summary": "Landscape view of the melting glaciers. (© MMXIX Weather (OHM) Productions Inc.)",
-        "credit": "© MMXIX Weather (OHM) Productions Inc."
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "Rare bats get £260k home renovation to protect species",
+        "title": "Rare bats get £260,000 home renovation to protect species",
         "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 23:01:13 GMT",
+        "pubDate": "Sat, 12 Dec 2026 07:12:44 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
         "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
       },
@@ -497,18 +497,18 @@
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+      },
+      {
         "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
         "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 11 Dec 2026 21:49:15 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
         "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
-      },
-      {
-        "title": "Ryanair reports data breach, affecting half a million passengers",
-        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 21:22:27 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information."
       },
       {
         "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
@@ -534,6 +534,27 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
+        "link": "https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro",
+        "pubDate": "Sat, 12 Dec 2026 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/9gbmkxcmXTkAjAXzS3U66E-1920-80.jpg",
+        "summary": "Scientists have created bionic eyes inspired by fish retinas to help robots and other autonomous systems interpret the world. The Hong Kong-based researchers who designed them say the robotic peepers can \"see\" the whole visible light spectrum , as well as some wavelengths of ultraviolet (UV) and infrared light."
+      },
+      {
+        "title": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
+        "link": "https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere",
+        "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/Qx9jiia2imDCfpdqdSyLaM-1920-80.jpg",
+        "summary": "Winter officially begins in the Northern Hemisphere on Monday, Dec. 21, bringing the shortest day and longest night of 2026. On this day, both sunrise and sunset occur at their southernmost points on the horizon — a moment in the year that prehistoric civilizations also observed thousands of years ago."
+      },
+      {
+        "title": "What happened to Nefertiti?",
+        "link": "https://www.livescience.com/archaeology/ancient-egyptians/what-happened-to-nefertiti",
+        "pubDate": "Sat, 12 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/ibwRH7yCkgWiiuNihqVVaP-1920-80.jpg",
+        "summary": "Although Nefertiti is one of the most famous figures of ancient Egypt , little is known about her. She was the wife of the sun-disk-worshipping pharaoh Akhenaten and the stepmother of King Tutankhamun, and she may have served as a pharaoh in her own right."
+      },
+      {
         "title": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints",
         "link": "https://www.livescience.com/health/immune-system/inflammation-linked-to-mitochondria-may-explain-lupus-and-crohns-disease-early-study-hints",
         "pubDate": "Fri, 11 Dec 2026 22:10:00 +0000",
@@ -546,27 +567,6 @@
         "pubDate": "Fri, 11 Dec 2026 17:25:54 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/wkgNuPjx9sgvaJGKL5tice-1920-80.jpg",
         "summary": "Researchers have searched more than 2 trillion stars across 18 galaxy clusters for signs of extraterrestrial intelligence — and finished without a whisper from any advanced alien civilizations, according to a new study. This is the first time that so many stars have been surveyed at once in the search for extraterrestrial intelligence (SETI)."
-      },
-      {
-        "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
-        "link": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-        "pubDate": "Fri, 11 Dec 2026 17:07:15 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/vfiZe5ENG97eRWTbL8mce-1920-80.jpg",
-        "summary": "Archaeologists in China excavating near the first emperor's tomb have discovered the country's oldest known complete suit of iron armor, a new study finds."
-      },
-      {
-        "title": "A new study shows how male hormones protect the prostate — and it may help improve cancer therapy",
-        "link": "https://www.livescience.com/health/cancer/a-new-study-shows-how-male-hormones-protect-the-prostate-and-it-may-help-improve-cancer-therapy",
-        "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/BK7xH2GRP2G4Jy9yhs2nQ9-1920-80.jpg",
-        "summary": "Hormone-blocking therapies are a mainstay of prostate cancer treatment, but scientists didn't know exactly how these therapies killed tumor cells. Now, a new study may reveal the answer."
-      },
-      {
-        "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
-        "link": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-        "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/7xFcwgf9gJFkx4sJhfeT6L-1920-80.jpg",
-        "summary": "Ancient Egypt has captivated people for millennia; even the ancient Egyptians themselves were entranced by the Egyptians who had come before them. But if you walk into a museum today, you'll probably see exhibits that focus exclusively on the pharaohs. What's often missing is the individual and what their daily life was like."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -612,7 +612,7 @@
         "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
         "pubDate": "Fri, 11 Dec 2026 22:37:08 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot.jpg",
-        "summary": "In Episode 274 of The Robot Report Podcast , we talk with Alejandro Daniel Noel, co-founder and CTO of LatentWorlds ."
+        "summary": "In Episode 274 of The Robot Report Podcast , we talk with Alejandro Daniel Noel, co-founder and CTO of LatentWorlds AI ."
       },
       {
         "title": "Why cataract surgery is an eye-opening challenge for robots",
