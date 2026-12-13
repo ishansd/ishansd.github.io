@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-12T14:08:21.785343+00:00",
+  "updatedAt": "2026-12-13T05:52:10.403240+00:00",
   "hero": {
     "apod": {
-      "title": "Phaethon’s Brood",
-      "date": "2026-12-12",
-      "explanation": "Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked , its perihelion or closest approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid’s rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower’s very active peak on 2017 December 13. That was just three days before 3200 Phaethon’s historic close approach to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn’t expected until 2093 . Watch: Geminid Meteor Shower",
+      "title": "Geminid Meteors over MAGIC Telescopes",
+      "date": "2026-12-13",
+      "explanation": "What’s crashing into Earth’s atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year’s remarkably active Geminid meteor shower . This week, this year’s Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streak s can be traced back to the shower’s sky radiant in the constellation Gemini . Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely , traveling at the speed of light , cosmic gamma rays impacting Earth’s atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST -1 and MAGIC telescope s, Earth-based gamma-ray observatories on the Canary Island of La Palma , Spain .",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,20 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
+        "link": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+        "pubDate": "Sun, 13 Dec 2026 05:28:50 GMT",
+        "image": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=700&quality=85&auto=format&fit=max&s=1703877d3c9813d8ccec510ee083ab1d",
+        "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – all of them just walking out,” she said. “I counted maybe 37 of them in the end. It was unreal.” Continue reading..."
+      },
+      {
+        "title": "Escaped tiger in India captured alive after search involving drones and elephants",
+        "link": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants",
+        "pubDate": "Sun, 13 Dec 2026 04:32:55 GMT",
+        "image": "https://i.guim.co.uk/img/media/1538f3e2d1a40d1dfec5c588ea5aa4b60122060b/694_24_2391_1914/master/2391.jpg?width=700&quality=85&auto=format&fit=max&s=cdb9cb628da07959f11467c2f8658558",
+        "summary": "How tiger broke free to be reviewed and zoo security upgraded, Tamil Nadu forest minister says A tiger that escaped from an Indian zoo and sparked a massive search operation involving commandos, drones and elephants was caught early Sunday, officials said. The 12-year-old male tiger, known as T37, broke out of its enclosure at Tamil Nadu’s Arignar Anna Zoological Park on 5 December, spreading panic in the area. Continue reading..."
+      },
+      {
         "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
         "link": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
         "pubDate": "Sat, 12 Dec 2026 07:00:30 GMT",
@@ -284,20 +298,6 @@
         "pubDate": "Thu, 10 Dec 2026 12:51:19 GMT",
         "image": "https://i.guim.co.uk/img/media/96ab99d31762ec66f9f25e5326f3d249d3b36acf/738_0_5654_4522/master/5654.jpg?width=700&quality=85&auto=format&fit=max&s=a3f0a91d6d90d882e594096eafe17788",
         "summary": "A caiman wearing a wig, two brown bears laughing and a leopard doing a handstand feature in the selection of finalists and category winners from this year’s Nikon Comedy Wildlife awards , including the overall winning image by Kevin Lohman of a squirrel leaping towards a baby owl Continue reading..."
-      },
-      {
-        "title": "Salmon farms supplying UK supermarkets increase antibiotic use by 52%",
-        "link": "https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52",
-        "pubDate": "Thu, 10 Dec 2026 07:00:21 GMT",
-        "image": "https://i.guim.co.uk/img/media/3800827b6d21d8f125d82ead17f7b1ec8ed6d844/1330_0_6652_5324/master/6652.jpg?width=700&quality=85&auto=format&fit=max&s=48eea700957d1cd77c5fa91d5e20ea2f",
-        "summary": "Measures to control disease raise welfare concerns as salmon taken off menu at top London restaurant Salmon farms supplying the UK’s leading supermarkets increased their use of antibiotics to control disease outbreaks by 52% in the year to 2025, raising concerns about hygiene, welfare and the risk of drug-resistant disease. As sales of farmed salmon soar in the run-up to Christmas, the Guardian can reveal that some of the big salmon farms in Scotland – which provide most salmon in the UK – have been increasing their use in particular of the antibiotic florfenicol, according to internal records accessed through a freedom of information request. Continue reading..."
-      },
-      {
-        "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-        "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-        "pubDate": "Thu, 10 Dec 2026 06:00:20 GMT",
-        "image": "https://i.guim.co.uk/img/media/34de1a5bcb6cb6ffc5df5bb9a18e6650cbab8747/0_0_1385_1108/master/1385.jpg?width=700&quality=85&auto=format&fit=max&s=b4eeae2983382a50e0914f0db8834dbf",
-        "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry. Continue reading..."
       }
     ],
     "mongabay": [
@@ -460,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Escaped tiger recaptured alive in India after a week on loose",
+        "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 13 Dec 2026 02:25:54 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+        "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
+      },
+      {
         "title": "Rare bats get £260,000 home renovation to protect species",
         "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sat, 12 Dec 2026 07:12:44 GMT",
@@ -486,13 +493,6 @@
         "pubDate": "Thu, 10 Dec 2026 12:09:06 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138d/live/8d48d410-f499-11f1-a11e-7d1d67700488.jpg",
         "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage."
-      },
-      {
-        "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-        "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 10 Dec 2026 11:22:42 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
-        "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -534,6 +534,13 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
+        "link": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
+        "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/QF4243W3T7aAkgG8DXGM4G-1920-80.jpg",
+        "summary": "For the first time, physicists have used gravity to send a message — and they did it with an old elevator, a brick wall and a gravity sensor tucked into a men's restroom."
+      },
+      {
         "title": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
         "link": "https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro",
         "pubDate": "Sat, 12 Dec 2026 14:00:00 +0000",
@@ -560,13 +567,6 @@
         "pubDate": "Fri, 11 Dec 2026 22:10:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/UcNo7PeqGS6FLRJnnEz5if-1920-80.jpg",
         "summary": "Mitochondria are known for producing energy for cells, but not so much for keeping rogue molecules and inflammation at bay. Now, a new study finds that a key protein inside mitochondria also keeps the immune system from activating unnecessarily."
-      },
-      {
-        "title": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'",
-        "link": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
-        "pubDate": "Fri, 11 Dec 2026 17:25:54 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/wkgNuPjx9sgvaJGKL5tice-1920-80.jpg",
-        "summary": "Researchers have searched more than 2 trillion stars across 18 galaxy clusters for signs of extraterrestrial intelligence — and finished without a whisper from any advanced alien civilizations, according to a new study. This is the first time that so many stars have been surveyed at once in the search for extraterrestrial intelligence (SETI)."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
