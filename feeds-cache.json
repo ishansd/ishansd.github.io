@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:52:10.403240+00:00",
+  "updatedAt": "2026-12-13T21:05:58.171758+00:00",
   "hero": {
     "apod": {
       "title": "Geminid Meteors over MAGIC Telescopes",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+        "link": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+        "pubDate": "Sun, 13 Dec 2026 06:00:01 GMT",
+        "image": "https://i.guim.co.uk/img/media/c157afcaf41a104b24358861d6c93361fc409d50/719_0_5564_4452/master/5564.jpg?width=700&quality=85&auto=format&fit=max&s=35d85531a2d2ac520c40c6df9f1c172f",
+        "summary": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity In the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice plants on his farm in Gurdo, a farming community in Kano state, northern Nigeria. The thriving crops provide a sharp contrast with his land eight months ago. It was a Friday morning when he set out alongside his labourers to harvest the ripe crops, only to see huge flocks of birds take flight as they arrived. Continue reading..."
+      },
+      {
         "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
         "link": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
         "pubDate": "Sun, 13 Dec 2026 05:28:50 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Thu, 10 Dec 2026 17:19:46 GMT",
         "image": "https://i.guim.co.uk/img/media/f97cebb9e353f72c37304fe9b0df2212b1ddf09a/619_0_4251_3400/master/4251.jpg?width=700&quality=85&auto=format&fit=max&s=0dde3fb87cb58038180e4012f18b5049",
         "summary": "Responding to an article on possible cuts to the sustainable farming initiative John Cutting says the scheme has made progress, but needs to be properly funded. Plus letters from Dr Richard Birch , Elizabeth Lakesman and Luke Gaskell Any new changes to the sustainable farming initiative (SFI) need to reflect both the commitment and improvements that have already been made by farmers, as well as the fact that we are already facing a perilous situation ( Fears of rural revolt as farmers paid to protect nature in England could see funding cut, 5 December ). They also need to be long term. I am a third-generation tenant farmer. In my 45 years of farming, conditions have never been tougher, as the costs of inputs such as diesel and fertiliser remain high, crop prices are not keeping pace and yields are being affected by climate change-based weather extremes. Continue reading..."
-      },
-      {
-        "title": "Comedy wildlife photography awards 2026 – in pictures",
-        "link": "https://www.theguardian.com/artanddesign/gallery/2026/oct/03/comedy-wildlife-photography-awards-2026-in-pictures",
-        "pubDate": "Thu, 10 Dec 2026 12:51:19 GMT",
-        "image": "https://i.guim.co.uk/img/media/96ab99d31762ec66f9f25e5326f3d249d3b36acf/738_0_5654_4522/master/5654.jpg?width=700&quality=85&auto=format&fit=max&s=a3f0a91d6d90d882e594096eafe17788",
-        "summary": "A caiman wearing a wig, two brown bears laughing and a leopard doing a handstand feature in the selection of finalists and category winners from this year’s Nikon Comedy Wildlife awards , including the overall winning image by Kevin Lohman of a squirrel leaping towards a baby owl Continue reading..."
       }
     ],
     "mongabay": [
@@ -374,6 +374,13 @@
     ],
     "bing": [
       {
+        "title": "Small but sturdy",
+        "link": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
+        "pubDate": "2026-12-13",
+        "image": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
+      },
+      {
         "title": "Hailing a holiday favorite",
         "link": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
         "pubDate": "2026-12-12",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-06",
         "image": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)"
-      },
-      {
-        "title": "Life along the water's edge",
-        "link": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0800%22",
-        "pubDate": "2026-12-05",
-        "image": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "Lone black walks walking in the landscape of Hudson Bay...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13",
+        "pubDate": "13 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18331.ThumbL.jpg",
+        "summary": "Lone black walks walking in the landscape of Hudson Bay... (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "A Parrot snake on a tree.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/12",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13",
         "pubDate": "12 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18329.ThumbL.jpg",
         "summary": "A Parrot snake on a tree. (National Geographic/Matt Langbehn)",
@@ -441,24 +449,30 @@
       },
       {
         "title": "Two females of the elephant seal colony sound the alarm...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/12",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13",
         "pubDate": "11 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18327.ThumbL.jpg",
         "summary": "Two females of the elephant seal colony sound the alarm... (National Geographic)",
         "credit": "National Geographic"
-      },
-      {
-        "title": "A moose at Hudson Bay, challenging prey for the wolves.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/12",
-        "pubDate": "10 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18325.ThumbL.jpg",
-        "summary": "A moose at Hudson Bay, challenging prey for the wolves. (National Geographic/Bertie Gregory)",
-        "credit": "National Geographic/Bertie Gregory"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
+      {
+        "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+        "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 13 Dec 2026 13:57:23 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
+        "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
+      },
+      {
+        "title": "Rare species of spider found in Wales for the first time",
+        "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 13 Dec 2026 12:50:20 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
+        "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands."
+      },
       {
         "title": "Escaped tiger recaptured alive in India after a week on loose",
         "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
@@ -474,25 +488,11 @@
         "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
       },
       {
-        "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-        "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 17:06:23 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
-        "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
-      },
-      {
         "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
         "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 11 Dec 2026 06:02:24 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bc1/live/937bcdc0-f54c-11f1-a3b0-edb0cfb0b68a.jpg",
         "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century."
-      },
-      {
-        "title": "Second terminal to reopen at Holyhead Port in the new year",
-        "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 10 Dec 2026 12:09:06 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138d/live/8d48d410-f499-11f1-a11e-7d1d67700488.jpg",
-        "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -534,39 +534,39 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
+        "link": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
+        "pubDate": "Sun, 13 Dec 2026 13:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/NpmtmWATw44f6AmJqDWrwJ-1920-80.jpg",
+        "summary": "Niels Bohr was one of the most prominent physicists of the 20th century. He developed a hugely influential model of the atom, shaped the foundation of quantum mechanics and set up the Institute of Theoretical Physics (now the Niels Bohr Institute) — all before the age of 40. In his new book, \"The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics\" (The University of Chicago Press, 2026), author Philip Ball looks at the vast contributions Bohr made to science, while providing a deep insight into his personality and personal life."
+      },
+      {
+        "title": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
+        "link": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week",
+        "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/fyfzVRPhEHJfBrnhPgVCZU-1920-80.jpg",
+        "summary": "NASA's newest space telescope could revolutionize how we search for alien planets — and the hunt begins at our galaxy's center."
+      },
+      {
+        "title": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour",
+        "link": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
+        "pubDate": "Sun, 13 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/ekM48xoe2pYjpsqkorZrqR-1920-80.jpg",
+        "summary": "August's Perseids may be the most famous annual meteor shower, but the Geminids — which peak overnight tonight (Dec. 13-14) — are the most prolific. They're also unique, as the only major meteor shower that's caused by an asteroid rather than a comet."
+      },
+      {
+        "title": "What would it take to swing all the way around a swing set?",
+        "link": "https://www.livescience.com/physics-mathematics/what-would-it-take-to-swing-all-the-way-around-a-swing-set",
+        "pubDate": "Sun, 13 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/PKTGbzY93QUiibUvycKycQ-1920-80.jpg",
+        "summary": "Every kid on a playground has wondered it at some stage: What would it take to go all the way around a swing set?"
+      },
+      {
         "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
         "link": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
         "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/QF4243W3T7aAkgG8DXGM4G-1920-80.jpg",
         "summary": "For the first time, physicists have used gravity to send a message — and they did it with an old elevator, a brick wall and a gravity sensor tucked into a men's restroom."
-      },
-      {
-        "title": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
-        "link": "https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro",
-        "pubDate": "Sat, 12 Dec 2026 14:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/9gbmkxcmXTkAjAXzS3U66E-1920-80.jpg",
-        "summary": "Scientists have created bionic eyes inspired by fish retinas to help robots and other autonomous systems interpret the world. The Hong Kong-based researchers who designed them say the robotic peepers can \"see\" the whole visible light spectrum , as well as some wavelengths of ultraviolet (UV) and infrared light."
-      },
-      {
-        "title": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
-        "link": "https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere",
-        "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/Qx9jiia2imDCfpdqdSyLaM-1920-80.jpg",
-        "summary": "Winter officially begins in the Northern Hemisphere on Monday, Dec. 21, bringing the shortest day and longest night of 2026. On this day, both sunrise and sunset occur at their southernmost points on the horizon — a moment in the year that prehistoric civilizations also observed thousands of years ago."
-      },
-      {
-        "title": "What happened to Nefertiti?",
-        "link": "https://www.livescience.com/archaeology/ancient-egyptians/what-happened-to-nefertiti",
-        "pubDate": "Sat, 12 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/ibwRH7yCkgWiiuNihqVVaP-1920-80.jpg",
-        "summary": "Although Nefertiti is one of the most famous figures of ancient Egypt , little is known about her. She was the wife of the sun-disk-worshipping pharaoh Akhenaten and the stepmother of King Tutankhamun, and she may have served as a pharaoh in her own right."
-      },
-      {
-        "title": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints",
-        "link": "https://www.livescience.com/health/immune-system/inflammation-linked-to-mitochondria-may-explain-lupus-and-crohns-disease-early-study-hints",
-        "pubDate": "Fri, 11 Dec 2026 22:10:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/UcNo7PeqGS6FLRJnnEz5if-1920-80.jpg",
-        "summary": "Mitochondria are known for producing energy for cells, but not so much for keeping rogue molecules and inflammation at bay. Now, a new study finds that a key protein inside mitochondria also keeps the immune system from activating unnecessarily."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
