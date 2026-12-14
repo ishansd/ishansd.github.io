@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T21:05:58.171758+00:00",
+  "updatedAt": "2026-12-14T13:10:31.174348+00:00",
   "hero": {
     "apod": {
-      "title": "Geminid Meteors over MAGIC Telescopes",
-      "date": "2026-12-13",
-      "explanation": "What’s crashing into Earth’s atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year’s remarkably active Geminid meteor shower . This week, this year’s Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streak s can be traced back to the shower’s sky radiant in the constellation Gemini . Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely , traveling at the speed of light , cosmic gamma rays impacting Earth’s atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST -1 and MAGIC telescope s, Earth-based gamma-ray observatories on the Canary Island of La Palma , Spain .",
+      "title": "Wings of the Seagull Nebula",
+      "date": "2026-12-14",
+      "explanation": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon . They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor’s Helmet .",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&h=1280&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -84,6 +84,13 @@
     ],
     "earth": [
       {
+        "title": "Record Heat in California’s Coastal Waters",
+        "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+        "pubDate": "Mon, 14 Dec 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439&h=1730&fit=clip",
+        "summary": "Science Earth Observatory Record Heat in California’s… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems."
+      },
+      {
         "title": "Twin Cyclones, Opposite Spin",
         "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
         "pubDate": "Fri, 11 Dec 2026 05:00:00 +0000",
@@ -145,13 +152,6 @@
         "pubDate": "Tue, 08 Dec 2026 17:49:50 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1536&h=1221&fit=clip",
         "summary": "Science Photojournal Perseverance Captures Close-Up… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia"
-      },
-      {
-        "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-        "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-        "pubDate": "Tue, 08 Dec 2026 17:49:08 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png?w=1536&h=1221&fit=clip",
-        "summary": "Science Photojournal Perseverance’s Close-Up of… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch"
       }
     ],
     "astronomy": [
@@ -230,6 +230,27 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Country diary 1926: A mischievous raven called Beelzebub",
+        "link": "https://www.theguardian.com/environment/2026/dec/14/country-diary-1926-mischievous-raven-called-beelzebub",
+        "pubDate": "Mon, 14 Dec 2026 06:00:24 GMT",
+        "image": "https://i.guim.co.uk/img/media/2313922ced554e9eb26ef2997647f2a4966fc7df/307_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=62d7883d2da989567498f64091d571f9",
+        "summary": "18 December 1926 : Late last night three taps sounded on the bathroom window as she had been wakened by my candlelight on the windowsill CORNWALL: Late last night three taps sounded on the bathroom window. Beelzebub, the raven, had been wakened by my candlelight from her sleep on the windowsill. She is a beautiful, wild-looking creature, very amusing, and not as yet too mischievous to be tolerable. We missed her yesterday, but found afterwards that when the gardener went off on his bicycle she followed him for several miles, even perching on his shoulder as he rode, till she met some native ravens and turned home after a brief encounter. Her spells of practice in talking are very funny. She will try the word “Now” over and over again in every tone of voice; a long, drawling, cockney “Naooow” is her favourite expression, used sometimes as if scolding, and sometimes as if to say, “Oh, no, you won’t catch me.” And then, after saying the word 20 times like this, she will suddenly bark out a ferocious “Now,” like an irate colonel. Continue reading..."
+      },
+      {
+        "title": "Country diary: A fleeting glimpse of an otter, just metres from our window | Susie White",
+        "link": "https://www.theguardian.com/environment/2026/dec/14/country-diary-a-fleeting-glimpse-of-an-otter-just-metres-from-our-window",
+        "pubDate": "Mon, 14 Dec 2026 05:30:24 GMT",
+        "image": "https://i.guim.co.uk/img/media/5237a199364eeb60c190fe0ac4be02213f2c47ab/251_0_2508_2006/master/2508.jpg?width=700&quality=85&auto=format&fit=max&s=6ee196618ce04266e57ea46f27d15fec",
+        "summary": "Allendale, Northumberland: There has been spraint on the rocks recently, and a tell-tale high whistle, but until now this special animal has been elusive /Living by a tributary, I’m aware of every change in level, aware too of the effect this has on wildlife. The sound of flow is always somewhere in my consciousness, a background alertness to small differences in pattern: a ruffling of smooth water, an interruption, a plop or a splashing of wings. The burn runs eight metres from our kitchen window. Spanned by a little bridge, it’s a place for wrens to hide their nests in leafy banks, for the dipper to dart just above the water’s surface. When in spate, it has an elemental drama as boulders thud and grind along the streambed. As autumn turns to winter, it’s the season for rain, when it’s possible for sea trout to migrate up the swell as they leap the rapids. Continue reading..."
+      },
+      {
+        "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+        "link": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+        "pubDate": "Mon, 14 Dec 2026 05:00:24 GMT",
+        "image": "https://i.guim.co.uk/img/media/d56590dc923750d6867d6942294bff3549eec2fe/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=5896411776380c44590585f81cdcfc9a",
+        "summary": "Poland’s Białowieża Forest is a reminder of the wildwood that once stretched across the continent – and so precious that parts are closed to all but scientists At an undisclosed location, in the strictest part of the “strict reserve” of Białowieża Forest, Marta Maziarz probes the leaf litter with a dentist’s mirror. “Come in this way, it’s easier,” she says, beckoning us forward. First, nothing. Then: five speckled eggs, nursed in the cup of a leaf cave, perfectly camouflaged against the forest floor. About us, ancient stands of oak and hornbeam stretch to neck-bending heights, sieving the cool dawn light. Continue reading..."
+      },
+      {
         "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
         "link": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
         "pubDate": "Sun, 13 Dec 2026 06:00:01 GMT",
@@ -277,30 +298,37 @@
         "pubDate": "Fri, 11 Dec 2026 08:36:51 GMT",
         "image": "https://i.guim.co.uk/img/media/3a78ff6978665b6b387517cd0941dce782365d3c/68_0_6000_4800/master/6000.jpg?width=700&quality=85&auto=format&fit=max&s=64eb61626fdaf4a2bfdbf5dbe7933d3b",
         "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading..."
-      },
-      {
-        "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
-        "link": "https://www.theguardian.com/world/2026/dec/11/brazil-octopus-living-breeding-in-plastic-bottles-ocean-pollution",
-        "pubDate": "Fri, 11 Dec 2026 01:48:17 GMT",
-        "image": "https://i.guim.co.uk/img/media/1c44296c2fc1137d945798aaf50317b589870970/12_0_4760_3810/master/4760.jpg?width=700&quality=85&auto=format&fit=max&s=b0f49593022952ee1a4bc79ca2337d79",
-        "summary": "The Atlantic pygmy octopus, found only in Brazil, has adapted to marine pollution by living and reproducing in sunken rubbish A pygmy octopus uses its tiny arms to wriggle into the plastic bottle it calls home in Rio de Janeiro’s Guanabara Bay. This tiny octopus species has adapted to marine pollution by living and even reproducing in sunken rubbish rather than the empty shells they usually use for a home. Continue reading..."
-      },
-      {
-        "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-        "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-        "pubDate": "Thu, 10 Dec 2026 19:24:11 GMT",
-        "image": "https://i.guim.co.uk/img/media/71a6d2a59f129d0b86859033c8ddff1645983574/318_0_3796_3037/master/3796.jpg?width=700&quality=85&auto=format&fit=max&s=10174e4c89e9de12fbe908f8d902bb3c",
-        "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attractive to mosquitoes. Continue reading..."
-      },
-      {
-        "title": "Farmers’ incomes and the protection of nature | Letters",
-        "link": "https://www.theguardian.com/environment/2026/dec/10/farmers-incomes-and-the-protection-of-nature",
-        "pubDate": "Thu, 10 Dec 2026 17:19:46 GMT",
-        "image": "https://i.guim.co.uk/img/media/f97cebb9e353f72c37304fe9b0df2212b1ddf09a/619_0_4251_3400/master/4251.jpg?width=700&quality=85&auto=format&fit=max&s=0dde3fb87cb58038180e4012f18b5049",
-        "summary": "Responding to an article on possible cuts to the sustainable farming initiative John Cutting says the scheme has made progress, but needs to be properly funded. Plus letters from Dr Richard Birch , Elizabeth Lakesman and Luke Gaskell Any new changes to the sustainable farming initiative (SFI) need to reflect both the commitment and improvements that have already been made by farmers, as well as the fact that we are already facing a perilous situation ( Fears of rural revolt as farmers paid to protect nature in England could see funding cut, 5 December ). They also need to be long term. I am a third-generation tenant farmer. In my 45 years of farming, conditions have never been tougher, as the costs of inputs such as diesel and fertiliser remain high, crop prices are not keeping pace and yields are being affected by climate change-based weather extremes. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
+        "link": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+        "pubDate": "14 Dec 2026 06:22:27 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09101137/InverseFiddlerCrab.Cranuca.inversa_Egypt_DaymaINaturalistBYNC4.0-768x512.jpg",
+        "summary": "In January 2026, a camera trained on the floor of a patch of mangroves on South Africa’s Indian Ocean coastline filmed a tiny crab sidling across the swampy sediment. Cranuca inversa, a fiddler crab found along the Red Sea and down the Western Indian Ocean’s shoreline, hadn’t been definitively recorded by scientists in South Africa since 1880. Further surveying found more of the coin-sized crabs feeding and maintaining their burrows in Bayhead Natural Heritage Reserve. The reserve is a small, a 20-hectare (50-acre) patch of surviving mangroves and mudflats in heavily industrialized Durban Harbour. For mangrove ecologist Anusha Rajkaran, who was part of the rediscovery team, the sighting points to a question that’s easy to overlook when restoring a mangrove forest: what comes back besides the trees? Rajkaran, a researcher based on the other side of the country, at the University of the Western Cape, works with the Global Wetlands (GLOW) Project, which uses sensors, cameras, and artificial intelligence to monitor wildlife and guide mangrove conservation and restoration. Researchers attached to GLOW have set up cameras in mangrove forests in 15 countries, including South Africa, Madagascar, Kenya, Tanzania, and Mozambique, as well as in Costa Rica, Hong Kong, the Philippines, and Australia. The cameras monitor which crab species are present in regenerating mangroves, how their numbers are growing, and allow researchers to compare the crabs’ behavior with those in healthy coastal forests. In an email interview, Rajkaran told Mongabay that crabs are an integral part of healthy mangrove landscapes. “Crabs…This article was originally published on Mongabay"
+      },
+      {
+        "title": "A Himalayan frog last seen in 1985 makes an unexpected reappearance",
+        "link": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
+        "pubDate": "14 Dec 2026 04:58:55 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14045826/Chakrata-Torrent-Frogc-Saurav-Chaudhary-Amit-Badola-1200x800-1-768x512.jpeg",
+        "summary": "Researchers in India have confirmed the rediscovery of a frog in the Himalayas that hadn’t been recorded in more than 40 years, reports Mongabay India’s Manish Chandra Mishra. The Dehradun stream frog (Amolops chakrataensis) was previously known only from a single specimen collected in 1985 near a town called Chakrata, approximately 65 kilometers (40 miles) west of where it was recently found. Wildlife researcher Saurav Chaudhary of the Wildlife Institute of India and field researcher Amit Badola of the Biodiversity Research and Conservation Foundation encountered the frog among the boulders along a rocky stream near the town of Maneri in the state of Uttarakhand. The Dehradun stream frog was formally described in 1992 from the specimen collected near Chakrata. In 2011, there was a reported sighting of the frog, but it was determined to be a misidentification. The IUCN, the global wildlife conservation authority, listed the species as data deficient from 2004 to 2020, meaning its risk of going extinct couldn’t be assessed. Since 2020, it’s been classified as critically endangered due to its restricted distribution and declining habitat quality. Researchers found two individuals of the Dehradun stream frog while surveying 14 stream sites across the landscape between 2023 and 2026, according to a recent study. Lead author Vishal Kumar Prasad, an amphibian researcher at Nanjing Forestry University in China, collaborated with co-authors Amaël Borzée and K.P. Dinesh to verify the frog’s identity by comparing its physical features and measurements to the 1985 specimen preserved at the Zoological Survey of…This article was originally published on Mongabay"
+      },
+      {
+        "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
+        "link": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+        "pubDate": "14 Dec 2026 04:18:31 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14041411/OT_DEFORESTATION_-PT-INDOSUBUR-SUKSES-MAKMUR_SEPTEMBER-2026_01-1-768x512.jpg",
+        "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indonesian plywood mills supplying the North American RV industry to timber from six companies clearing natural forest in Borneo, including one accused of illegally logging an area it was required to protect. The report, published Nov. 30 by U.K.-based nonprofit Earthsight and Indonesian environmental group Auriga Nusantara, expands on their 2025 investigation, which traced timber from forest clearance in Indonesian Borneo through a plywood mill and into supply chains serving major U.S. RV makers. For the latest investigation, the groups spent a year analyzing satellite images, tracking boat voyages, surveilling logging trucks and mills on the ground and studying trade records. They found that PT Indosubur Sukses Makmur (ISM), the timber plantation company at the center of the previous investigation, was still clearing natural forest and supplying plywood producer PT Kayu Lapis Asli Murni (KLAM) in 2026. “The RV industry sells a dream of freedom, adventure and life in the great outdoors. But behind that image lies a stark contradiction: the companies behind America’s best-loved RV brands are linked to the loss of some of the world’s most precious forests,” Earthsight researcher Kalina Dmitriew said in a press release. “RV makers have had more than a year of warnings – it’s…This article was originally published on Mongabay"
+      },
+      {
+        "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
+        "link": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
+        "pubDate": "14 Dec 2026 00:45:24 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11062535/Amanullah_Porag2_holding_banner_COP31_calling_on_countries_to_resist_petrodollar_interests-768x512.jpg",
+        "summary": "For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country sits at the frontlines of climate change. And it’s the youth of Bangladesh who are in the center of this rising tide. With nearly a fourth of the country’s population aged 15-29 — approximately 46 million people — young people are a significant demographic in the country where climate change will shape livelihoods, migration and access to basic resources for decades to come. Climate change is intensifying risks along Bangladesh’s southwest coast with study showing rising sea levels are increasing saltwater intrusion into freshwater sources and agricultural land, and it’s also amplifying cyclone-induced storm surges, increasing the risk of coastal flooding. Bangladesh’s National Adaptation Plan estimates that the country needs $230 billion in investment for climate adaptation between 2023 and 2050. This year, from Nov. 9-20, the 31st Conference of the Parties (COP31) was held in Antalya, Türkiye, where almost 92,000 people registered to attend, making it the largest COP ever. For young Bangladeshis, COP31 was an opportunity to bring the concerns of a climate-vulnerable generation to the negotiating table. It also came at a significant political moment for their country. Following a government transition earlier this year, newly elected Prime Minister Tarique Rahman attended the conference alongside the country’s largest-ever delegation. The conference mattered in many ways. But did COP31, and the space it created, bring young Bangladeshi climate advocates any closer to a real say…This article was originally published on Mongabay"
+      },
       {
         "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
         "link": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
@@ -342,37 +370,16 @@
         "pubDate": "11 Dec 2026 13:00:35 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10194938/c.-2026-11-14-9-LH-Manila-20_0-768x512.jpg",
         "summary": "For years, Canada’s leading national mining organization argued the country’s government should limit a watchdog agency’s powers to probe alleged human rights violations and environmental damage linked to Canadian corporations’ work overseas. Then it shifted focus, urging the government to close the agency. That closure happened this summer, when Prime Minister Mark Carney’s government shuttered the office of the Canadian Ombudsperson for Responsible Enterprise (CORE), even as the agency was examining about two dozen alleged abuses around the world. Now, a review of lobbying records and industry documents by Mongabay and Canada’s Investigative Journalism Foundation reveals more than 1,400 lobbying communications between the Mining Association of Canada and federal officials between 2018 and 2026, a period when government decisions to first limit CORE’s powers and ultimately close the office also aligned with the industry association’s preferred outcomes. “I think that there was huge influence by corporate interests to stop the CORE,” said Heather McPherson, a member of parliament representing the western Canadian electoral district of Edmonton Strathcona for the left-leaning New Democratic Party. The communications, which were on a variety of topics, included about 200 sessions with the prime minister’s office and Global Affairs Canada, the country’s foreign ministry, which was responsible for CORE. The discussions included other subjects as well. The Mining Association discounted the importance of the meetings. “We have plenty of issues to discuss with the federal government, and the CORE was a relatively minor one,” said Ben Chalmers, senior vice president of the Mining Association of…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Former egg collectors lead night patrols to save Malaysia’s endangered river turtles",
-        "link": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
-        "pubDate": "11 Dec 2026 12:11:27 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11121059/TCS-Release-malaysia-terrapin-768x512.jpg",
-        "summary": "Along the banks of the Kemaman River on the east coast of Peninsular Malaysia, former turtle egg harvesters now spend their nights guarding rare riverine turtles, reports contributor Ashley Yeong for Mongabay. The men in this 13-member team, who once collected turtle eggs for consumption, are today known as the “Terrapin Guardians”. The guardians patrol riverbanks from January to March, which is the nesting season of the critically endangered southern river terrapins (Batagur affinis). From 10 p.m. until dawn, the men walk the riverbank locating nesting females and securing their eggs. The community initiative, established in 2011 by the Turtle Conservation Society of Malaysia (TCS), has collected and incubated 13,224 eggs and successfully returned more than 8,200 hatchlings to the wild. The southern river terrapin faces an extremely high risk of extinction and has been fully protected under Malaysia’s Wildlife Conservation Act since 2010. Samsul bin Hamid, a 52-year-old factory worker and former-collector-turned-guardian, said villagers have historically collected the eggs of these turtles for consumption rather than for commercial profit. He added that over time, more villagers grew curious about the role of terrapins. “We have a role in protecting the terrapins. Caring for animals is a virtuous act in the eyes of religion,” he said. Community education and patient engagement were vital in convincing residents to abandon harvesting. “We engage with local communities, explain why collecting and eating terrapin eggs is illegal in Malaysia, and encourage people to become part of the conservation solution rather than simply telling them to…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Heat from cities is spilling into protected forests worldwide",
-        "link": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
-        "pubDate": "11 Dec 2026 11:15:20 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10230338/urbanheat_photo3-768x512.jpg",
-        "summary": "Cities are made up of materials that absorb and radiate heat, like concrete and asphalt, which can raise the average air temperature by several degrees relative to the surrounding area. Known as the urban heat island effect, this phenomenon can be deadly for residents, especially in tropical areas that face warmer, more humid climates. But the impact doesn’t stop at the city limits. The heat spills into the natural forests nearby, harming ecosystems and threatening species, according to new research published in Nature Communications. The Pirai River Ecological Protection Park borders the city of Santa Cruz de la Sierra in Bolivia. Photo Credit: EEJCC, via Wikimedia Commons. CC BY-SA 4.0 The impact on protected forests is of particular concern. These areas are intended to conserve biodiversity and act as natural carbon sinks, currently storing an estimated 12% of the world’s terrestrial carbon. “Protecting a forest does not shield it from urban development in the surrounding landscape,” said Carmen Galán Acedo, a landscape ecologist from Carleton University in Canada who was not involved in the new study. To quantify the effect of urban heat islands on protected forests around the world, ecologist Anqi Huang at Jiangsu Second Normal University in China and his colleagues compiled almost three decades worth of data. Using remote sensing of impervious ground cover like asphalt to delineate urban boundaries, they found that the average distance between cities and protected areas decreased by more than one-third, or nearly 13 kilometers (8 miles), between 1990 and 2018. Land…This article was originally published on Mongabay"
-      },
-      {
-        "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
-        "link": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
-        "pubDate": "11 Dec 2026 07:00:30 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10233845/Iesila-Atoll-1-768x512.jpeg",
-        "summary": "Ursula Rakova has been to six U.N. climate summits. She skipped the seventh. As delegates flew to Antalya, Türkiye, in November for the 2026 U.N. climate conference, known as COP31, she stayed home in Bougainville, Papua New Guinea. A seat at the negotiating table would have been worth the trip, she said. Another round of side events, as she was prone to attend, would not. What her community needs is “something tangible,” she tells Mongabay. Rakova leads Tulele Peisa, a community organization that has been moving families from the low-lying Carteret Islands to nearby Bougainville Island since 2009, as rising seas eat away at their land. In 2024, Mongabay reported how, over the years, these families had carried thousands of plants across the sea, rescuing them from the saltwater and planting a piece of home in new ground. Two years on, families are eating from those gardens. They have cleared land for a market, and seedlings are heading back to the atolls. But the people are not moving as fast. Back on the atolls they come from, the main primary school closed in October after running out of drinking water. A boat flying the Bougainville flag speeds across the water off Bougainville, in September 2026. Image by Thibault Le Pivain for Mongabay. The relocation has stalled for lack of money to build homes. Tulele Peisa has resettled 17 families. Others have moved on their own, renting land around the town of Buka, seat of Bougainville’s government, with little support, Rakova…This article was originally published on Mongabay"
-      },
-      {
-        "title": "International Mountain Day: Celebrating life in the world’s highest places",
-        "link": "https://news.mongabay.com/short-article/2026/12/international-mountain-day-celebrating-life-in-the-worlds-highest-places/",
-        "pubDate": "11 Dec 2026 05:13:52 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/08/13112005/colombia_260721171023_0823z-768x512.jpg",
-        "summary": "December 11 is International Mountain Day. Created by the Food and Agriculture Organization of the U.N., the day is intended to raise awareness about mountains, their importance to life, and the challenges they face. Mongabay has extensively covered these themes. These are just some of the stories we reported on this year: Among the sacred hills of Colombia’s Guainía Mongabay founder Rhett Ayers Butler wrote about his journey to the Cerros de Mavicure, three giant monoliths rising above the forest and the Inírida River in eastern Colombia. “The dark rock, exposed against an almost unbroken expanse of green, seemed unlike anywhere else I had visited in the Amazon,” he wrote. Butler was guided by Oilber Díaz, a member of the Puinave people. The three main hills of Mavicure, Mono, and Pajarito are outcrops of the Guiana Shield, a geological formation at the northern edge of the Amazon Rainforest. In Puinave tradition, these hills are connected to stories of creation, animals, family, and the rules governing relations between people and the natural world. Tropical mountain wildlife are at high risk from climate change impacts, study finds Animals living on tropical mountains are particularly at risk from the impacts of climate change when combined with changes in land use and human pressures, reported Mongabay’s Bobby Bascomb. Many mountain-dwelling species are endemic to specific areas, and can only tolerate climatic conditions within narrow limits in those areas. As the planet warms, some may find it increasingly difficult to shift to new areas: Higher…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Birdwatchers assemble!",
+        "link": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
+        "pubDate": "2026-12-14",
+        "image": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)"
+      },
       {
         "title": "Small but sturdy",
         "link": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-07",
         "image": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
-      },
-      {
-        "title": "Storybook panorama",
-        "link": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
-        "pubDate": "2026-12-06",
-        "image": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "A portrait of a dusky langur.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14",
+        "pubDate": "14 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg",
+        "summary": "A portrait of a dusky langur. (National Geographic/Karl Davies)",
+        "credit": "National Geographic/Karl Davies"
+      },
+      {
         "title": "Lone black walks walking in the landscape of Hudson Bay...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14",
         "pubDate": "13 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18331.ThumbL.jpg",
         "summary": "Lone black walks walking in the landscape of Hudson Bay... (National Geographic/Bertie Gregory)",
@@ -441,30 +449,29 @@
       },
       {
         "title": "A Parrot snake on a tree.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14",
         "pubDate": "12 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18329.ThumbL.jpg",
         "summary": "A Parrot snake on a tree. (National Geographic/Matt Langbehn)",
         "credit": "National Geographic/Matt Langbehn"
-      },
-      {
-        "title": "Two females of the elephant seal colony sound the alarm...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13",
-        "pubDate": "11 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18327.ThumbL.jpg",
-        "summary": "Two females of the elephant seal colony sound the alarm... (National Geographic)",
-        "credit": "National Geographic"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+        "title": "Geminid meteor shower peaks in one of the most active displays of the year",
         "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 13 Dec 2026 13:57:23 GMT",
+        "pubDate": "Mon, 14 Dec 2026 08:12:34 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
         "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
+      },
+      {
+        "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+        "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 14 Dec 2026 01:09:17 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf3b/live/606f5c30-f547-11f1-a11e-7d1d67700488.jpg",
+        "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag."
       },
       {
         "title": "Rare species of spider found in Wales for the first time",
@@ -486,16 +493,30 @@
         "pubDate": "Sat, 12 Dec 2026 07:12:44 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
         "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
-      },
-      {
-        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-        "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 06:02:24 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bc1/live/937bcdc0-f54c-11f1-a3b0-edb0cfb0b68a.jpg",
-        "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 14 Dec 2026 12:53:07 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
+      },
+      {
+        "title": "Anthropic boss says 'we don't know how' AI models work",
+        "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 14 Dec 2026 04:45:19 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+        "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
+      },
+      {
+        "title": "Should India's bank customers be worried about their money?",
+        "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 13 Dec 2026 23:34:11 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+        "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
+      },
       {
         "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
         "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
@@ -509,30 +530,30 @@
         "pubDate": "Fri, 11 Dec 2026 21:49:15 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
         "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
-      },
-      {
-        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-        "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 20:56:01 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
-        "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
-      },
-      {
-        "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-        "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 16:21:44 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
-        "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
-      },
-      {
-        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-        "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 16:02:35 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3db4/live/37c74ee0-f57a-11f1-bfbb-f7af3aca34ba.png",
-        "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "An automated spaghetti fork? A centrifugal birthing device? No wonder these inventions never made it off the drawing board",
+        "link": "https://www.livescience.com/technology/engineering/the-black-book-interview",
+        "pubDate": "Mon, 14 Dec 2026 11:45:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/rHGwztM9jVaVFNNMmnSrUK-1920-80.jpg",
+        "summary": "How have we managed to get through life without the wonders of the Victorian electric hairbrush, that could allegedly cure everything from malaria to constipation (it didn't)? Or the spaghetti aid, that would save you the trouble of twirling your own pasta (yet you still have to raise it to your mouth the old fashioned way)? While these devices may seem fanciful and frivolous, other inventions had the potential to impact the world around us in far-reaching ways, but never had the financial backing, technical knowledge or even scientific understanding to make them a success."
+      },
+      {
+        "title": "Gustafson's sleigh: 1,200-year-old majestic snow transportation fit for a Viking queen",
+        "link": "https://www.livescience.com/archaeology/vikings/gustafsons-sleigh-1-200-year-old-majestic-snow-transportation-fit-for-a-viking-queen",
+        "pubDate": "Mon, 14 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/cTZE4ustZhmQfMVE2XN3bS-1920-80.png",
+        "summary": "Archaeologists excavating at a farm in Norway in the early 20th century unearthed an intact oak Viking ship , known as the Oseberg, which was used as a burial for two mysterious and elite women in the early ninth century. The burial had been looted, so no metal artifacts were recovered. But archaeologists found a wealth of everyday objects, such as farm equipment and household items; decorative art and textiles, including the famous Oseberg tapestry ; and a series of elaborately decorated sleighs that are the only preserved examples of Viking sleds ever found, according to the Museum of the Viking Age ."
+      },
+      {
+        "title": "Why are glass and liquid water transparent?",
+        "link": "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
+        "pubDate": "Mon, 14 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/FGtEcCtS4wvJE2m9R8UTyi-1920-80.jpg",
+        "summary": "At first glance, glass and water seem to have little in common: One is a solid, while the other is a liquid. But despite their stark differences, these two materials share one unusual property: transparency."
+      },
       {
         "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
         "link": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
@@ -546,27 +567,6 @@
         "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/fyfzVRPhEHJfBrnhPgVCZU-1920-80.jpg",
         "summary": "NASA's newest space telescope could revolutionize how we search for alien planets — and the hunt begins at our galaxy's center."
-      },
-      {
-        "title": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour",
-        "link": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
-        "pubDate": "Sun, 13 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/ekM48xoe2pYjpsqkorZrqR-1920-80.jpg",
-        "summary": "August's Perseids may be the most famous annual meteor shower, but the Geminids — which peak overnight tonight (Dec. 13-14) — are the most prolific. They're also unique, as the only major meteor shower that's caused by an asteroid rather than a comet."
-      },
-      {
-        "title": "What would it take to swing all the way around a swing set?",
-        "link": "https://www.livescience.com/physics-mathematics/what-would-it-take-to-swing-all-the-way-around-a-swing-set",
-        "pubDate": "Sun, 13 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/PKTGbzY93QUiibUvycKycQ-1920-80.jpg",
-        "summary": "Every kid on a playground has wondered it at some stage: What would it take to go all the way around a swing set?"
-      },
-      {
-        "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
-        "link": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
-        "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/QF4243W3T7aAkgG8DXGM4G-1920-80.jpg",
-        "summary": "For the first time, physicists have used gravity to send a message — and they did it with an old elevator, a brick wall and a gravity sensor tucked into a men's restroom."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [

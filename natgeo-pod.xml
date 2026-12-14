@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 21:06:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:11:16 +0000</lastBuildDate>
+    <item>
+      <title>A portrait of a dusky langur.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg</guid>
+      <pubDate>14 DECEMBER 2026</pubDate>
+      <description>A portrait of a dusky langur. (National Geographic/Karl Davies)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lone black walks walking in the landscape of Hudson Bay...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18331.ThumbL.jpg</guid>
       <pubDate>13 DECEMBER 2026</pubDate>
       <description>Lone black walks walking in the landscape of Hudson Bay... (National Geographic/Bertie Gregory)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>A Parrot snake on a tree.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18329.ThumbL.jpg</guid>
       <pubDate>12 DECEMBER 2026</pubDate>
       <description>A Parrot snake on a tree. (National Geographic/Matt Langbehn)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18329.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Two females of the elephant seal colony sound the alarm...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/13</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18327.ThumbL.jpg</guid>
-      <pubDate>11 DECEMBER 2026</pubDate>
-      <description>Two females of the elephant seal colony sound the alarm... (National Geographic)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18327.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
