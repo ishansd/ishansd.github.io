@@ -1,16 +1,23 @@
 {
-  "updatedAt": "2026-12-14T13:10:31.174348+00:00",
+  "updatedAt": "2026-12-15T11:53:41.948050+00:00",
   "hero": {
     "apod": {
-      "title": "Wings of the Seagull Nebula",
-      "date": "2026-12-14",
-      "explanation": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon . They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor’s Helmet .",
+      "title": "Filaments on the Rotating Sun",
+      "date": "2026-12-15",
+      "explanation": "Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere . As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn’t solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ”, meaning different parts rotate at different speeds . The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun’s magnetic fields, powering flares and eruptions . By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&h=2048&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Cyclones Spinning in Opposite Directions",
+        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
+      },
       {
         "title": "Close Black Hole Pair Confirmed by Chandra",
         "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
@@ -73,16 +80,16 @@
         "pubDate": "Tue, 01 Dec 2026 16:14 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
         "summary": "Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region."
-      },
-      {
-        "title": "Hubble Studies Galaxy Similar to Milky Way",
-        "link": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
-        "pubDate": "Mon, 30 Nov 2026 16:17 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
-        "summary": "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair)."
       }
     ],
     "earth": [
+      {
+        "title": "Many Shades of Lake Magadi",
+        "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+        "pubDate": "Tue, 15 Dec 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
+        "summary": "Science Earth Observatory Many Shades of Lake Magadi Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search November 19 December 13 Much of the water in a V-shaped lake appears bright red. Linear structures divide the northern parts of the lake into segments that appear dark blue, pink, or bright green. NASA Earth Observatory / Lauren Dauphin Portions of the lakebed of a V-shaped lake appear light pink to white, while segments along the edges are shades of green. NASA Earth Observatory / Lauren Dauphin November 19 December 13 Much of the water in a V-shaped lake appears bright red. Linear structures divide the northern parts of the lake into segments that appear dark blue, pink, or bright green. NASA Earth Observatory / Lauren Dauphin Portions of the lakebed of a V-shaped lake appear light pink to white, while segments along the edges are shades of green. NASA Earth Observatory / Lauren Dauphin November 19 December 13 Curtain Toggle 2-Up Editor’s Note: Today’s story is the answer to the December Puzzler ."
+      },
       {
         "title": "Record Heat in California’s Coastal Waters",
         "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
@@ -145,16 +152,16 @@
         "pubDate": "Tue, 08 Dec 2026 17:50:34 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png?w=1280&h=238&fit=clip",
         "summary": "Science Photojournal NASA’s Perseverance Views… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region"
-      },
-      {
-        "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-        "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-        "pubDate": "Tue, 08 Dec 2026 17:49:50 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1536&h=1221&fit=clip",
-        "summary": "Science Photojournal Perseverance Captures Close-Up… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia"
       }
     ],
     "astronomy": [
+      {
+        "title": "Leonids over Etna",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/leonids-over-etna/",
+        "pubDate": "2026-12-14",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Massimo-Tamajo-Leonid-meteor-shower-55P-Tempel-Tuttle.jpg",
+        "summary": "Meteors from the Leonid meteor shower streak above Mount Etna in this composite of three frames shot from Linguaglossa, Sicily, on the shower’s peak night of Nov. 17–18, 2026. The Leonids are debris shed by Comet 55P/Tempel-Tuttle. At left, a lenticular cloud looms, formed by a standing wave in the airflow in the mountain’s lee."
+      },
       {
         "title": "Bubbling over",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/bubbling-over/",
@@ -217,18 +224,18 @@
         "pubDate": "2026-11-23",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Clement-Daniel-Small-Magellanic-Cloud-NGC-292.jpg",
         "summary": "The Small Magellanic Cloud (NGC 292), a dwarf satellite galaxy of the Milky Way about 200,000 light-years away, appears to the naked eye like a fuzzy white patch, comprising billions of stars. But narrowband filters reveal it is also studded with glowing clouds of hydrogen, oxygen, and sulfur gas, many of them stellar nurseries."
-      },
-      {
-        "title": "An asteroid sprouts a tail",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/an-asteroid-sprouts-a-tail/",
-        "pubDate": "2026-11-20",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Dan-Bartlett-Asteroid-6993-1995-BJ4-e1795169201133.jpg",
-        "summary": "Asteroid 6993 (1995 BJ4), a small body 7 miles (11 kilometers) across, orbits in the main belt between Mars and Jupiter. In August 2026, astronomers spotted a faint tail, making it candidate for the largest known main-belt comet . However, the tail has been gradually fading through 2026, which hints at it being caused by debris from a one-time impact rather than ongoing outgassing, astronomers reported last month in a paper accepted in The Astrophysical Journal Letters . In this image, the tail spans more than 35′, or wider than the Full Moon."
       }
     ]
   },
   "wildlife": {
     "guardian": [
+      {
+        "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+        "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+        "pubDate": "Mon, 14 Dec 2026 18:13:02 GMT",
+        "image": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585",
+        "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank. The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s president, Christine Lagarde, said on Monday. Continue reading..."
+      },
       {
         "title": "Country diary 1926: A mischievous raven called Beelzebub",
         "link": "https://www.theguardian.com/environment/2026/dec/14/country-diary-1926-mischievous-raven-called-beelzebub",
@@ -291,88 +298,88 @@
         "pubDate": "Fri, 11 Dec 2026 14:30:40 GMT",
         "image": "https://i.guim.co.uk/img/media/1dc643c5524e9243f91a02e13bbd2b177aaf3311/195_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=8e80ab500412c0fe32fc5899f015a32b",
         "summary": "A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart as officials intensified a search operation. It has been almost a week since the 12-year-old male tiger, known as T37, broke out of its enclosure at Arignar Anna zoological park in Tamil Nadu state. India has deployed drones, elephants and special forces to hunt down the animal, also cordoning off parts of the urban centre and surrounding villages as it tries to recapture the animal – with no success so far Escaped tiger in India evades capture despite being hit by tranquilliser dart Continue reading..."
-      },
-      {
-        "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-        "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-        "pubDate": "Fri, 11 Dec 2026 08:36:51 GMT",
-        "image": "https://i.guim.co.uk/img/media/3a78ff6978665b6b387517cd0941dce782365d3c/68_0_6000_4800/master/6000.jpg?width=700&quality=85&auto=format&fit=max&s=64eb61626fdaf4a2bfdbf5dbe7933d3b",
-        "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading..."
       }
     ],
     "mongabay": [
       {
-        "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
-        "link": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
-        "pubDate": "14 Dec 2026 06:22:27 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09101137/InverseFiddlerCrab.Cranuca.inversa_Egypt_DaymaINaturalistBYNC4.0-768x512.jpg",
-        "summary": "In January 2026, a camera trained on the floor of a patch of mangroves on South Africa’s Indian Ocean coastline filmed a tiny crab sidling across the swampy sediment. Cranuca inversa, a fiddler crab found along the Red Sea and down the Western Indian Ocean’s shoreline, hadn’t been definitively recorded by scientists in South Africa since 1880. Further surveying found more of the coin-sized crabs feeding and maintaining their burrows in Bayhead Natural Heritage Reserve. The reserve is a small, a 20-hectare (50-acre) patch of surviving mangroves and mudflats in heavily industrialized Durban Harbour. For mangrove ecologist Anusha Rajkaran, who was part of the rediscovery team, the sighting points to a question that’s easy to overlook when restoring a mangrove forest: what comes back besides the trees? Rajkaran, a researcher based on the other side of the country, at the University of the Western Cape, works with the Global Wetlands (GLOW) Project, which uses sensors, cameras, and artificial intelligence to monitor wildlife and guide mangrove conservation and restoration. Researchers attached to GLOW have set up cameras in mangrove forests in 15 countries, including South Africa, Madagascar, Kenya, Tanzania, and Mozambique, as well as in Costa Rica, Hong Kong, the Philippines, and Australia. The cameras monitor which crab species are present in regenerating mangroves, how their numbers are growing, and allow researchers to compare the crabs’ behavior with those in healthy coastal forests. In an email interview, Rajkaran told Mongabay that crabs are an integral part of healthy mangrove landscapes. “Crabs…This article was originally published on Mongabay"
+        "title": "The women tracking jaguars in Mexico’s last rainforests",
+        "link": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
+        "pubDate": "15 Dec 2026 07:44:14 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15074349/Mongabay_Thumbnail_WomenJaguar_Featured-338x512.jpg",
+        "summary": "In Mexico’s biodiverse La Chinantla region, Indigenous Chinantec women are monitoring wildlife in the forests where they’ve lived for generations. Using camera traps and their knowledge of the landscape, they’ve documented at least 24 mammal species, including jaguars, pumas and ocelots. The work is helping them learn more about the animals around their communities and inspiring the next generation of conservation leaders.This article was originally published on Mongabay"
       },
       {
-        "title": "A Himalayan frog last seen in 1985 makes an unexpected reappearance",
-        "link": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
-        "pubDate": "14 Dec 2026 04:58:55 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14045826/Chakrata-Torrent-Frogc-Saurav-Chaudhary-Amit-Badola-1200x800-1-768x512.jpeg",
-        "summary": "Researchers in India have confirmed the rediscovery of a frog in the Himalayas that hadn’t been recorded in more than 40 years, reports Mongabay India’s Manish Chandra Mishra. The Dehradun stream frog (Amolops chakrataensis) was previously known only from a single specimen collected in 1985 near a town called Chakrata, approximately 65 kilometers (40 miles) west of where it was recently found. Wildlife researcher Saurav Chaudhary of the Wildlife Institute of India and field researcher Amit Badola of the Biodiversity Research and Conservation Foundation encountered the frog among the boulders along a rocky stream near the town of Maneri in the state of Uttarakhand. The Dehradun stream frog was formally described in 1992 from the specimen collected near Chakrata. In 2011, there was a reported sighting of the frog, but it was determined to be a misidentification. The IUCN, the global wildlife conservation authority, listed the species as data deficient from 2004 to 2020, meaning its risk of going extinct couldn’t be assessed. Since 2020, it’s been classified as critically endangered due to its restricted distribution and declining habitat quality. Researchers found two individuals of the Dehradun stream frog while surveying 14 stream sites across the landscape between 2023 and 2026, according to a recent study. Lead author Vishal Kumar Prasad, an amphibian researcher at Nanjing Forestry University in China, collaborated with co-authors Amaël Borzée and K.P. Dinesh to verify the frog’s identity by comparing its physical features and measurements to the 1985 specimen preserved at the Zoological Survey of…This article was originally published on Mongabay"
+        "title": "Nepal task force wants new fund to pay for monkey-damage claims",
+        "link": "https://news.mongabay.com/2026/12/nepal-task-force-wants-new-fund-to-pay-for-monkey-damage-claims/",
+        "pubDate": "15 Dec 2026 03:43:48 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15031830/AP20098392574222-768x512.jpg",
+        "summary": "KATHMANDU — In May 2026, Laligurans Municipality in eastern Nepal declared a public holiday so residents could drive monkeys from their fields. In Kuruletenupa village in the same region, nearly 300 families have abandoned their settlements because they couldn’t live with the animals. In Baglung and Salyan in western Nepal, farmers have stopped farming altogether because crops are too hard to protect. These are the findings of a new government report on human-wildlife conflict — as yet unpublished, but seen by Mongabay — that proposes sweeping changes to the existing monetary relief distribution system and a sterilization pilot for rhesus macaques (Macaca mulatta). But the proposed relief fund doesn’t exist yet, and the report’s annexes show no municipality or provincial government has agreed to pay its share. A screengrab of the cover of the Technical Report on Human-Wildlife Conflict Management in Nepal obtained by Mongabay. “The ministry owns the report and will release it soon,” said Hom Bahadur Chhetri, coordinator of a 15-member task force convened in May after reports of growing conflict involving monkeys, nilgai (Boselaphus tragocamelus), boars and elephants. “Members have been told not to speak about it until then,” Chhetri told Mongabay. Residents of Nepal’s hills, already facing mass out-migration, have long struggled with rhesus monkeys that raid crops and sometimes attack people. A 2026 study of a macaque troop in central Nepal found that nearly half of its diet comes from cultivated crops. A 2022 nationwide analysis found that nearly 44% of the country’s land area…This article was originally published on Mongabay"
       },
       {
-        "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
-        "link": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
-        "pubDate": "14 Dec 2026 04:18:31 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14041411/OT_DEFORESTATION_-PT-INDOSUBUR-SUKSES-MAKMUR_SEPTEMBER-2026_01-1-768x512.jpg",
-        "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indonesian plywood mills supplying the North American RV industry to timber from six companies clearing natural forest in Borneo, including one accused of illegally logging an area it was required to protect. The report, published Nov. 30 by U.K.-based nonprofit Earthsight and Indonesian environmental group Auriga Nusantara, expands on their 2025 investigation, which traced timber from forest clearance in Indonesian Borneo through a plywood mill and into supply chains serving major U.S. RV makers. For the latest investigation, the groups spent a year analyzing satellite images, tracking boat voyages, surveilling logging trucks and mills on the ground and studying trade records. They found that PT Indosubur Sukses Makmur (ISM), the timber plantation company at the center of the previous investigation, was still clearing natural forest and supplying plywood producer PT Kayu Lapis Asli Murni (KLAM) in 2026. “The RV industry sells a dream of freedom, adventure and life in the great outdoors. But behind that image lies a stark contradiction: the companies behind America’s best-loved RV brands are linked to the loss of some of the world’s most precious forests,” Earthsight researcher Kalina Dmitriew said in a press release. “RV makers have had more than a year of warnings – it’s…This article was originally published on Mongabay"
+        "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
+        "link": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
+        "pubDate": "15 Dec 2026 03:00:01 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14103356/IMG_8783-resized-768x512.jpg",
+        "summary": "KANCHANABURI & RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu Nam Ron border checkpoint in Kanchanaburi province, Thailand, 2 kilometers, or just over a mile, east of the border with southern Myanmar’s Tanintharyi region. People are banned from crossing, leaving only sparse deliveries of goods entering through Phu Nam Ron. Of the goods that do cross, tin ore from Myanmar’s southern provinces makes up the vast majority, according to multiple customs and immigration officials whom reporters spoke to at the checkpoint. That morning, the cargo inspection terminal stood empty, save for a badminton net and customs staff watching TV and eating lunch. “There are no tin deliveries scheduled for today,” one officer told reporters. “Probably with the rain nothing will come through for a few days.” Not even 10 seconds later, a flatbed truck appeared on the horizon and snaked its way down the road to the checkpoint. A truck of Myanmar tin ore, imported by Far Far Shipping Service Limited Partnership – a Thai-registered company – passes through the Phu Nam Ron border checkpoint in Kanchanaburi, Thailand, opposite Tanintharyi region, Myanmar in October 2026. Image by Gerald Flynn / Mongabay. The truck was carrying 500 sacks of tin ore from Tanintharyi — where unlicensed tin mining operations have accelerated deforestation, impacted farmland, and polluted rivers, including those flowing into Thailand. Every one of the 50-kilogram (110-pound) sacks, customs officials said, was bound for reexport to China. This truck was just…This article was originally published on Mongabay"
       },
       {
-        "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
-        "link": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
-        "pubDate": "14 Dec 2026 00:45:24 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11062535/Amanullah_Porag2_holding_banner_COP31_calling_on_countries_to_resist_petrodollar_interests-768x512.jpg",
-        "summary": "For Bangladesh, the stakes of global climate negotiations are unusually direct. Home to roughly 170 million people on a low-lying delta, the country sits at the frontlines of climate change. And it’s the youth of Bangladesh who are in the center of this rising tide. With nearly a fourth of the country’s population aged 15-29 — approximately 46 million people — young people are a significant demographic in the country where climate change will shape livelihoods, migration and access to basic resources for decades to come. Climate change is intensifying risks along Bangladesh’s southwest coast with study showing rising sea levels are increasing saltwater intrusion into freshwater sources and agricultural land, and it’s also amplifying cyclone-induced storm surges, increasing the risk of coastal flooding. Bangladesh’s National Adaptation Plan estimates that the country needs $230 billion in investment for climate adaptation between 2023 and 2050. This year, from Nov. 9-20, the 31st Conference of the Parties (COP31) was held in Antalya, Türkiye, where almost 92,000 people registered to attend, making it the largest COP ever. For young Bangladeshis, COP31 was an opportunity to bring the concerns of a climate-vulnerable generation to the negotiating table. It also came at a significant political moment for their country. Following a government transition earlier this year, newly elected Prime Minister Tarique Rahman attended the conference alongside the country’s largest-ever delegation. The conference mattered in many ways. But did COP31, and the space it created, bring young Bangladeshi climate advocates any closer to a real say…This article was originally published on Mongabay"
+        "title": "Protecting wildlife in DRC amid conflict",
+        "link": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict/",
+        "pubDate": "14 Dec 2026 23:35:01 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14123530/AP21010549846880-1-768x512-2.jpg",
+        "summary": "Aline is a 22-year-old ranger at Kahuzi-Biega National Park in Democratic Republic of Congo. While walking through the dense forest where she used to work for three years before rebels attacked, she notices that none of the things she knows should be in her way are here. No gorillas, no monkeys. She is an Indigenous Twa woman whose community works hand in hand with conservation projects in Kahuzi-Biega. But for the last year and a half, conservation efforts have been crippled by war, and she has been staying at her home a few kilometers outside the park, wondering what the forest looks like. But after her walk in the forest, in October, the answer is clear: Western lowland gorillas (Gorilla gorilla gorilla), chimpanzees (Pan troglodytes) and other animals have fled the southern sector of Kahuzi-Biega because of continuing conflict in the region. Kahuzi-Biega, along with Virunga National Park also in DRC, form some of the most biologically important protected areas in Africa and also the hardest to protect. More than 200 rangers have been killed in Virunga over the past century, and the numbers keep rising. Two rangers were killed around Lake Edward’s southern shore in May this year, and a Kahuzi-Biega eco-guard was killed in South Kivu a few days later. Around both parks, fights continue between Congolese government-allied forces and the March 23 Movement, also known as M23, an armed rebel group operating in eastern DRC. Park rangers loyal to the CNDP (National Congress for the Defence of…This article was originally published on Mongabay"
       },
       {
-        "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
-        "link": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
-        "pubDate": "12 Dec 2026 04:32:46 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/12042714/RS160260_benin_0004-768x512.jpg",
-        "summary": "The West African nation of Benin ranks second only to Finland on the Nature Relationship Index (NRI), a newly developed measure that seeks to capture the conditions under which both people and the natural world can thrive. “Most measures that bring nature into a development framework look at one side of the relationship: the harm people do to nature, or the harm nature’s decline does to people,” said Erle Ellis, an environmental scientist at the University of Maryland in the U.S. and one of the architects of the index. “The Nature Relationship Index looks instead at conditions that let both thrive. It measures national outcomes, not people’s perceptions or intentions.” The index ranks 152 countries and territories on how they interact with and live alongside the other inhabitants of Earth. Benin performs particularly well, because it has an economy that the index’s authors describe as “generally climate-and biodiversity-friendly.” This assessment considers factors such as per capita emissions and the risk of biodiversity loss associated with consumption patterns. Ganvié village in southern Benin. Image by Rhett A. Butler/Mongabay. It also takes into account the protection of high-value habitats. In Benin, more than a third of the terrestrial area is designated as protected, exceeding the 30% land-protection target set for 2030 under the Kunming-Montreal Global Biodiversity Framework. The emphasis on protecting both nature and people, which is central to the goals of the global biodiversity framework, is also at the heart of the new index. “Currently, the way we look at development…This article was originally published on Mongabay"
+        "title": "Monkey Day: New species discoveries and hopeful signs for rare monkeys",
+        "link": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
+        "pubDate": "14 Dec 2026 21:46:48 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11172447/bugio-ruivo4-768x512.jpg",
+        "summary": "Dec. 14 is World Monkey Day. It was first started in 2000 by two friends as a joke and is now celebrated yearly to raise awareness about our non-human primate cousins. More than 40% of the world’s primate species, including apes, monkeys, lemurs and others, are classified as endangered or worse. Conservationists and researchers are working to reverse the trend. Over the past year, Mongabay has covered exciting news on monkey science, from population growth in Tanzania and Nigeria to new species discovered in the Amazon and the Congo basin. Rare monkeys return to Tanzania’s Serengeti Southern patas monkeys (Erythrocebus baumstarki) are large, fluffy, critically endangered primates native to East Africa. They hadn’t been spotted in northern Tanzania’s western Serengeti for nearly two years, but from May 2025 to November 2026, patas were sighted 19 times in the area. Some groups contained up to 40 monkeys, including six females carrying infants, according to monitoring by the Grumeti Fund conservation group. Before that, the last sighting was a lone male in June 2023. Mohamed Kibaja, a primatologist from the University of Dar es Salaam in Tanzania, told Mongabay he was “delighted” to hear about the new sightings. He said the discovery should prompt stricter protections of the woodlands and better fire management in the region. Community forests double red colobus numbers in Nigeria In 2021, communities created a 1,010-hectare (2,496-acre) protected forest in Apoi, southern Nigeria, to protect the critically endangered Niger Delta red colobus (Piliocolobus epieni), locally known by the…This article was originally published on Mongabay"
       },
       {
-        "title": "Finding sharks unknown to science but familiar to fishers",
-        "link": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
-        "pubDate": "11 Dec 2026 21:23:07 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11095559/471087462_1142466224042093_3318422168217877150_n-768x512.jpg",
-        "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that if he came back the next morning, he would have a particular shark waiting for him. Ebert, a Californian marine biologist from the U.S., had shown the fisherman a photograph of a shark he suspected belonged to a species he was in the process of describing. Sure enough, there it was in the boat the following day. The fisherman caught the shark from time to time but generally threw it back. Its meat was not particularly good. The episode, recounted by Ebert in an interview with Mongabay’s Philip Jacobson, illustrates his approach to studying sharks. Why spend a day at sea looking for an elusive species when 100 fishing boats might unload their catches in a single village? Much of Ebert’s fieldwork takes place at fish markets and landing sites, where he photographs specimens and keeps an inventory of the species brought ashore. Over four decades, Ebert has cultivated a network of collaborators around the world. He runs workshops for local researchers, government officials and others, teaching them how to distinguish between species and photograph specimens of scientific interest. Some subsequently contact him when they come across something unusual. There is much to be learned. Of the roughly 550 known species of shark, many have received scant attention from scientists. For some, even elementary information about their biology, such as how long they…This article was originally published on Mongabay"
+        "title": "DNA swabs reveal vultures’ mysterious eating habits, and whales are on the menu",
+        "link": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu/",
+        "pubDate": "14 Dec 2026 19:34:51 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14192111/Picture1-768x512.jpg",
+        "summary": "Vultures are hardcore, feasting on carcasses and destroying disease with their acid-filled stomachs. These birds do a tremendous service removing the dead, but researchers who study vultures in dense tropical forests have been unsure what exactly vultures are eating. It’s hard to sneak up on a vulture in the forest. So instead, a team of researchers led by Andrew Whitworth of Wake Forest University in the U.S. and Biota briefly captured 45 wild vultures: King vultures (Sarcoramphus papa) on Costa Rica’s Osa Peninsula and in the Peruvian Amazon, and greater yellow-headed vultures (Cathartes melambrotus) in Peru. The team swabbed the vultures’ mouths and cloacas and found DNA representing 86 unique species including 13 primate species, 13 rodents, eight xenarthrans (sloths, armadillos and anteaters), six wild ungulates, six reptiles, five felids (jaguar, puma, ocelot, margay and jaguarundi), 11 non-felid carnivores, five fishes, four amphibians, three marsupials, two cetaceans, a single bat and a single forest rabbit, along with eight domestic animals, according to their results published in Biology Letters in December 2026. Swabs from the mouth and from the cloaca yielded similar results. Field biologist Sarah Wicks takes an oral swab from a king vulture (Sarcoramphus papa) on the Osa Peninsula, Costa Rica, while co-author Enzo Basso holds the bird. Traces of DNA reveal what the bird has recently fed on; across the study, 89 swabs from 45 vultures detected 86 different animal species, from mouse opossums to sperm whales. Photo courtesy of Andrew Whitworth. “A vulture’s face is basically a…This article was originally published on Mongabay"
       },
       {
-        "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
-        "link": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/",
-        "pubDate": "11 Dec 2026 20:50:48 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11204748/AP26343334856124-768x512.jpg",
-        "summary": "NEW DELHI (AP) — Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again. The 12-year-old tiger escaped from a rescue center in Chennai, Tamil Nadu, last Saturday. Rescuers are using elephants, thermal imaging drones and live bait to track the tiger. The search has sparked social media interest, with AI-generated memes and posts from local brands and even the state police. While some criticize the humor, others hope it raises awareness about wildlife conservation. The tiger was captured in September after being blamed for two deaths and transferred to the rescue center. Banner image: This screengrab taken from a video provided by Tamil Nadu Forest Department shows a 12-year-old male tiger that escaped from Vandalur Zoo, which borders a sprawling city forest area, in Chennai, India, Monday, Dec. 7, 2026. Image courtesy of Tamil Nadu Forest Department via Associated Press. This article was originally published on Mongabay"
+        "title": "Chief Raoni Metuktire spent his life defending the Amazon",
+        "link": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/",
+        "pubDate": "14 Dec 2026 19:12:14 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14190540/raoni_ricardo-stuckert-768x512.jpg",
+        "summary": "Raoni Metuktire, one of the world’s most recognizable Indigenous leaders, has died. Raoni spent a lifetime defending the Kayapó’s territories and became a global symbol of efforts to save the Amazon. Raoni was born in the 1930s in Kayapó territory in what is now Mato Grosso. The Kayapó, who also call themselves Mẽbêngôkre, were hard hit by contact with outsiders, which brought disease and death to their communities. Raoni first encountered non-Indigenous Brazilians in the 1950s, when he met the Villas-Bôas brothers, Brazilian explorers who worked with Indigenous peoples during a period of violent frontier expansion. In the 1970s, his public profile grew with the release of a documentary narrated in English by the Oscar-winning actor Marlon Brando. It focused on Raoni’s struggles against state-backed efforts to exploit Kayapó lands. He became globally famous in 1989 when he toured 17 countries with musician Sting to raise awareness of the threats that Amazon deforestation posed to Indigenous peoples. The effort helped mobilize support and funding for the recognition and demarcation of the five-million-hectare (12-million-acre) Menkragnoti Indigenous Territory. Today, Indigenous territories and protected areas cover roughly half the Brazilian Amazon. However, protection did not end the threats from ranchers, loggers, land speculators, and miners. Dams threatened rivers and communities, while roads bisected intact forests, opening them to settlers. Some Kayapó communities faced the lure of money from logging or mining, heightening inter-tribal tensions. Raoni continued to advocate for Indigenous lands and his stature made him difficult to ignore. He feuded with…This article was originally published on Mongabay"
       },
       {
-        "title": "700,000-year-old poop reveals the Arctic’s lost world",
-        "link": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
-        "pubDate": "11 Dec 2026 14:25:05 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11142343/Mongabay_Thumbnail_Poop_Featured-338x512.jpg",
-        "summary": "Scientists found DNA from woolly mammoths, ancient predators, and more than 200 groups of plants and other organisms … in the 700,000-year-old poop of a ground squirrel. Preserved in Canada’s permafrost, these fossilized droppings are revealing an Arctic ecosystem that disappeared hundreds of thousands of years ago. The research was published in Nature Communications (2026).This article was originally published on Mongabay"
+        "title": "Indonesia must provide more information before moving Javan rhinos (commentary)",
+        "link": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary/",
+        "pubDate": "14 Dec 2026 18:45:06 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/03/03054609/JavanRhino_Face-768x512.jpg",
+        "summary": "Indonesia’s proposal to create a second habitat for the critically endangered Javan rhinoceros deserves serious consideration. It should also invite serious scrutiny. At COP31 in Antalya, presidential special envoy Hashim Djojohadikusumo raised the prospect of moving some Javan rhinos (Rhinoceros sondaicus) from Ujung Kulon National Park in Banten province to Alas Purwo National Park in East Java. He cited the danger that an earthquake, volcanic activity from Krakatoa or a tsunami from the Sunda Strait could destroy a species whose entire known wild population is concentrated in this landscape. But a proposal to relocate one of the world’s rarest mammals cannot be treated as a simple conservation project, let alone an investment opportunity. It concerns an irreplaceable species, a protected national park and a landmark World Heritage landscape. Indonesia’s role is to reduce the risk of single-site extinction. The open questions are whether this plan is scientifically justified, legally safeguarded and free from competing land-use interests. The Forestry Ministry has since clarified that Alas Purwo has not been formally selected and that no relocation will occur without comprehensive scientific study. The proposal remains a concept and not yet a decision. While a second population could serve as insurance against extinction, translocation is not safe simply because it is intended to save a species. The International Union for Conservation of Nature’s (IUCN) guidelines require a credible conservation purpose, rigorous assessment of biological and social risks, suitable long-term habitat, disease control, genetic planning, community engagement and sustained post-release monitoring. Where uncertainty remains…This article was originally published on Mongabay"
       },
       {
-        "title": "Investigators deploy AI and covert teams to outsmart wildlife syndicates in Brazil",
-        "link": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
-        "pubDate": "11 Dec 2026 13:52:24 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10174115/10-768x512.jpg",
-        "summary": "In June 2023, nearly 29 tons of shark fins were seized at a company on the coast of Santa Catarina state and at São Paulo’s Guarulhos International Airport. The shipment was bound for Asia, and the seizure was considered the largest ever carried out worldwide. Three months later, in September 2023, authorities seized a puma cub (Puma concolor) in Rio de Janeiro that reportedly was ready to be sold for about $4,000. Fast-forward to October 2025 when a Swiss passenger was caught at Rio de Janeiro’s Galeão International Airport with 24 bird eggs hidden under her clothes. The eggs belonged to two Brazilian bird species: The red-browed Amazon parrot (Amazona brasiliensis) and the endangered red-spectacled Amazon parrot (Amazona pretrei). Although Brazil has no official data on wildlife seizures and crimes, experts say these cases illustrate only a small sample of the wildlife seized each year by law enforcement agencies and environmental authorities in Brazil, with help from nongovernmental organizations. Shark fins seized in 2023 and later destroyed. The seizure was considered the largest confiscation ever carried out worldwide. Image courtesy of IBAMA. In 2025 alone, Brazil’s environmental agency, IBAMA, for instance, received 23,575 animals at its Wildlife Screening Centers (CETAS) following anti-trafficking operations. Nearly 85% were birds, with reptiles, mammals and other species accounting for smaller numbers. Estimates, however, suggest that the actual volume of wildlife trafficking is significantly higher. In 2001, a report produced by the National Network to Combat Wildlife Trafficking (Renctas) — the first and only study…This article was originally published on Mongabay"
+        "title": "Rio’s ‘pink Amazon’: Fishermen and a biologist team up to document a hidden reef",
+        "link": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
+        "pubDate": "14 Dec 2026 18:24:04 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11173159/banner_rio_pink_reefs-768x512.jpg",
+        "summary": "Biologist Ricardo Gomes knows the waters off Rio de Janeiro like few others, having documented marine life along the city’s coast for 33 years. In April, he went diving to photograph a group of shortnose guitarfish near the Cagarras Islands, an archipelago easily visible from Ipanema Beach and located just a few kilometers offshore. During the dive, Gomes, who is director of NGP the Mar Urbano Institute, decided to follow a guitarfish (Zapteryx brevirostris) as far as he could. “It was heading toward the open sea and I went after it,” he says. “We swam for a while over a sandy area with no rocks, and before I knew it, we were above a rhodolith bed.” Rhodolith beds are stretches of seafloor carpeted with nodules of calcareous algae that look like stones. Some researchers call these ecosystems the “pink Amazon” because of the abundance of marine life that gathers around them. In all his decades of diving, Gomes says he had never seen such a formation anywhere off the city’s coast, let alone so close to shore. In fact, he had stumbled upon not just one bed, but two. When Gomes spoke with fishers who work in the area, he learned they were already familiar with the site and even had a name for it: Cangulândia, after the cangulos, invertebrate-eating fish abundant in those waters. The guitarfish that guided Gomes there was likely looking for the same food. Days later, Rodrigo Moura, a professor and researcher at the Federal University…This article was originally published on Mongabay"
       },
       {
-        "title": "Mining lobby pushed to weaken Canadian watchdog before government shut it down, records show",
-        "link": "https://news.mongabay.com/2026/12/mining-lobby-pushed-to-weaken-canadian-watchdog-before-government-shut-it-down-records-show/",
-        "pubDate": "11 Dec 2026 13:00:35 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10194938/c.-2026-11-14-9-LH-Manila-20_0-768x512.jpg",
-        "summary": "For years, Canada’s leading national mining organization argued the country’s government should limit a watchdog agency’s powers to probe alleged human rights violations and environmental damage linked to Canadian corporations’ work overseas. Then it shifted focus, urging the government to close the agency. That closure happened this summer, when Prime Minister Mark Carney’s government shuttered the office of the Canadian Ombudsperson for Responsible Enterprise (CORE), even as the agency was examining about two dozen alleged abuses around the world. Now, a review of lobbying records and industry documents by Mongabay and Canada’s Investigative Journalism Foundation reveals more than 1,400 lobbying communications between the Mining Association of Canada and federal officials between 2018 and 2026, a period when government decisions to first limit CORE’s powers and ultimately close the office also aligned with the industry association’s preferred outcomes. “I think that there was huge influence by corporate interests to stop the CORE,” said Heather McPherson, a member of parliament representing the western Canadian electoral district of Edmonton Strathcona for the left-leaning New Democratic Party. The communications, which were on a variety of topics, included about 200 sessions with the prime minister’s office and Global Affairs Canada, the country’s foreign ministry, which was responsible for CORE. The discussions included other subjects as well. The Mining Association discounted the importance of the meetings. “We have plenty of issues to discuss with the federal government, and the CORE was a relatively minor one,” said Ben Chalmers, senior vice president of the Mining Association of…This article was originally published on Mongabay"
+        "title": "Endangered sloths are being electrocuted in a Brazilian beach town",
+        "link": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
+        "pubDate": "14 Dec 2026 16:20:52 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11113824/preguica-perdida-na-cidade-WhatsApp-Image-2026-08-05-at-21.29.06-copia-1800x1012-1-768x512.jpeg",
+        "summary": "MATA DE SÃO JOÃO, Bahia — The future of the northern maned sloth hangs by a thread along the northern coast of Bahia, the Brazilian state home to most of the species. Classified as endangered on the IUCN’s Red List and vulnerable by the Chico Mendes Institute for Biodiversity Conservation (ICMBio), the species faces a dual threat in this popular tourist region. Part of the challenge for Bradypus torquatus is surviving habitat loss driven. Real estate speculation has led to the gradual clearing of the last forest fragments outside protected areas of the Atlantic Forest along the coasts of Bahia and Sergipe states, where the sloth is endemic. Around Praia do Forte, one of the main tourist attractions in the region, disoriented sloths are regularly seen everywhere, crossing rooftops, gates, yards and highways. That displacement exposes them to another hazard: electric shocks, almost always fatal, from the power distribution grid. Following investigations opened in 2024, the Public Prosecutor’s Office of the State of Bahia (MPBA) secured a court ruling in April ordering the local power utility, Neoenergia Coelba, to submit a plan to adapt the electrical grid in the Praia do Forte area to mitigate risks to wildlife. The ruling also requires georeferenced mapping of the electrical grid and the implementation of protective measures, alongside a monthly deposit of 61,529 Brazilian reais ($10,900) into the Fundamental Rights Defense Fund (FDDF), a fund intended to finance rescue, monitoring and conservation efforts for the sloth and other affected species. According to a…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Aglow in the Black Forest",
+        "link": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
+        "pubDate": "2026-12-15",
+        "image": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)"
+      },
       {
         "title": "Birdwatchers assemble!",
         "link": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-08",
         "image": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)"
-      },
-      {
-        "title": "A day of infamy",
-        "link": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
-        "pubDate": "2026-12-07",
-        "image": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
       }
     ],
     "natgeo": [
       {
+        "title": "A family of meerkats stand in front of the setting sun.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15",
+        "pubDate": "15 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18335.ThumbL.jpg",
+        "summary": "A family of meerkats stand in front of the setting sun. (National Geographic/Thilo Beck)",
+        "credit": "National Geographic/Thilo Beck"
+      },
+      {
         "title": "A portrait of a dusky langur.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15",
         "pubDate": "14 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg",
         "summary": "A portrait of a dusky langur. (National Geographic/Karl Davies)",
@@ -441,24 +449,37 @@
       },
       {
         "title": "Lone black walks walking in the landscape of Hudson Bay...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15",
         "pubDate": "13 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18331.ThumbL.jpg",
         "summary": "Lone black walks walking in the landscape of Hudson Bay... (National Geographic/Bertie Gregory)",
         "credit": "National Geographic/Bertie Gregory"
-      },
-      {
-        "title": "A Parrot snake on a tree.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/14",
-        "pubDate": "12 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18329.ThumbL.jpg",
-        "summary": "A Parrot snake on a tree. (National Geographic/Matt Langbehn)",
-        "credit": "National Geographic/Matt Langbehn"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
+      {
+        "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
+        "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 15 Dec 2026 11:02:07 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
+        "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says."
+      },
+      {
+        "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+        "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
+        "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
+      },
+      {
+        "title": "New environment minister appointed to tackle climate change challenge",
+        "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 14 Dec 2026 19:30:30 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cdc/live/014b68d0-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+        "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change."
+      },
       {
         "title": "Geminid meteor shower peaks in one of the most active displays of the year",
         "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
@@ -472,104 +493,90 @@
         "pubDate": "Mon, 14 Dec 2026 01:09:17 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf3b/live/606f5c30-f547-11f1-a11e-7d1d67700488.jpg",
         "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag."
-      },
-      {
-        "title": "Rare species of spider found in Wales for the first time",
-        "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 13 Dec 2026 12:50:20 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
-        "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands."
-      },
-      {
-        "title": "Escaped tiger recaptured alive in India after a week on loose",
-        "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 13 Dec 2026 02:25:54 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
-        "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
-      },
-      {
-        "title": "Rare bats get £260,000 home renovation to protect species",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 12 Dec 2026 07:12:44 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
-        "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Dangerous AI incident could be weeks away, warns PM",
+        "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 15 Dec 2026 10:49:58 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
+        "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
+      },
+      {
+        "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+        "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 15 Dec 2026 10:00:20 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea2/live/94a7b220-f792-11f1-a11e-7d1d67700488.jpg",
+        "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films."
+      },
+      {
+        "title": "Will the Nvidia scandal help rival chip makers?",
+        "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 15 Dec 2026 00:03:13 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+        "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
+      },
+      {
+        "title": "UK must build more data centres to support AI, says ex-PM Blair",
+        "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 14 Dec 2026 15:57:56 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c4e/live/bc9f7ca0-f7eb-11f1-a11e-7d1d67700488.jpg",
+        "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal."
+      },
       {
         "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
         "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 14 Dec 2026 12:53:07 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
         "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
-      },
-      {
-        "title": "Anthropic boss says 'we don't know how' AI models work",
-        "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 14 Dec 2026 04:45:19 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-        "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
-      },
-      {
-        "title": "Should India's bank customers be worried about their money?",
-        "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 13 Dec 2026 23:34:11 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
-        "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
-      },
-      {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 12 Dec 2026 11:14:55 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
-      },
-      {
-        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 11 Dec 2026 21:49:15 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
-        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
       }
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "An automated spaghetti fork? A centrifugal birthing device? No wonder these inventions never made it off the drawing board",
-        "link": "https://www.livescience.com/technology/engineering/the-black-book-interview",
-        "pubDate": "Mon, 14 Dec 2026 11:45:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/rHGwztM9jVaVFNNMmnSrUK-1920-80.jpg",
-        "summary": "How have we managed to get through life without the wonders of the Victorian electric hairbrush, that could allegedly cure everything from malaria to constipation (it didn't)? Or the spaghetti aid, that would save you the trouble of twirling your own pasta (yet you still have to raise it to your mouth the old fashioned way)? While these devices may seem fanciful and frivolous, other inventions had the potential to impact the world around us in far-reaching ways, but never had the financial backing, technical knowledge or even scientific understanding to make them a success."
+        "title": "One of the world's highest lakes is disappearing — and an entire thriving ecosystem could vanish along with it",
+        "link": "https://www.livescience.com/planet-earth/rivers-oceans/one-of-the-worlds-highest-lakes-is-disappearing-and-an-entire-thriving-ecosystem-could-vanish-along-with-it",
+        "pubDate": "Tue, 15 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/NxNYFjyC4awQc3xeamMoVm-1920-80.jpg",
+        "summary": "Lake Titicaca — one of South America's largest freshwater bodies and the world's highest navigable lake — has been losing water at an alarming rate in recent years."
       },
       {
-        "title": "Gustafson's sleigh: 1,200-year-old majestic snow transportation fit for a Viking queen",
-        "link": "https://www.livescience.com/archaeology/vikings/gustafsons-sleigh-1-200-year-old-majestic-snow-transportation-fit-for-a-viking-queen",
-        "pubDate": "Mon, 14 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/cTZE4ustZhmQfMVE2XN3bS-1920-80.png",
-        "summary": "Archaeologists excavating at a farm in Norway in the early 20th century unearthed an intact oak Viking ship , known as the Oseberg, which was used as a burial for two mysterious and elite women in the early ninth century. The burial had been looted, so no metal artifacts were recovered. But archaeologists found a wealth of everyday objects, such as farm equipment and household items; decorative art and textiles, including the famous Oseberg tapestry ; and a series of elaborately decorated sleighs that are the only preserved examples of Viking sleds ever found, according to the Museum of the Viking Age ."
+        "title": "Blood-red 'heartbeat' pulses at the center of surging Svalbard glacier",
+        "link": "https://www.livescience.com/planet-earth/arctic/blood-red-heartbeat-pulses-at-the-center-of-surging-svalbard-glacier-earth-from-space",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/AVhgJBWjJWk8MXF6MvYTiE-1920-80.gif",
+        "summary": "Where is it? Stonebreen glacier, Edgeøya, Norway [ 77.81225296, 23.79008443 ]"
       },
       {
-        "title": "Why are glass and liquid water transparent?",
-        "link": "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
-        "pubDate": "Mon, 14 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/FGtEcCtS4wvJE2m9R8UTyi-1920-80.jpg",
-        "summary": "At first glance, glass and water seem to have little in common: One is a solid, while the other is a liquid. But despite their stark differences, these two materials share one unusual property: transparency."
+        "title": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake",
+        "link": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
+        "pubDate": "Mon, 14 Dec 2026 21:22:08 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/VX7WcLgJwoSDybAnUdBoVC-1920-80.jpg",
+        "summary": "A burial chamber that held an ancient Egyptian pharaoh's sarcophagus for 4,500 years has been discovered inside a pyramid at the site of Abusir, near Cairo."
       },
       {
-        "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
-        "link": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
-        "pubDate": "Sun, 13 Dec 2026 13:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/NpmtmWATw44f6AmJqDWrwJ-1920-80.jpg",
-        "summary": "Niels Bohr was one of the most prominent physicists of the 20th century. He developed a hugely influential model of the atom, shaped the foundation of quantum mechanics and set up the Institute of Theoretical Physics (now the Niels Bohr Institute) — all before the age of 40. In his new book, \"The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics\" (The University of Chicago Press, 2026), author Philip Ball looks at the vast contributions Bohr made to science, while providing a deep insight into his personality and personal life."
+        "title": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'",
+        "link": "https://www.livescience.com/animals/dinosaurs/like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw",
+        "pubDate": "Mon, 14 Dec 2026 21:11:56 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/nmqRouTo56EF2q9wixtWF6-1920-80.jpg",
+        "summary": "The exceptionally well-preserved skeleton of a newfound predatory dinosaur with unusually short arms is challenging scientists' previous understanding of birds evolved from dinosaurs ."
       },
       {
-        "title": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
-        "link": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week",
-        "pubDate": "Sun, 13 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/fyfzVRPhEHJfBrnhPgVCZU-1920-80.jpg",
-        "summary": "NASA's newest space telescope could revolutionize how we search for alien planets — and the hunt begins at our galaxy's center."
+        "title": "Electrifying new NASA video captures solar wind in 3D for the first time",
+        "link": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
+        "pubDate": "Mon, 14 Dec 2026 20:06:41 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/gDZ49KaTr7B9ZCMdUU74pG-1920-80.gif",
+        "summary": "Scientists have released the first three-dimensional images of the solar wind, the stream of electrically charged particles constantly emitted by the sun ."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
+      {
+        "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+        "link": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+        "pubDate": "Fri, 11 Dec 2026 17:30:02 +0000",
+        "image": "https://spectrum.ieee.org/media-library/headless-humanoid-robot-balancing-on-a-white-box-platform-on-a-boardwalk-by-a-sunny-seaside-beach.png?id=68906533&width=980",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! We took Kangaroo again off the lab floor and onto pavement, grass, dirt and sand in Barcelona, walking, jumping down and jogging with the team, with no mats or staged surfaces. The point for us isn’t the stunt but the platform: hardware robust enough to take outside controlled conditions, plus our open-source pal_mjlab pipeline, which anyone can use to train and test their own behaviours for Kangaroo, so research teams can go from simulation to real applications. [ PAL Robotics ] Thanks, Luca! Introducing Serve Robotics’ shared-space foundation model, navigating the final frontier of autonomy—complex human environments. Roads are a tough challenge for autonomous vehicles, but have clear rules like license requirements, lanes, and speed limits. But what about hallways and sidewalks, governed by social cues rather than traffic laws? Now the end-to-end technology powering the biggest AV companies is maneuvering through complex social spaces, thanks to Serve. [ Serve Robotics ] Four Microducks sing “Uprising” by Muse as a four-part choir. They find each other and sync up on the fly over Bluetooth. No app, no pairing, no Wi-Fi. The music isn’t generated live. It’s a remix of the original song that we split into four voices and tweaked a little so it runs on the robots. What happens live is the timing: the duck with the lowest ID leads and sends out the beat. The others follow it and keep correcting their timing while they sing, so they stay within a few milliseconds of each other. They’re not perfectly in sync, on purpose. Each duck adds a little detuning and timing spread, so together they sound like a choir rather than a single organ. Their beaks move with the vowels and their heads sway to the music. [ Pollen ] For Lukas Kaul, a robotics researcher at TRI, the most useful end effector isn’t always a five-fingered humanoid hand. For many industrial tasks, it’s actually more like what an octopus uses: suction cups. [ Toyota Research Institute ] At Sunday, we build every layer of Memo: data, models, evals, hardware, and character. This is our road to Beta, told by the people who built it. [ Sunday Robotics ] We have robots at Mercury now! [ ESA ] In this episode of Agility Foundations, CTO Pras Velagapudi breaks down the thinking behind manipulation—the physics of exerting the right forces on an object, the modularity to incorporate the same tools people already use, and why one manipulator is rarely the right answer for every job. [ Agility ] As humanoids enter shared workspaces, high-bandwidth interpersonal communication is the next frontier for boosting team productivity. Using generative flow-matching policies to drive a tendon-actuated soft skin, this platform synchronizes multilingual phonetic articulation and non-verbal cues to reduce operator cognitive load and interaction latency in human-centric workflows. [ University of Texas Human Centered Robotics Lab ] I love a good tube-launched drone , but I’d love it even more if it could land back in the tube, you know? [ Texas A&M University Advanced Vertical Flight Laboratory ] Robotic characters require believable, stylized locomotion under precise velocity control. Their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing. We introduce StyleWarp, a two-stage framework that achieves fine- grained velocity control across diverse robot morphologies while preserving artistic style. [ Disney Research Imagineering ] Over the past four years, TU Delft and the National Police Lab AI have collaborated on developing autonomous flying drones that can safely navigate unknown environments with limited human feedback. This technology is ideal for exploring hard-to-reach and potentially dangerous locations. [ TU Delft ] More humanoids as window dressing, unfortunately. [ Figure ] A History of Humanoid Robotics: A Documentary by the IEEE Robotics and Automation Society [ IEEE RAS ] Why aren’t self-driving cars more widespread after two decades of research and technological advancements? And what will it take for autonomous vehicles to operate safely across more cities, environments and driving conditions? University of Michigan Engineering professor Henry Liu explores the evolution of autonomous vehicles (AVs), from the early experiments of the 2004 DARPA Grand Challenge to today’s commercial robotaxis and emerging AI-driven systems. [ Michigan Robotics ] Professor Peter Stone shares his journey from his early PhD days at CMU to leading Texas Robotics and heading up landmark AI projects at Sony. He dives deep into the evolution of reinforcement learning, the history and future of robot soccer (RoboCup), and how groundbreaking systems like GT Sophy and the table tennis robot Ace are achieving superhuman performance in the physical world. [ Waymo ]"
+      },
       {
         "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
         "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
@@ -597,90 +604,53 @@
         "pubDate": "Wed, 25 Nov 2026 15:00:03 +0000",
         "image": "https://spectrum.ieee.org/media-library/a-helmeted-woman-calling-out-to-a-quadruped-robot-during-a-simulated-field-disaster.jpg?id=68752154&width=980",
         "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a military base. At stake? US $2.5 million in prize money. The scenarios were the final of the DARPA Triage Challenge , which the U.S. agency has been running for three years with the goal of saving more lives in urgent mass casualty events. Engineers from academia and industry have competed in elaborately staged mass casualty events , such as simulated combat zones and plane crash scenes. Teams spent years designing systems where autonomous ground robots and drones could help first responders find mock victims and decide the best way to care for them. “Triage is all about resources,” says Jeremy Pamplin , who managed the challenge for the Defense Advanced Research Projects Agency . Pamplin is a critical care physician and retired colonel who spent 28 years in the U.S. Army. In mass casualty events, medics race to assess trauma with finite resources and limited time. Some victims need urgent help that medics can provide immediately, like tourniquets to halt bleeding. Some need evacuation and surgery. Others don’t need immediate help—either because their wounds are relatively minimal, or because they’re so severe that a medic’s attention is better served elsewhere. Medics must prioritize who gets what care, but the line between each of these scenarios can be murky amid the rubble, frenzy, and heat of the moment. It’s a difficult problem, and so the technologies developed in this competition could help real-world decision-making, says Gabriela Garcia Dolagaray , assistant medical director for emergency preparedness at Massachusetts General Hospital and the Brigham and Women’s Hospital, both in Boston. “Finding people can sometimes just be dangerous,” she says, “and getting a robust number of people to go out and search in a disaster area will take time.” Trauma Technologies and the DARPA Triage Challenge The Triage Challenge is the latest in a long DARPA legacy of running grand challenges to incentivize proof-of-concept development of important technologies. This particular challenge began as a program to quickly detect signs of trauma. DARPA imagined not only that drones and robots could find casualties, but that machine learning algorithms could assist in triage—which, at its core, is the process of assessing injuries and prioritizing care in a medical emergency. Pamplin took over the competition in May 2025. “I have friends that still wake up in the middle of the night with these types of recollections and wondering if they did the right thing in the moment during a mass casualty incident,” Pamplin says. “That moves me. I would very much like to eliminate that uncertainty for them to the extent possible with this type of technology.” He used his experience to make the competition increasingly elaborate and realistic. Year one featured a simulated convoy attack, and human participants sat in protective enclosures to avoid incidental run-ins with robots. In year two, when Pamplin took over the challenge, his team incorporated a full-size airplane fuselage to simulate a plane crash with dozens of victims. Organizers learned to recreate the physical environment of a disaster and also the physical signs of injuries, like warm blood. Pamplin’s team visited a slaughterhouse with thermal cameras to study the temperature of blood spilling onto the ground. In the competition, they mimic that effect by heating water in a coffee pot and pouring it beside the body. This lets teams detect bleeding, even at night. A man performs a simulated triage as part of DARPA’s Triage Challenge finals. The program was designed to see how robots could assist in making triage decisions during an emergency. Paul Flacks/DARPA “They always are throwing additional challenging things at us that you wouldn’t expect,” says Sam Colachis , a biomedical engineer at Battelle, an applied science and technology nonprofit in Columbus, Ohio, who led the organization’s DART team —short for Drone-Assisted Rapid Triage—in the competition. The tactics required for successful triage are inherently multidisciplinary, says Derek Paley , a professor of aerospace engineering, who lead the University of Maryland’s team, RoboScout . Before 2022, Paley felt confident in his lab’s skills with autonomous navigation and algorithms, but he knew little about trauma medicine. “I didn’t even know what triage was,” he says. Paley recruited colleagues in emergency medicine to help design his team’s approach and shape their tech. Before the Triage Challenge began, they felt like an underdog. “We kind of have a chip on our shoulder because we think we can play on the same field as these other teams…who’ve done grand challenges before,” Paley told IEEE Spectrum before the competition. They finished third in the first year of competition and second last year. Each year’s competition began with four smaller trials that tested specific components of a robotic system. Teams first released their robots to locate as many casualties (a mix of live actors and manikins ) as possible in 15 minutes. Next, they spent 5 minutes triaging injuries. Another trial presented teams with a fixed number of casualties in known locations to test how they assess trauma. Then, teams had 10 minutes to collect vitals like pulse and breathing rate remotely from a few meters away. The top four teams moved into a semifinal where their robots worked with two human medics in simulated emergencies. And the two teams that performed best in four human-machine runs then moved to a 25-minute championship run. Robots, Drones, and Autonomous Triage When the teams arrived at Disaster City, they knew very little about the details of what awaited them. One self-funded team of college students from Delhi Technological University flew from India with 22 checked bags, each containing disembodied drones and wheeled robots they had handbuilt. Their team, Unmanned Aerial Systems , learned in the two prior years of the contest to simply expect the unexpected—from DARPA and their own systems. Upon arrival this year, they unzipped their luggage to find broken motors and chassis, camera parts, and missing screws. “We’re still trying to assemble everything before the competition,” Nishant Chandna calmly told Spectrum a couple of days before the challenge. “It’s just part of it.” Most teams in the challenge designed systems with a mix of ground robots and aerial drones. The student team from India built drones and wheeled robots to search for mock victims with onboard cameras and lidar. But wheeled robots are problematic. They are more stable, cheaper, and easier to control than legged robots, but they struggle with stairs, entryways, and rough terrain littered with rubble. “We really needed a platform that could traverse those obstacles pretty easily,” says Eric Eaton , a machine learning scientist who led the University of Pennsylvania’s team, which began with drones and wheeled robots before expanding their fleet with four-legged Spot robots from Boston Dynamics that make it up stairs. Paley’s RoboScout team, from the University of Maryland, opted for a strategy that involved sensing the scene from the ground. Their “dogs,” which were also Spot robots, listen for screaming victims and help in one of the most difficult challenges in autonomous triage: quickly sensing vitals with thermal cameras and radar. Millimeter-wave radar can detect the subtle movement of a pulse, and thermal cameras can measure breathing rates based on how breathing changes the temperature around a mouth and nose. Battelle’s team had relied entirely on drones, even for measuring vital signs. Colachis says his team fuses inputs from multiple sensors including thermal, radar, and visual to calculate vitals. The team became almost notorious for their commitment to drones. “They keep threatening to bring a ground robot,” says RoboScout’s Paley, “but they always show up with drones.” For the first two years of the competition, it worked—Battelle won the first two rounds of the competition. Members of the University of Maryland’s RoboScout team [right] celebrate a successful run during the DARPA Triage Challenge finals. Paul Flacks/DARPA RoboScout Wins DARPA Triage Grand Prize During the final, organizers cast more than 500 actors to simulate casualties throughout the week. DARPA chose these actors to make obstacles like sensing vitals more realistic than in previous years. Some were college students instructed to increase their heart and breathing rate on exercise bikes to simulate shock. Endurance athletes were instructed to lower their heart rates, simulating other injuries like airway failures. In the military base simulation, soldiers were running around a compound with alarms blaring. “Some of the explosions caused some of the medics to actually react to it,” Pamplin says, and “pull people to the ground so they didn’t get hit.” Battelle did finally show up with a ground robot to help with measuring vitals remotely. But this time, the twice-champ finished second. The winner of DARPA’s Triage Challenge grand prize was the RoboScout team from the University of Maryland. The grand prize earned them $1.5 million. After a perilous start slowed by software errors relating to the competition’s timer and Wi-Fi, RoboScout rallied back through the final human-machine teaming portion. “We got hot at the right time,” Paley says. “It was pretty surreal.” Other teams performed well despite having to improvise through engineering hiccups. Carnegie Mellon’s team, Chiron, struggled with a GPS error. After fixing it, they raced back and nearly made the final. The student team from Delhi didn’t meet a threshold for autonomous control in the competition, but they did earn the highest score in one subcompetition, winning $300,000. “It’s an incredibly exciting challenge,” says Peter Fischer, trauma medical director with Washington Regional Medical Center in Fayetteville, Ark. “We struggle, especially with mass casualty incidents, in determining who the sickest patients are. In trauma, especially, you have to make sure that you triage these patients appropriately, so the sickest ones not only get the care the fastest, but get to the right place at the right time.” Fischer was intrigued by a nonrobotic branch of the competition, where two new teams excelled in predicting urgent care with the help of AI agents. He imagines these advances in robotics and algorithms could connect with additional data from hospitals. Triage algorithms could suggest where to take them to avoid overloading specific hospitals, he says, “That’s where we can really start to make a big difference.” Although the competition has ended, the work continues. Several participants told Spectrum they plan to bring their teams’ AI algorithms elsewhere, such as hospital trauma bays, regional medical emergencies, and chemical weapon response. For his part, DARPA’s Pamplin was most eager to compare performance to that of human medics without robots. A human-only team located 50 percent of casualties on average in daytime simulations; when paired with medics on one run of the same course, Maryland’s robots found every one. “That was the first time we’ve ever seen that,” he says. In the championship run, humans provided lifesaving interventions to 25 percent of the mock casualties who needed them—RoboScout treated 74 percent. “That’s a couple lives,” Pamplin says. “That’s a couple humans that didn’t die that day.”"
-      },
-      {
-        "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
-        "link": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-        "pubDate": "Fri, 20 Nov 2026 17:30:03 +0000",
-        "image": "https://spectrum.ieee.org/media-library/small-quadrotor-drone-with-glowing-leds-squeezes-itself-to-slip-through-a-rectangular-hole-in-a-wooden-wall.gif?id=68705683&width=980",
-        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Drones navigating cluttered spaces often encounter openings narrower than their bodies. We present a design method that jointly optimizes a quadrotor’s geometry and how its two side arms bend on contact. The resulting prototype folds from 31.3 centimeters to 14.1 cm wide on contact and flies through a 15-cm opening. [ Paper ] via [ Autonomous Robots Lab ] Thanks, Kostas! TeCoBots are soft, snakelike robots that can work alone and can also grab onto each other to form chains, loops, and branches, building a new body for each task. A single robot can inch like a worm, roll across gravel and grass, climb inside a pipe, and lift a 2.5-liter water bottle. The claw it uses to grab objects is the same one it uses to grab another robot, so linking up needs no extra docking hardware. Linked together, the robots do things that none can do alone. [ TeCoBots ] Thanks, Mahmud! AHEADance is a humanoid robot that makes up its dance as the music plays. It listens to the song as it streams in, takes a guess at what the next half second of music will sound like, and then moves to match the style of whatever is playing. When the music stops, it stands still and waits, and when the music comes back, so does the dancing. Curious what it would do with your favorite song? Play it through the live demo on our project page and watch the robot have a go. [ AHEADance ] Thanks, Chengxu! I am...not at all sure how I feel about this. [ Arc Lab ] Most affordable dexterous hands use tendons, and anyone who has worked with them knows the pain of re-tensioning and replacing them. I wanted to see whether rigid linkages could get you humanlike dexterity without that maintenance, and so far the answer looks like yes. Each finger has three actuated degrees of freedom, the hand can grasp and manipulate a wide range of objects, and the whole thing is 3D-printed for less than US $650 in parts. [ PHD‑Hand ] Thanks, Neel! I’m not sure that this is an entirely faithful representation of the capabilities of this robot goose , but it’s so cute that we’ll let it slide. For now. [ Robot Works ] You’ve seen data-collection gloves. You’ve seen teleoperation gloves. But this is different. What if the glove itself IS the robot hand? [ TriMI ] Can we treat a flapping wing like a rotary wing? In our latest IEEE [Robotics and Automation Letters] work, we developed CROBAT, a fully actuated quad-thopter with wing-thrust vectoring, enabling independent position and attitude control. The robot demonstrates full-pose flapping flight and tilted perching, showing a pathway toward flapping-wing robots that go beyond navigation toward physical interaction. [ Paper ] One robot can work. Two robots can team up. Meet CoMind—Be My Eye, the first framework for proactive, task-aware context sharing in multirobot collaboration. Robots share selected task context with each other, proactively and in real time. Shared vision is no longer science fiction. [ Astribot ] Today Spot is working with people and for people to make our jobs and our communities safer, more reliable, and more intelligent. See what tomorrow brings. Ugh, ouch! Atlas, don’t DO that. [ Boston Dynamics ] Fraunhofer IPA has been doing humanoid robot research since before humanoid robots were cool. [ Fraunhofer IPA ] LIMO ULTRA is AgileX Robotics’ newest embodied AI robot-development platform for robotics education, research, and hands-on development. [ AgileX ] In 2022, an AI drone beat world-champion pilots in head-to-head races—with no human at the controls. This is the story behind that breakthrough. This 25-minute documentary takes you behind the scenes of SWIFT, the autonomous racing drone developed by the Robotics and Perception Group at the University of Zurich. Meet the researchers and champion pilots, follow the preparations, and watch human skill face artificial intelligence on the racetrack. [ University of Zurich Robotics and Perception Group ] This Carnegie Mellon University Robotics Institute seminar is from Ben Burchfiel, cofounder and CTO of Walden Robotics : “Learning in Production: Building Physical AI at Walden Robotics.” Walden Robotics is a full-stack company building both the hardware and physical AI for general-purpose manufacturing robots. Walden was founded in January 2026 and deployed its first robot into production manufacturing two months later. It’s still there, and the fleet has been learning on the job ever since. Our core conviction is that the best physical AI will be built via a continuous cycle of deployment and learning grounded in real work. I’ll share lessons from the frontier of end-to-end learning in production manufacturing and why we believe physical AI has reached an inflection point. [ CMU RI ]"
-      }
-    ],
-    "https://www.therobotreport.com/feed/": [
-      {
-        "title": "The hidden data problem holding back physical AI",
-        "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-        "pubDate": "Fri, 11 Dec 2026 22:37:08 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Alejandro-noel-Headshot.jpg",
-        "summary": "In Episode 274 of The Robot Report Podcast , we talk with Alejandro Daniel Noel, co-founder and CTO of LatentWorlds AI ."
-      },
-      {
-        "title": "Why cataract surgery is an eye-opening challenge for robots",
-        "link": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-        "pubDate": "Fri, 11 Dec 2026 18:52:13 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/horizonsurgical-featured.jpg",
-        "summary": "Horizon Surgical Systems designed Polaris to combine robotic instrument control with AI-assisted imaging for cataract surgery. | Source: Horizon Surgical Systems"
-      },
-      {
-        "title": "How Hai Robotics doubled its contracted robots in three months",
-        "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-        "pubDate": "Thu, 10 Dec 2026 23:49:12 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured.jpg",
-        "summary": "HaiPick Climb in operation at Sportswear company ANTA’s warehouse. | Source: Hai Robotics"
-      },
-      {
-        "title": "Black Forest Labs acquires mimic robotics",
-        "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-        "pubDate": "Thu, 10 Dec 2026 21:46:09 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/blackforestlabsmimic-featured.jpg",
-        "summary": "mimic robotics said it built its robotic hands specifically for imitation learning from human anatomy. | Source: Black Forest Labs"
-      },
-      {
-        "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-        "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-        "pubDate": "Thu, 10 Dec 2026 16:27:27 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured.jpg",
-        "summary": "Universal Robots Gen 7 collaborative robot platform launches in September 2026. | Source: Universal Robots"
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
-        "link": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
-        "pubDate": "Fri, 11 Dec 2026 22:30:01 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/gCSD8GDaKYBDkYlQy_gd9UJM_hM=/420x240/filters:focal(778x459:779x460)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3c/e7/3ce713f7-cd09-49db-a6f5-40d87c37a3d9/screenshot_2026-12-09_at_124740pm.png",
-        "summary": "The government put the system in place to protect both the pinniped and the public"
+        "title": "After 20 Years of Work, the Fourth and Largest Guggenheim Museum Opens Its Doors in Abu Dhabi",
+        "link": "https://www.smithsonianmag.com/smart-news/after-20-years-of-work-the-fourth-and-largest-guggenheim-museum-opens-its-doors-in-abu-dhabi-180990048/",
+        "pubDate": "Mon, 14 Dec 2026 21:19:06 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/06-CeJxmH-FFCqkQXpLg2Sc8wMg=/420x240/filters:focal(4096x2731:4097x2732)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/82/1a/821ae68f-47b1-4467-a58e-8df4db06e08d/guggenheim_abu_dhabi_-_architecture_1.jpg",
+        "summary": "The contemporary art museum designed by architect Frank Gehry, who died last year, showcases more than 1,300 artworks across 28 galleries. Like the other Guggenheims, the building itself is a work of art"
       },
       {
-        "title": "Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan",
-        "link": "https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/",
-        "pubDate": "Fri, 11 Dec 2026 21:53:29 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/Xc2TU03IdvOR2CzmXFllIo14pSE=/420x240/filters:focal(1400x933:1401x934)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/78/77/78778ea3-51d7-4b92-89ef-70853f82fa97/punch.jpg",
-        "summary": "Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque's feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection"
+        "title": "A 36-Year-Old Missouri Man Died After Eating a Cheesesteak. It's the Second U.S. Death Linked to a Rare Red Meat Allergy Caused by Ticks",
+        "link": "https://www.smithsonianmag.com/smart-news/a-36-year-old-missouri-man-died-after-eating-a-cheesteak-its-the-second-us-death-linked-to-a-rar-red-meat-allergy-caused-by-ticks-180990050/",
+        "pubDate": "Mon, 14 Dec 2026 19:42:19 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/RTB7GZIkOd0_bVCvAKfMhuGum2o=/420x240/filters:focal(1275x984:1276x985)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/0e/4a/0e4ab03b-ade5-477b-a694-c4d1252e8ef0/amblyomma_americanum_p1210455b.jpg",
+        "summary": "The allergy, called alpha-gal syndrome, can be tough to diagnose, as symptoms like abdominal pain tend to show up several hours after consuming reaction-triggering food"
       },
       {
-        "title": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
-        "link": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
-        "pubDate": "Fri, 11 Dec 2026 21:51:53 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/JsrUeFGaapygM9Zjtq2kPGPRfq4=/420x240/filters:focal(640x424:641x425)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/06/bf/06bf7500-2422-4f8c-9384-20ee78c41ef3/1280px-poste_de_montage_de_microfilms_338-4-004.jpg",
-        "summary": "Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago. It boasts a 500-year lifespan at a time when digital records appear increasingly vulnerable"
+        "title": "This Looted Bronze Sculpture of a Dancing, Eight-Headed Buddhist Deity Is Heading Back to Cambodia After Nearly Three Decades in Chicago",
+        "link": "https://www.smithsonianmag.com/smart-news/this-looted-bronze-sculpture-of-a-dancing-eight-headed-buddhist-deity-is-heading-back-to-cambodia-after-nearly-three-decades-in-chicago-180990047/",
+        "pubDate": "Mon, 14 Dec 2026 19:07:08 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/f-hH9dGJYNeK74I2rIUdMucwwIo=/420x240/filters:focal(798x540:799x541)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/64/df/64df1f65-a33c-42d6-8a5d-fc58efb97320/j21590-int-press300ppi3000pxsrgbjpeg.jpeg",
+        "summary": "The Art Institute of Chicago proactively contacted federal prosecutors after examining the provenance of \"Dancing Hevajra,\" a sculpture acquired in 1997 from a dealer later indicted for smuggling Cambodian antiquities"
       },
       {
-        "title": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
-        "link": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
-        "pubDate": "Fri, 11 Dec 2026 21:00:37 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/mi0iYHrCOZ3zw5CkMBxHFNbFFhM=/420x240/filters:focal(1080x802:1081x803)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9e/ad/9ead86d2-38a8-4c89-bf7b-9a7d886a6bbc/twincyclones_vir_20261210.jpg",
-        "summary": "Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth's midline in the Indian Ocean"
+        "title": "Did Astronomers Find the First Known Moons Beyond Our Solar System? New Detections Point to the 'Best Exomoon Candidates to Date'",
+        "link": "https://www.smithsonianmag.com/smart-news/did-astronomers-find-the-first-known-moons-beyondo-our-solar-system-new-detections-point-to-the-best-exomoon-candidates-to-date-180990023/",
+        "pubDate": "Mon, 14 Dec 2026 17:53:51 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/6GUQeF86UhISSJuWYInihUW1yAA=/420x240/filters:focal(750x686:751x687)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/53/1c/531ce719-3869-493c-a1e7-3575bc91c110/orionnebulacropped.jpg",
+        "summary": "A team of researchers used an exoplanet-hunting technique to search for distant moons orbiting young “rogue” planets, which don’t have host stars. They found three strong candidates"
       },
       {
-        "title": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
-        "link": "https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/",
-        "pubDate": "Fri, 11 Dec 2026 19:37:26 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/ma6HgjSj6eeAObrPI9HTk4sJOjU=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/89/ce/89ce57ae-842a-44b7-aa55-b8faee9bf1f3/893113e8-c06a-4b17-b8c3-c9cb1064852a.jpeg",
-        "summary": "While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians"
+        "title": "Archaeologists Found Hundreds of Skulls Buried Beneath a Roman Amphitheater in Spain. The Bones May Belong to Victims of a 209 B.C.E. Massacre",
+        "link": "https://www.smithsonianmag.com/smart-news/archaeologists-found-hundreds-of-skulls-buried-beneath-a-roman-amphitheater-in-spain-the-bones-may-belong-to-victims-of-a-209-bce-massacre-180990035/",
+        "pubDate": "Mon, 14 Dec 2026 17:16:25 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/FLXtbxW94PJc-1MxKJnZ5DQOYy4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1e/11/1e116f47-31aa-41a1-9f88-2aff7b3b9379/bones.jpg",
+        "summary": "Excavations in Cartagena unearthed at least 390 human skulls and 22 horse skulls. Researchers suspect that the mass grave is connected to Scipio Africanus' conquest of Qart Hadasht during the Second Punic War"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
+      {
+        "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+        "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+        "pubDate": "Mon, 14 Dec 2026 14:50:19 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+        "summary": "For most of his career, Mohammed AlQuraishi was one of the world’s leading experts on the protein-folding problem. He and his team of structural biologists at Columbia University used computational techniques to predict the shape any given protein might take, from its molecular code alone. Their progress was incremental, but faster than the often years-long undertaking of determining a protein’s…"
+      },
       {
         "title": "The AI Avalanche Continues to Sweep Over Math",
         "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
@@ -708,13 +678,6 @@
         "pubDate": "Fri, 04 Dec 2026 15:16:26 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
         "summary": "In the early 2000s, Marco Gallio was cross-country skiing in northern Sweden when he noticed tiny black specks scurrying across the snow. They were snow flies, zipping about on spindly legs. He couldn’t believe what he was seeing. “It’s very unusual to see an insect that is very happy to run very fast on top of the snow at subfreezing temperatures where we need big jackets to be around…"
-      },
-      {
-        "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-        "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-        "pubDate": "Wed, 02 Dec 2026 14:55:39 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp",
-        "summary": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions. The Book of Genesis describes one of the earliest uses of a “fair division” algorithm: the “I cut, you choose” method that Abraham and Lot employ to divide the land of Canaan. To ensure that neither person will envy the other, Abraham just has to split the land into two pieces that he values equally."
       }
     ]
   }
