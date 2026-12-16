@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:52:05.239437+00:00",
+  "updatedAt": "2026-12-16T23:51:27.969753+00:00",
   "hero": {
     "apod": {
       "title": "LBN 777: the Baby Eagle Nebula",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "OSIRIS-APEX Sees Earth from a Distance",
+        "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+        "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+        "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
+      },
       {
         "title": "Great Egret at NASA Kennedy",
         "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
@@ -73,13 +80,6 @@
         "pubDate": "Thu, 03 Dec 2026 15:41 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
         "summary": "In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW."
-      },
-      {
-        "title": "Approach Above Africa",
-        "link": "https://www.nasa.gov/image-detail/iss075e0279522/",
-        "pubDate": "Wed, 02 Dec 2026 18:18 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
-        "summary": "The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26."
       }
     ],
     "earth": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "How London’s foxes learned to outfox their country cousins and urban rivals",
+        "link": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
+        "pubDate": "Wed, 16 Dec 2026 18:11:18 GMT",
+        "image": "https://i.guim.co.uk/img/media/713058a493eaf4eedeceb9e18ddc29ff68d9c88c/534_0_3330_2664/master/3330.jpg?width=700&quality=85&auto=format&fit=max&s=ac65fcdd57da2ece0d6e24b5127a046c",
+        "summary": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuity Foxes are no newcomers to London, having colonised the capital more than 90 years ago and formed, in the process, one of the world’s oldest urban colonies. But while they are loved and loathed in equal measure by the city’s residents, at least they have been putting those decades to good use. A study has now revealed that when it comes to resourcefulness and problem-solving, London vulpines can outfox not only their country cousins but also those living in other major British cities. Continue reading..."
+      },
+      {
         "title": "The plants with ingenious defences against butterfly eggs",
         "link": "https://www.theguardian.com/science/2026/dec/16/plant-aristolochia-birdwing-butterfly-eggs-caterpillars",
         "pubDate": "Wed, 16 Dec 2026 06:00:31 GMT",
@@ -291,16 +298,58 @@
         "pubDate": "Sun, 13 Dec 2026 06:00:01 GMT",
         "image": "https://i.guim.co.uk/img/media/c157afcaf41a104b24358861d6c93361fc409d50/719_0_5564_4452/master/5564.jpg?width=700&quality=85&auto=format&fit=max&s=35d85531a2d2ac520c40c6df9f1c172f",
         "summary": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity In the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice plants on his farm in Gurdo, a farming community in Kano state, northern Nigeria. The thriving crops provide a sharp contrast with his land eight months ago. It was a Friday morning when he set out alongside his labourers to harvest the ripe crops, only to see huge flocks of birds take flight as they arrived. Continue reading..."
-      },
-      {
-        "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
-        "link": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
-        "pubDate": "Sun, 13 Dec 2026 05:28:50 GMT",
-        "image": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=700&quality=85&auto=format&fit=max&s=1703877d3c9813d8ccec510ee083ab1d",
-        "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – all of them just walking out,” she said. “I counted maybe 37 of them in the end. It was unreal.” Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
+        "link": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
+        "pubDate": "16 Dec 2026 23:40:41 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16230556/l.-38827990125_857b7eb23f_o-1-768x512.jpg",
+        "summary": "A planned U.S. government lease sale to auction off rights to seabed resources in the waters surrounding the Commonwealth of the Northern Mariana Islands (CNMI) will not go ahead today, an official told Mongabay. In August, the newly established Marine Minerals Administration (MMA), an agency in the U.S. Department of the Interior, issued a notice proposing a lease sale of the outer continental shelf of the CNMI, a U.S. territory, on Dec. 16, 2026. However, the agency failed to publish a final leasing notice 30 days before the proposed date as required by U.S. federal law. The lease sale would have targeted two huge strips of the seabed in U.S. federal waters in the northwestern Pacific Ocean, amounting to 27 million hectares (67 million acres). The lease areas flank the CNMI on the east and west, and also abut the waters surrounding Guam, another U.S. territory. The lease area to the east of the CNMI is also adjacent to the Mariana Trench Marine National Monument, a marine protected area that harbors deep-sea ecosystems including seamounts, hydrothermal vents and abyssal plains. Deep-sea mining companies are eager to extract minerals from such environments, arguing that they are needed for emerging technologies and national security. Critics, however, warn that deep-sea mining could not only damage marine ecosystems and biodiversity but also adversely affect local communities and threaten cultural heritage. Squid in the deep waters near the Mariana Trench in the northwestern Pacific. Image by NOAA/OAR/OER, 2016 Deepwater Exploration of the Marianas, Leg 3.…This article was originally published on Mongabay"
+      },
+      {
+        "title": "How a one-man motorcycle ambulance helps save Karachi wildlife & strays: Interview with Syed Faisal",
+        "link": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
+        "pubDate": "16 Dec 2026 23:30:15 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11162830/Syed-Faisal-holds-a-rescued-dog-in-Karachi.-Photo-courtesy-of-Syed-Faisal-_-One-Man-Ambulance-768x512.jpeg",
+        "summary": "On a busy street in Karachi, the capital of Pakistan’s Sindh province, a stray cat darted into traffic and was struck by a passing vehicle. As cars sped past, the animal lay on the road, writhing in pain and gasping for breath. In the coastal megacity of more than 20 million people, municipal services focus almost exclusively on human emergencies. Dedicated wildlife rehabilitation facilities are nonexistent and an injured street animal or wild bird rarely survives the wait for official help. Watching from his motorcycle, Karachi resident, Syed Faisal, didn’t wait. He pulled over, lifted the dying cat into his arms, and raced through traffic to the nearest veterinarian. That split-second decision in 2019 sparked a solo mission. Faisal, a pet food supplier based in Karachi’s Scheme 33 neighborhood, outfitted his motorcycle with a pet carrier and basic medical supplies. This turned into the “One Man Ambulance.” Operating 24/7, he has since rescued more than 500 injured animals, ranging from hit-and-run strays to eagles, owls, snakes, and mongooses, while repurposing leftover food from wedding halls and butcher shops to feed hungry animals across the city. In an interview with Mongabay, Faisal recounts the moment that changed his life, the growing toll of kite strings and power lines on Karachi’s urban wildlife, how climate extremes worsen animal injuries, and why neighborhood-level “master cages” could transform urban rescue in Pakistan. The following interview has been translated from Urdu and lightly edited for length and clarity. Mongabay: Tell us a bit about yourself.…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
+        "link": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
+        "pubDate": "16 Dec 2026 22:22:26 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16173631/01-Banner-waterway-Amazon-Copia-768x512.jpg",
+        "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali (FECONBU), after learning that the Peruvian government had revived a controversial river navigation project in the Peruvian Amazon. The project, formerly known as the Amazon Waterway, is now called the Amazon Navigation Channel. It seeks to connect Brazil with Peruvian ports, primarily for commercial trade, and open routes to Asia. According to the Brazilian government, shipping exports to China from the Peruvian port of Chancay would shorten the voyage by 6,926 kilometers (4,300 miles) compared with the current Panama Canal route. Macedo leads a federation of 27 Indigenous communities from the Shipibo-Konibo, Asháninka, Yine and Cocama peoples along the Lower Ucayali River in eastern Peru. He first learned of the waterway plan from Mongabay, he said. In an interview, he questioned why Peruvian authorities had not informed Indigenous communities before rebooting the project, nor disclosed the changes planned for this new version. Beyond a handful of official press releases and brief mentions in national media, the government has released little public information about it. The Amazon Waterway was originally conceived as a public-private partnership (PPP) that, through dredging, would keep 2,687 km (1,670 mi) of the Amazon, Marañón, Huallaga and Ucayali rivers open to year-round navigation. The concession was awarded in 2017, but it was canceled a few…This article was originally published on Mongabay"
+      },
+      {
+        "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
+        "link": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
+        "pubDate": "16 Dec 2026 19:25:11 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/12/28170957/Raoni-presidindo-os-debates-768x512.jpg",
+        "summary": "Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conservation. Throughout his life, he waged many struggles against extractive projects, presidents, roads and policies he saw as threatening his people, his neighbors and those around the world. On the day of his funeral, December 16, Mongabay compiled more than a dozen quotes by Chief Raoni himself, gathered from speeches, press statements and interviews he gave over the last four decades of his life. Raoni’s testimony before Brazil’s Sub-commission on Nationality, Sovereignty and International Relations in 1987, whose job it was to draft language for the country’s 1988 constitution: Our Indigenous people are not animals. You are not animals either. We have faces, just the same as you. We have tongues, we have ears, we have eyes, we have feet, just like you. I am always seeing that your people, the police and soldiers, are interfering in the territory of my people. They want to kill, shoot and destroy us. Why? We are not animals. Is the police going to kill my people, roast them and eat them with flour? We do not think this is right. I do not think this is right … Your people have to respect my people … All the land of my people is occupied.…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
+        "link": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
+        "pubDate": "16 Dec 2026 17:38:22 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15144939/2.-Cervus_elaphus_Luc_Viatour_2-e1797346302688-768x512.jpg",
+        "summary": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Val Canale. At least five or six stags called across the valley toward females in the meadow: It was the autumn rut. Their guttural bellows carried through the darkness as branches cracked beneath their bulk. These performers of one of the oldest mating dramas in the forest are also the largest deer in the region, related to the North American elk. By day, a small herd of nine cattle grazed on alpine meadows nearby, among them a mother with a calf born this year. Salamanders turned up along a cottage foundation. Rare Eurasian lynx and alpine chamois, a goat-sized antelope native to the European mountains, travel the crags above. The lynx are few. Of roughly 250 in the Alps, only a handful live in Italy. Come spring, capercaillie, a turkey-sized grouse, gather at dawn in the surrounding woods to display, and Tengmalm’s owls raise their young in holes left behind by black woodpeckers. Farther down, trout run in a stream blocked by a 2.5-meter-tall (8-foot) dam that may prevent them from reaching upstream spawning grounds. The valley is also gray wolf country. One night last April, a local landowner heard wolves attacking deer. He found the kill the following morning, along with the remains of an unlucky fox. Eurasian brown bears use the surrounding mountains too, as the colder months approach. Italy’s Val Canale valley shelters…This article was originally published on Mongabay"
+      },
+      {
+        "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
+        "link": "https://news.mongabay.com/short-article/2026/12/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
+        "pubDate": "16 Dec 2026 17:23:13 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16171937/AP26348794392801-768x512.jpg",
+        "summary": "In Southern California’s arid Mojave Desert, a controversial groundwater pumping project finds new momentum. For decades, Cadiz Inc. has been trying to pump and export groundwater from a desert aquifer, saying it would provide a reliable water source to underserved communities on the front lines of climate change and claiming it is a solution to the Colorado River crisis. But various groups say it would drain more water than it can naturally replenish and dry up rare desert springs sacred to local tribes and relied upon by wildlife. In July, the company secured a permit from the Bureau of Land Management to use a former oil pipeline to move water, but the project still faces obstacles. By Dorany Pineda, Associated Press Banner image: A car drives across Joshua Tree National Park in California, May 19, 2020. Image courtesy of Jae C. Hong, Associated PressThis article was originally published on Mongabay"
+      },
+      {
+        "title": "To protect vulnerable wildlife during El Niño, ecologists must think like weather forecasters (commentary)",
+        "link": "https://news.mongabay.com/2026/12/to-protect-vulnerable-wildlife-during-el-nino-ecologists-must-think-like-weather-forecasters-commentary/",
+        "pubDate": "16 Dec 2026 17:09:48 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16164324/mantled-howler-monkeys-768x512.png",
+        "summary": "Two years ago, mantled howler monkeys began to drop from the trees in the Mexican state of Tabasco. Temperatures soared above 40° Celsius (104° Fahrenheit) for days as El Niño scorched the region. Infant monkeys clung to their dead mothers, gazing up with shiny-black, saucer-shaped eyes. Volunteers cradled the orphan monkeys, letting them sip water from little plastic cups. Local people formed water brigades to hoist buckets to sick individuals still clinging to the trees. While their efforts saved some lives, one-third of the monkeys perished. Now, as El Niño reappears and temperatures spike again, the scientific community must learn not just how to predict extreme weather, but how to predict which species and ecosystems are most at risk. Climate change threatens millions of species worldwide. Most predictions assume that temperatures will rise incrementally over many decades with threats worsening over time. However, heat waves and other weather extremes are deadly for many species today. These extremes can transport us from 2026 to the weather expected in 2100, if only briefly. To protect vulnerable species, we need to foresee these immediate threats. Extreme weather might not be preventable, but its impacts can be. As Niels Bohr said, “prediction is very difficult, especially about the future.” That may be even more true for biodiversity than for Bohr’s electrons. Forecasting climate impacts on biodiversity requires us to understand how millions of different species respond and adapt to local conditions. At least electrons behave the same way anywhere in the universe, but the…This article was originally published on Mongabay"
+      },
       {
         "title": "Insects don’t have to be useful to be worth saving",
         "link": "https://news.mongabay.com/short-article/2026/12/insects-dont-have-to-be-useful-to-be-worth-saving/",
@@ -321,55 +370,6 @@
         "pubDate": "16 Dec 2026 09:33:27 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22080813/sundarbans_india_bangladesh_20240419_044943_52_2479_3B_Visual_clip-1-e1797412298615-768x512.jpeg",
         "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast, located at Payra, Mongla and Akram Point, by 2029. Two existing units at Maheshkhali, on the country’s eastern coast, currently operate with a combined capacity of 31 million cubic meters (1.1 billion cubic feet) per day. Of the proposed locations, Mongla is considered as the entrance to the Sundarbans, one the largest mangrove forests in the world, from the mainland, and Akram Point is located inside the forest and a UNESCO World Heritage Site. At a discussion organized by Bangladesh’s Foreign Investors’ Chamber of Commerce and Industry (FICCI) in the capital on Oct. 19, Finance and Planning Minister Amir Khosru Mahmud Chowdhury reportedly announced that a site with a water depth draft of 20 meters, the depth from the waterline to the lowest underwater point, has been identified near Khulna, about 45 kilometers (28 miles) from Mongla. There are plans to construct a modern floating terminal at this location, which will include facilities for the direct unloading of oil and liquefied natural gas (LNG) from large vessels. The Sundarbans mangrove forest is home to around 330 floral species, 400 fish species, 300 bird species, 35 reptile species and 42 mammal species. Image by Touhid biplob via Wikimedia Commons (CC BY-SA 4.0). Earlier, on Aug. 16 and 17, at separate events in Mongla,Minister for Road Transport and Bridges, Railways and Shipping Shaikh Rabiul Alam announced that an LNG station would be…This article was originally published on Mongabay"
-      },
-      {
-        "title": "How to teach a macaw to fly free",
-        "link": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free/",
-        "pubDate": "16 Dec 2026 09:25:26 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16092454/Mongabay_Thumbnail_Free_Featured-338x512.jpg",
-        "summary": "Traditional parrot reintroductions often fail because captive birds lack survival skills. In Brazil, researchers are testing a new approach: free-flight training at an early age to build navigation and foraging skills and predator awareness. The first cohort showed 100% survival after two years. Now, researchers are testing whether this method could also help smaller and more vulnerable parrot species.This article was originally published on Mongabay"
-      },
-      {
-        "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
-        "link": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
-        "pubDate": "16 Dec 2026 07:00:52 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14162657/BERI-6-1-768x512.jpg",
-        "summary": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village. Fearing for their crops, the couple rushed to their nearby farm, close to Chebera-Churchura National Park (CCNP). There, they found elephants feeding on their maize. As her husband, 47, tried to drive them away, one elephant attacked him from behind, striking him repeatedly and knocking him to the ground. Elifnesh screamed for help, and villagers rushed to the scene. But by the time they arrived, her husband was dead. “He left me with five kids,” said the 43-year-old, struggling to hold back tears as she sat in her home. “Now, our farms have lain uncultivated. I am left alone to raise my young children, and life has become very difficult without him.” One of the children has left school to help support the family, tending livestock. A park ranger stands on duty inside Chebera-Churchura National Park, with binoculars hanging from his chest. Budget constraints and a lack of resources remain major challenges to protecting the park’s wildlife and natural resources. Image by Solomon Yimer. For residents of villages bordering CCNP, the boundary between wildlife habitat and farmland is often close. Elephants sometimes leave the protected area in search of food, entering nearby settlements and farms. For residents, their visits can mean damaged harvests, sleepless nights and, before 2023 when coexistence…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
-        "link": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
-        "pubDate": "16 Dec 2026 03:50:49 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15105928/Caleb-Choi-Traditional-Water-Gate-Mai-Po-Alex-Howlett-scaled-e1797332681555-768x512.jpg",
-        "summary": "HONG KONG — In September 2025, Super Typhoon Ragasa, one of the strongest storms that ever hit the city, brought the Asian financial hub to a halt for more than 42 hours, toppled more than 1,200 trees, and caused landslides and flooding in urban and rural areas. Luckily, Mai Po Nature Reserve, in Hong Kong’s northwestern New Territories, was well-prepared before Ragasa made landfall. The reserve’s traditional intertidal shrimp ponds, known as gei wai in Cantonese, had been drained in time, enabling them to receive a large quantity of seawater from the storm surge, saving more than 5,000 houses nearby. The episode proves that the traditional aquaculture technique, with a 21st-century tech update, has much potential, experts say. It may play a key role in flood mitigation not only in the finance hub but also in other coastal regions in southern China. As extreme weather, from heavy downpours to strong typhoons, intensifies in Hong Kong, the city is now placing a bet on expanding nature-based solutions across its wetlands to protect commercial and residential districts from flooding. It is also upgrading the gei wai to enable the wetland areas to function as a fast-acting sponge during extreme weather conditions, such as major typhoons and rainstorms. The first project is being carried out at Mai Po Nature Reserve, a 380-hectare (939-hectare) semi-artificial wetland, managed by the environmental NGO WWF-Hong Kong since 1983. Intertidal shrimp ponds, or gei wai, in Mai Po Nature Reserve in Hong Kong. Image © WWF-Hong Kong. Over…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
-        "link": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
-        "pubDate": "16 Dec 2026 01:46:14 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15094609/IMG_20170723_125335731-768x512.jpg",
-        "summary": "NADI, Fiji — Amplified by long-term ocean warming, the impacts of the strongest El Niño since modern records began in 1950 are being felt across the Pacific Islands, where drought is drying up rivers, wildfires are burning through upland forests, and wildlife and agriculture are under threat. Pacific Island governments have declared disasters or activated national response plans to manage a crisis that, in some places, is only beginning. “Those El Niño and La Niña events are occurring on top of that baseline warming,” Malte Stuecker, professor of oceanography and director of the International Pacific Research Center at the University of Hawaiʻi at Manoa, U.S., told Mongabay via phone. Stuecker explained that warmer oceans intensify El Niño’s effects and drive larger departures from normal rainfall. The El Niño unfolding across the Pacific is forecast to last well into 2027 and send the ocean’s surface temperatures to a record high. The United Nations called the 2026–2027 event “the strongest El Niño on record” and warned that extreme heat, drought and flooding could worsen food and water insecurity, increase malnutrition and raise the risk of diseases such as cholera and dengue. Tonga’s government dispatches desalination equipment to Ha’apai islands as part of the drought response operation in December 2026. Image from Tonga’s National Disaster Risk Management Office (NDRMO) via Facebook (Fair use). “We have huge droughts across the Pacific, the likes I have never seen before, even in my own country,” said Coral Pasisi, director of climate change and sustainability at the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
-        "link": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
-        "pubDate": "16 Dec 2026 01:30:50 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15162826/33_Gibbon-768x512.jpg",
-        "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and sold as a bogus remedy for everything from cancer to hangovers. Mainland Southeast Asia’s last rhino was a subspecies of the Javan rhino (Rhinoceros sondaicus annamiticus), and her lonely grave was found in April 2010 in Cát Tiên National Park, a sprawling tropical lowland forest 150 kilometers (120 miles) northeast of Hồ Chí Minh City. Eighteen months later, WWF and the International Rhino Foundation confirmed that her death marked the extinction of the subspecies. No moment since has captured the plight of Vietnam’s wildlife quite so chillingly. As one chapter in Vietnam’s conservation history reached its grisly conclusion, another had just begun: Phong Nha-Kẻ Bàng National Park, a vast reserve of forested limestone peaks 700 km (435 mi) north of Cát Tiên, was on the brink of an ecological revival. Its newly surveyed caves, the largest in the world, were making headlines, and tourism, ever adept at capitalizing on a superlative, was taking hold. Pioneering tour company Oxalis Adventure began organizing low-impact adventure tours to the caves, and visitor numbers to the national park tripled between 2008 and 2014, pushing park authorities to clamp down on illegal hunting and logging. Hundreds of former poachers put their illicitly gained jungle skills to legitimate use, finding work with tour companies as guides,…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
-        "link": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation/",
-        "pubDate": "16 Dec 2026 01:00:57 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15113321/35517816063_a88b046529_o-768x512-1.jpg",
-        "summary": "EAST ACEH, Indonesia — A farmer from the Jambo Reuhat community in East Aceh district, North Sumatra, died on Dec. 5 after an encounter with Indonesian police, which local people have described as a recurrence of a decades-long conflict with a palm oil company. Police officers who attended the scene have since been placed under internal investigation, and Indonesia’s human rights commission, Komnas HAM, told Mongabay Indonesia it was reviewing the case. The incident took place on Dec. 5 at a site occupied by a local farming group, the East Aceh Farmers Union, known by its Indonesian acronym SPAT, who say land under de facto community management for generations was taken over by PT Bumi Flora, a palm oil producer, in the 1990s. A police spokesperson said officers arrived at the scene to clear a road blocked by the farmers when a dispute broke out. An officer was allegedly assaulted with hot water and police then fired rubber bullets at the farmers. Local resident Mawaddah, a 33-year-old mother of two, gave a different account, telling Mongabay Indonesia that she was shot in the leg while preparing rice for lunch at a hut as farmers worked nearby. “The hut was built near the road that was closed by residents as part of the struggle to defend the land,” Mawaddah said. Officers opened fire without warning, Mawaddah alleged. She said she had sought to record the police action on this occasion because a previous complaint was dismissed due to lack of evidence.…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Peru reveals route for bioceanic railway to Brazil through the Amazon",
-        "link": "https://news.mongabay.com/2026/12/peru-bioceanic-railway-brazil-amazon/",
-        "pubDate": "16 Dec 2026 00:10:19 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15232850/01-bioceanic-corridor-Portada-Trenes-2-768x512.jpg",
-        "summary": "The Southern Interoceanic Highway, a roughly 2,600-kilometer (1,600-mile) road connecting Peru to Brazil, has been beset by scandal, labeled by some as “the most corrupt highway in the world”. Long enough to cover a distance such as the entire Mexico-United States border, its construction led to the imprisonment of former President Alejandro Toledo in 2024. Now, a proposed railway linking the port of Chancay in Peru with the Brazilian border is raising similar concerns: low local demand, unclear benefits for Peru, and technical analyses handled by the concessionaire. “This transoceanic train is a white elephant,” says César Gamboa, senior adviser to the executive director of the NGO Law, Environment and Natural Resources (DAR). After months of public requests to verify the status and the official trace of the project, Peru’s Ministry of Transport and Communications (MTC) confirmed to Mongabay, for the first time, the georeferenced route that the transoceanic train would follow. The railway is actually part of a much larger interconnection plan that gained momentum in mid-2026. In June, Peru’s Congress passed Law 32597, declaring 15 rail projects to be of “public necessity and national interest.” Two months after its enactment, the new national government published the “Railway Development Master Plan to 2050”. Both announcements revealed that connecting Peru with Brazil has become a priority for the government, even though the country distanced itself in 2025 from any initiative to build such a route. “A train should cost around $10 billion,” Eduardo Arana, then president of the Peruvian Council…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -497,9 +497,23 @@
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+        "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 22:33:13 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+      },
+      {
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 21:15:58 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+        "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
+      },
+      {
         "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
         "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 16 Dec 2026 14:46:00 GMT",
+        "pubDate": "Wed, 16 Dec 2026 19:05:16 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
         "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
       },
@@ -516,23 +530,30 @@
         "pubDate": "Wed, 16 Dec 2026 13:31:55 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
         "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds."
-      },
-      {
-        "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 16 Dec 2026 07:42:40 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-        "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
-      },
-      {
-        "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-        "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 16 Dec 2026 06:21:05 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-        "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "57,000-year-old cut marks on Neanderthal bones reflect something far more complex than cannibalism, study suggests",
+        "link": "https://www.livescience.com/archaeology/neanderthals/57-000-year-old-cut-marks-on-neanderthal-bones-reflect-something-far-more-complex-than-cannibalism-study-suggests",
+        "pubDate": "Wed, 16 Dec 2026 19:50:39 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/AqMR6jiFXTotFKWEgFNy3i-1920-80.png",
+        "summary": "At a 57,000-year-old reindeer hunting camp in France, archaeologists found hundreds of broken animal bones with cut marks made by Neanderthals . But the Neanderthal bones discovered at the site also had cut marks, leading to accusations of cannibalism. Now, researchers suggest that these charges against the Neanderthals were made too hastily and that the cut marks may be evidence of complex ritual treatment of the dead."
+      },
+      {
+        "title": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
+        "link": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave",
+        "pubDate": "Wed, 16 Dec 2026 17:39:56 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/UXnc8Se2XRommWKDo2XuFP-1920-80.jpg",
+        "summary": "An El Niño-fueled heat wave off California is disrupting marine ecosystems and causing a temporary rise in sea levels, increasing the risk of coastal flooding."
+      },
+      {
+        "title": "Getting an IUD placed can be excruciating for some — new scientific reviews analyze which pain relief option actually works",
+        "link": "https://www.livescience.com/health/reproductive-health/getting-an-iud-placed-can-be-excruciating-for-some-new-scientific-reviews-analyze-which-pain-relief-option-actually-works",
+        "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/HBikCZrs3Fc9ovBvUV4MVM-1920-80.jpg",
+        "summary": "Patients are often told that having an intrauterine device (IUD) implanted will feel like a pinch or a scrape. But 1 in 5 women find the procedure intensely painful. In fact, some patients find it \"barbaric\" and \"violating,\" said Kristina Saunders , a sociologist at the University of Glasgow who, for a 2023 report , interviewed women who'd had IUDs implanted."
+      },
       {
         "title": "How did Jonathan the tortoise, the world's oldest living land animal, live to 194?",
         "link": "https://www.livescience.com/animals/turtles-tortoises/how-did-jonathan-the-tortoise-the-worlds-oldest-living-land-animal-live-to-194",
@@ -546,27 +567,6 @@
         "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/pSP7GfkFZMthD56EVcWWbF-1920-80.jpg",
         "summary": "The feathered predatory dinosaur Atrociraptor marshalli , was the \"Rottweiler\" of the raptors, with a more muscular frame and broader head than its famous relative Velociraptor , newly identified skull bones show ."
-      },
-      {
-        "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
-        "link": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-        "pubDate": "Wed, 16 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/WMpX8bGtyK7h7uvRmMBcE-1920-80.jpg",
-        "summary": "Archaeologists have uncovered the artifact-packed 3,600-year-old tomb of an ancient Egyptian governor named Teti Nefer. The governor's mummified remains were discovered along with four canopic jars and wooden furnishings, including a rare washing stool."
-      },
-      {
-        "title": "Doctors couldn't explain a newborn's rare autoimmune disease until they uncovered a secret about how he was born",
-        "link": "https://www.livescience.com/health/immune-system/doctors-couldnt-explain-a-newborns-rare-autoimmune-disease-until-they-uncovered-a-secret-about-how-he-was-born-diagnostic-dilemma",
-        "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/PKYvToRVGXFUaWjcWx9UoB-1920-80.jpg",
-        "summary": "The symptoms: At his time of birth, the baby was too weak to cry normally and struggled to suck and swallow, losing his breath whenever he tried to feed. His breathing quickly worsened into severe respiratory distress, and within 13 hours, he had developed hypotonia, meaning he had abnormally low muscle tone."
-      },
-      {
-        "title": "AI is developing its own language — but is 'neuralese' really a threat to humanity?",
-        "link": "https://www.livescience.com/technology/artificial-intelligence/ai-is-developing-its-own-language-but-is-neuralese-really-a-threat-to-humanity",
-        "pubDate": "Wed, 16 Dec 2026 10:36:24 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/vfcEJKvZHoe6JYAy5wAzgZ-1920-80.jpg",
-        "summary": "Artificial intelligence (AI) systems are beginning to communicate with one another in a language humans don't understand, Microsoft has warned, raising concerns about our ability to keep increasingly powerful AI models under control."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -606,41 +606,78 @@
         "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or, do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the tradeoff between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
       }
     ],
+    "https://www.therobotreport.com/feed/": [
+      {
+        "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+        "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+        "pubDate": "Wed, 16 Dec 2026 23:35:43 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1024x393.png",
+        "summary": "Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The company said it expects total expenses of $183 million in 2026, with “negligible” revenue."
+      },
+      {
+        "title": "The best of times, the worst of times: robotics investing in 2026",
+        "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+        "pubDate": "Wed, 16 Dec 2026 20:37:46 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1.jpg",
+        "summary": "This article builds on F-Prime’s State of Robotics 2026 presentation, delivered at Robobusiness 2026 ."
+      },
+      {
+        "title": "Human delivery drivers are showing Spot the way",
+        "link": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+        "pubDate": "Tue, 15 Dec 2026 21:08:36 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-1024x722.jpg",
+        "summary": "Boston Dynamics today announced a partnership with Veho to test its Spot quadruped for last-mile delivery. A pilot is currently underway in Boston neighborhoods."
+      },
+      {
+        "title": "ABB wants AI developers to put its robots to work",
+        "link": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+        "pubDate": "Tue, 15 Dec 2026 17:51:13 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/RobotDriver-VI-1024x683.jpg",
+        "summary": "ABB Robotics is making it easier for AI developers to get their hands dirty with industrial robots. ABB Robotics today introduced OmniCore RobotDriver, a software library that enables developers to control its industrial robots and collaborative robots using some of the newer programming tools in robotics."
+      },
+      {
+        "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+        "link": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+        "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+        "image": "",
+        "summary": "Anyware Robotics and Saddle Creek Logistics Services are expanding automation at Saddle Creek’s Modesto, Calif., facility. Two Pixmo mobile manipulators are now performing double duty, unloading cases from trailers and containers and stacking them on pallets for storage."
+      }
+    ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "This 19-Year-Old Invented an A.I.-Based System to Detect and Trace Urban Water Contamination",
-        "link": "https://www.smithsonianmag.com/innovation/this-19-year-old-invented-an-ai-based-system-to-detect-and-trace-urban-water-contamination-180990014/",
-        "pubDate": "Wed, 16 Dec 2026 13:48:48 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/4dO8Fmg-nKuGtBCy07xsH2Yo8VY=/420x240/filters:focal(2064x1376:2065x1377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8d/49/8d49d1cf-ce53-4567-b1fa-cb0ae8df6c45/e9s2500.jpg",
-        "summary": "Zabeer Zarif Akhter created UrbanSentinel to help protect people from deadly waterborne diseases during floods in Bangladesh"
+        "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
+        "link": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
+        "pubDate": "Wed, 16 Dec 2026 22:01:01 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/G7e1X3cBYeqgFzh_NBdpPpEytw8=/420x240/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/16/b216c5d9-f42b-41f8-9139-719e5e32c72b/m1.jfif",
+        "summary": "The trove was acquired by the Lyme Regis Museum and four partner institutions. It includes a partial skeleton of an ichthyosaur with a pterosaur inside its stomach, the skull of a juvenile plesiosaur and other rare finds from 200 million years ago"
       },
       {
-        "title": "Researchers Will Exhume William the Conqueror's Only Remaining Bone to Learn More About How the Ruler Lived and Died, 1,000 Years After His Birth",
-        "link": "https://www.smithsonianmag.com/smart-news/researchers-will-exhume-william-the-conquerors-only-remaining-bone-to-learn-more-about-how-the-ruler-lived-and-died-1000-years-after-his-birth-180990061/",
-        "pubDate": "Wed, 16 Dec 2026 13:24:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/ALI_SLsQQQ0sS_X6Yn174FvxBq8=/420x240/filters:focal(1061x707:1062x708)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/55/35/55358109-8365-4ebb-bb59-bc3dc7703769/gettyimages-2277877569.jpg",
-        "summary": "Only a thigh bone remains in William's grave in Caen, France. But a French forensic pathologist believes it is more than enough to reveal important clues about his appearance, health and cause of death"
+        "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
+        "link": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+        "pubDate": "Wed, 16 Dec 2026 20:39:12 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/BoqGp0W_4mDPo9oHT2EToRnSjZE=/420x240/filters:focal(3000x2014:3001x2015)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e7/19/e719bbb7-8346-4244-ba64-9a09d13479db/fraud-data.jpg",
+        "summary": "As the scientific community argues over the ethics of this whistleblowing approach, a researcher who shared the 2024 Nobel Prize in Chemistry is now scrambling to understand how randomly generated measurements ended up in his recent paper"
       },
       {
-        "title": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
-        "link": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
-        "pubDate": "Tue, 15 Dec 2026 21:21:57 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/3ED2raNHeyXG5ufmTlAmdejIwVA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3f/29/3f29f306-4c88-4004-aa44-f3c50d5af44f/f1.jpg",
-        "summary": "The 3,558-square-foot house known as \"Fountainhead\" was acquired by the Mississippi Museum of Art in 2025. Located on a slope in Jackson's Fondren neighborhood, it is the last remaining Wright-designed house in the state"
+        "title": "For Centuries, a 'Ghost Inscription' at the Roman Colosseum Has Puzzled Historians. New Research Is Shedding Light on Its Lost Message",
+        "link": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
+        "pubDate": "Wed, 16 Dec 2026 20:05:59 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/Ans2tVVERLMSPrD75tW2mkLopX8=/420x240/filters:focal(1229x925:1230x926)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/09/b4098aa0-e931-43e2-9d45-efadfc2731cb/urn_cambridgeorg_id_binary_20261127074221961-0588_s1047759426100981_s1047759426100981_fig2.png",
+        "summary": "Using laser technology, researchers hypothesize that the message honored Domitian, an emperor whose reign of terror culminated in his assassination in 96 C.E. and erasure from public monuments"
       },
       {
-        "title": "NASA Probe Detects a Never-Before-Seen Structure at the Edge of the Sun's Protective Bubble, Along With Other Odd Features",
-        "link": "https://www.smithsonianmag.com/smart-news/nasa-probe-detects-a-never-before-seen-structure-at-the-edge-of-the-suns-protective-bubble-along-with-other-odd-features-180990057/",
-        "pubDate": "Tue, 15 Dec 2026 20:37:02 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/wbDntqnUOFyKAcb0U3VSEADeudk=/420x240/filters:focal(1674x941:1675x942)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9c/66/9c66cbb0-02d3-4152-9eea-5bbea4be0834/screenshot_2026-12-15_at_124411.png",
-        "summary": "The newly revealed structure might be tied to the solar cycle and seems to give the heliosphere a scalloped edge. It's just one of the new features revealed by the first six months of data captured by the Interstellar Mapping and Acceleration Probe"
+        "title": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
+        "link": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+        "pubDate": "Wed, 16 Dec 2026 19:15:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/pmZF0PVeA3L6O2gcLHxhAFksnxc=/420x240/filters:focal(2860x1907:2861x1908)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a5/d9/a5d93106-1ea7-480b-86d9-46b15bdda8fb/anglerfish.jpg",
+        "summary": "The video of a female humpback anglerfish, also called a black seadevil, demonstrates that the predators use a technique known as \"gape-and-suck,\" in which they open their mouths wide to create negative pressure that pulls prey in"
       },
       {
-        "title": "This Antwerp Museum Was Once a Printing House That Made the World’s Most Esteemed Books, From Early Atlases to a Polyglot Bible",
-        "link": "https://www.smithsonianmag.com/smart-news/this-antwerp-museum-was-once-a-printing-house-that-made-the-world-most-esteemed-books-from-early-atlases-to-a-polyglot-bible-180990055/",
-        "pubDate": "Tue, 15 Dec 2026 19:33:43 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/OvB6NqnmE_RSJjmyK5Sm2AQ4ko0=/420x240/filters:focal(3473x2315:3474x2316)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/79/18/79181163-05d1-44c7-bdce-3e1b32d0863c/lucid_0212_2026_mpm_003.jpg",
-        "summary": "Today, the newly renovated Plantin-Moretus Museum holds tens of thousands of books, the two oldest surviving printing presses and works by Flemish master Peter Paul Rubens"
+        "title": "Here's How This 'Immortal' Jellyfish Can Revert to a Younger Form, Theoretically Allowing It to Live Forever",
+        "link": "https://www.smithsonianmag.com/smart-news/heres-how-this-immortal-jellyfish-can-revert-to-a-younger-form-theoretically-allowing-it-to-live-forever-180990059/",
+        "pubDate": "Wed, 16 Dec 2026 18:05:47 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/QvrNFTcKRZkAtqDFFcfuOv3BznU=/420x240/filters:focal(4334x2890:4335x2891)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/33/93/33936a1b-450d-4f08-a4d6-c01e9486af15/immortal-jelly.jpg",
+        "summary": "Turritopsis dohrnii is smaller than your pinky fingernail, but it might hold the secrets to longevity. New research suggests the unusual creature can start its life over thanks to a few genetic quirks"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
