@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:42:36.871217+00:00",
+  "updatedAt": "2026-12-16T16:52:05.239437+00:00",
   "hero": {
     "apod": {
       "title": "LBN 777: the Baby Eagle Nebula",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "The plants with ingenious defences against butterfly eggs",
+        "link": "https://www.theguardian.com/science/2026/dec/16/plant-aristolochia-birdwing-butterfly-eggs-caterpillars",
+        "pubDate": "Wed, 16 Dec 2026 06:00:31 GMT",
+        "image": "https://i.guim.co.uk/img/media/c96e45f8c99a37e752e6cbf3e52686b4317d98a6/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=413f0f89efc2475bc9be7120a89c6afe",
+        "summary": "Some aristolochia have developed a pre-emptive strike in the battle with leaf-devouring birdwing caterpillars Caterpillars can strip plant leaves bare, but one plant has fought back with a unique defence: it eliminates the eggs of caterpillars before they hatch on the leaves. Aristolochia plants typically use poisons to kill off caterpillars, but the caterpillars of birdwing butterflies have become tolerant of the toxins and even store them as a defence against their predators. In turn, some aristolochia have developed a preemptive strike: when a butterfly lays an egg on a leaf, the cells under the egg die off, drawing moisture from the egg and killing it before it hatches. In some cases, the leaf goes even further – it can pinch off an egg by growing a special small stalk that lifts up the egg and nips it off, making it drop to the ground and die. Continue reading..."
+      },
+      {
         "title": "Country diary: Feeding upside down? It’s a piece of cake for a grey squirrel | Claire Stares",
         "link": "https://www.theguardian.com/environment/2026/dec/16/country-diary-feeding-upside-down-its-a-piece-of-cake-for-a-grey-squirrel",
         "pubDate": "Wed, 16 Dec 2026 05:30:29 GMT",
@@ -291,16 +298,44 @@
         "pubDate": "Sun, 13 Dec 2026 05:28:50 GMT",
         "image": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=700&quality=85&auto=format&fit=max&s=1703877d3c9813d8ccec510ee083ab1d",
         "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – all of them just walking out,” she said. “I counted maybe 37 of them in the end. It was unreal.” Continue reading..."
-      },
-      {
-        "title": "Escaped tiger in India captured alive after search involving drones and elephants",
-        "link": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants",
-        "pubDate": "Sun, 13 Dec 2026 04:32:55 GMT",
-        "image": "https://i.guim.co.uk/img/media/1538f3e2d1a40d1dfec5c588ea5aa4b60122060b/694_24_2391_1914/master/2391.jpg?width=700&quality=85&auto=format&fit=max&s=cdb9cb628da07959f11467c2f8658558",
-        "summary": "How tiger broke free to be reviewed and zoo security upgraded, Tamil Nadu forest minister says A tiger that escaped from an Indian zoo and sparked a massive search operation involving commandos, drones and elephants was caught early Sunday, officials said. The 12-year-old male tiger, known as T37, broke out of its enclosure at Tamil Nadu’s Arignar Anna Zoological Park on 5 December, spreading panic in the area. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Insects don’t have to be useful to be worth saving",
+        "link": "https://news.mongabay.com/short-article/2026/12/insects-dont-have-to-be-useful-to-be-worth-saving/",
+        "pubDate": "16 Dec 2026 14:32:20 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16123935/dillema-orchid-bee-768x512.jpeg",
+        "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. In 2002, Belgian artist Jan Fabre found a use for some 1.4 million beetle wing cases. He used them to decorate the ceiling and chandelier of the Hall of Mirrors in Belgium’s Royal Palace. The case for protecting insects usually rests on their usefulness as pollinators or pest controllers. Writing in BioScience, David L. Wagner, the late Peter H. Raven, Pat Raven, Ken-ichi Ueda and Piotr Naskrecki argue that “aesthetics is a raison d’être for protecting biodiversity.” The authors quote the English naturalist John Ray, who, in 1704, posed the question, “What is the use of butterflies?” His reply: “to adorn the world and delight the eyes of men.” To make their case, the authors review historical examples of luminaries and their insect collections, and how insects are still part of culture, jewelry, art, and textiles. Some of the more than 1,000 insect-themed objects in the Louvre’s collection date back 4,000 years. Charles Darwin and Alfred Russel Wallace collected beetles in their youth. Winston Churchill kept a butterfly garden. The novelist Vladimir Nabokov, best known for Lolita, went considerably further, publishing scientific papers on butterflies. In Japan, department stores sell beetles as pets, along with nets for catching them. Beetle wrestling competitions are popular. Two of the essay’s authors have done much to encourage people to look more closely at insects. Naskrecki is an accomplished insect photographer. Ueda co-founded iNaturalist, which allows people…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
+        "link": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
+        "pubDate": "16 Dec 2026 10:31:53 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16102636/AD6I0988-manta-gigante-768x512.jpeg",
+        "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have found. The researchers had originally planned to estimate the population of Atlantic manta rays (Mobula yarae) in the northwestern Caribbean off Mexico. To do so, they relied on manta ray photographs they’d taken between 2010 and 2022 at four sites around the Yucatán Peninsula: Bajo Corriente, Holbox, Manta Valley, and Cape Banks. Bajo Corriente and Holbox lie within the Mexican Caribbean Biosphere Reserve; the other two are outside any protected area. “We originally designed a population study, because for such an important species, this population has so many unknowns,” study lead author Jane Vinesky, a marine ecologist at Mexico’s Interdisciplinary Center for Marine Sciences, told Mongabay by email. Individual mantas have unique spot patterns on their bellies, which the researchers used to distinguish individuals and estimate population size. “But as I studied the images, I couldn’t help but notice all the different injuries,” Vinesky said. The team identified 237 manta rays across the four sites. Of these, 48 individuals, or one-fifth, carried one or more injuries. About 18 were deemed to be from natural causes, while 25 (11% of all individuals) were due to human activities: 22 from fishing gear, and three from vessel strikes. “It’s a bit like forensic work,” Vinesky said. “A fishing line cuts like a blade, leaving straight, clean edges, often across the cephalic lobes. A shark leaves a rounded bite, usually…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Bangladesh plans new LNG terminals in world’s largest mangrove forest to address gas crisis",
+        "link": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
+        "pubDate": "16 Dec 2026 09:33:27 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22080813/sundarbans_india_bangladesh_20240419_044943_52_2479_3B_Visual_clip-1-e1797412298615-768x512.jpeg",
+        "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast, located at Payra, Mongla and Akram Point, by 2029. Two existing units at Maheshkhali, on the country’s eastern coast, currently operate with a combined capacity of 31 million cubic meters (1.1 billion cubic feet) per day. Of the proposed locations, Mongla is considered as the entrance to the Sundarbans, one the largest mangrove forests in the world, from the mainland, and Akram Point is located inside the forest and a UNESCO World Heritage Site. At a discussion organized by Bangladesh’s Foreign Investors’ Chamber of Commerce and Industry (FICCI) in the capital on Oct. 19, Finance and Planning Minister Amir Khosru Mahmud Chowdhury reportedly announced that a site with a water depth draft of 20 meters, the depth from the waterline to the lowest underwater point, has been identified near Khulna, about 45 kilometers (28 miles) from Mongla. There are plans to construct a modern floating terminal at this location, which will include facilities for the direct unloading of oil and liquefied natural gas (LNG) from large vessels. The Sundarbans mangrove forest is home to around 330 floral species, 400 fish species, 300 bird species, 35 reptile species and 42 mammal species. Image by Touhid biplob via Wikimedia Commons (CC BY-SA 4.0). Earlier, on Aug. 16 and 17, at separate events in Mongla,Minister for Road Transport and Bridges, Railways and Shipping Shaikh Rabiul Alam announced that an LNG station would be…This article was originally published on Mongabay"
+      },
+      {
+        "title": "How to teach a macaw to fly free",
+        "link": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free/",
+        "pubDate": "16 Dec 2026 09:25:26 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16092454/Mongabay_Thumbnail_Free_Featured-338x512.jpg",
+        "summary": "Traditional parrot reintroductions often fail because captive birds lack survival skills. In Brazil, researchers are testing a new approach: free-flight training at an early age to build navigation and foraging skills and predator awareness. The first cohort showed 100% survival after two years. Now, researchers are testing whether this method could also help smaller and more vulnerable parrot species.This article was originally published on Mongabay"
+      },
+      {
+        "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
+        "link": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+        "pubDate": "16 Dec 2026 07:00:52 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14162657/BERI-6-1-768x512.jpg",
+        "summary": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village. Fearing for their crops, the couple rushed to their nearby farm, close to Chebera-Churchura National Park (CCNP). There, they found elephants feeding on their maize. As her husband, 47, tried to drive them away, one elephant attacked him from behind, striking him repeatedly and knocking him to the ground. Elifnesh screamed for help, and villagers rushed to the scene. But by the time they arrived, her husband was dead. “He left me with five kids,” said the 43-year-old, struggling to hold back tears as she sat in her home. “Now, our farms have lain uncultivated. I am left alone to raise my young children, and life has become very difficult without him.” One of the children has left school to help support the family, tending livestock. A park ranger stands on duty inside Chebera-Churchura National Park, with binoculars hanging from his chest. Budget constraints and a lack of resources remain major challenges to protecting the park’s wildlife and natural resources. Image by Solomon Yimer. For residents of villages bordering CCNP, the boundary between wildlife habitat and farmland is often close. Elephants sometimes leave the protected area in search of food, entering nearby settlements and farms. For residents, their visits can mean damaged harvests, sleepless nights and, before 2023 when coexistence…This article was originally published on Mongabay"
+      },
       {
         "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
         "link": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
@@ -316,6 +351,13 @@
         "summary": "NADI, Fiji — Amplified by long-term ocean warming, the impacts of the strongest El Niño since modern records began in 1950 are being felt across the Pacific Islands, where drought is drying up rivers, wildfires are burning through upland forests, and wildlife and agriculture are under threat. Pacific Island governments have declared disasters or activated national response plans to manage a crisis that, in some places, is only beginning. “Those El Niño and La Niña events are occurring on top of that baseline warming,” Malte Stuecker, professor of oceanography and director of the International Pacific Research Center at the University of Hawaiʻi at Manoa, U.S., told Mongabay via phone. Stuecker explained that warmer oceans intensify El Niño’s effects and drive larger departures from normal rainfall. The El Niño unfolding across the Pacific is forecast to last well into 2027 and send the ocean’s surface temperatures to a record high. The United Nations called the 2026–2027 event “the strongest El Niño on record” and warned that extreme heat, drought and flooding could worsen food and water insecurity, increase malnutrition and raise the risk of diseases such as cholera and dengue. Tonga’s government dispatches desalination equipment to Ha’apai islands as part of the drought response operation in December 2026. Image from Tonga’s National Disaster Risk Management Office (NDRMO) via Facebook (Fair use). “We have huge droughts across the Pacific, the likes I have never seen before, even in my own country,” said Coral Pasisi, director of climate change and sustainability at the…This article was originally published on Mongabay"
       },
       {
+        "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
+        "link": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+        "pubDate": "16 Dec 2026 01:30:50 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15162826/33_Gibbon-768x512.jpg",
+        "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and sold as a bogus remedy for everything from cancer to hangovers. Mainland Southeast Asia’s last rhino was a subspecies of the Javan rhino (Rhinoceros sondaicus annamiticus), and her lonely grave was found in April 2010 in Cát Tiên National Park, a sprawling tropical lowland forest 150 kilometers (120 miles) northeast of Hồ Chí Minh City. Eighteen months later, WWF and the International Rhino Foundation confirmed that her death marked the extinction of the subspecies. No moment since has captured the plight of Vietnam’s wildlife quite so chillingly. As one chapter in Vietnam’s conservation history reached its grisly conclusion, another had just begun: Phong Nha-Kẻ Bàng National Park, a vast reserve of forested limestone peaks 700 km (435 mi) north of Cát Tiên, was on the brink of an ecological revival. Its newly surveyed caves, the largest in the world, were making headlines, and tourism, ever adept at capitalizing on a superlative, was taking hold. Pioneering tour company Oxalis Adventure began organizing low-impact adventure tours to the caves, and visitor numbers to the national park tripled between 2008 and 2014, pushing park authorities to clamp down on illegal hunting and logging. Hundreds of former poachers put their illicitly gained jungle skills to legitimate use, finding work with tour companies as guides,…This article was originally published on Mongabay"
+      },
+      {
         "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
         "link": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation/",
         "pubDate": "16 Dec 2026 01:00:57 +0000",
@@ -328,51 +370,16 @@
         "pubDate": "16 Dec 2026 00:10:19 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15232850/01-bioceanic-corridor-Portada-Trenes-2-768x512.jpg",
         "summary": "The Southern Interoceanic Highway, a roughly 2,600-kilometer (1,600-mile) road connecting Peru to Brazil, has been beset by scandal, labeled by some as “the most corrupt highway in the world”. Long enough to cover a distance such as the entire Mexico-United States border, its construction led to the imprisonment of former President Alejandro Toledo in 2024. Now, a proposed railway linking the port of Chancay in Peru with the Brazilian border is raising similar concerns: low local demand, unclear benefits for Peru, and technical analyses handled by the concessionaire. “This transoceanic train is a white elephant,” says César Gamboa, senior adviser to the executive director of the NGO Law, Environment and Natural Resources (DAR). After months of public requests to verify the status and the official trace of the project, Peru’s Ministry of Transport and Communications (MTC) confirmed to Mongabay, for the first time, the georeferenced route that the transoceanic train would follow. The railway is actually part of a much larger interconnection plan that gained momentum in mid-2026. In June, Peru’s Congress passed Law 32597, declaring 15 rail projects to be of “public necessity and national interest.” Two months after its enactment, the new national government published the “Railway Development Master Plan to 2050”. Both announcements revealed that connecting Peru with Brazil has become a priority for the government, even though the country distanced itself in 2025 from any initiative to build such a route. “A train should cost around $10 billion,” Eduardo Arana, then president of the Peruvian Council…This article was originally published on Mongabay"
-      },
-      {
-        "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
-        "link": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
-        "pubDate": "15 Dec 2026 23:44:33 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14124534/DSC_0501-768x512.jpg",
-        "summary": "By 2050, there could be more plastic waste in the sea than fish. This is according to a 2016 report released by the World Economic Forum and the Ellen MacArthur Foundation. At that time, the ocean’s plastic waste was estimated to be around 19-23 million metric tons. Today, by comparison, scientists reckon that the tons of plastic scudding across the surface of the world’s seas amount to more than 11 Statues of Liberty in weight. To get a clear sense of this crisis, look to sub-Saharan Africa, where recycling infrastructure has not kept pace with mounting demand for plastic. Of the 17 million tons of plastic waste produced across the region each year, less than 12% is recycled. While most are dumped in landfills or burned in open-air dumpsites, others end up in rivers and oceans, where they eventually fragment into microplastics. Over the years, various ingenious solutions to this perennial problem have emerged. Artists and grassroots initiatives across Nigeria, Democratic Republic of the Congo and Sierra Leone have found innovative uses for discarded plastics, from sculptures to eco-bricks. This report examines the promises of this emerging circular economy — including the hurdles limiting its success. Nigeria: Plastic waste finds an unlikely artist Among the various works of art exhibited this past November at the U.K.-based Darlington Library in honour of Black History Month was a sculpture titled Ijánu, which translates to containment in Yoruba. Created by Nigerian artist Gbenga Adeku, it combines different materials from clay to PET bottles…This article was originally published on Mongabay"
-      },
-      {
-        "title": "How illegal cattle from Colombia’s national parks reach international markets",
-        "link": "https://news.mongabay.com/2026/12/how-illegal-cattle-from-colombias-national-parks-reach-international-markets/",
-        "pubDate": "15 Dec 2026 21:23:58 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2017/06/24163334/colombia_5666-768x512-2.jpg",
-        "summary": "Armed groups are laundering cattle raised illegally in the Colombian Amazon, including inside the Chiribiquete, Nukak and La Macarena protected areas, into legal supply chains, reveals a new investigation by Earth League International (ELI). Ranchers, auction houses, exporters and corrupt officials are complicit in helping the trade, the organization tells Mongabay. Intermediaries move the illegal cattle to registered ranches, where ranchers, with alleged complicity of government officials, falsify documents to conceal the animals’ origins before selling them through commercial auction houses to exporters supplying international markets, the report finds. Auction houses can rake in millions of dollars in gross profits per month, according to the investigation. ELI identified 315 businesses allegedly owned by different dissident groups of the Revolutionary Armed Forces of Colombia (FARC) inside the three protected areas, with 230 cattle ranches among those businesses. The investigation linked the businesses it identified, including cattle ranches, to nine separate dissident fronts. After the 2016 peace accord with the FARC, dissident factions rushed to seize territory and expand their control over parts of the Colombian Amazon, consolidating illicit economies ranging from cocaine production to land grabbing and illegal cattle ranching. Cattle ranching provides a means of laundering illicit profits from other criminal activities into legal supply chains. Meseta de Pyramides, Chiribiquete, Colombia. Image by Mark Plotkin. Olga Lucía Ruiz Morales, the head of the Sierra de la Macarena National Park, confirmed to Mongabay over email that armed groups are building roads inside the protected area that facilitate the expansion of cattle…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Marmosets take turns when communicating, just like humans",
-        "link": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans/",
-        "pubDate": "15 Dec 2026 20:18:43 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15201344/marmosets_Junker_photo4-768x512.jpg",
-        "summary": "Phee. Twitter. Trill. Chatter spills from the split of a forked algaroba tree in eastern Brazil in the mild dawn light as marmosets stir from their huddle. As the day begins, the monkeys call back and forth in patterns that might sound eerily familiar. Marmosets (Callithrix jacchus) and humans last shared a common ancestor some 40 million years ago. Despite this distance, communication between these small, fuzzy primates bears recognizable similarities to our own, according to a study published in July in the journal Scientific Reports. Common marmoset in Rio de Janeiro, Brazil. Marmosets use sounds like trills to communicate when grooming each other. Photo by Rhett Ayers Butler. Previous studies have documented vocal turn-taking in marmosets, but this new research examines how wild marmosets use a range of calls in their exchanges. “They are really exchanging information between one another,” said co-author Filipa Abreu, a behavioral ecologist at Osnabrück University in Germany. Marmoset interactions aren’t as lengthy or cognitively complex as human language, she said, but they follow some of the same principles of conversation. At the Baracuhy Biological Field Station in the northeastern Brazilian state of Paraíba, the researchers collected marmoset chatter over six eight-day sessions, waking up before 5 a.m. to locate the forked trees where marmosets like to sleep. For 12 hours a day, they held microphones around 2 meters (6.5 feet) away from marmosets, taking recordings of one member of the colony for 30 minutes at a time. These monkeys maintained a busy schedule. As…This article was originally published on Mongabay"
-      },
-      {
-        "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
-        "link": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
-        "pubDate": "15 Dec 2026 19:48:02 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15044203/a.-55664596503_9e0df8f688_3k-1-768x512.jpg",
-        "summary": "This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S. state of New York rejected a bill on Monday night that would stop state government contractors from purchasing wood from tropical rainforests for public works projects. The bill, passed by the state legislature in June, would have made New York the first U.S. state to ban all state, city and local governments from buying raw material or products composed of any species of tropical hardwood — a dense type of wood that comes from broad-leaved trees that grow in tropical forests. For decades, New York City and other municipalities in the state have constructed public infrastructure with wood from tropical trees. These include ferry piers, boardwalks and train track ties. The wood can arrive in the state through convoluted supply chains originating from rainforests in South America and West and Central Africa. Logging of high-value hardwood trees is a key driver of forest degradation. Tropical forests harbor half of the world’s biodiversity and absorb enormous amounts of carbon, which helps slow climate change, but could disappear in the coming centuries. The bill intended to broaden a 1991 state law that prohibited procurements of certain tropical hardwoods. The statute applied only to a few dozen of the thousands of hardwood species that grow in tropical forests, leaving room for government agencies to buy other similar types of wood.…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Could Antarctica one day sue polluters? Activists are laying the legal groundwork",
-        "link": "https://news.mongabay.com/podcast/2026/12/could-antarctica-one-day-sue-polluters-activists-are-laying-the-legal-groundwork/",
-        "pubDate": "15 Dec 2026 19:00:41 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14023632/RS148921_antarctica_20335_scr-768x512.jpg",
-        "summary": "Carola Rackete is an ecological and human rights activist, biologist, nautical officer, and former member of the European Parliament. She’s also a co-founder of the Antarctic Rights Initiative, which recently hosted the Antarctic Rights Festival in Cape Town, where members of civil society signed the Antarctica Declaration. Rackete joins the Mongabay Newscast this week to discuss the declaration and its 100-year plan to establish legal personhood for Antarctica and the Southern Ocean through an international effort. While grounded in the “rights of nature” movement, Rackete explains that, in Antarctica’s case, the road to giving the continent legal personhood will be more complicated because it’s an international space. “We will, in the next years, or in the next year already, actually get together a team of legal experts who will see where in the world, in which country, for example, we might have a chance to get incremental recognition of Antarctica as a legal being,” Rackete says. The objective is for Antarctica to “be recognized as being a living entity that is recognized by our law system as a person who has standing in court, and for Antarctica and the Southern Ocean at one point to be able to go to court against Shell or Exxon or whoever directly.” In the conversation, we discuss her time as a member of the European Parliament from Germany’s Left Party, which she says showed her that the institutions that govern our world are not prepared to handle the ecological or climatic breakdown the world…This article was originally published on Mongabay"
-      },
-      {
-        "title": "New jaguar refuge in Brazil’s Pantanal closes major gap in habitat corridor",
-        "link": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
-        "pubDate": "15 Dec 2026 18:21:37 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15181818/8L2A5745-1-768x512.jpg",
-        "summary": "Brazil’s Mato Grosso state has created two new refuges for jaguars in the Pantanal wetlands. They fill the last gap in a 3.5-million-hectare (8.6-million-acre) protected corridor that crosses the border into Bolivia. The protected areas, decreed by Mato Grosso state Gov. Otaviano Pivetta on Dec. 10, cover about 44,200 hectares (109,000 acres) in the northern part of the Brazilian Pantanal. The Pantanal hosts the world’s highest density of jaguars (Panthera onca), and locals say their numbers are rising, though science has yet to confirm this. “[The refuge] will significantly expand jaguar protection programs and strengthen cat-cattle-community coexistence, deepen ecological research, and promote conservation-aligned tourism experiences,” Leonardo Avelino, president of Panthera Brasil, a jaguar conservation nonprofit that supported the creation of the refuges, said in a statement. The larger refuge, Refúgio de Vida Silvestre Onça-Pintada I, covers 35,374 hectares (87,400 acres) of now-public land to be managed by the state environment secretariat. The decree bans hunting and capturing wildlife, introducing exotic species and the use of pesticides. Ranchers can keep grazing cattle on native grasslands. An estimated 58 invasive water buffaloes (Bubalus bubalis) in the area will be gradually removed. Clearing native vegetation is also banned, except for approved fire management such as creating firebreaks. In 2023, wildfires burned a fifth of Encontro das Águas State Park, which borders the new areas. The second, smaller area of 8,810 hectares (21,800 acres) is Refúgio de Vida Silvestre Onça-Pintada II. It remains private land, owned by Panthera Brasil, and hunting and deforestation are…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Snow and alpenglow",
+        "link": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22",
+        "pubDate": "2026-12-16",
+        "image": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
+      },
       {
         "title": "Aglow in the Black Forest",
         "link": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-09",
         "image": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)"
-      },
-      {
-        "title": "Dance of the Northern Lights",
-        "link": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22",
-        "pubDate": "2026-12-08",
-        "image": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "The lone black wolf and its shadow.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16",
+        "pubDate": "16 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg",
+        "summary": "The lone black wolf and its shadow. (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "A family of meerkats stand in front of the setting sun.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16",
         "pubDate": "15 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18335.ThumbL.jpg",
         "summary": "A family of meerkats stand in front of the setting sun. (National Geographic/Thilo Beck)",
@@ -441,24 +449,30 @@
       },
       {
         "title": "A portrait of a dusky langur.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16",
         "pubDate": "14 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg",
         "summary": "A portrait of a dusky langur. (National Geographic/Karl Davies)",
         "credit": "National Geographic/Karl Davies"
-      },
-      {
-        "title": "Lone black walks walking in the landscape of Hudson Bay...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15",
-        "pubDate": "13 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18331.ThumbL.jpg",
-        "summary": "Lone black walks walking in the landscape of Hudson Bay... (National Geographic/Bertie Gregory)",
-        "credit": "National Geographic/Bertie Gregory"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
+      {
+        "title": "Charting a comeback for one of Scotland's rarest birds",
+        "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 16:45:38 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
+        "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie."
+      },
+      {
+        "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+        "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 06:21:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
+        "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+      },
       {
         "title": "Europe votes to develop independent astronaut programme",
         "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
@@ -479,97 +493,90 @@
         "pubDate": "Tue, 15 Dec 2026 14:10:23 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
         "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says."
-      },
-      {
-        "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 15 Dec 2026 13:46:54 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
-        "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat."
-      },
-      {
-        "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-        "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
-        "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "Watch: Trying out South Korea's free official AI chatbot",
-        "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 15 Dec 2026 23:08:57 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
-        "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 14:46:00 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+        "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
       },
       {
-        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-        "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 15 Dec 2026 18:02:43 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
-        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 14:30:12 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+        "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
       },
       {
-        "title": "Tesla's self-driving system approved for whole of EU",
-        "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 15 Dec 2026 14:06:38 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
-        "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
+        "title": "Meta launches changes for teens in US following $18bn settlement",
+        "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 13:31:55 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+        "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds."
       },
       {
-        "title": "Dangerous AI incident could be weeks away, warns PM",
-        "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 15 Dec 2026 13:21:46 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
-        "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
+        "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+        "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 07:42:40 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+        "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
       },
       {
-        "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-        "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 15 Dec 2026 10:00:20 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea2/live/94a7b220-f792-11f1-a11e-7d1d67700488.jpg",
-        "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films."
+        "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+        "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 16 Dec 2026 06:21:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
+        "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
       }
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "'If any mammal were to do it, it's going to be this one': Naked mole rats can breathe through their skin, just like a frog, study finds",
-        "link": "https://www.livescience.com/animals/land-mammals/if-any-mammal-were-to-do-it-its-going-to-be-this-one-naked-mole-rats-can-breathe-through-their-skin-just-like-a-frog-study-finds",
-        "pubDate": "Wed, 16 Dec 2026 00:01:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/sd8CVcXmXfgKww599E52bT-1920-80.jpg",
-        "summary": "Naked mole rats are fascinating creatures, resisting cancer and living for decades in subterranean tunnels with their queen — and yet there is something even more extraordinary about them: these hairless rodents do about 5% of their breathing straight through their skin, with some performing as much as 20% of their respiration this way, a new study finds."
+        "title": "How did Jonathan the tortoise, the world's oldest living land animal, live to 194?",
+        "link": "https://www.livescience.com/animals/turtles-tortoises/how-did-jonathan-the-tortoise-the-worlds-oldest-living-land-animal-live-to-194",
+        "pubDate": "Wed, 16 Dec 2026 15:30:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/nCxfyWwD7WxgNi5XEhHJZ4-1920-80.png",
+        "summary": "Meet Jonathan — a 194-year-old Aldabra giant tortoise ( Aldabrachelys gigantea ) — who was born over two decades before Charles Darwin published 'On the Origins of Species'. He is the world's oldest living land animal — and scientists have just studied his DNA to find out how he's managed to live for so long . Watch the video to find out more."
       },
       {
-        "title": "Scientists zapped a superconductor with lasers, solving a 40-year-old quantum mystery",
-        "link": "https://www.livescience.com/physics-mathematics/particle-physics/scientists-zapped-a-superconductor-with-lasers-solving-a-40-year-old-quantum-mystery",
-        "pubDate": "Tue, 15 Dec 2026 17:55:04 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/7CJ8ZscDdaaWmeuVqbe8Hm-1920-80.jpg",
-        "summary": "A strange state of matter called the \"pseudogap\" is surprisingly competitive in certain chemical compounds: Instead of acting as a transition into superconductivity as researchers expected, the pseudogap state is actually warring with superconductivity — and it could be a big step toward developing higher-temperature superconductors ."
+        "title": "'The Rottweiler in the raptor world': Newly identified fossils reveal dinosaur species that was more powerful than Velociraptor",
+        "link": "https://www.livescience.com/animals/dinosaurs/the-rottweiler-in-the-raptor-world-newly-identified-fossils-reveal-dinosaur-species-that-was-more-powerful-than-velociraptor",
+        "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/pSP7GfkFZMthD56EVcWWbF-1920-80.jpg",
+        "summary": "The feathered predatory dinosaur Atrociraptor marshalli , was the \"Rottweiler\" of the raptors, with a more muscular frame and broader head than its famous relative Velociraptor , newly identified skull bones show ."
       },
       {
-        "title": "The DNA discovery Rosalind Franklin made before Watson and Crick",
-        "link": "https://www.livescience.com/chemistry/the-dna-discovery-rosalind-franklin-made-before-watson-and-crick",
-        "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/itdmcb2N3y5gwXCjbnrrfS-1920-80.png",
-        "summary": "Rosalind Franklin might have known her famous photos held the secrets of DNA's helical shape."
+        "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
+        "link": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
+        "pubDate": "Wed, 16 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/WMpX8bGtyK7h7uvRmMBcE-1920-80.jpg",
+        "summary": "Archaeologists have uncovered the artifact-packed 3,600-year-old tomb of an ancient Egyptian governor named Teti Nefer. The governor's mummified remains were discovered along with four canopic jars and wooden furnishings, including a rare washing stool."
       },
       {
-        "title": "Brain recordings captured in the 'twilight' between life and death are revealing more about what happens when we die",
-        "link": "https://www.livescience.com/health/neuroscience/brain-recordings-captured-in-the-twilight-between-life-and-death-are-revealing-more-about-what-happens-when-we-die",
-        "pubDate": "Tue, 15 Dec 2026 13:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/S8xxW9DiF97gE7CfFPUCP4-1920-80.jpg",
-        "summary": "\"We tend to dismiss death,\" said Dr. Tarvez Tucker , a professor of neurology and neuroscience and intensive care physician at Oregon Health and Science University. \"Everyone's so excited about the neuroscience of living — you know, romantic love, how to parent to your optimum, what to eat, how to sleep well, because that's so important for neurodegenerative diseases …. And also how to age well. We tend to not want to focus on how to die well.\""
+        "title": "Doctors couldn't explain a newborn's rare autoimmune disease until they uncovered a secret about how he was born",
+        "link": "https://www.livescience.com/health/immune-system/doctors-couldnt-explain-a-newborns-rare-autoimmune-disease-until-they-uncovered-a-secret-about-how-he-was-born-diagnostic-dilemma",
+        "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/PKYvToRVGXFUaWjcWx9UoB-1920-80.jpg",
+        "summary": "The symptoms: At his time of birth, the baby was too weak to cry normally and struggled to suck and swallow, losing his breath whenever he tried to feed. His breathing quickly worsened into severe respiratory distress, and within 13 hours, he had developed hypotonia, meaning he had abnormally low muscle tone."
       },
       {
-        "title": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
-        "link": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
-        "pubDate": "Tue, 15 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/6agY84mxqf4ze2E7b3feQ6-1920-80.jpg",
-        "summary": "Skywatchers are in for a spectacular sight just before Christmas, when the closest full moon since January 2018 rises in the east at dusk."
+        "title": "AI is developing its own language — but is 'neuralese' really a threat to humanity?",
+        "link": "https://www.livescience.com/technology/artificial-intelligence/ai-is-developing-its-own-language-but-is-neuralese-really-a-threat-to-humanity",
+        "pubDate": "Wed, 16 Dec 2026 10:36:24 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/vfcEJKvZHoe6JYAy5wAzgZ-1920-80.jpg",
+        "summary": "Artificial intelligence (AI) systems are beginning to communicate with one another in a language humans don't understand, Microsoft has warned, raising concerns about our ability to keep increasingly powerful AI models under control."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
+      {
+        "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+        "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+        "pubDate": "Wed, 16 Dec 2026 15:00:02 +0000",
+        "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=980",
+        "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enabling deployments in disaster zones, warehouses, or as household help. Developed by a team of researchers from the University of Hong Kong and the Chinese embodied AI company Kinetix , the SMASH humanoid system is one of many robots to have tried their hand at the world’s most popular indoor sport. But while the earlier robotic ping-pong champions required complex and expensive external motion capture systems to track the ping-pong ball, the robot itself, and the opponent, SMASH is ready to play anywhere and anytime, relying purely on the robot’s onboard cameras. “This is the first work that has achieved that,” Junli Ren, a Ph.D. student at the University of Hong Kong’s Multimedia Laboratory and project lead, told IEEE Spectrum . “Other teams that made humanoid robots play ping-pong had to put the robot into a motion capture room. But we managed to make the robot play in outdoor environments. Anywhere with just a ping-pong table.” The achievement is not just a technical curiosity. Ping-pong, Ren explains, offers a convenient benchmark to assess robotic ability. The ball is small and zooms across the table in a fraction of a second. Even an intermediate player can easily produce speeds of up to 70 kilometers per hour, challenging the AI algorithms that analyze the ball’s motion and guide the robot’s response in real time. “To react within that tight window, our entire perception-to-action loop runs with sub-20-millisecond end-to-end latency,” said Ren. “Ball detection and 3D localization run at 16.7 ms per frame, ego-localization runs at 8.3 ms, and our whole-body reinforcement learning control policy outputs joint commands every 20 ms.” Ren describes the demonstration as a “foundation system” that would enable any robot to interact with any object using just its onboard systems. The cost savings could be massive. Where a fully fitted motion capture room uses multiple high-speed infrared cameras typically costing tens of thousands of dollars, the camera setup used on the SMASH system costs less than $2,500. “Table tennis is the most difficult task and we have achieved this,” he says. Eyes on the Ball In the experiment, the researchers used the small Unitree G1 humanoid robot. A head-mounted stereo camera tracks the ball at a 60-hertz frequency, allowing an onboard Nvidia Jetson Orin computer module to triangulate the ball’s position after every frame. Just two or three consecutive ball detections suffice to assess the initial situation in 3D and generate a strike plan. “As the ball flies closer over the next 15 to 30 frames, the planner continuously refines the predicted contact point and adjusts the whole-body swing in real time,” said Ren. An additional stereo camera tracks tags on the table to determine the robot’s position with respect to the table in real time. To make the robot play like a human, the researchers hired a professional ping-pong player and recorded 20 hours of motion capture data. They collected 400 different motion samples, which they then used to train the algorithm. Reinforcement learning techniques were used to predict the ball’s trajectory, coordinate the response of the robot’s body, and bring the racket to the correct position in order to hit the ball at the right moment and at the right speed and angle. In a fraction of a second, the system must choose the correct response from a database of priors—preexisting rules based on human motions—and adjust it to the evolving situation above the ping pong table. “We were able to make the robot perform very precise interactions while obeying the rules of human motion,” said Ren. In addition to the constraints introduced by the requirement for the robot to play like a human, the researchers had to deal with a plethora of challenges that arise in the uncontrolled outdoor environment. “You have to overcome the lighting conditions, wind, noise, and all sorts of other situations the robot may encounter when playing table tennis outside,” Ren said. “We had to develop many filtering algorithms to make the perception system really work.” Learning the Spin There is still room for improvement. Although the robot is prepared to take on a casual opponent, it is not yet ready to face elite-level players. The team is now working on enabling the robot to better detect the spin of the incoming ball and teaching it to return the strike with an unpredictable spin of its own making. Donghyun Kim , an assistant professor in the Dynamic and Autonomous Robotic Systems Lab at the University of Massachusetts, said the SMASH system is an important step toward enabling fast robotic physical interactions such as catching, handovers, and manipulation during motion. “Table tennis provides a demanding test because errors in perception, balance, timing, and contact all become immediately apparent,” he said. A paper describing the system has been accepted for publication in the journal IEEE Transactions on Robotics ."
+      },
       {
         "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
         "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
@@ -597,16 +604,23 @@
         "pubDate": "Sat, 05 Dec 2026 14:00:01 +0000",
         "image": "https://spectrum.ieee.org/media-library/pink-robotic-arm-reaching-toward-pixelated-speech-bubble-on-purple-background.jpg?id=68563172&width=980",
         "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or, do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the tradeoff between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
-      },
-      {
-        "title": "Video Friday: The Robot You’ll Want to Hug",
-        "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-        "pubDate": "Fri, 04 Dec 2026 17:00:01 +0000",
-        "image": "https://spectrum.ieee.org/media-library/pink-robot-with-red-arms-sorting-jars-on-shelves-in-a-spice-shop.jpg?id=68826904&width=980",
-        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug.” [ Verne ] Thanks, Simon! From Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot re-creates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle wires, we reproduced 30 of 47 target facial action units, including subtle facial movements and wrinkles.” [ JSK Lab ] Thanks, Kento! Watch as the Ultra Mobility Vehicle (UMV) is powered by a perceptive, autonomous racing pipeline. A single reinforcement-learning policy handles control and local navigation, guided by a semantic elevation map (SemMap) that is built in real time from a stereo camera and lidar. This approach enables the UMV to dynamically balance and navigate sharp curves, rock beds, tabletop drops, and steep mountain bike trail descents. [ Robotics and AI Institute ] Fifty million boxes—that’s how many cases Stretch robots have unloaded from trailers and shipping containers since it first commercially deployed in 2022. Behind that number are thousands of trucks, a lot of hot summer days, and a few years of learnings you can get only on a real dock. [ Boston Dynamics ] I like this Japanese tomato picking robot because it was developed by a company that grows tomatoes in an effort to solve its own problem, and is now expanding to other farms. [ Tokuiten ] Thanks, Martin! Is the real challenge of robots walking on sand the walking, or the getting the sand out of the robot afterward? [ PAL Robotics ] Thanks, Luca! This fall, Memo moved into homes he’s never seen before and worked out of the box with 99.8% autonomy. [ Sunday Robotics ] Picking up a soft, fragile object, like a strawberry, is very hard for robots—it is difficult to design robot fingertips that have high sensitivity, the ability to sense a broad range of forces, and a flexible surface. A new approach uses inflation to provide the right amount of flex while using a visual trick to measure force with very high sensitivity. The surface of the sensor contains two layers with very fine stripes, oriented at an angle to one another, creating a visual effect called a Moiré pattern—the weird, wavy lines that can appear in a photo or video of someone wearing stripes. The presentation of that pattern enables the team to measure the inner pressure experienced by the sensor and the outline of the contact surface with the object. The prototype robot skin can detect the weight of a sticky note and identify the region in contact with an object, with an error of about the width of a human hair. The team applied their skin to a $50 LEGO robot, enabling it to pick up a strawberry without crushing it. The skin can also sense the growing weight of a glass filling with water, enabling the robot to automatically tighten its grip. [ MoiréSkin ] Thanks, Kate! Enhanced capability through cooperation is something that robots need more of. [ CoTAMP ] from [ KAIST Robotics and Artificial Intelligence Lab ] Here’s a concept for an assistive robot that I’m not sure I’ve seen before: It’s wearable, but also autonomous and mobile once you put it down. [ Twin Star Robotics ] Thanks, Kate! Today, at the AI Journey conference, a performance of “The Frog Princess” premiered, featuring Sber’s robot, Yuni, on the ice alongside Olympic champion Anna Shcherbakova. [ Sber Robotics ] The future of drone delivery . [ UZH RPG ] With SwapBot, we turn everyday tools into portable, sensorized end-effectors, enabling humans to demonstrate skills naturally in the wild. Together with Tactile-as-Action (TAS), we teach robots to predict both tool motion and future tactile interactions, translating these predictions into contact-aware robot actions. [ SwapBot ] Look, bears are SCARY, alright?! [ Unitree ] The world’s first humanoid robot to rappel. Finally! [ UBTECH Robotics ] Andrea Thomaz is the CEO and cofounder of Diligent Robotics, creators of Moxi—a roaming robot designed to navigate crowded hospital hallways and automate routine logistics, giving clinical staff more time for patient care. Each episode, Waymo AI distinguished engineer Vincent Vanhoucke invites a new AI expert to join him for coffee and an insightful backseat conversation in between. [ Waymo ]"
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
+      {
+        "title": "This 19-Year-Old Invented an A.I.-Based System to Detect and Trace Urban Water Contamination",
+        "link": "https://www.smithsonianmag.com/innovation/this-19-year-old-invented-an-ai-based-system-to-detect-and-trace-urban-water-contamination-180990014/",
+        "pubDate": "Wed, 16 Dec 2026 13:48:48 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/4dO8Fmg-nKuGtBCy07xsH2Yo8VY=/420x240/filters:focal(2064x1376:2065x1377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8d/49/8d49d1cf-ce53-4567-b1fa-cb0ae8df6c45/e9s2500.jpg",
+        "summary": "Zabeer Zarif Akhter created UrbanSentinel to help protect people from deadly waterborne diseases during floods in Bangladesh"
+      },
+      {
+        "title": "Researchers Will Exhume William the Conqueror's Only Remaining Bone to Learn More About How the Ruler Lived and Died, 1,000 Years After His Birth",
+        "link": "https://www.smithsonianmag.com/smart-news/researchers-will-exhume-william-the-conquerors-only-remaining-bone-to-learn-more-about-how-the-ruler-lived-and-died-1000-years-after-his-birth-180990061/",
+        "pubDate": "Wed, 16 Dec 2026 13:24:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/ALI_SLsQQQ0sS_X6Yn174FvxBq8=/420x240/filters:focal(1061x707:1062x708)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/55/35/55358109-8365-4ebb-bb59-bc3dc7703769/gettyimages-2277877569.jpg",
+        "summary": "Only a thigh bone remains in William's grave in Caen, France. But a French forensic pathologist believes it is more than enough to reveal important clues about his appearance, health and cause of death"
+      },
       {
         "title": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
         "link": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/",
@@ -627,23 +641,16 @@
         "pubDate": "Tue, 15 Dec 2026 19:33:43 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/OvB6NqnmE_RSJjmyK5Sm2AQ4ko0=/420x240/filters:focal(3473x2315:3474x2316)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/79/18/79181163-05d1-44c7-bdce-3e1b32d0863c/lucid_0212_2026_mpm_003.jpg",
         "summary": "Today, the newly renovated Plantin-Moretus Museum holds tens of thousands of books, the two oldest surviving printing presses and works by Flemish master Peter Paul Rubens"
-      },
-      {
-        "title": "A Cougar Kitten Was Recently Spotted in Michigan, Marking Just the Third Confirmed Cub in the State in More Than 100 Years",
-        "link": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
-        "pubDate": "Tue, 15 Dec 2026 16:13:17 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/lwbKvFGQ0cqOpd5XssH2Wkk6fhY=/420x240/filters:focal(1920x1097:1921x1098)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d9/5a/d95a8c94-08b6-4386-9ec6-14703a63ffd9/cougar_cub.jpg",
-        "summary": "Cougars were hunted to extinction in Michigan around the turn of the century. Now, at least one female appears to be breeding in the state, with three separate cubs spotted in the Upper Peninsula since March 2025"
-      },
-      {
-        "title": "Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
-        "link": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
-        "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/5Z1TaKx0_nYeg1ckirJ1du0LOGM=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3d/a6/3da63fcd-7b04-445e-988b-958d122de6e7/smithsonian_feature_images_37.png",
-        "summary": "Artificial intelligence seems to be dominating the field of theoretical mathematics. Now, it's entering new areas of science, making discoveries easier and more accessible, but also worrying experts about the future of their fields"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
+      {
+        "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+        "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+        "pubDate": "Wed, 16 Dec 2026 14:55:43 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+        "summary": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington. But new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning…"
+      },
       {
         "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
         "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
@@ -671,13 +678,6 @@
         "pubDate": "Mon, 07 Dec 2026 15:30:54 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
         "summary": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare."
-      },
-      {
-        "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-        "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-        "pubDate": "Fri, 04 Dec 2026 15:16:26 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
-        "summary": "In the early 2000s, Marco Gallio was cross-country skiing in northern Sweden when he noticed tiny black specks scurrying across the snow. They were snow flies, zipping about on spindly legs. He couldn’t believe what he was seeing. “It’s very unusual to see an insect that is very happy to run very fast on top of the snow at subfreezing temperatures where we need big jackets to be around…"
       }
     ]
   }

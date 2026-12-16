@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 05:42:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:52:18 +0000</lastBuildDate>
+    <item>
+      <title>The lone black wolf and its shadow.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg</guid>
+      <pubDate>16 DECEMBER 2026</pubDate>
+      <description>The lone black wolf and its shadow. (National Geographic/Bertie Gregory)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>A family of meerkats stand in front of the setting sun.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18335.ThumbL.jpg</guid>
       <pubDate>15 DECEMBER 2026</pubDate>
       <description>A family of meerkats stand in front of the setting sun. (National Geographic/Thilo Beck)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>A portrait of a dusky langur.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg</guid>
       <pubDate>14 DECEMBER 2026</pubDate>
       <description>A portrait of a dusky langur. (National Geographic/Karl Davies)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Lone black walks walking in the landscape of Hudson Bay...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/15</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18331.ThumbL.jpg</guid>
-      <pubDate>13 DECEMBER 2026</pubDate>
-      <description>Lone black walks walking in the landscape of Hudson Bay... (National Geographic/Bertie Gregory)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18331.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
