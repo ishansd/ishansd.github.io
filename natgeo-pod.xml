@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 05:09:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:39:13 +0000</lastBuildDate>
+    <item>
+      <title>Mysterious penguin remains are discovered in Lamplugh...</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/17</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18339.ThumbL.jpg</guid>
+      <pubDate>17 DECEMBER 2026</pubDate>
+      <description>Mysterious penguin remains are discovered in Lamplugh... (Steven Emslie)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18339.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>The lone black wolf and its shadow.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/17</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg</guid>
       <pubDate>16 DECEMBER 2026</pubDate>
       <description>The lone black wolf and its shadow. (National Geographic/Bertie Gregory)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>A family of meerkats stand in front of the setting sun.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/17</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18335.ThumbL.jpg</guid>
       <pubDate>15 DECEMBER 2026</pubDate>
       <description>A family of meerkats stand in front of the setting sun. (National Geographic/Thilo Beck)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18335.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>A portrait of a dusky langur.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/16</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg</guid>
-      <pubDate>14 DECEMBER 2026</pubDate>
-      <description>A portrait of a dusky langur. (National Geographic/Karl Davies)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18333.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
