@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:39:04.551120+00:00",
+  "updatedAt": "2026-12-17T19:36:06.415805+00:00",
   "hero": {
     "apod": {
       "title": "Geminids Between Winter Walnut Trees",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Northern Coalsack Nebula",
+        "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+        "pubDate": "Thu, 17 Dec 2026 17:15 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+        "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
+      },
       {
         "title": "OSIRIS-APEX Sees Earth from a Distance",
         "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
@@ -73,13 +80,6 @@
         "pubDate": "Fri, 04 Dec 2026 17:21 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
         "summary": "The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026."
-      },
-      {
-        "title": "Astronaut Installs IROSA",
-        "link": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
-        "pubDate": "Thu, 03 Dec 2026 15:41 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
-        "summary": "In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW."
       }
     ],
     "earth": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Orcas spotted off Wales coast may have been lured by tuna",
+        "link": "https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales",
+        "pubDate": "Thu, 17 Dec 2026 17:25:29 GMT",
+        "image": "https://i.guim.co.uk/img/media/c1cc0b4eab11692cc058a64fea21c535ffdd1ca8/0_33_992_794/master/992.jpg?width=700&quality=85&auto=format&fit=max&s=91dd8b1a20b5ffb16e67a52f0158d660",
+        "summary": "Marine experts believe pod may have followed bluefin tuna from its home in Iberian waters Killer whales have been spotted off the coast of north Wales twice in the space of a week in “rare and exciting” sightings, a marine wildlife charity has said. Shaun Trenholme Williams, a fisher, filmed two orcas 16 nautical miles off Bardsey Island, at the tip of the Llŷn peninsula, on 4 December. On 11 December, another fisher, Arthur Jones, captured footage of five or six of the apex predators much closer to shore, near the town of Pwllheli. Continue reading..."
+      },
+      {
         "title": "Spare a thought for Britain’s songbirds as they fight to survive this winter",
         "link": "https://www.theguardian.com/news/2026/dec/17/britain-songbirds-at-risk-this-winter",
         "pubDate": "Thu, 17 Dec 2026 06:00:06 GMT",
@@ -291,16 +298,65 @@
         "pubDate": "Mon, 14 Dec 2026 06:00:24 GMT",
         "image": "https://i.guim.co.uk/img/media/2313922ced554e9eb26ef2997647f2a4966fc7df/307_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=62d7883d2da989567498f64091d571f9",
         "summary": "18 December 1926 : Late last night three taps sounded on the bathroom window as she had been wakened by my candlelight on the windowsill CORNWALL: Late last night three taps sounded on the bathroom window. Beelzebub, the raven, had been wakened by my candlelight from her sleep on the windowsill. She is a beautiful, wild-looking creature, very amusing, and not as yet too mischievous to be tolerable. We missed her yesterday, but found afterwards that when the gardener went off on his bicycle she followed him for several miles, even perching on his shoulder as he rode, till she met some native ravens and turned home after a brief encounter. Her spells of practice in talking are very funny. She will try the word “Now” over and over again in every tone of voice; a long, drawling, cockney “Naooow” is her favourite expression, used sometimes as if scolding, and sometimes as if to say, “Oh, no, you won’t catch me.” And then, after saying the word 20 times like this, she will suddenly bark out a ferocious “Now,” like an irate colonel. Continue reading..."
-      },
-      {
-        "title": "Country diary: A fleeting glimpse of an otter, just metres from our window | Susie White",
-        "link": "https://www.theguardian.com/environment/2026/dec/14/country-diary-a-fleeting-glimpse-of-an-otter-just-metres-from-our-window",
-        "pubDate": "Mon, 14 Dec 2026 05:30:24 GMT",
-        "image": "https://i.guim.co.uk/img/media/5237a199364eeb60c190fe0ac4be02213f2c47ab/251_0_2508_2006/master/2508.jpg?width=700&quality=85&auto=format&fit=max&s=6ee196618ce04266e57ea46f27d15fec",
-        "summary": "Allendale, Northumberland: There has been spraint on the rocks recently, and a tell-tale high whistle, but until now this special animal has been elusive /Living by a tributary, I’m aware of every change in level, aware too of the effect this has on wildlife. The sound of flow is always somewhere in my consciousness, a background alertness to small differences in pattern: a ruffling of smooth water, an interruption, a plop or a splashing of wings. The burn runs eight metres from our kitchen window. Spanned by a little bridge, it’s a place for wrens to hide their nests in leafy banks, for the dipper to dart just above the water’s surface. When in spate, it has an elemental drama as boulders thud and grind along the streambed. As autumn turns to winter, it’s the season for rain, when it’s possible for sea trout to migrate up the swell as they leap the rapids. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Nearly half of the world’s critical minerals agreements are secret",
+        "link": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+        "pubDate": "17 Dec 2026 19:14:48 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17190310/Screenshot-2026-12-17-at-1.02.17-PM-768x512.png",
+        "summary": "Competition over critical minerals is becoming a “central feature of international relations” where many agreements between countries aren’t public, and lack concrete environmental safeguards, says a new analysis by the U.K.-based International Institute for Environment and Development (IIED). According to the report, at least 114 agreements were signed between governments from August 2021 to July 2026 to control the supply chains of minerals like copper, cobalt and rare earths. As the race to develop artificial intelligence and advanced weapons systems picks up speed, securing these supply chains have become a national security priority for countries like the U.S. The pace of the scramble has accelerated since late 2025, with 17 agreements signed in February 2026 alone. The U.S. leads the world with 39 agreements, 33 of which were signed in the last two years, the report found. “The agreements themselves highlight a shift in policy thinking, towards a greater role for the state in economic relations,” report co-author Lorenzo Cotula told Mongabay by email. Many of the agreements are shrouded in secrecy, with only a little over half available to the public. Of the 60 that have been published, 31 were between large economies like the U.S., U.K., European Union, Canada and Australia. The remaining 29 were between one of those actors and a low- or middle-income country, such as Chile, Cambodia, Guinea and the Democratic Republic of Congo (DRC). The latter agreements are often lopsided in favor of the richer party, the analysis said. For example, the EU’s agreements…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
+        "link": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
+        "pubDate": "17 Dec 2026 19:04:43 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17172013/ELMS_-_Estoril_-_4_Horas_15540743839-768x512.jpg",
+        "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses, trucks, and other vehicles. The retreaded and used tire sector is vast. It accounted for almost $348 million worth of imports into the European Union in 2025, according to U.N. Comtrade data. Retreaded tires are older tires given new life, with new treads replacing just the part where worn wheels grip the road. Retreaded tires cost half the price or less of new ones, and are especially popular with bus and truck operators. Representatives from Tyres Europe, an industry association, have long contended that retreading tires has a much lower environmental impact than producing new tires. The trade group said the actual amount of new natural rubber that goes into retreaded tires is slight. A European Commission analysis supported the industry’s findings. One-fifth of a new tread — the strip of rubber that makes contact with the road — is made of natural rubber, according to an economic analysis released by the commission. The analysis is part of a staff working document, a report that provides details and data underpinning regulatory actions. Forest fragment amid rubber plantations in China. Image by Rhett Ayers Butler / Mongabay. Tyres Europe also said retreaded tires have another environmental benefit, pointing out that retreaded tires are important for extending the life…This article was originally published on Mongabay"
+      },
+      {
+        "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+        "link": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
+        "pubDate": "17 Dec 2026 18:31:10 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17182344/AP24107677450143-768x512.jpg",
+        "summary": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or forever chemicals. Exposure can increase the chances of cancer and immune disorders. A new investigation shows that federal officials have downplayed the risk to food, even after learning years ago that PFAS in sludge could get into milk and cattle. New testing commissioned by news organizations found concerning levels of PFAS in beef and eggs from sludge-fertilized farms. Federal agencies estimate 1% of U.S. farmland receives sludge annually and say broad testing rarely finds forever chemicals in food. By Dylan Jackson/ The Atlanta Journal-Constitution, Jason Dearen/ The Atlanta Journal-Constitution, Justin Price/ The Atlanta Journal-Constitution and Michael Phillis/ Associated Press Banner image: Dairy cows on Nov. 23, 2016. Image courtesy of Rich Pedroncelli, Associated PressThis article was originally published on Mongabay"
+      },
+      {
+        "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
+        "link": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
+        "pubDate": "17 Dec 2026 17:49:48 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16144423/Image-6-PHOTO-2026-08-11-14-19-24-768x512.jpg",
+        "summary": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme. Sino-Metals Leach Zambia, a subsidiary of state-owned China Nonferrous Metal Mining (Group) Co. Ltd. (CNMC), operates a large open-pit copper mine in Zambia’s Copperbelt province. The failure of the dam holding back mining waste, or tailings, on Feb. 18, 2025, is considered one of the worst mining-related ecological disasters in Zambia’s history. Residents of Kalusale, a community in the immediate vicinity of the mine’s tailings facilities, allege that the company and the Zambian government are using the resettlement scheme to squash a court case filed against Sino-Metals. When this Mongabay reporter visited the area in October, they were warned off by civil society activists, who cited the detention of other journalists by Sino Metal’s operatives and threats to residents speaking out against the company and government agencies involved in the response. “Sino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken the matter to court to sign a letter saying that they have withdrawn from the court issue, otherwise they won’t be taken to Mutenda,” a Kalusale resident told Mongabay in a phone call in late November, requesting anonymity because of fear of reprisal despite not being party to the court case. Mutenda is the site where affected residents are being…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
+        "link": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
+        "pubDate": "17 Dec 2026 17:40:03 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/10/29224057/National-Weighted-rarity-of-Imperiled-Species-768x512.jpg",
+        "summary": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them collectively to the most serious challenges facing the planet remains inadequate. We possess enormous amounts of information, but we often lack a shared understanding of what is happening. We have powerful tools, but we do not always have the cooperation, coordination, or willingness needed to act at the necessary scale. We can now observe the Earth with unprecedented clarity, integrate vast amounts of information, model complex systems, explore alternative futures, and share knowledge almost instantly. Yet despite all this progress, I am more concerned about the future of our planet than at any other time in my life. The natural systems on which all life depends are rapidly deteriorating. Climate instability, biodiversity loss, deforestation, water scarcity, soil degradation, pollution, and resource depletion affect every part of the world. Some ecosystems are being damaged faster than they can recover. Others may soon be gone entirely. The cumulative human footprint has reached a scale that threatens the resilience of the planet itself. Port of Rotterdam, The Netherlands. Image courtesy of Esri. This is not an abstract concern for me. I have spent much of my life observing, studying, mapping, and experiencing the extraordinary beauty and complexity of nature. At the same time, I have seen forests, rivers, habitats, species, and entire landscapes damaged or destroyed. These are not simply beautiful places being lost. They are living systems that support human…This article was originally published on Mongabay"
+      },
+      {
+        "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
+        "link": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
+        "pubDate": "17 Dec 2026 17:22:03 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17170243/Picture-1-718x512.png",
+        "summary": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is equipping young people and communities in the Niger Delta region in southern Nigeria with digital tools to document environmental harm, tell their stories and build evidence for accountability. On December 17, he was recognized as one of five laureates at the 2026 Young Activists Summit at the United Nations Palais des Nations in Geneva. The recognition, he says, is already making a difference. “One of the biggest things we want for the Niger Delta is greater visibility, and it’s already happening,” he told Mongabay. He hopes the summit will also connect Tech4Rural with partners who can help extend its work. Every year since 2019, the platform created by the Swiss non-profits, Platform D and InTent, along with the Office of the United Nations High Commissioner for Human Rights (OHCHR) has honored five laureates from across the globe. Christopher is the first Nigerian to receive this recognition. Jethro Christopher, second from right, and his Tech4Rural team teach community monitors how to use their CoMapeo app to report oil spills during a training session. Image courtesy of Padiowei Suofe John Eric. The 26-year-old grew up in the Niger Delta region. Oil pollution was part of the landscape, but nobody around him seemed perturbed. He, too, did not question it despite dealing with direct consequences. His family had returned to their hometown after his father lost his job in the city…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
+        "link": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
+        "pubDate": "17 Dec 2026 14:02:28 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/07/05122518/019_Yasuni_KB_web-768x512-1.jpg",
+        "summary": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and a calculated analysis of costs and benefits depending on how close an oil project is. The communities are among those which voted to keep the Ishpingo-Tambococha-Tiputini (ITT) oil project, also known as Block 43 (or 43-ITT), online, which a majority of Ecuadorians ultimately voted to close in a historic referendum on Aug. 20, 2023. Study author Julie Dayot, a postdoctoral research fellow at the University of Exeter Environment and Sustainability Institute and the Business School, told Mongabay that when she started her doctoral research in 2016, local residents depended heavily on the river and forest for their livelihoods. “Yet the river, their main source of water, was already polluted, partly as a result of decades of oil extraction further upstream,” she said. Trees along the Jatuncocha Lagoon, the largest lagoon in eastern Ecuador, in the Yasuni National Park. The Tambococha oil platforms lie behind the lagoon. Image by Kimberley Brown for Mongabay. In her study, acceptance also stems from inadequate public services, which have led residents to view the oil company as a provider of solutions to problems the state has failed to address adequately. The unequal distribution of the oil industry’s benefits, which are largely restricted to communities whose territories are directly crossed by oil infrastructure, despite the project’s impacts frequently extending to communities beyond these areas, has also…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Gonzalo Ortuño on the power of reporting from a place of indignation in Latin America",
+        "link": "https://news.mongabay.com/2026/12/gonzalo-ortuno-on-the-power-of-reporting-from-a-place-of-indignation-in-latin-america/",
+        "pubDate": "17 Dec 2026 12:53:59 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17124844/Entrevista-Gonzalo-Ortuno-2-768x512.jpg",
+        "summary": "For Gonzalo Ortuño, working from a place of indignation “gives meaning and purpose” to his reporting on the natural world. He shares that feeling with his colleagues at Mongabay Latam. “It’s like a little engine that helps our articles be authentic, rigorous, well-crafted, and consider the necessary voices,” he says. Those stakes are especially clear in his reporting on environmental defenders across Latin America, one of the deadliest regions in the world for those who challenge extractive industries and illicit operations. “Covering what they experience in terms of safety is essential. It has to be done, no matter what,” Ortuño says. “When people who are protecting territories and ecosystems are murdered, you realize how important it is.” Ortuño sees common threads in the pressures facing nature across Latin America. “In Mexico, agribusiness, livestock farming, and illicit economies put very important ecosystems at risk,” he says. “At the same time, this is happening in the Amazon.” For him, this reporting helps Mongabay readers understand the lived experiences behind these conflicts. “Sharing those stories helps bring the reader closer to those who live them,” he says. As a contributing editor for Mongabay’s Spanish-language bureau, Ortuño covers the natural world from several angles, including oceans and even academic literature on newly described or threatened species. He’s particularly energized by Mongabay Latam’s commitment to solutions journalism, which focuses on how people are overcoming environmental challenges. “When you produce a story, or read or listen to a Mongabay colleague who works on local solutions, you…This article was originally published on Mongabay"
+      },
       {
         "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
         "link": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
@@ -314,62 +370,6 @@
         "pubDate": "17 Dec 2026 03:30:52 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-768x512.jpg",
         "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research from Malaysian Borneo suggests these contrasting approaches can have markedly different outcomes for the recovery of bird communities within these forests. The findings suggest that natural regeneration combined with protection of forests from further degradation is much more successful than active restoration when it comes to bird diversity. “Biodiversity can quickly bounce back without out help, especially in forests that have lots of remaining tree cover, such as logged forests,” lead author Gianluca Cerullo, a postdoctoral researcher at the University of Cambridge in the U.K., told Mongabay in an interview. “Conserving what remains and allowing it to recover naturally has substantially higher biodiversity benefits than restoration.” A scarlet-rumped trogon (left) and a Malaysian blue flycatcher, both near threatened species in the study area. Images courtesy of Daniel Field. Long-lasting ecological legacy The study, published in the Journal of Applied Ecology, examined the INFAPRO Rainforest Rehabilitation Project, a 25,000-hectare (61,800-acre) forest rehabilitation initiative in Sabah state. The initiative began 34 years ago with the active restoration of selectively logged areas through native tree planting and cutting back of woody vines known as lianas. Even 50 years after logging had stopped, bird communities in actively restored patches of degraded forest remained severely depleted, according…This article was originally published on Mongabay"
-      },
-      {
-        "title": "The year in rainforests 2026",
-        "link": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
-        "pubDate": "17 Dec 2026 03:07:19 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17030621/colombia_260722092819_0180z-768x512.jpg",
-        "summary": "By one measure, 2026 brought some welcome news about the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tropical primary forest fell by more than a third. Much of the improvement was attributable to a handful of countries and the abatement of the exceptional fires that swept through the Amazon in 2024. Had governments made sufficient progress each year toward the goal they set in Glasgow in 2021 of halting deforestation by 2030, another 10.7 million hectares of forest would still be standing. Here are some other major tropical forest storylines from 2026. Previous year-in-reviews: 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | The 2010s | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 | 2011 | 2009 Brazilian Amazon deforestation falls to its lowest level on record In October, Brazil reported that deforestation in its portion of the Amazon – Earth’s largest rainforest – had fallen to the lowest level since annual record-keeping began in 1988. According to data from Brazil’s National Space Research Institute (INPE), forest clearing over the 12 months ended July 31, 2026, amounted to 3,335 square kilometers (1,288 square miles), an area smaller than the Spanish island of Mallorca. That was 42% below the previous year’s figure. Annual deforestation in the Brazilian Amazon, 1988-2026, according to…This article was originally published on Mongabay"
-      },
-      {
-        "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
-        "link": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
-        "pubDate": "16 Dec 2026 23:40:41 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16230556/l.-38827990125_857b7eb23f_o-1-768x512.jpg",
-        "summary": "A planned U.S. government lease sale to auction off rights to seabed resources in the waters surrounding the Commonwealth of the Northern Mariana Islands (CNMI) will not go ahead today, an official told Mongabay. In August, the newly established Marine Minerals Administration (MMA), an agency in the U.S. Department of the Interior, issued a notice proposing a lease sale of the outer continental shelf of the CNMI, a U.S. territory, on Dec. 16, 2026. However, the agency failed to publish a final leasing notice 30 days before the proposed date as required by U.S. federal law. The lease sale would have targeted two huge strips of the seabed in U.S. federal waters in the northwestern Pacific Ocean, amounting to 27 million hectares (67 million acres). The lease areas flank the CNMI on the east and west, and also abut the waters surrounding Guam, another U.S. territory. The lease area to the east of the CNMI is also adjacent to the Mariana Trench Marine National Monument, a marine protected area that harbors deep-sea ecosystems including seamounts, hydrothermal vents and abyssal plains. Deep-sea mining companies are eager to extract minerals from such environments, arguing that they are needed for emerging technologies and national security. Critics, however, warn that deep-sea mining could not only damage marine ecosystems and biodiversity but also adversely affect local communities and threaten cultural heritage. A squid in the deep waters near the Mariana Trench in the northwestern Pacific. Image by NOAA/OAR/OER, 2016 Deepwater Exploration of the Marianas, Leg…This article was originally published on Mongabay"
-      },
-      {
-        "title": "How a one-man motorcycle ambulance helps save Karachi wildlife & strays: Interview with Syed Faisal",
-        "link": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
-        "pubDate": "16 Dec 2026 23:30:15 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11162830/Syed-Faisal-holds-a-rescued-dog-in-Karachi.-Photo-courtesy-of-Syed-Faisal-_-One-Man-Ambulance-768x512.jpeg",
-        "summary": "On a busy street in Karachi, the capital of Pakistan’s Sindh province, a stray cat darted into traffic and was struck by a passing vehicle. As cars sped past, the animal lay on the road, writhing in pain and gasping for breath. In the coastal megacity of more than 20 million people, municipal services focus almost exclusively on human emergencies. Dedicated wildlife rehabilitation facilities are nonexistent and an injured street animal or wild bird rarely survives the wait for official help. Watching from his motorcycle, Karachi resident, Syed Faisal, didn’t wait. He pulled over, lifted the dying cat into his arms, and raced through traffic to the nearest veterinarian. That split-second decision in 2019 sparked a solo mission. Faisal, a pet food supplier based in Karachi’s Scheme 33 neighborhood, outfitted his motorcycle with a pet carrier and basic medical supplies. This turned into the “One Man Ambulance.” Operating 24/7, he has since rescued more than 500 injured animals, ranging from hit-and-run strays to eagles, owls, snakes, and mongooses, while repurposing leftover food from wedding halls and butcher shops to feed hungry animals across the city. In an interview with Mongabay, Faisal recounts the moment that changed his life, the growing toll of kite strings and power lines on Karachi’s urban wildlife, how climate extremes worsen animal injuries, and why neighborhood-level “master cages” could transform urban rescue in Pakistan. The following interview has been translated from Urdu and lightly edited for length and clarity. Mongabay: Tell us a bit about yourself.…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
-        "link": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
-        "pubDate": "16 Dec 2026 22:22:26 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16173631/01-Banner-waterway-Amazon-Copia-768x512.jpg",
-        "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali (FECONBU), after learning that the Peruvian government had revived a controversial river navigation project in the Peruvian Amazon. The project, formerly known as the Amazon Waterway, is now called the Amazon Navigation Channel. It seeks to connect Brazil with Peruvian ports, primarily for commercial trade, and open routes to Asia. According to the Brazilian government, shipping exports to China from the Peruvian port of Chancay would shorten the voyage by 6,926 kilometers (4,300 miles) compared with the current Panama Canal route. Macedo leads a federation of 27 Indigenous communities from the Shipibo-Konibo, Asháninka, Yine and Cocama peoples along the Lower Ucayali River in eastern Peru. He first learned of the waterway plan from Mongabay, he said. In an interview, he questioned why Peruvian authorities had not informed Indigenous communities before rebooting the project, nor disclosed the changes planned for this new version. Beyond a handful of official press releases and brief mentions in national media, the government has released little public information about it. The Amazon Waterway was originally conceived as a public-private partnership (PPP) that, through dredging, would keep 2,687 km (1,670 mi) of the Amazon, Marañón, Huallaga and Ucayali rivers open to year-round navigation. The concession was awarded in 2017, but it was canceled a few…This article was originally published on Mongabay"
-      },
-      {
-        "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
-        "link": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
-        "pubDate": "16 Dec 2026 19:25:11 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/12/28170957/Raoni-presidindo-os-debates-768x512.jpg",
-        "summary": "Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu River Basin in the 1950s, the Kayapó Indigenous leader had been a continuous advocate of Indigenous land rights and biodiversity conservation. Throughout his life, he waged many struggles against extractive projects, presidents, roads and policies he saw as threatening his people, his neighbors and those around the world. On the day of his funeral, December 16, Mongabay compiled more than a dozen quotes by Chief Raoni himself, gathered from speeches, press statements and interviews he gave over the last four decades of his life. Raoni’s testimony before Brazil’s Sub-commission on Nationality, Sovereignty and International Relations in 1987, whose job it was to draft language for the country’s 1988 constitution: Our Indigenous people are not animals. You are not animals either. We have faces, just the same as you. We have tongues, we have ears, we have eyes, we have feet, just like you. I am always seeing that your people, the police and soldiers, are interfering in the territory of my people. They want to kill, shoot and destroy us. Why? We are not animals. Is the police going to kill my people, roast them and eat them with flour? We do not think this is right. I do not think this is right … Your people have to respect my people … All the land of my people is occupied.…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
-        "link": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
-        "pubDate": "16 Dec 2026 17:38:22 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15144939/2.-Cervus_elaphus_Luc_Viatour_2-e1797346302688-768x512.jpg",
-        "summary": "CAMPOROSSO, Italy — Red deer roared through the night in Val Bartolo, an Alpine valley high above the village of Camporosso in northeastern Italy’s Val Canale. At least five or six stags called across the valley toward females in the meadow: It was the autumn rut. Their guttural bellows carried through the darkness as branches cracked beneath their bulk. These performers of one of the oldest mating dramas in the forest are also the largest deer in the region, related to the North American elk. By day, a small herd of nine cattle grazed on alpine meadows nearby, among them a mother with a calf born this year. Salamanders turned up along a cottage foundation. Rare Eurasian lynx and alpine chamois, a goat-sized antelope native to the European mountains, travel the crags above. The lynx are few. Of roughly 250 in the Alps, only a handful live in Italy. Come spring, capercaillie, a turkey-sized grouse, gather at dawn in the surrounding woods to display, and Tengmalm’s owls raise their young in holes left behind by black woodpeckers. Farther down, trout run in a stream blocked by a 2.5-meter-tall (8-foot) dam that may prevent them from reaching upstream spawning grounds. The valley is also gray wolf country. One night last April, a local landowner heard wolves attacking deer. He found the kill the following morning, along with the remains of an unlucky fox. Eurasian brown bears use the surrounding mountains too, as the colder months approach. Italy’s Val Canale valley shelters…This article was originally published on Mongabay"
-      },
-      {
-        "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
-        "link": "https://news.mongabay.com/short-article/2026/12/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
-        "pubDate": "16 Dec 2026 17:23:13 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16171937/AP26348794392801-768x512.jpg",
-        "summary": "In Southern California’s arid Mojave Desert, a controversial groundwater pumping project finds new momentum. For decades, Cadiz Inc. has been trying to pump and export groundwater from a desert aquifer, saying it would provide a reliable water source to underserved communities on the front lines of climate change and claiming it is a solution to the Colorado River crisis. But various groups say it would drain more water than it can naturally replenish and dry up rare desert springs sacred to local tribes and relied upon by wildlife. In July, the company secured a permit from the Bureau of Land Management to use a former oil pipeline to move water, but the project still faces obstacles. By Dorany Pineda, Associated Press Banner image: A car drives across Joshua Tree National Park in California, May 19, 2020. Image courtesy of Jae C. Hong, Associated PressThis article was originally published on Mongabay"
-      },
-      {
-        "title": "To protect vulnerable wildlife during El Niño, ecologists must think like weather forecasters (commentary)",
-        "link": "https://news.mongabay.com/2026/12/to-protect-vulnerable-wildlife-during-el-nino-ecologists-must-think-like-weather-forecasters-commentary/",
-        "pubDate": "16 Dec 2026 17:09:48 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16164324/mantled-howler-monkeys-768x512.png",
-        "summary": "Two years ago, mantled howler monkeys began to drop from the trees in the Mexican state of Tabasco. Temperatures soared above 40° Celsius (104° Fahrenheit) for days as El Niño scorched the region. Infant monkeys clung to their dead mothers, gazing up with shiny-black, saucer-shaped eyes. Volunteers cradled the orphan monkeys, letting them sip water from little plastic cups. Local people formed water brigades to hoist buckets to sick individuals still clinging to the trees. While their efforts saved some lives, one-third of the monkeys perished. Now, as El Niño reappears and temperatures spike again, the scientific community must learn not just how to predict extreme weather, but how to predict which species and ecosystems are most at risk. Climate change threatens millions of species worldwide. Most predictions assume that temperatures will rise incrementally over many decades with threats worsening over time. However, heat waves and other weather extremes are deadly for many species today. These extremes can transport us from 2026 to the weather expected in 2100, if only briefly. To protect vulnerable species, we need to foresee these immediate threats. Extreme weather might not be preventable, but its impacts can be. As Niels Bohr said, “prediction is very difficult, especially about the future.” That may be even more true for biodiversity than for Bohr’s electrons. Forecasting climate impacts on biodiversity requires us to understand how millions of different species respond and adapt to local conditions. At least electrons behave the same way anywhere in the universe, but the…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
+      },
+      {
         "title": "Why it matters that 2026 will become UK's warmest year on record",
         "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Thu, 17 Dec 2026 11:41:37 GMT",
@@ -486,29 +493,29 @@
         "pubDate": "Wed, 16 Dec 2026 16:45:38 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
         "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie."
-      },
-      {
-        "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-        "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 16 Dec 2026 06:21:05 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-        "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "England's esports team crowned champions of Europe",
-        "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 12:38:36 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c26/live/bb1e5320-fa15-11f1-a427-531c3da5830f.jpg",
-        "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 17 Dec 2026 19:29:17 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+        "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\"."
       },
       {
         "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
         "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 12:29:05 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+        "pubDate": "Thu, 17 Dec 2026 14:03:48 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
         "summary": "The social media platform said it strongly disagreed with the decision and would be appealing."
+      },
+      {
+        "title": "England's esports team crowned champions of Europe",
+        "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 17 Dec 2026 13:05:17 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
+        "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
       },
       {
         "title": "A company has been hacked and my data has been stolen - what should I do?",
@@ -523,50 +530,43 @@
         "pubDate": "Thu, 17 Dec 2026 03:28:01 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
         "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
-      },
-      {
-        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 02:23:09 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-        "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
       }
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "NASA telescope discovers a record-breaking pair of black holes in the early universe",
-        "link": "https://www.livescience.com/space/black-holes/nasa-telescope-discovers-a-record-breaking-pair-of-black-holes-in-the-early-universe",
-        "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/hM8JcRXYrycENPTHQzHL8L-1920-80.jpg",
-        "summary": "Astronomers have confirmed a record-breaking pair of supermassive black holes in the ancient universe, separated by the shortest distance ever seen in a black hole pair in such an early epoch."
+        "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
+        "link": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
+        "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/MNAzJP8tUAmX5J5kYZre73-1920-80.png",
+        "summary": "The first groups of ancient humans that migrated out of Africa — before 80,000 years ago — ended up as failed explorers, likely because of a worsening climate, a new study finds."
       },
       {
-        "title": "Possible Viking ship buried beneath a Cuban beach could rewrite history",
-        "link": "https://www.livescience.com/archaeology/vikings/possible-viking-ship-buried-beneath-a-cuban-beach-could-rewrite-history",
-        "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/YwoB7heMhGuLW99VNBEyoP-1920-80.jpg",
-        "summary": "A shipwreck possibly buried beneath a beach in Cuba could rewrite the history of early European voyages to the Americas. The wreck was spotted during drainage work near Havana in the 1950s before being reburied and lost again, but a fragment of what may be its wood indicates it may have been a Viking ship."
+        "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
+        "link": "https://www.livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
+        "pubDate": "Thu, 17 Dec 2026 18:54:19 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/FKKAPs9vkJXSorQfHJdcbn-1920-80.jpg",
+        "summary": "A proposed giant \"ghost particle\" observatory is one step closer to being built deep beneath the ice at the South Pole thanks to a new grant."
       },
       {
-        "title": "Ancient cave bear graveyard uncovered in the Alps could reveal lost ice-age ecosystem",
-        "link": "https://www.livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem",
-        "pubDate": "Thu, 17 Dec 2026 10:17:27 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/s3UoF87XWqU6NZ8oaivCjm-1920-80.jpg",
-        "summary": "A cave that was recently discovered high in the Italian Alps contains hundreds of bones of ice-age cave bears, researchers report. The cave could hold clues to a much wider prehistoric world, potentially revealing the remains of other extinct animals, including cave lions, according to the scientists at the Italian province of Bolzano's Office of Archaeology."
+        "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
+        "link": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
+        "pubDate": "Thu, 17 Dec 2026 17:07:04 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/LnQwKGuqBAqMfw9mJkfU7g-1920-80.jpg",
+        "summary": "A fusion energy company in China claims to have set a new world record for how long a superhot fusion plasma can be stably maintained — potentially inching the world closer to gaining a near limitless source of clean energy."
       },
       {
-        "title": "57,000-year-old cut marks on Neanderthal bones reflect something far more complex than cannibalism, study suggests",
-        "link": "https://www.livescience.com/archaeology/neanderthals/57-000-year-old-cut-marks-on-neanderthal-bones-reflect-something-far-more-complex-than-cannibalism-study-suggests",
-        "pubDate": "Wed, 16 Dec 2026 19:50:39 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/AqMR6jiFXTotFKWEgFNy3i-1920-80.png",
-        "summary": "At a 57,000-year-old reindeer hunting camp in France, archaeologists found hundreds of broken animal bones with cut marks made by Neanderthals . But the Neanderthal bones discovered at the site also had cut marks, leading to accusations of cannibalism. Now, researchers suggest that these charges against the Neanderthals were made too hastily and that the cut marks may be evidence of complex ritual treatment of the dead."
+        "title": "We've cracked the physics of flying cars — so why haven't they taken off?",
+        "link": "https://www.livescience.com/technology/weve-cracked-the-physics-of-flying-cars-so-why-havent-they-taken-off",
+        "pubDate": "Thu, 17 Dec 2026 17:03:02 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/gATMkFZN3BsbmmKLrRHye8-1920-80.jpg",
+        "summary": "Inventors have been trying to get cars off the ground since 1894, when Hiram Maxim used steam to briefly propel a railcar into the air . And vertical takeoff cars have been around — at least in prototype form — for decades. The Federal Aviation Administration (FAA) has even certified one, though development stopped soon after ."
       },
       {
-        "title": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
-        "link": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave",
-        "pubDate": "Wed, 16 Dec 2026 17:39:56 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/UXnc8Se2XRommWKDo2XuFP-1920-80.jpg",
-        "summary": "An El Niño-fueled heat wave off California is disrupting marine ecosystems and causing a temporary rise in sea levels, increasing the risk of coastal flooding."
+        "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
+        "link": "https://www.livescience.com/physics-mathematics/what-if-the-fundamental-constants-of-the-universe-arent-constant-nuclear-clocks-could-detect-tiny-changes-set-to-unravel-reality",
+        "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/wBS4nb4zP2HzBMBzyWamfg-1920-80.jpg",
+        "summary": "Every second, the universe is expanding. The distances between galaxies are stretching, accelerating outward through space as time marches on. Yet the fundamental constants that govern the universe appear to have remained the same since its inception."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -606,78 +606,41 @@
         "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or, do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the tradeoff between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
       }
     ],
-    "https://www.therobotreport.com/feed/": [
-      {
-        "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-        "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-        "pubDate": "Wed, 16 Dec 2026 23:35:43 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1024x393.png",
-        "summary": "Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The company said it expects total expenses of $183 million in 2026, with “negligible” revenue."
-      },
-      {
-        "title": "The best of times, the worst of times: robotics investing in 2026",
-        "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-        "pubDate": "Wed, 16 Dec 2026 20:37:46 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/best-of-time-figure-1.jpg",
-        "summary": "This article builds on F-Prime’s State of Robotics 2026 presentation, delivered at Robobusiness 2026 ."
-      },
-      {
-        "title": "Human delivery drivers are showing Spot the way",
-        "link": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
-        "pubDate": "Tue, 15 Dec 2026 21:08:36 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/last-mile-delivery-loading-1024x722.jpg",
-        "summary": "Boston Dynamics today announced a partnership with Veho to test its Spot quadruped for last-mile delivery. A pilot is currently underway in Boston neighborhoods."
-      },
-      {
-        "title": "ABB wants AI developers to put its robots to work",
-        "link": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
-        "pubDate": "Tue, 15 Dec 2026 17:51:13 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/RobotDriver-VI-1024x683.jpg",
-        "summary": "ABB Robotics is making it easier for AI developers to get their hands dirty with industrial robots. ABB Robotics today introduced OmniCore RobotDriver, a software library that enables developers to control its industrial robots and collaborative robots using some of the newer programming tools in robotics."
-      },
-      {
-        "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
-        "link": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
-        "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
-        "image": "",
-        "summary": "Anyware Robotics and Saddle Creek Logistics Services are expanding automation at Saddle Creek’s Modesto, Calif., facility. Two Pixmo mobile manipulators are now performing double duty, unloading cases from trailers and containers and stacking them on pallets for storage."
-      }
-    ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
-        "link": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
-        "pubDate": "Wed, 16 Dec 2026 22:01:01 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/G7e1X3cBYeqgFzh_NBdpPpEytw8=/420x240/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/16/b216c5d9-f42b-41f8-9139-719e5e32c72b/m1.jfif",
-        "summary": "The trove was acquired by the Lyme Regis Museum and four partner institutions. It includes a partial skeleton of an ichthyosaur with a pterosaur inside its stomach, the skull of a juvenile plesiosaur and other rare finds from 200 million years ago"
+        "title": "The Euro Is Getting a Makeover. Soaring Birds and Winding Waterways Will Grace Europe's Redesigned Banknotes After a Years-Long Contest",
+        "link": "https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/",
+        "pubDate": "Thu, 17 Dec 2026 18:13:38 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/Xatj_JNA0uKZsffwze8h1V4j8E8=/420x240/filters:focal(4021x2681:4022x2682)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9c/30/9c30b332-f843-42b5-a22f-c964496a3f35/20261214_banknotes-design-reveal_dsc_8962.jpg",
+        "summary": "The new designs, which also highlight the buildings of six key European institutions on the reverse, were overwhelming favorites in public votes. They will enter circulation in the early 2030s"
       },
       {
-        "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
-        "link": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
-        "pubDate": "Wed, 16 Dec 2026 20:39:12 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/BoqGp0W_4mDPo9oHT2EToRnSjZE=/420x240/filters:focal(3000x2014:3001x2015)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e7/19/e719bbb7-8346-4244-ba64-9a09d13479db/fraud-data.jpg",
-        "summary": "As the scientific community argues over the ethics of this whistleblowing approach, a researcher who shared the 2024 Nobel Prize in Chemistry is now scrambling to understand how randomly generated measurements ended up in his recent paper"
+        "title": "The FDA Approved a Controversial Blood Test Said to Detect More Than 50 Types of Cancer. Is It Actually Beneficial?",
+        "link": "https://www.smithsonianmag.com/smart-news/the-fda-approved-a-controversial-blood-test-said-to-detect-more-than-50-types-of-cancer-is-it-actually-beneficial-180990065/",
+        "pubDate": "Thu, 17 Dec 2026 17:27:45 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/hKiWk5i6HofaKE2ytE6giBYDIOE=/420x240/filters:focal(4752x3168:4753x3169)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/c9/ccc9f1bc-dd16-493c-bba3-e69d3ec48db7/grail-october-2026_mcdt-13-1.jpg",
+        "summary": "While proponents of the analysis say it can improve diagnosis of cancers that aren't regularly screened for, others worry that negative results could give patients a false sense of security, and positive results could lead to unnecessary additional testing and stress"
       },
       {
-        "title": "For Centuries, a 'Ghost Inscription' at the Roman Colosseum Has Puzzled Historians. New Research Is Shedding Light on Its Lost Message",
-        "link": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
-        "pubDate": "Wed, 16 Dec 2026 20:05:59 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/Ans2tVVERLMSPrD75tW2mkLopX8=/420x240/filters:focal(1229x925:1230x926)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/09/b4098aa0-e931-43e2-9d45-efadfc2731cb/urn_cambridgeorg_id_binary_20261127074221961-0588_s1047759426100981_s1047759426100981_fig2.png",
-        "summary": "Using laser technology, researchers hypothesize that the message honored Domitian, an emperor whose reign of terror culminated in his assassination in 96 C.E. and erasure from public monuments"
+        "title": "A Teensy, Furry Shrew That Weighs Less Than a Dime Is the United States' First Brand-New Land Mammal Species in 88 Years",
+        "link": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+        "pubDate": "Thu, 17 Dec 2026 16:23:21 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/KgAScyo6wojxsxl7YOMASECPdF8=/420x240/filters:focal(750x429:751x430)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d8/e0/d8e0659c-7218-44f2-9f66-33431a12dee1/shrew.png",
+        "summary": "The fuzzy creatures were discovered living high in the San Juan Mountains of Colorado. Their name means \"tiny\" in the language spoken by the Ute, an Indigenous people in the state"
       },
       {
-        "title": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
-        "link": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
-        "pubDate": "Wed, 16 Dec 2026 19:15:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/pmZF0PVeA3L6O2gcLHxhAFksnxc=/420x240/filters:focal(2860x1907:2861x1908)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a5/d9/a5d93106-1ea7-480b-86d9-46b15bdda8fb/anglerfish.jpg",
-        "summary": "The video of a female humpback anglerfish, also called a black seadevil, demonstrates that the predators use a technique known as \"gape-and-suck,\" in which they open their mouths wide to create negative pressure that pulls prey in"
+        "title": "The Smithsonian Institution Has Announced Its Next Acting Secretary. Christopher U. Browne, Director of the Air and Space Museum, Will Succeed Lonnie G. Bunch III",
+        "link": "https://www.smithsonianmag.com/smithsonian-institution/the-smithsonian-institution-has-announced-its-next-acting-secretary-christopher-u-browne-director-of-the-air-and-space-museum-will-succeed-lonnie-g-bunch-iii-180990070/",
+        "pubDate": "Thu, 17 Dec 2026 15:49:54 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/TYe3AVycW0lmRWxSMt7F1yeknho=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/bf/27/bf27d91f-b327-45d8-b967-eb134bc91d95/chris-browne.png",
+        "summary": "Browne, who joined the Smithsonian in 2017, will lead the Institution while the Board of Regents searches for Bunch's successor"
       },
       {
-        "title": "Here's How This 'Immortal' Jellyfish Can Revert to a Younger Form, Theoretically Allowing It to Live Forever",
-        "link": "https://www.smithsonianmag.com/smart-news/heres-how-this-immortal-jellyfish-can-revert-to-a-younger-form-theoretically-allowing-it-to-live-forever-180990059/",
-        "pubDate": "Wed, 16 Dec 2026 18:05:47 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/QvrNFTcKRZkAtqDFFcfuOv3BznU=/420x240/filters:focal(4334x2890:4335x2891)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/33/93/33936a1b-450d-4f08-a4d6-c01e9486af15/immortal-jelly.jpg",
-        "summary": "Turritopsis dohrnii is smaller than your pinky fingernail, but it might hold the secrets to longevity. New research suggests the unusual creature can start its life over thanks to a few genetic quirks"
+        "title": "A 1,000-Year-Old Sword With a Typo Was Probably a Cheap Knockoff of a Prized Viking Age Blade",
+        "link": "https://www.smithsonianmag.com/smart-news/a-1000-year-old-sword-with-a-typo-was-probably-a-cheap-knockoff-of-a-prize-viking-age-blade-180990067/",
+        "pubDate": "Thu, 17 Dec 2026 13:20:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/uct7-MyCs0roooFbbdIxkBJFXOY=/420x240/filters:focal(600x377:601x378)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c4/32/c43253df-d666-44a8-bb63-2a7600c25efe/drupal_miekkaennallistuscreditmikkomoilanenjpg.webp",
+        "summary": "A misspelling on a sword discovered in Finland tipped off archaeologists to a possible ancient forgery. An analysis of the weapon's metal composition bolstered that hypothesis"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
@@ -714,7 +677,7 @@
         "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
         "pubDate": "Mon, 07 Dec 2026 15:30:54 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
-        "summary": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare."
+        "summary": "I ’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare."
       }
     ]
   }
