@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T00:18:19.796628+00:00",
+  "updatedAt": "2026-12-18T09:16:48.585241+00:00",
   "hero": {
     "apod": {
-      "title": "Geminids Between Winter Walnut Trees",
-      "date": "2026-12-17",
-      "explanation": "Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere ‘s winter . If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins , or you might look out for one of the next opportunities . Unusually for meteor showers , the Geminids are caused by dust grains from an asteroid , not by a comet . Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results . Gallery: Geminids Meteor Shower of 2026",
+      "title": "Candidate GRB Lens Pair",
+      "date": "2026-12-18",
+      "explanation": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA ‘s Fermi detected a gamma-ray burst (GRB) — which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA’s Fermi and Swift missions detected four GRB s — again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato — who found the pair using AI — is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed . If so, this would be the first clear case for the gravitational lensing of GRBs , although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -84,6 +84,13 @@
     ],
     "earth": [
       {
+        "title": "A Gold View of the Blue Planet",
+        "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+        "pubDate": "Fri, 18 Dec 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
+        "summary": "Science Earth Observatory A Gold View of the Blue Planet Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search A camera system on ESCAPADE’s Gold spacecraft took this visible-light image of Earth from about 38,500 miles (62,000 kilometers) away on November 9, 2026. NASA/UC Berkeley/Northern Arizona University/Lucint In September 2027, two identical fridge-sized spacecraft, Blue and Gold, will settle into orbit around the Red Planet , where they will study how space weather affects Mars’ unique hybrid magnetosphere ."
+      },
+      {
         "title": "Terra’s Parting Shot",
         "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
         "pubDate": "Thu, 17 Dec 2026 05:00:00 +0000",
@@ -145,13 +152,6 @@
         "pubDate": "Wed, 09 Dec 2026 17:28:00 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png?w=1536&h=900&fit=clip",
         "summary": "Science Photojournal NASA’s Europa Clipper… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s Europa Clipper Captures Earth in Infrared During Flyby"
-      },
-      {
-        "title": "Hunting for Hidden Fires in the Amazon",
-        "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-        "pubDate": "Wed, 09 Dec 2026 05:01:00 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg",
-        "summary": "Science Earth Observatory Hunting for Hidden Fires in… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search October 7, 2026 October 23, 2026 Fires spread rapidly southeast of Santarém, Brazil, between October 7, 2026 (left) and October 23, 2026 (right), as seen in these false-color images captured by the OLI (Operational Land Imager) on Landsat 9. Recently burned areas appear dark brown, forest is green, and cleared pastured and farmland not recently burned are light brown. Active fires appear orange. NASA Earth Observatory images by Lauren Dauphin. NASA Earth Observatory / Lauren Dauphin Fires spread rapidly southeast of Santarém, Brazil, between October 7, 2026 (left) and October 23, 2026 (right), as seen in these false-color images captured by the OLI (Operational Land Imager) on Landsat 9. Recently burned areas appear dark brown, forest is green, and cleared pastured and farmland not recently burned are light brown. Active fires appear orange. NASA Earth Observatory images by Lauren Dauphin. NASA Earth Observatory / Lauren Dauphin October 7, 2026 October 23, 2026 Fires spread rapidly southeast of Santarém, Brazil, between October 7, 2026 (left) and October 23, 2026 (right), as seen in these false-color images captured by the OLI (Operational Land Imager) on Landsat 9. Recently burned areas appear dark brown, forest is green, and cleared pastured and farmland not recently burned are light brown. Active fires appear orange. NASA Earth Observatory images by Lauren Dauphin. NASA Earth Observatory / Lauren Dauphin Fires spread rapidly southeast of Santarém, Brazil, between October 7, 2026 (left) and October 23, 2026 (right), as seen in these false-color images captured by the OLI (Operational Land Imager) on Landsat 9. Recently burned areas appear dark brown, forest is green, and cleared pastured and farmland not recently burned are light brown. Active fires appear orange. NASA Earth Observatory images by Lauren Dauphin. NASA Earth Observatory / Lauren Dauphin October 7, 2026 October 23, 2026 Curtain Toggle 2-Up Image Details Fires spread rapidly southeast of Santarém, Brazil, between October 7, 2026 (left) and October 23, 2026 (right), as seen in these false-color images captured by the OLI (Operational Land Imager) on Landsat 9 . Recently burned areas appear dark brown, forest is green, and cleared pastured and farmland not recently burned are light brown. The infrared signature of fires appears orange. NASA Earth Observatory images by Lauren Dauphin."
       }
     ],
     "astronomy": [
@@ -230,6 +230,27 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+        "pubDate": "Fri, 18 Dec 2026 06:00:03 GMT",
+        "image": "https://i.guim.co.uk/img/media/ca2bdd34d7f503cfa4a5cf1967fec2ef011dec4a/92_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=5d1adff24779795ba02af23b8d39bacc",
+        "summary": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland after being given land valued at £40m by a billionaire financier. The Scottish Wildlife Trust has been given three mountainous estates near Ullapool in the north-west Highlands by Alex Gerko, a naturalised Russian-born billionaire who has been named as one of the UK’s highest taxpayers. Continue reading..."
+      },
+      {
+        "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+        "pubDate": "Fri, 18 Dec 2026 05:48:48 GMT",
+        "image": "https://i.guim.co.uk/img/media/cdc83518cc2a46ac0c4478c321469b6797059cbb/526_0_5256_4207/master/5256.jpg?width=700&quality=85&auto=format&fit=max&s=6c9b30a9743121c41bf61dc59290cbda",
+        "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , free app or daily news podcast Conservationists have accused the South Australian government of “significantly increasing” the chance of extinction for two native birds after it amended environment regulations to permit clearing for a rocket launch facility on the Eyre peninsula. The South Australian government said first works for the controversial “orbital launch complex” at Whalers Way would begin in 2027. Continue reading..."
+      },
+      {
+        "title": "Country diary: Meet Chequer, the jackdaw who’s become part of the family | Michael White",
+        "link": "https://www.theguardian.com/environment/2026/dec/18/country-diary-meet-chequer-the-jackdaw-whos-become-part-of-the-family",
+        "pubDate": "Fri, 18 Dec 2026 05:30:01 GMT",
+        "image": "https://i.guim.co.uk/img/media/580afa08e6b70e898b815db3107c72d6c8da1764/120_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=34143f9259f89a49b528fa0c5695a629",
+        "summary": "Cranbrook, Kent: Hand-reared as a chick, now semi-wild, he flies free all day with his fellow birds, returning to make sure he’s not forgotten A bright morning; the frigid air feels smooth on the cheek and coarse in the throat. The muddy puddles of the yard are fringed with icy teeth and, beyond the gate, geese chide a young lab, their utterances visible as jets of condensing vapour. There comes a whirl of black feathers, and a jackdaw lands on my shoulder as lightly as a fallen oak leaf. This is Chequer, protagonist in a country tale of rescue, love, betrayal and revenge. Continue reading..."
+      },
+      {
         "title": "Orcas spotted off Wales coast may have been lured by tuna",
         "link": "https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales",
         "pubDate": "Thu, 17 Dec 2026 17:25:29 GMT",
@@ -277,30 +298,51 @@
         "pubDate": "Wed, 16 Dec 2026 00:18:40 GMT",
         "image": "https://i.guim.co.uk/img/media/3f57ab3ea08d51dfb956d921984e8fd2361fda7f/341_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=4228a7d05d33f87b727a0dc9ea59aa82",
         "summary": "Rise in bear encounters pushes some villages to rethink their relationship with the animals – serving up the meat in broths, skewers and stew As the sunlight pokes through the towering beech trees, Eigo Mori and Haruki Nagai pause in front of a tiny shrine, bow their heads and clasp their hands in silent prayer, before taking gulps of cool water from a stream. They are in the Shirakami-Sanchi forest, in the north of Japan’s main island of Honshu. The licensed hunters are armed with rifles as a precaution, but they are here to look for animal tracks. “Bears from Akita [a neighbouring prefecture] and the mountains tend to gather in this part of the forest,” says Mori, a nature conservation official. Looking up, he adds, “local people believe this whole mountain is divine, as it provides the nutrients for animals to forage on the forest floor.” Continue reading..."
-      },
-      {
-        "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-        "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-        "pubDate": "Tue, 15 Dec 2026 17:31:49 GMT",
-        "image": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=700&quality=85&auto=format&fit=max&s=3625f234b13c7a2c9f7af0de5a532712",
-        "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados. Continue reading..."
-      },
-      {
-        "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-        "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-        "pubDate": "Mon, 14 Dec 2026 18:13:02 GMT",
-        "image": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585",
-        "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank. The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s president, Christine Lagarde, said on Monday. Continue reading..."
-      },
-      {
-        "title": "Country diary 1926: A mischievous raven called Beelzebub",
-        "link": "https://www.theguardian.com/environment/2026/dec/14/country-diary-1926-mischievous-raven-called-beelzebub",
-        "pubDate": "Mon, 14 Dec 2026 06:00:24 GMT",
-        "image": "https://i.guim.co.uk/img/media/2313922ced554e9eb26ef2997647f2a4966fc7df/307_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=62d7883d2da989567498f64091d571f9",
-        "summary": "18 December 1926 : Late last night three taps sounded on the bathroom window as she had been wakened by my candlelight on the windowsill CORNWALL: Late last night three taps sounded on the bathroom window. Beelzebub, the raven, had been wakened by my candlelight from her sleep on the windowsill. She is a beautiful, wild-looking creature, very amusing, and not as yet too mischievous to be tolerable. We missed her yesterday, but found afterwards that when the gardener went off on his bicycle she followed him for several miles, even perching on his shoulder as he rode, till she met some native ravens and turned home after a brief encounter. Her spells of practice in talking are very funny. She will try the word “Now” over and over again in every tone of voice; a long, drawling, cockney “Naooow” is her favourite expression, used sometimes as if scolding, and sometimes as if to say, “Oh, no, you won’t catch me.” And then, after saying the word 20 times like this, she will suddenly bark out a ferocious “Now,” like an irate colonel. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Can lab-grown coral save threatened reefs?",
+        "link": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
+        "pubDate": "18 Dec 2026 08:41:03 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18084040/Mongabay_Thumbnail_CoralSperm_Featured-338x512.jpg",
+        "summary": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize embryos in the lab, and allow them to grow under a controlled setting. The technique not only helps increase the rate of reproduction, but also allows scientists to experiment and create new genetic combinations that could be more resistant to heat and diseases. Watch this video to learn more about how coral IVF works.This article was originally published on Mongabay"
+      },
+      {
+        "title": "Nepal’s ‘Pure as Paradise’ tourism hub struggles with a waste crisis",
+        "link": "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/",
+        "pubDate": "18 Dec 2026 06:11:12 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18044102/photo-credit_yunish-Gurung-_Pokhara-768x512.jpeg",
+        "summary": "POKHARA, Nepal — There are days, sometimes weeks, when the streets of Pokhara, Nepal’s main tourism hub, are littered with piles of garbage. Visitors from around the world who flock here for the fresh Himalayan mountain air end up being hit with the stench of rotting garbage instead. Nepal promotes the city, the country’s second biggest, with the slogan “Pokhara: Pure as Paradise.” But this paradise produces nearly 200 metric tons of waste a day for which it doesn’t have a permanent and sustainable waste management system. Instead, the local government has been shifting garbage from one “temporary” site to another since the old landfill was closed in 2022. The Himalayan range as seen from Lakeside in Pokhara. Image by Durga Ranamagar “The first impression lasts the longest,” says Laxman Subedi, president of the Pokhara hotel association. “If the tourist comes and sees a dirty Pokhara, that image stays with them.” A six-month temporary measure In December 2022, ahead of the opening of Pokhara International Airport, the city shut the nearby landfill, which had served it for more than 20 years. The waste at the landfill attracted vultures and eagles, posing a risk to flight activity at the airport. City officials then established what was supposed to be a temporary landfill at Lameahal, on the banks of the Seti River. Residents agreed to cooperate for six months while the city looked for a permanent location. But that temporary measure stretched to about three years. Residents got fed up with the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Why are tropical insects being ignored by science?",
+        "link": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
+        "pubDate": "18 Dec 2026 04:07:17 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18040706/Orange_oakleaf1_butterfly_Kallima_inachus_open_wing_position_revealing_dramatic_coloring_gailhampshire-1-768x512.jpg",
+        "summary": "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in temperate regions. In a recent study, researchers have identified why tropical insects remain poorly understood, reports Mongabay’s Jeremy Hance. Between 13 million and 40 million insect species are estimated to reside in tropical ecosystems. These insects perform essential ecological functions including plant pollination, nutrient recycling, pest control and serve as food for 60% of bird species, said study lead author Shawan Chowdhury, a researcher with Monash University in Australia. Despite their roles, many insects in the tropics are still undocumented or poorly unknown. “Tropical regions harbor a vast array of life, and given ongoing global destruction and climate change, much of this biodiversity could be lost before it is even documented,” said study co-author Andre Freitas, a professor at the University of Campinas in Brazil, to Mongabay. The authors identified four primary barriers perpetuating the poor understanding of tropical insects. Limited international visibility of research published in local languages and regional journals is one. There are also severe data shortfalls driven by a scarcity of taxonomists and monitoring programs. Additionally, there’s an inadequate local research infrastructure, and an absence of conservation initiatives focused on insects. Underpinning all four barriers is a persistent funding imbalance. Hance writes that in general, tropical nations are poorer than temperate ones, making funding science and conservation there more difficult. A majority of well-resourced institutions are in the Global North, which attract most scientific grants. Another…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+        "link": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+        "pubDate": "18 Dec 2026 04:03:28 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2024/09/09115238/GP0SU2675_Medium-res-1200px-768x512.jpg",
+        "summary": "JAKARTA — Indonesia’s Supreme Court has ordered three pulpwood companies to protect and restore peatlands in their South Sumatra concessions — a landmark ruling that holds them strictly liable for environmental damage caused by fires and recognizes their contribution to losses from smoke haze in surrounding areas. The ruling, issued on Dec. 9, partially grants a cassation appeal brought by 11 residents of South Sumatra and Greenpeace Indonesia against companies PT Bumi Mekar Hijau (BMH), PT Bumi Andalas Permai (BAP) and PT Sebangun Bumi Andalas Wood Industries (SBA Wood Industries). The three companies are long-term suppliers to Asia Pulp & Paper (APP), one of Indonesia’s largest pulp and paper producers. A cassation appeal assesses whether a lower court’s decision adheres to legal principles and statutory requirements. The residents originally filed the lawsuit in 2024 over recurring haze they attributed to fires in the companies’ concessions. They sought compensation for economic losses and harm to their health and well-being, while Greenpeace, which joined the case as an intervening plaintiff, sought environmental rehabilitation. The full Supreme Court judgment has not yet been released, and the excerpt of the ruling does not address the plaintiffs’ demands for material and immaterial compensation, said Greenpeace in a Dec. 14 press release. The lawsuit alleged that fires burned a total of 254,787 hectares (629,592 acres) across the three concessions from 2015 to 2020, making the companies major contributors to fire-related haze in South Sumatra during the 2015, 2019 and 2023 dry seasons. The plaintiffs said the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
+        "link": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
+        "pubDate": "18 Dec 2026 03:56:54 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18035640/Photo-5-2048x1536-1-768x512.jpg",
+        "summary": "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that Rohingya families are reviving ancestral farming techniques to rehabilitate hillsides stripped by shelter construction. Following an influx of Rohingya refugees fleeing Myanmar in 2017, more than 1,500 hectares (3,707 acres) of protected tropical evergreen forest in Cox’s Bazar, Bangladesh, were cleared for housing and to provide wood for fuel, destroying wildlife habitat and causing monsoon landslides, sources told Mongabay. To combat erosion and worsening food insecurity caused by international aid cuts, refugees are establishing multi-layered agroforestry plots that integrate fast-growing species with deep-rooted native trees and fruit crops. “Our land may be far away, but the farming passion of our ancestors remains part of our lives,” said Roshid Ahamed Bin, a 47-year-old Rohingya farmer living in Camp 27 of the Kutupalong refugee camp in Bangladesh. “Every seed I plant reminds me of my homeland and gives me hope for tomorrow.” International organizations, including the UNHCR and the U.N. Food and Agriculture Organization (FAO) are blending traditional Rohingya ecological knowledge into official rehabilitation programs. Projects like UNHCR’s Sustainable Land Management and Environmental Rehabilitation (SuLMER) initiative have stabilized slopes and restored streams. The NGO CARE has provided training in “sack and vertical gardening” which builds upon traditional Rohingya techniques to maximize food production within the camps’ severely restricted spaces. Over are trained in vertical and homestead gardening. “They have skills in planting, fertilizer, pest…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
+        "link": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+        "pubDate": "18 Dec 2026 01:59:57 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18014716/OceanImageBank_NoemiMerz_18-768x512.jpg",
+        "summary": "The Mesoamerican Reef stretches more than a thousand kilometers along the Caribbean coast from Mexico to Belize, Guatemala and Honduras. It’s the largest barrier reef system in the Western Hemisphere and a crucial ecosystem for marine life and local communities. However, the latest Mesoamerican Reef Report Card paints an alarming picture for the health of the reef. The report card was compiled by the NGO Healthy Reefs for Healthy People (HRHP), which has released such a report every two to three years since 2008. More than 75 partner scientists, organizations and governments worked to survey and report on 310 reef sites across the region. Researchers assessed four indicators of reef health: Live coral cover, fleshy macroalgae cover, herbivorous fish biomass and commercial fish biomass. Each indicator was given a grade, and the results were combined for an overall Reef Health Index (RHI) score between a low of one (critical) and a high of five (very good). Overall, the Mesoamerican Reef fell to a record-low score of just 2.3 after a 47% decline in coral cover. In 2023, coral covered roughly 17% of the reef; by 2025, just 9% of the reef had coral. That’s “the most severe regional coral loss recorded in the past 20 years,” HRHP noted in a Dec. 1 press statement. Nearly eight in 10 reef sites assessed were in either critical or poor condition. The coral die-off is likely due to a chronic assault from pollution, coastal development and fishing combined with the acute thermal anomalies…This article was originally published on Mongabay"
+      },
       {
         "title": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
         "link": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/",
@@ -328,51 +370,16 @@
         "pubDate": "17 Dec 2026 19:14:48 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17190310/Screenshot-2026-12-17-at-1.02.17-PM-768x512.png",
         "summary": "Competition over critical minerals is becoming a “central feature of international relations” where many agreements between countries aren’t public, and lack concrete environmental safeguards, says a new analysis by the U.K.-based International Institute for Environment and Development (IIED). According to the report, at least 114 agreements were signed between governments from August 2021 to July 2026 to control the supply chains of minerals like copper, cobalt and rare earths. As the race to develop artificial intelligence and advanced weapons systems picks up speed, securing these supply chains have become a national security priority for countries like the U.S. The pace of the scramble has accelerated since late 2025, with 17 agreements signed in February 2026 alone. The U.S. leads the world with 39 agreements, 33 of which were signed in the last two years, the report found. “The agreements themselves highlight a shift in policy thinking, towards a greater role for the state in economic relations,” report co-author Lorenzo Cotula told Mongabay by email. Many of the agreements are shrouded in secrecy, with only a little over half available to the public. Of the 60 that have been published, 31 were between large economies like the U.S., U.K., European Union, Canada and Australia. The remaining 29 were between one of those actors and a low- or middle-income country, such as Chile, Cambodia, Guinea and the Democratic Republic of Congo (DRC). The latter agreements are often lopsided in favor of the richer party, the analysis said. For example, the EU’s agreements…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
-        "link": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
-        "pubDate": "17 Dec 2026 19:04:43 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17172013/ELMS_-_Estoril_-_4_Horas_15540743839-768x512.jpg",
-        "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses, trucks, and other vehicles. The retreaded and used tire sector is vast. It accounted for almost $348 million worth of imports into the European Union in 2025, according to U.N. Comtrade data. Retreaded tires are older tires given new life, with new treads replacing just the part where worn wheels grip the road. Retreaded tires cost half the price or less of new ones, and are especially popular with bus and truck operators. Representatives from Tyres Europe, an industry association, have long contended that retreading tires has a much lower environmental impact than producing new tires. The trade group said the actual amount of new natural rubber that goes into retreaded tires is slight. A European Commission analysis supported the industry’s findings. One-fifth of a new tread — the strip of rubber that makes contact with the road — is made of natural rubber, according to an economic analysis released by the commission. The analysis is part of a staff working document, a report that provides details and data underpinning regulatory actions. Forest fragment amid rubber plantations in China. Image by Rhett Ayers Butler / Mongabay. Tyres Europe also said retreaded tires have another environmental benefit, pointing out that retreaded tires are important for extending the life…This article was originally published on Mongabay"
-      },
-      {
-        "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
-        "link": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
-        "pubDate": "17 Dec 2026 18:31:10 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17182344/AP24107677450143-768x512.jpg",
-        "summary": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or forever chemicals. Exposure can increase the chances of cancer and immune disorders. A new investigation shows that federal officials have downplayed the risk to food, even after learning years ago that PFAS in sludge could get into milk and cattle. New testing commissioned by news organizations found concerning levels of PFAS in beef and eggs from sludge-fertilized farms. Federal agencies estimate 1% of U.S. farmland receives sludge annually and say broad testing rarely finds forever chemicals in food. By Dylan Jackson/ The Atlanta Journal-Constitution, Jason Dearen/ The Atlanta Journal-Constitution, Justin Price/ The Atlanta Journal-Constitution and Michael Phillis/ Associated Press Banner image: Dairy cows on Nov. 23, 2016. Image courtesy of Rich Pedroncelli, Associated PressThis article was originally published on Mongabay"
-      },
-      {
-        "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
-        "link": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
-        "pubDate": "17 Dec 2026 17:49:48 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16144423/Image-6-PHOTO-2026-08-11-14-19-24-768x512.jpg",
-        "summary": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme. Sino-Metals Leach Zambia, a subsidiary of state-owned China Nonferrous Metal Mining (Group) Co. Ltd. (CNMC), operates a large open-pit copper mine in Zambia’s Copperbelt province. The failure of the dam holding back mining waste, or tailings, on Feb. 18, 2025, is considered one of the worst mining-related ecological disasters in Zambia’s history. Residents of Kalusale, a community in the immediate vicinity of the mine’s tailings facilities, allege that the company and the Zambian government are using the resettlement scheme to squash a court case filed against Sino-Metals. When this Mongabay reporter visited the area in October, they were warned off by civil society activists, who cited the detention of other journalists by Sino Metal’s operatives and threats to residents speaking out against the company and government agencies involved in the response. “Sino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken the matter to court to sign a letter saying that they have withdrawn from the court issue, otherwise they won’t be taken to Mutenda,” a Kalusale resident told Mongabay in a phone call in late November, requesting anonymity because of fear of reprisal despite not being party to the court case. Mutenda is the site where affected residents are being…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
-        "link": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
-        "pubDate": "17 Dec 2026 17:40:03 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/10/29224057/National-Weighted-rarity-of-Imperiled-Species-768x512.jpg",
-        "summary": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them collectively to the most serious challenges facing the planet remains inadequate. We possess enormous amounts of information, but we often lack a shared understanding of what is happening. We have powerful tools, but we do not always have the cooperation, coordination, or willingness needed to act at the necessary scale. We can now observe the Earth with unprecedented clarity, integrate vast amounts of information, model complex systems, explore alternative futures, and share knowledge almost instantly. Yet despite all this progress, I am more concerned about the future of our planet than at any other time in my life. The natural systems on which all life depends are rapidly deteriorating. Climate instability, biodiversity loss, deforestation, water scarcity, soil degradation, pollution, and resource depletion affect every part of the world. Some ecosystems are being damaged faster than they can recover. Others may soon be gone entirely. The cumulative human footprint has reached a scale that threatens the resilience of the planet itself. Port of Rotterdam, The Netherlands. Image courtesy of Esri. This is not an abstract concern for me. I have spent much of my life observing, studying, mapping, and experiencing the extraordinary beauty and complexity of nature. At the same time, I have seen forests, rivers, habitats, species, and entire landscapes damaged or destroyed. These are not simply beautiful places being lost. They are living systems that support human…This article was originally published on Mongabay"
-      },
-      {
-        "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
-        "link": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
-        "pubDate": "17 Dec 2026 17:22:03 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17170243/Picture-1-718x512.png",
-        "summary": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is equipping young people and communities in the Niger Delta region in southern Nigeria with digital tools to document environmental harm, tell their stories and build evidence for accountability. On December 17, he was recognized as one of five laureates at the 2026 Young Activists Summit at the United Nations Palais des Nations in Geneva. The recognition, he says, is already making a difference. “One of the biggest things we want for the Niger Delta is greater visibility, and it’s already happening,” he told Mongabay. He hopes the summit will also connect Tech4Rural with partners who can help extend its work. Every year since 2019, the platform created by the Swiss non-profits, Platform D and InTent, along with the Office of the United Nations High Commissioner for Human Rights (OHCHR) has honored five laureates from across the globe. Christopher is the first Nigerian to receive this recognition. Jethro Christopher, second from right, and his Tech4Rural team teach community monitors how to use their CoMapeo app to report oil spills during a training session. Image courtesy of Padiowei Suofe John Eric. The 26-year-old grew up in the Niger Delta region. Oil pollution was part of the landscape, but nobody around him seemed perturbed. He, too, did not question it despite dealing with direct consequences. His family had returned to their hometown after his father lost his job in the city…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
-        "link": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
-        "pubDate": "17 Dec 2026 14:02:28 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/07/05122518/019_Yasuni_KB_web-768x512.jpg",
-        "summary": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and a calculated analysis of costs and benefits depending on how close an oil project is. The communities are among those which voted to keep the Ishpingo-Tambococha-Tiputini (ITT) oil project, also known as Block 43 (or 43-ITT), online, which a majority of Ecuadorians ultimately voted to close in a historic referendum on Aug. 20, 2023. Study author Julie Dayot, a postdoctoral research fellow at the University of Exeter Environment and Sustainability Institute and the Business School, told Mongabay that when she started her doctoral research in 2016, local residents depended heavily on the river and forest for their livelihoods. “Yet the river, their main source of water, was already polluted, partly as a result of decades of oil extraction further upstream,” she said. Trees along the Jatuncocha Lagoon, the largest lagoon in eastern Ecuador, in the Yasuni National Park. The Tambococha oil platforms lie behind the lagoon. Image by Kimberley Brown for Mongabay. In her study, acceptance also stems from inadequate public services, which have led residents to view the oil company as a provider of solutions to problems the state has failed to address adequately. The unequal distribution of the oil industry’s benefits, which are largely restricted to communities whose territories are directly crossed by oil infrastructure, despite the project’s impacts frequently extending to communities beyond these areas, has also…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "The glow of inspiration",
+        "link": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
+        "pubDate": "2026-12-18",
+        "image": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
+      },
       {
         "title": "Taking the scenic route",
         "link": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-11",
         "image": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)"
-      },
-      {
-        "title": "Breath of the wild",
-        "link": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
-        "pubDate": "2026-12-10",
-        "image": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)"
       }
     ],
     "natgeo": [
       {
+        "title": "Intriguing shipwrecks and dark underwater tunnels take...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18",
+        "pubDate": "18 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18341.ThumbL.jpg",
+        "summary": "Intriguing shipwrecks and dark underwater tunnels take... (Jill Heinerth)",
+        "credit": "Jill Heinerth"
+      },
+      {
         "title": "Mysterious penguin remains are discovered in Lamplugh...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/17",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18",
         "pubDate": "17 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18339.ThumbL.jpg",
         "summary": "Mysterious penguin remains are discovered in Lamplugh... (Steven Emslie)",
@@ -441,29 +449,21 @@
       },
       {
         "title": "The lone black wolf and its shadow.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/17",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18",
         "pubDate": "16 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg",
         "summary": "The lone black wolf and its shadow. (National Geographic/Bertie Gregory)",
         "credit": "National Geographic/Bertie Gregory"
-      },
-      {
-        "title": "A family of meerkats stand in front of the setting sun.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/17",
-        "pubDate": "15 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18335.ThumbL.jpg",
-        "summary": "A family of meerkats stand in front of the setting sun. (National Geographic/Thilo Beck)",
-        "credit": "National Geographic/Thilo Beck"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+        "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
         "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 22:52:38 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28c5/live/09e54b10-fa22-11f1-91c1-c7d81c9d339a.jpg",
+        "pubDate": "Fri, 18 Dec 2026 06:03:26 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg",
         "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027."
       },
       {
@@ -497,6 +497,27 @@
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 18 Dec 2026 07:06:04 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+        "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
+      },
+      {
+        "title": "Crypto thefts soar past $9bn to new high, researchers say",
+        "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 18 Dec 2026 02:13:28 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+        "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
+      },
+      {
+        "title": "We've never seen this many cyber-attacks. This is why they're happening",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 18 Dec 2026 00:32:48 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+      },
+      {
         "title": "Amazon versus Walmart – the race for faster delivery",
         "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 18 Dec 2026 00:02:50 GMT",
@@ -509,27 +530,6 @@
         "pubDate": "Thu, 17 Dec 2026 23:22:33 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
         "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
-      },
-      {
-        "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-        "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 14:03:48 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-        "summary": "The social media platform said it strongly disagreed with the decision and would be appealing."
-      },
-      {
-        "title": "England's esports team crowned champions of Europe",
-        "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 13:05:17 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
-        "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
-      },
-      {
-        "title": "A company has been hacked and my data has been stolen - what should I do?",
-        "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 10:07:16 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
-        "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself."
       }
     ],
     "https://www.livescience.com/feeds/all": [
@@ -603,7 +603,7 @@
         "link": "https://spectrum.ieee.org/robot-sounds",
         "pubDate": "Sat, 05 Dec 2026 14:00:01 +0000",
         "image": "https://spectrum.ieee.org/media-library/pink-robotic-arm-reaching-toward-pixelated-speech-bubble-on-purple-background.jpg?id=68563172&width=980",
-        "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or, do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the tradeoff between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
+        "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot, such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point that the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap, whiny servos that make my ears bleed to something that fills my heart with joy?” Then we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the trade-off between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
