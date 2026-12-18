@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:30:24.657993+00:00",
+  "updatedAt": "2026-12-18T21:42:50.096528+00:00",
   "hero": {
     "apod": {
       "title": "Candidate GRB Lens Pair",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "‘Unbothered’ sea lion ends up in back yard after crossing California highway",
+        "link": "https://www.theguardian.com/us-news/2026/dec/18/sea-lion-backyard-california",
+        "pubDate": "Fri, 18 Dec 2026 21:20:09 GMT",
+        "image": "https://i.guim.co.uk/img/media/6abe87e9dcfd373f4f67b383b81fe0987311bc69/0_464_1738_1389/master/1738.jpg?width=700&quality=85&auto=format&fit=max&s=93cd7e03363ef141acf909df413fedba",
+        "summary": "Male sea lion named Sandhill stopped traffic in northern California before being rescued and sent to a marine center A sea lion stopped traffic in northern California on Thursday, finding itself crossing a highway about 3.5 miles (6km) from the nearest body of water before a rescue mission went under way. The male California sea lion was spotted on the right shoulder of Byron Highway, in eastern Contra Costa county at about 4.30am before walking into the traffic lanes, according to a statement from the Contra Costa office of the California highway patrol. Continue reading..."
+      },
+      {
         "title": "Monarch butterflies blanket Mexican forest – video",
         "link": "https://www.theguardian.com/environment/video/2026/dec/18/monarch-butterflies-blanket-mexican-forest-video",
         "pubDate": "Fri, 18 Dec 2026 12:34:26 GMT",
@@ -291,16 +298,30 @@
         "pubDate": "Wed, 16 Dec 2026 06:00:31 GMT",
         "image": "https://i.guim.co.uk/img/media/c96e45f8c99a37e752e6cbf3e52686b4317d98a6/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=413f0f89efc2475bc9be7120a89c6afe",
         "summary": "Some aristolochia have developed a pre-emptive strike in the battle with leaf-devouring birdwing caterpillars Caterpillars can strip plant leaves bare, but one plant has fought back with a unique defence: it eliminates the eggs of caterpillars before they hatch on the leaves. Aristolochia plants typically use poisons to kill off caterpillars, but the caterpillars of birdwing butterflies have become tolerant of the toxins and even store them as a defence against their predators. In turn, some aristolochia have developed a preemptive strike: when a butterfly lays an egg on a leaf, the cells under the egg die off, drawing moisture from the egg and killing it before it hatches. In some cases, the leaf goes even further – it can pinch off an egg by growing a special small stalk that lifts up the egg and nips it off, making it drop to the ground and die. Continue reading..."
-      },
-      {
-        "title": "Country diary: Feeding upside down? It’s a piece of cake for a grey squirrel | Claire Stares",
-        "link": "https://www.theguardian.com/environment/2026/dec/16/country-diary-feeding-upside-down-its-a-piece-of-cake-for-a-grey-squirrel",
-        "pubDate": "Wed, 16 Dec 2026 05:30:29 GMT",
-        "image": "https://i.guim.co.uk/img/media/659f63bec52a6e5db2a9ee0dadba6790df2decfc/0_857_3825_3060/master/3825.jpg?width=700&quality=85&auto=format&fit=max&s=e1993359417464b6ffd654b23b3fba3b",
-        "summary": "Langstone, Hampshire: They are dominating the bird feeders, in part due to their unique physiology, which enables all manner of eating techniques Moving the bird feeders from the rowan tree to the hawthorn has proved an effective way of keeping the wood pigeons at bay. The dense, thorny branches provide few comfortable perches, preventing them from muscling the tits, finches and robins out of their way. But the sharp spikes have done little to deter the squirrels. Despite them having their own fence-mounted feeders, the bird-feeding station has become something of a social hub, with five regulars gathering there every morning. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
+        "link": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+        "pubDate": "18 Dec 2026 21:16:42 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181128/AP26352422258686-768x512.jpg",
+        "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these trees are crooked, or have branches where you might not expect them. They might even have two trunks. Six years ago brothers Jiri and Vladimir Sedlak came up with the idea of selling weak and poorly developed trees that are cut and left behind in the forests. Each is different, but they are environmentally friendly and they cost just a fraction of what the more perfect, commercially produced trees cost. “It’s our way of boycotting perfection,” said Jiri, a consultant who once ran a zero-waste project that sold goods without packaging. The trees cost 499 Czech koruna ($22), or 449 for customers who order them in advance. The price of commercially grown trees can surpass $100. “You don’t have to try to have a perfect Christmas, everything perfectly cleaned up, perfect presents and even a perfect tree,” said Vladimir, who is a forester. “Imperfection often makes you more happy.” The idea has resonated with many. The brothers and about a dozen friends help select, cut and sell the trees, but they can’t keep up with demand. They prepared some 3,000 spruces, pines and firs for sale this year but plan to reduce the number by about 500 in the future so they can enjoy the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
+        "link": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
+        "pubDate": "18 Dec 2026 21:14:22 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18211242/AP26350757797910-1-768x512.jpg",
+        "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru has recorded nearly 159,000 cases and at least 203 deaths from dengue fever, a viral infection spread by mosquitoes. As of Dec. 5, Ecuador counted 54,363 cases and at least 61 deaths linked to dengue. “We are experiencing an extreme phenomenon,” Cesar Munayco, director of Peru’s National Center for Epidemiology, Prevention and Disease Control, told Reuters. The surge in infections has likely been made worse by extreme heat and flooding linked to a record-breaking El Niño event. El Niño is a natural climate pattern that results in warmer surface temperatures in the Pacific Ocean. On a planet already heated by human-caused climate change, El Niño acts as a climate risk multiplier, according to the World Meteorological Organization. Rain and heat favor the reproduction of the Aedes aegypti mosquito, which spreads the dengue virus. Peru’s worst year for dengue was 2024, with about 280,000 reported cases, which has not been surpassed as of yet. But the current outbreak could be on track to break that record. The number of cases already reported this year is more than 250% higher than the same period last year, the Peruvian government wrote in the emergency decree. Daytime high air temperatures along Peru’s coast averaged 5.5° Celsius (9.9° Fahrenheit) above normal in November, according…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
+        "link": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+        "pubDate": "18 Dec 2026 18:11:18 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18103006/galerazamba-saltworks-768x512.jpg",
+        "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge; embankments collapse; and the hospital’s abandoned rooms go unused. In the 1940s, after Colombia nationalized its salt production, Galerazamba became one of several towns where salt mines or saltworks were established, sparking a period of local prosperity. But in 1992, a nationwide wave of privatizations reached the town, and since then, “Galerazamba entered a state of stagnation,” said Alberto Tejera Alvarado, the legal representative of the Galerazamba consejo comunitario, or community council, the legally recognized local Afro-Colombian authority. Infrastructure decayed, from schools and pipelines to the saltworks itself. So did job opportunities. “What Galerazamba is like today is about 40 years behind where it was 60 years ago. Instead of moving forward, we moved backwards and became stuck,” Tejera Alvarado told Mongabay by phone. Now, the trade winds that once dried salt from evaporation ponds could sweep Galerazamba out of stagnation. The town sits the center of an 11,000-square-kilometer (about 4,250-square-mile) maritime area the Colombian government has projected will be vital for offshore wind development. The area, off Colombia’s Caribbean coast, has exceptionally strong, steady winds, according to a 2022 strategic road map for the country’s offshore wind development commissioned by the World Bank Group. The road map outlines how Colombia could install up to 9 gigawatts of offshore wind energy…This article was originally published on Mongabay"
+      },
       {
         "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
         "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
@@ -349,27 +370,6 @@
         "pubDate": "18 Dec 2026 10:00:31 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17183035/terreiros-2-768x512.jpg",
         "summary": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during the transatlantic slave trade, particularly in Salvador da Bahia, a coastal city in the country’s northeast, which is home to more than 1,100 Candomblé sacred spaces, known as terreiros. Until the second half of the 20th century, the practice of Candomblé and other Afro-descendant religions in Brazil faced widespread persecution and repression. Today, its densely vegetated sacred groves are attracting attention for their potential climate and socioenvironmental benefits. A recent study published in Trees, Forests and People suggests that tree cover within terreiros can contribute to help moderate temperatures and provide additional ecosystem services in expanding Brazilian cities. By modeling the thermal conditions of Terreiro Ilê Axé Opô Afonjá, one of the largest groves in Salvador, the researchers estimated a cooling effect of up to 1.5°Celsius (2.7°Fahrenheit) that extended beyond the site’s boundaries. “It improves the microclimate of its immediate surroundings,” lead author Caio Frederico e Silva, an associate professor and director of the Faculty of Architecture and Urbanism at the University of Brasília, told Mongabay in a video interview. “You don’t need to be directly underneath the tree[s]. If you live nearby, in the vicinity of the terreiro, you naturally benefit from the ecosystem services provided by that shade and tree[s].” The researchers chose Terreiro Afonjá because it is a pocket of…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Can lab-grown coral save threatened reefs?",
-        "link": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
-        "pubDate": "18 Dec 2026 08:41:03 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18084040/Mongabay_Thumbnail_CoralSperm_Featured-338x512.jpg",
-        "summary": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize embryos in the lab, and allow them to grow under a controlled setting. The technique not only helps increase the rate of reproduction, but also allows scientists to experiment and create new genetic combinations that could be more resistant to heat and diseases. Watch this video to learn more about how coral IVF works.This article was originally published on Mongabay"
-      },
-      {
-        "title": "Nepal’s ‘Pure as Paradise’ tourism hub struggles with a waste crisis",
-        "link": "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/",
-        "pubDate": "18 Dec 2026 06:11:12 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18044102/photo-credit_yunish-Gurung-_Pokhara-768x512.jpeg",
-        "summary": "POKHARA, Nepal — There are days, sometimes weeks, when the streets of Pokhara, Nepal’s main tourism hub, are littered with piles of garbage. Visitors from around the world who flock here for the fresh Himalayan mountain air end up being hit with the stench of rotting garbage instead. Nepal promotes the city, the country’s second biggest, with the slogan “Pokhara: Pure as Paradise.” But this paradise produces nearly 200 metric tons of waste a day for which it doesn’t have a permanent and sustainable waste management system. Instead, the local government has been shifting garbage from one “temporary” site to another since the old landfill was closed in 2022. The Himalayan range as seen from Lakeside in Pokhara. Image by Durga Ranamagar “The first impression lasts the longest,” says Laxman Subedi, president of the Pokhara hotel association. “If the tourist comes and sees a dirty Pokhara, that image stays with them.” A six-month temporary measure In December 2022, ahead of the opening of Pokhara International Airport, the city shut the nearby landfill, which had served it for more than 20 years. The waste at the landfill attracted vultures and eagles, posing a risk to flight activity at the airport. City officials then established what was supposed to be a temporary landfill at Lameahal, on the banks of the Seti River. Residents agreed to cooperate for six months while the city looked for a permanent location. But that temporary measure stretched to about three years. Residents got fed up with the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Why are tropical insects being ignored by science?",
-        "link": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
-        "pubDate": "18 Dec 2026 04:07:17 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18040706/Orange_oakleaf1_butterfly_Kallima_inachus_open_wing_position_revealing_dramatic_coloring_gailhampshire-1-768x512.jpg",
-        "summary": "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in temperate regions. In a recent study, researchers have identified why tropical insects remain poorly understood, reports Mongabay’s Jeremy Hance. Between 13 million and 40 million insect species are estimated to reside in tropical ecosystems. These insects perform essential ecological functions including plant pollination, nutrient recycling, pest control and serve as food for 60% of bird species, said study lead author Shawan Chowdhury, a researcher with Monash University in Australia. Despite their roles, many insects in the tropics are still undocumented or poorly unknown. “Tropical regions harbor a vast array of life, and given ongoing global destruction and climate change, much of this biodiversity could be lost before it is even documented,” said study co-author Andre Freitas, a professor at the University of Campinas in Brazil, to Mongabay. The authors identified four primary barriers perpetuating the poor understanding of tropical insects. Limited international visibility of research published in local languages and regional journals is one. There are also severe data shortfalls driven by a scarcity of taxonomists and monitoring programs. Additionally, there’s an inadequate local research infrastructure, and an absence of conservation initiatives focused on insects. Underpinning all four barriers is a persistent funding imbalance. Hance writes that in general, tropical nations are poorer than temperate ones, making funding science and conservation there more difficult. A majority of well-resourced institutions are in the Global North, which attract most scientific grants. Another…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -497,6 +497,13 @@
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "007 will return - James Bond game sequel revealed to be in the works",
+        "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 18 Dec 2026 18:08:57 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
+        "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
+      },
+      {
         "title": "We have never seen this many cyber-attacks. This is why they're happening",
         "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 18 Dec 2026 16:25:48 GMT",
@@ -509,13 +516,6 @@
         "pubDate": "Fri, 18 Dec 2026 15:20:54 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
         "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
-      },
-      {
-        "title": "007 will return - James Bond game sequel revealed to be in the works",
-        "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 14:00:56 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
       },
       {
         "title": "Anthropic unveils hundreds of potential biological AI discoveries",
@@ -533,6 +533,20 @@
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
+        "link": "https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing",
+        "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/b9eYHWSKqcmgY97MKyFdJf-1920-80.jpg",
+        "summary": "Over the past century, trees globally have ramped up photosynthesis in response to rising carbon dioxide (CO 2 ) levels in the atmosphere, a new study shows."
+      },
+      {
+        "title": "Get your favorite Live Science stories on the go with our new app",
+        "link": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app",
+        "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/vywXDkbg2uEdevZoQtZHr8-1920-80.jpg",
+        "summary": "If you love feeding your curiosity on Live Science, you won't want to miss out on a whole new way to enjoy our content: our brand-new app. Since launching Live Science Pro in July, we've been working hard to deliver an app experience worthy of the science journalism we're proud to produce — and we think we've nailed it."
+      },
       {
         "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced",
         "link": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced",
@@ -553,20 +567,6 @@
         "pubDate": "Thu, 17 Dec 2026 21:11:41 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/ZhTyj8UwVHFofXbkUY7YCm-1920-80.jpg",
         "summary": "No known comet, planet or other celestial object could have moved across the night sky before suddenly stopping like the Star of Bethlehem did in the Bible's Gospel of Matthew, an astronomer argues in a new study."
-      },
-      {
-        "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
-        "link": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
-        "pubDate": "Thu, 17 Dec 2026 20:40:31 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/HGiZzMqnDwsPtCEpHLEvSN-1920-80.png",
-        "summary": "About 7,000 years ago, a man in Germany was beaten to death, and then his scalp and ears were removed in a macabre case of trophy-taking, archaeologists report. The skull is rare evidence for the practice of scalping in the European Mesolithic period, or Middle Stone Age."
-      },
-      {
-        "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
-        "link": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
-        "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/MNAzJP8tUAmX5J5kYZre73-1920-80.png",
-        "summary": "The first groups of ancient humans that migrated out of Africa — before 80,000 years ago — ended up as failed explorers, likely because of a worsening climate, a new study finds."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -606,7 +606,65 @@
         "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot, such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point that the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap, whiny servos that make my ears bleed to something that fills my heart with joy?” Then we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the trade-off between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
       }
     ],
+    "https://www.therobotreport.com/feed/": [
+      {
+        "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+        "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+        "pubDate": "Fri, 18 Dec 2026 20:44:04 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured-1024x665.jpg",
+        "summary": "Boston Dynamics brought Atlas to Hyundai Motor Group Metaplant America (HMGMA) for a week-long proof-of-concept deployment. | Credit: Boston Dynamics Boston Dynamics’ Atlas humanoid robot completed 98% of an end-to-end automotive parts-sequencing trial at Hyundai’s Georgia facility during a week-long test, but ran roughly 2x slower than full production requires and still needed human interventions about once every 20 minutes."
+      },
+      {
+        "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+        "link": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+        "pubDate": "Thu, 17 Dec 2026 19:18:33 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview-1024x683.jpg",
+        "summary": "MeRA gives CreateMe precise control over how fabric is shaped and joined, all without sewing. | Source: CreateMe This week, CreateMe Technologies launched its first direct-to-consumer T-shirt built on its MeRA robotic production line. Instead of being held together by stitches, the shirt is held together with precisely placed adhesives."
+      },
+      {
+        "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+        "link": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+        "pubDate": "Thu, 17 Dec 2026 16:27:38 +0000",
+        "image": "https://developer.robotics.intel.com/2026.3/development-stack/_images/sdk_architecture.png",
+        "summary": "This is a transcript from our recent conversation on The Robot Report Podcast with Nagesh Puppala, VP of Robotics at Intel. Listen to the full audio conversation here ."
+      },
+      {
+        "title": "How to win your first customers in robotics",
+        "link": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+        "pubDate": "Thu, 17 Dec 2026 15:55:53 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title-1024x540.png",
+        "summary": "Amy’s Kitchen became Chef Robotics’ first customer in 2022 and subsequently expanded its robot deployments. | Credit: Chef Robotics For a robotics company, the first customers you land are crucial to your success, but convincing them to work with you before you have a track record can be challenging. Here’s what we’ve learned from our first customer relationships, from picking the right problem to solve to ensuring our deployments are successful."
+      },
+      {
+        "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+        "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+        "pubDate": "Wed, 16 Dec 2026 23:35:43 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-1024x682.jpg",
+        "summary": "Digit 5 includes Agility’s proprietary human detection software and functional safety behaviors to allow it to work safely around people. | Source: Agility Robotics Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The company said it expects total expenses of $183 million in 2026, with “negligible” revenue."
+      }
+    ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
+      {
+        "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+        "link": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
+        "pubDate": "Fri, 18 Dec 2026 19:36:48 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/N6OBI-QtW6j40QF92t-AT37ZUW0=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/29/5f293eb8-4f12-4407-ac83-1c74e6e5c7af/smithsonian_feature_images_38.png",
+        "summary": "Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados"
+      },
+      {
+        "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+        "link": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+        "pubDate": "Fri, 18 Dec 2026 18:52:32 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/LBN5-qWmtgNCxBl-O8YFpmenhD0=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/42/70/4270d7bd-1c7b-4b59-b649-118569d44474/gettyimages-2303996016.jpg",
+        "summary": "The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust"
+      },
+      {
+        "title": "Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?",
+        "link": "https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/",
+        "pubDate": "Fri, 18 Dec 2026 17:35:54 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/k15wdON9hflGm6YJBtiqhyCV6ng=/420x240/filters:focal(2596x1731:2597x1732)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cd/38/cd3819e3-40ab-45df-af6d-36362fa7e15d/neanderthal.jpg",
+        "summary": "Researchers found major differences between cut marks on Neanderthal and reindeer bones, suggesting the ancient humans may have defleshed their dead as a cultural practice, rather than for nutritional purposes"
+      },
       {
         "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
         "link": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
@@ -620,27 +678,6 @@
         "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/jubr5AkxmVCc4Rq0WaqlGvdfqwY=/420x240/filters:focal(513x342:514x343)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/45/73/45732efe-deb8-4a4e-a507-bc500326b048/6257901626_bf091c1ce9_o.webp",
         "summary": "Skin breathing is rare in mammals, especially in adults, in which the form of respiration typically accounts for less than 1 percent of gas exchange. Naked mole-rats seem to defy scientists' understanding of mammalian physiology"
-      },
-      {
-        "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
-        "link": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
-        "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/V4gRkgOBuO_BpeuShX5u9b9-d8g=/420x240/filters:focal(2048x1092:2049x1093)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/90/42/9042ee90-0366-4c90-b494-e46213ded4ab/dun2-t3-0044r.jpg",
-        "summary": "The terrifying fictional worms are about 14 times longer than the biggest blue whales, the heftiest creatures ever to roam our planet. If the invertebrates were real, they’d probably collapse in on themselves"
-      },
-      {
-        "title": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
-        "link": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
-        "pubDate": "Fri, 18 Dec 2026 13:25:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/nqJpgfdS6mN8yopruS5937IBTyk=/420x240/filters:focal(836x474:837x475)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f2/08/f2084215-be30-4731-80d2-377c1b089101/tom-boy-anchor-1.png",
-        "summary": "While searching for an F-101 Voodoo Air Force jet that crashed into Lake Superior in 1962, researchers came across the wreck of the \"Tom Boy,\" a 50-foot-long wooden schooner that slipped beneath the waves in 1880"
-      },
-      {
-        "title": "Join in All the Reindeer Games With These 15 Glorious Photographs of the Antlered Mammals, Just in Time for Christmas",
-        "link": "https://www.smithsonianmag.com/science-nature/join-in-all-the-reindeer-games-with-these-15-glorious-photographs-of-the-antlered-mammals-just-in-time-for-christmas-180990080/",
-        "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/Ll8BOPZdHk4qBqm1GlT-sM7HW5U=/420x240/filters:focal(1000x667:1001x668)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d9/d7/d9d78b84-cd46-4b60-a2a2-be1f5f3b28b8/1_-__-ffd3cae7-5212-443c-a633-9090a841aaf8.jpg",
-        "summary": "You won’t see Cupid, Prancer, Vixen or Rudolph, but you’ll find many more of the ungulates as they wander their Arctic homelands"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
