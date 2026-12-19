@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:43:47.237197+00:00",
+  "updatedAt": "2026-12-19T20:59:40.717610+00:00",
   "hero": {
     "apod": {
       "title": "Pinhole Panorama Solargraph",
@@ -460,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Wales' longest drought in 20 years comes to an end",
+        "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 19 Dec 2026 19:17:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
+        "summary": "Parts of the country were under drought status for a total of 148 days."
+      },
+      {
         "title": "At least 21 killed by mudslide in Peruvian Andes",
         "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 18 Dec 2026 17:01:26 GMT",
@@ -486,13 +493,6 @@
         "pubDate": "Fri, 18 Dec 2026 06:03:26 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg",
         "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027."
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
-        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
