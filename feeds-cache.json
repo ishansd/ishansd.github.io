@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:40:48.492029+00:00",
+  "updatedAt": "2026-12-19T16:43:47.237197+00:00",
   "hero": {
     "apod": {
       "title": "Pinhole Panorama Solargraph",
@@ -156,6 +156,13 @@
     ],
     "astronomy": [
       {
+        "title": "The winter Hunter",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/the-winter-hunter/",
+        "pubDate": "2026-12-19",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Daniel-Pavlik-Orion-Nebula-M42.jpeg",
+        "summary": "Orion climbs above the Moravian-Silesian Beskids in this view from near Veřovice, Czech Republic. The Orion Nebula (M42) , about 1,300 light-years away, glows at right, while the red arc of Barnard’s Loop — a bubble of hydrogen gas blown by the winds and supernovae of Orion’s massive stars — curves through the left. A meteor, likely from the Orionid shower , streaks across the upper left."
+      },
+      {
         "title": "Swaddled in dust",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/swaddled-in-dust/",
         "pubDate": "2026-12-17",
@@ -217,13 +224,6 @@
         "pubDate": "2026-11-25",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Aquib-Ali-Ansari-Seagull-Nebula-IC-2177.jpg",
         "summary": "IC 2177, the Seagull Nebula , is a wide complex of ionized hydrogen straddling Monoceros and Canis Major roughly 3,600 light-years away. In this HOO-palette image, its hydrogen-filled wings appear reddish, while its teal-tinted core is oxygen gas excited by young, hot stars."
-      },
-      {
-        "title": "Ghostly Gamma",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/ghostly-gamma/",
-        "pubDate": "2026-11-24",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Ghost_of_Cassiopeia_2350x3100.jpg",
-        "summary": "The bright, rapidly rotating star Gamma (γ) Cassiopeiae illuminates two nearby nebula: the reflection nebula IC 59 (below and to the left of the star) and the emission nebula IC 63 (directly below). The latter is sometimes called the Ghost of Cassiopeia . Both lie roughly 550 light-years away, and are slowly being eroded by Gamma’s harsh ultraviolet glow."
       }
     ]
   },
@@ -534,6 +534,20 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "'Farting' comet does something never seen before",
+        "link": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
+        "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/UGBTkWSkPvM89uTKapRFbK-1920-80.png",
+        "summary": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák. During a flyby of Earth, the object's spin suddenly slowed and then sped back up again, hinting at an exceptionally strong bout of \"outgassing,\" essentially making it a \"farting\" comet . Watch the video to find out what this means for the comet."
+      },
+      {
+        "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
+        "link": "https://www.livescience.com/health/neuroscience/well-be-able-to-expand-that-horizon-new-study-aims-to-analyze-the-ways-people-are-using-psychedelics-in-the-wild",
+        "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/CMbZnY5CqybJDq6cJLjyCW-1920-80.jpg",
+        "summary": "Psychedelics like psilocybin and LSD are being explored as treatments for conditions such as depression , post-traumatic stress disorder (PTSD) and anorexia . As that clinical research has taken off, open questions remain about how psychedelics affect the brain and how the environment where people take the drugs — the \"set and setting\" — ultimately affects their experiences and long-term outcomes. Clinical trials don't necessarily capture the variety of settings where people take psychedelics, whether that's out in nature by a campfire or at a music festival or rave with friends."
+      },
+      {
         "title": "Are some trees immortal?",
         "link": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
         "pubDate": "Sat, 19 Dec 2026 10:00:00 +0000",
@@ -553,20 +567,6 @@
         "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/vywXDkbg2uEdevZoQtZHr8-1920-80.jpg",
         "summary": "If you love feeding your curiosity on Live Science, you won't want to miss out on a whole new way to enjoy our content: our brand-new app. Since launching Live Science Pro in July, we've been working hard to deliver an app experience worthy of the science journalism we're proud to produce — and we think we've nailed it."
-      },
-      {
-        "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced",
-        "link": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced",
-        "pubDate": "Fri, 18 Dec 2026 17:07:14 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/XcCXVPwXLA4ERqZsYJbvvG-1920-80.jpg",
-        "summary": "Tiny metallic balls dredged up from the bottom of the Pacific Ocean have caused a stir among scientists — again."
-      },
-      {
-        "title": "Watch out, this bird can spit acid up to 10 feet!",
-        "link": "https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet",
-        "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/o8cDLLSn2oQssDjCJGyoW8-1920-80.jpg",
-        "summary": "Nature's clean up crew doesn't hold back. Turkey vultures survive on rotting flesh , neutralize deadly pathogens with insanely strong stomach acid, and defend themselves by firing a blast of acidic puke. They even sanitize their legs with their own poop."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
