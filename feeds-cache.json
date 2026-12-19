@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:42:50.096528+00:00",
+  "updatedAt": "2026-12-19T04:28:56.599023+00:00",
   "hero": {
     "apod": {
       "title": "Candidate GRB Lens Pair",
@@ -645,6 +645,13 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
+        "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
+        "link": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+        "pubDate": "Fri, 18 Dec 2026 21:53:20 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/gYFKbLokLUQk-ZaMw2__WRKC7TY=/420x240/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/e5/84e5ceff-922a-4728-8a79-8a621625ef9a/m1.jpg",
+        "summary": "Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country"
+      },
+      {
         "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
         "link": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
         "pubDate": "Fri, 18 Dec 2026 19:36:48 +0000",
@@ -671,13 +678,6 @@
         "pubDate": "Fri, 18 Dec 2026 17:00:03 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/niEiEpOxO6zmhnfkJjhqiEWwoL0=/420x240/filters:focal(3900x2600:3901x2601)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7b/b8/7bb8d01e-7d6f-4832-a3f9-e3cfdae4daf2/nmnh-2026-01815.jpg",
         "summary": "Now on display at the Smithsonian’s National Museum of Natural History, the fossil is only the fourth of its kind to be found. The museum is using 3D modeling of the skull to uncover its mysteries"
-      },
-      {
-        "title": "Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives",
-        "link": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
-        "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/jubr5AkxmVCc4Rq0WaqlGvdfqwY=/420x240/filters:focal(513x342:514x343)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/45/73/45732efe-deb8-4a4e-a507-bc500326b048/6257901626_bf091c1ce9_o.webp",
-        "summary": "Skin breathing is rare in mammals, especially in adults, in which the form of respiration typically accounts for less than 1 percent of gas exchange. Naked mole-rats seem to defy scientists' understanding of mammalian physiology"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
