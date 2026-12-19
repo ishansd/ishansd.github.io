@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:59:40.717610+00:00",
+  "updatedAt": "2026-12-19T23:49:27.388058+00:00",
   "hero": {
     "apod": {
       "title": "Pinhole Panorama Solargraph",
@@ -497,6 +497,13 @@
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+        "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+      },
+      {
         "title": "007 will return - James Bond game sequel revealed to be in the works",
         "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 18 Dec 2026 18:08:57 GMT",
@@ -523,13 +530,6 @@
         "pubDate": "Fri, 18 Dec 2026 07:06:04 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
         "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
-      },
-      {
-        "title": "Crypto thefts soar past $9bn to new high, researchers say",
-        "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 02:13:28 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-        "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
       }
     ],
     "https://www.livescience.com/feeds/all": [
