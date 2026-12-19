@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 04:29:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:41:10 +0000</lastBuildDate>
+    <item>
+      <title>Wolf pack walking in line across the snow.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg</guid>
+      <pubDate>19 DECEMBER 2026</pubDate>
+      <description>Wolf pack walking in line across the snow. (National Geographic/Bertie Gregory)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Intriguing shipwrecks and dark underwater tunnels take...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18341.ThumbL.jpg</guid>
       <pubDate>18 DECEMBER 2026</pubDate>
       <description>Intriguing shipwrecks and dark underwater tunnels take... (Jill Heinerth)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Mysterious penguin remains are discovered in Lamplugh...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18339.ThumbL.jpg</guid>
       <pubDate>17 DECEMBER 2026</pubDate>
       <description>Mysterious penguin remains are discovered in Lamplugh... (Steven Emslie)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18339.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>The lone black wolf and its shadow.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg</guid>
-      <pubDate>16 DECEMBER 2026</pubDate>
-      <description>The lone black wolf and its shadow. (National Geographic/Bertie Gregory)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>

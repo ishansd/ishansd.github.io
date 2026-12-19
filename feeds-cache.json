@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T04:28:56.599023+00:00",
+  "updatedAt": "2026-12-19T11:40:48.492029+00:00",
   "hero": {
     "apod": {
-      "title": "Candidate GRB Lens Pair",
-      "date": "2026-12-18",
-      "explanation": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA ‘s Fermi detected a gamma-ray burst (GRB) — which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA’s Fermi and Swift missions detected four GRB s — again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato — who found the pair using SI — is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed . If so, this would be the first clear case for the gravitational lensing of GRBs , although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
+      "title": "Pinhole Panorama Solargraph",
+      "date": "2026-12-19",
+      "explanation": "The annual drift of the Sun’s daily arc through planet Earth’s sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun’s journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun’s track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21.",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
+        "link": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
+        "pubDate": "Sat, 19 Dec 2026 06:00:30 GMT",
+        "image": "https://i.guim.co.uk/img/media/df0c94b41748d1e0bbd561b5452ed57e7f916dda/208_779_1031_825/master/1031.jpg?width=700&quality=85&auto=format&fit=max&s=0b6c4d55cf1675feea590c44990b6027",
+        "summary": "Hannah Usher became fascinated with the animals after moving to London and hopes Fox O’Clock will change their ‘sly’ reputation When Hannah Usher heard that Wonky Tail, an affectionately named fox with a crooked appendage, might also have been visiting one of her neighbours, she began wondering who else was getting frequent visits from her vulpine friend – what was its territory and how far did it venture? “How nice would it be to know for sure if we could connect these observations?” she said. She spent the past few months developing Fox O’Clock, an app that will allow people in Hackney, east London, to identify and map the comings and goings of local foxes. Continue reading..."
+      },
+      {
         "title": "‘Unbothered’ sea lion ends up in back yard after crossing California highway",
         "link": "https://www.theguardian.com/us-news/2026/dec/18/sea-lion-backyard-california",
         "pubDate": "Fri, 18 Dec 2026 21:20:09 GMT",
@@ -291,16 +298,16 @@
         "pubDate": "Wed, 16 Dec 2026 18:11:18 GMT",
         "image": "https://i.guim.co.uk/img/media/713058a493eaf4eedeceb9e18ddc29ff68d9c88c/534_0_3330_2664/master/3330.jpg?width=700&quality=85&auto=format&fit=max&s=ac65fcdd57da2ece0d6e24b5127a046c",
         "summary": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuity Foxes are no newcomers to London, having colonised the capital more than 90 years ago and formed, in the process, one of the world’s oldest urban colonies. But while they are loved and loathed in equal measure by the city’s residents, at least they have been putting those decades to good use. A study has now revealed that when it comes to resourcefulness and problem-solving, London vulpines can outfox not only their country cousins but also those living in other major British cities. Continue reading..."
-      },
-      {
-        "title": "The plants with ingenious defences against butterfly eggs",
-        "link": "https://www.theguardian.com/science/2026/dec/16/plant-aristolochia-birdwing-butterfly-eggs-caterpillars",
-        "pubDate": "Wed, 16 Dec 2026 06:00:31 GMT",
-        "image": "https://i.guim.co.uk/img/media/c96e45f8c99a37e752e6cbf3e52686b4317d98a6/243_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=413f0f89efc2475bc9be7120a89c6afe",
-        "summary": "Some aristolochia have developed a pre-emptive strike in the battle with leaf-devouring birdwing caterpillars Caterpillars can strip plant leaves bare, but one plant has fought back with a unique defence: it eliminates the eggs of caterpillars before they hatch on the leaves. Aristolochia plants typically use poisons to kill off caterpillars, but the caterpillars of birdwing butterflies have become tolerant of the toxins and even store them as a defence against their predators. In turn, some aristolochia have developed a preemptive strike: when a butterfly lays an egg on a leaf, the cells under the egg die off, drawing moisture from the egg and killing it before it hatches. In some cases, the leaf goes even further – it can pinch off an egg by growing a special small stalk that lifts up the egg and nips it off, making it drop to the ground and die. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "When the Amazon is your aquarium",
+        "link": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+        "pubDate": "19 Dec 2026 09:56:31 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/19095133/Mongabay_Thumbnail_FishCatch_Featured-768x512.jpg",
+        "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market estimated to be worth up to $30 billion a year. The practice has not only sustained riverside communities, but also provided a powerful incentive to preserve the rivers and surrounding forests. With a deep understanding of seasonal water cycles, fish behavior, and the dynamics of the rainforest, piabeiros have long relied on healthy ecosystems for their livelihoods. But the expansion of ornamental fish farming in Asia, Europe, and the U.S. has taken a toll on this traditional economy. Now, some fishermen are putting their knowledge of the rivers and the forest to a different use: guiding tourists who want to see these colorful species in the wild, rather than in an aquarium. Mongabay followed two fishing families along the Rio Negro to understand how they’re adapting to this changing reality. Still in its early stages in the region, fish watching could offer a promising way to diversify local incomes while helping protect the rivers and the communities that depend on them. Mongabay’s Video Team wants to cover questions and topics that matter to you. Are there any inspiring people, urgent issues, or local stories that you’d like us to cover? We want to hear from you. Be a part of our…This article was originally published on Mongabay"
+      },
       {
         "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
         "link": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
@@ -363,16 +370,16 @@
         "pubDate": "18 Dec 2026 12:47:59 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17203535/01-Mongabay-Huamachuco-12-scaled-1-768x512.jpg",
         "summary": "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem, more than 4,200 meters (13,800 feet) above sea level in northern Peru, she keeps her eyes on the ground. She can recognize a plant’s leaves at first glance, even from a long distance. “This is chinchango (Clinopodium nubigenum),” the 46-year-old Quechua farmer says without hesitation. “When we brew it as an infusion, we can drink it, and it takes away the pain of menstrual cramps,” she adds. Since childhood, Polo has watched her mother use plants to ease physical illness. Together they explored the surrounding mountains near Huaylillas Peak, an area covering more than 17,000 hectares (42,000 acres) in the northern department of La Libertad. Her mother taught her the uses of every leaf, flower, stem and root found there. In 2018, the regional government designated the Huaylillas area as a priority site for biological diversity conservation and cultural heritage, recognizing its rich water sources, flora and fauna. But Polo fears that the mountains, lakes, rivers and crop fields she knows could disappear, as authorities have granted mining concessions across the territory. Farmers from the Juan Velasco Alvarado community, living around the Huaylillas area, spent months walking the surrounding mountains to compile an herbarium. Image by Alessandra Rozas. Around Huaylillas, the Geological, Mining and Metallurgical Institute of Peru (INGEMMET) and the Regional Government of La Libertad have granted at least 71 mining concessions that remain active. According to a data analysis from Peru’s Geological and…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-        "link": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
-        "pubDate": "18 Dec 2026 10:00:31 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17183035/terreiros-2-768x512.jpg",
-        "summary": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during the transatlantic slave trade, particularly in Salvador da Bahia, a coastal city in the country’s northeast, which is home to more than 1,100 Candomblé sacred spaces, known as terreiros. Until the second half of the 20th century, the practice of Candomblé and other Afro-descendant religions in Brazil faced widespread persecution and repression. Today, its densely vegetated sacred groves are attracting attention for their potential climate and socioenvironmental benefits. A recent study published in Trees, Forests and People suggests that tree cover within terreiros can contribute to help moderate temperatures and provide additional ecosystem services in expanding Brazilian cities. By modeling the thermal conditions of Terreiro Ilê Axé Opô Afonjá, one of the largest groves in Salvador, the researchers estimated a cooling effect of up to 1.5°Celsius (2.7°Fahrenheit) that extended beyond the site’s boundaries. “It improves the microclimate of its immediate surroundings,” lead author Caio Frederico e Silva, an associate professor and director of the Faculty of Architecture and Urbanism at the University of Brasília, told Mongabay in a video interview. “You don’t need to be directly underneath the tree[s]. If you live nearby, in the vicinity of the terreiro, you naturally benefit from the ecosystem services provided by that shade and tree[s].” The researchers chose Terreiro Afonjá because it is a pocket of…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "A black and white winter",
+        "link": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
+        "pubDate": "2026-12-19",
+        "image": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)"
+      },
       {
         "title": "The glow of inspiration",
         "link": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-12",
         "image": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Poinsettia plant (© egiadone/Getty Images)"
-      },
-      {
-        "title": "Celebrating nature's giants",
-        "link": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
-        "pubDate": "2026-12-11",
-        "image": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "Wolf pack walking in line across the snow.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19",
+        "pubDate": "19 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg",
+        "summary": "Wolf pack walking in line across the snow. (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "Intriguing shipwrecks and dark underwater tunnels take...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19",
         "pubDate": "18 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18341.ThumbL.jpg",
         "summary": "Intriguing shipwrecks and dark underwater tunnels take... (Jill Heinerth)",
@@ -441,19 +449,11 @@
       },
       {
         "title": "Mysterious penguin remains are discovered in Lamplugh...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19",
         "pubDate": "17 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18339.ThumbL.jpg",
         "summary": "Mysterious penguin remains are discovered in Lamplugh... (Steven Emslie)",
         "credit": "Steven Emslie"
-      },
-      {
-        "title": "The lone black wolf and its shadow.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/18",
-        "pubDate": "16 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18337.ThumbL.jpg",
-        "summary": "The lone black wolf and its shadow. (National Geographic/Bertie Gregory)",
-        "credit": "National Geographic/Bertie Gregory"
       }
     ]
   },
@@ -534,6 +534,13 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Are some trees immortal?",
+        "link": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
+        "pubDate": "Sat, 19 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/XGUWjZaDxR8fhv5EpLcErX-1920-80.jpg",
+        "summary": "Pando, a majestic stand of quaking aspen trees in Utah, has resided there for 80,000 years, making it one of the world's oldest organisms . Individual trees can also live to be hundreds or thousands of years old : a 2,400-year-old baobab tree grows in sub-Saharan Africa, a 3,600-year-old Patagonian cypress stands in Chile, and a 4,900-year-old Bristlecone pine tree looms over eastern California."
+      },
+      {
         "title": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
         "link": "https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing",
         "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
@@ -560,13 +567,6 @@
         "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/o8cDLLSn2oQssDjCJGyoW8-1920-80.jpg",
         "summary": "Nature's clean up crew doesn't hold back. Turkey vultures survive on rotting flesh , neutralize deadly pathogens with insanely strong stomach acid, and defend themselves by firing a blast of acidic puke. They even sanitize their legs with their own poop."
-      },
-      {
-        "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
-        "link": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
-        "pubDate": "Thu, 17 Dec 2026 21:11:41 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/ZhTyj8UwVHFofXbkUY7YCm-1920-80.jpg",
-        "summary": "No known comet, planet or other celestial object could have moved across the night sky before suddenly stopping like the Star of Bethlehem did in the Bible's Gospel of Matthew, an astronomer argues in a new study."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
