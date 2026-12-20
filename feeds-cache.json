@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:00:20.257669+00:00",
+  "updatedAt": "2026-12-20T21:15:45.112330+00:00",
   "hero": {
     "apod": {
       "title": "Solstice: A Year of California Sunsets",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Robins need our help this winter | Letter",
+        "link": "https://www.theguardian.com/environment/2026/dec/20/robins-need-our-help-this-winter",
+        "pubDate": "Sun, 20 Dec 2026 17:46:42 GMT",
+        "image": "https://i.guim.co.uk/img/media/1921a38c8401510ec11c25197d0fa68039da8add/266_0_4133_3307/master/4133.jpg?width=700&quality=85&auto=format&fit=max&s=d34d49616e5aed16409b1586c567603e",
+        "summary": "Providing food, fresh water and shelter can mean the difference between life and death for robins and other songbirds, says Susan Morgan Stephen Moss is right to remind us of the plight of robins and other songbirds this winter ( Spare a thought for Britain’s songbirds as they fight to survive this winter, 17 December ). But the consequences of a harsh winter extend beyond the immediate struggle for survival, particularly for species whose populations are already in decline. More than half of the UK’s songbirds are threatened or declining, facing complex pressures including habitat loss, diminishing natural food supplies and a changing climate. For songbirds already in decline, surviving winter isn’t just about getting through another cold night. It’s about whether their populations can recover. Continue reading..."
+      },
+      {
         "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
         "link": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
         "pubDate": "Sat, 19 Dec 2026 06:00:30 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Thu, 17 Dec 2026 05:30:04 GMT",
         "image": "https://i.guim.co.uk/img/media/064a1715e09b9b7744cafab90f54e893bb235ad7/320_27_2382_1905/master/2382.jpg?width=700&quality=85&auto=format&fit=max&s=ec06abda43acf26cfd7c1829fbd8d4fe",
         "summary": "Ryde, Isle of Wight: It looks like a game, the way they chase the receding water then retreat in haste – but this is life and death stuff for them There’s a particular flavour to an off-season seafront, and Ryde’s is no exception. Summer’s ghosts hover around the deserted funfair. But the air of melancholy is offset by signs of festivity – twinkling shop fronts, Christmas lights and 40 joggers in Santa suits. There are birds to lift the mood too. A little egret, Persil advert on stilts, lopes around in the marina. A black-headed gull perches on the wall, visibly disgusted at our failure to provide chips. Continue reading..."
-      },
-      {
-        "title": "How London’s foxes learned to outfox their country cousins and urban rivals",
-        "link": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
-        "pubDate": "Wed, 16 Dec 2026 18:11:18 GMT",
-        "image": "https://i.guim.co.uk/img/media/713058a493eaf4eedeceb9e18ddc29ff68d9c88c/534_0_3330_2664/master/3330.jpg?width=700&quality=85&auto=format&fit=max&s=ac65fcdd57da2ece0d6e24b5127a046c",
-        "summary": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuity Foxes are no newcomers to London, having colonised the capital more than 90 years ago and formed, in the process, one of the world’s oldest urban colonies. But while they are loved and loathed in equal measure by the city’s residents, at least they have been putting those decades to good use. A study has now revealed that when it comes to resourcefulness and problem-solving, London vulpines can outfox not only their country cousins but also those living in other major British cities. Continue reading..."
       }
     ],
     "mongabay": [
@@ -460,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Storm to cause 'problems with Christmas travel' in the US",
+        "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 20 Dec 2026 18:20:30 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
+        "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US."
+      },
+      {
         "title": "Discovering birdsong's secret language during my painful year",
         "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sun, 20 Dec 2026 00:17:49 GMT",
@@ -486,13 +493,6 @@
         "pubDate": "Fri, 18 Dec 2026 12:34:50 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
         "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days."
-      },
-      {
-        "title": "Ursid meteor shower to light up the night sky this week",
-        "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 11:23:49 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ad2/live/ddfd5630-f7fd-11f1-89f6-9f279d552b95.jpg",
-        "summary": "How, when and where can I best view the Ursid meteor shower?"
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
