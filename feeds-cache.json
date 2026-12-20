@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:49:27.388058+00:00",
+  "updatedAt": "2026-12-20T04:13:29.176088+00:00",
   "hero": {
     "apod": {
       "title": "Pinhole Panorama Solargraph",
@@ -460,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Discovering birdsong's secret language during my painful year",
+        "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 20 Dec 2026 00:17:49 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
+        "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort."
+      },
+      {
         "title": "Wales' longest drought in 20 years comes to an end",
         "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sat, 19 Dec 2026 19:17:14 GMT",
@@ -486,16 +493,16 @@
         "pubDate": "Fri, 18 Dec 2026 11:23:49 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ad2/live/ddfd5630-f7fd-11f1-89f6-9f279d552b95.jpg",
         "summary": "How, when and where can I best view the Ursid meteor shower?"
-      },
-      {
-        "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-        "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 06:03:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg",
-        "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 20 Dec 2026 00:40:33 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+        "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+      },
       {
         "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
         "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
@@ -523,13 +530,6 @@
         "pubDate": "Fri, 18 Dec 2026 15:20:54 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
         "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
-      },
-      {
-        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-        "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 07:06:04 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-        "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
       }
     ],
     "https://www.livescience.com/feeds/all": [
