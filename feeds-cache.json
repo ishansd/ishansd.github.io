@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T04:13:29.176088+00:00",
+  "updatedAt": "2026-12-20T11:48:49.825920+00:00",
   "hero": {
     "apod": {
-      "title": "Pinhole Panorama Solargraph",
-      "date": "2026-12-19",
-      "explanation": "The annual drift of the Sun’s daily arc through planet Earth’s sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun’s journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun’s track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21.",
+      "title": "Solstice: A Year of California Sunsets",
+      "date": "2026-12-20",
+      "explanation": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice , and furthest north of west on the June solstice . Tomorrow is the December solstice , the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere . Solar heating and stored energy in the Earth’s surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -374,6 +374,13 @@
     ],
     "bing": [
       {
+        "title": "Warming up the polar night",
+        "link": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
+        "pubDate": "2026-12-20",
+        "image": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)"
+      },
+      {
         "title": "A black and white winter",
         "link": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
         "pubDate": "2026-12-19",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-13",
         "image": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
-      },
-      {
-        "title": "Hailing a holiday favorite",
-        "link": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
-        "pubDate": "2026-12-12",
-        "image": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Poinsettia plant (© egiadone/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "A Ring tailed Lemurs use their tails for balancing in...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20",
+        "pubDate": "20 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18345.ThumbL.jpg",
+        "summary": "A Ring tailed Lemurs use their tails for balancing in... (© iStockPhoto)",
+        "credit": "© iStockPhoto"
+      },
+      {
         "title": "Wolf pack walking in line across the snow.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20",
         "pubDate": "19 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg",
         "summary": "Wolf pack walking in line across the snow. (National Geographic/Bertie Gregory)",
@@ -441,19 +449,11 @@
       },
       {
         "title": "Intriguing shipwrecks and dark underwater tunnels take...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20",
         "pubDate": "18 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18341.ThumbL.jpg",
         "summary": "Intriguing shipwrecks and dark underwater tunnels take... (Jill Heinerth)",
         "credit": "Jill Heinerth"
-      },
-      {
-        "title": "Mysterious penguin remains are discovered in Lamplugh...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/19",
-        "pubDate": "17 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18339.ThumbL.jpg",
-        "summary": "Mysterious penguin remains are discovered in Lamplugh... (Steven Emslie)",
-        "credit": "Steven Emslie"
       }
     ]
   },
@@ -534,6 +534,27 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth",
+        "link": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week",
+        "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/HDBdyaBtMpjLwFFS8JKota-1920-80.jpg",
+        "summary": "What it is: Earth, as imaged by NASA's Europa Clipper spacecraft"
+      },
+      {
+        "title": "What do animals do before going to 'war'?",
+        "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+        "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/NTK5q5cGeev4wcCSPzvmgN-1920-80.jpg",
+        "summary": "When Allied soldiers waded onto the beaches of Normandy on June 6, 1944, they were at the sharp end of an operation that had been planned for many months. D-Day succeeded because of the sophistication of Operation Bodyguard, an Allied deception strategy that used a legion of double agents, lunar forecasting, and the faking of an entire U.S. Army group."
+      },
+      {
+        "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
+        "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
+        "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/9GCPJm5jbeUoNm8kLpVoSH-1920-80.jpg",
+        "summary": "Having children alters parents' brains. For mothers, these changes begin at the point of conception , and maternal love is driven by a primitive part of the brain that controls basic survival instincts."
+      },
+      {
         "title": "'Farting' comet does something never seen before",
         "link": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
         "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
@@ -546,27 +567,6 @@
         "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/CMbZnY5CqybJDq6cJLjyCW-1920-80.jpg",
         "summary": "Psychedelics like psilocybin and LSD are being explored as treatments for conditions such as depression , post-traumatic stress disorder (PTSD) and anorexia . As that clinical research has taken off, open questions remain about how psychedelics affect the brain and how the environment where people take the drugs — the \"set and setting\" — ultimately affects their experiences and long-term outcomes. Clinical trials don't necessarily capture the variety of settings where people take psychedelics, whether that's out in nature by a campfire or at a music festival or rave with friends."
-      },
-      {
-        "title": "Are some trees immortal?",
-        "link": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
-        "pubDate": "Sat, 19 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/XGUWjZaDxR8fhv5EpLcErX-1920-80.jpg",
-        "summary": "Pando, a majestic stand of quaking aspen trees in Utah, has resided there for 80,000 years, making it one of the world's oldest organisms . Individual trees can also live to be hundreds or thousands of years old : a 2,400-year-old baobab tree grows in sub-Saharan Africa, a 3,600-year-old Patagonian cypress stands in Chile, and a 4,900-year-old Bristlecone pine tree looms over eastern California."
-      },
-      {
-        "title": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
-        "link": "https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing",
-        "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/b9eYHWSKqcmgY97MKyFdJf-1920-80.jpg",
-        "summary": "Over the past century, trees globally have ramped up photosynthesis in response to rising carbon dioxide (CO 2 ) levels in the atmosphere, a new study shows."
-      },
-      {
-        "title": "Get your favorite Live Science stories on the go with our new app",
-        "link": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app",
-        "pubDate": "Fri, 18 Dec 2026 18:22:53 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/vywXDkbg2uEdevZoQtZHr8-1920-80.jpg",
-        "summary": "If you love feeding your curiosity on Live Science, you won't want to miss out on a whole new way to enjoy our content: our brand-new app. Since launching Live Science Pro in July, we've been working hard to deliver an app experience worthy of the science journalism we're proud to produce — and we think we've nailed it."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
