@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:48:49.825920+00:00",
+  "updatedAt": "2026-12-20T17:00:20.257669+00:00",
   "hero": {
     "apod": {
       "title": "Solstice: A Year of California Sunsets",
@@ -534,18 +534,25 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
+        "link": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
+        "pubDate": "Sun, 20 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/Xe2gAHWhy5rCvcx4QJHHB3-1920-80.png",
+        "summary": "Dwarf crocodiles ( Osteolaemus tetraspis ) grow to an average length of 4 to 6 feet (1.2 to 1.8 meters), making them the smallest crocodile species in the world. This unique population of the crocodile species live in the dark caves of Gabon and swim around in bat guano — yes, bat poop — which bleaches their skin orange. Researchers aren't sure when the dwarf crocodiles adopted this subterranean lifestyle, but it's possible they've been living in the caves for thousands of years."
+      },
+      {
+        "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
+        "link": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
+        "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/a4vEaiY4qZ9XQ8nsVSdAb7-1920-80.jpg",
+        "summary": "The Geminids may be December's most prolific meteor shower, but they're not the last. That distinction belongs to the Ursids, which will peak overnight Monday (Dec. 21-22), bringing a chance to see \"shooting stars\" on the longest night of the year in the Northern Hemisphere."
+      },
+      {
         "title": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth",
         "link": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week",
         "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/HDBdyaBtMpjLwFFS8JKota-1920-80.jpg",
         "summary": "What it is: Earth, as imaged by NASA's Europa Clipper spacecraft"
-      },
-      {
-        "title": "What do animals do before going to 'war'?",
-        "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-        "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/NTK5q5cGeev4wcCSPzvmgN-1920-80.jpg",
-        "summary": "When Allied soldiers waded onto the beaches of Normandy on June 6, 1944, they were at the sharp end of an operation that had been planned for many months. D-Day succeeded because of the sophistication of Operation Bodyguard, an Allied deception strategy that used a legion of double agents, lunar forecasting, and the faking of an entire U.S. Army group."
       },
       {
         "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
@@ -555,18 +562,11 @@
         "summary": "Having children alters parents' brains. For mothers, these changes begin at the point of conception , and maternal love is driven by a primitive part of the brain that controls basic survival instincts."
       },
       {
-        "title": "'Farting' comet does something never seen before",
-        "link": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
-        "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/UGBTkWSkPvM89uTKapRFbK-1920-80.png",
-        "summary": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák. During a flyby of Earth, the object's spin suddenly slowed and then sped back up again, hinting at an exceptionally strong bout of \"outgassing,\" essentially making it a \"farting\" comet . Watch the video to find out what this means for the comet."
-      },
-      {
-        "title": "'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
-        "link": "https://www.livescience.com/health/neuroscience/well-be-able-to-expand-that-horizon-new-study-aims-to-analyze-the-ways-people-are-using-psychedelics-in-the-wild",
-        "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/CMbZnY5CqybJDq6cJLjyCW-1920-80.jpg",
-        "summary": "Psychedelics like psilocybin and LSD are being explored as treatments for conditions such as depression , post-traumatic stress disorder (PTSD) and anorexia . As that clinical research has taken off, open questions remain about how psychedelics affect the brain and how the environment where people take the drugs — the \"set and setting\" — ultimately affects their experiences and long-term outcomes. Clinical trials don't necessarily capture the variety of settings where people take psychedelics, whether that's out in nature by a campfire or at a music festival or rave with friends."
+        "title": "What do animals do before going to 'war'?",
+        "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
+        "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/NTK5q5cGeev4wcCSPzvmgN-1920-80.jpg",
+        "summary": "When Allied soldiers waded onto the beaches of Normandy on June 6, 1944, they were at the sharp end of an operation that had been planned for many months. D-Day succeeded because of the sophistication of Operation Bodyguard, an Allied deception strategy that used a legion of double agents, lunar forecasting, and the faking of an entire U.S. Army group."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
