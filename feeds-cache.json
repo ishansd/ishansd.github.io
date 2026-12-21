@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:36:56.829652+00:00",
+  "updatedAt": "2026-12-21T22:26:16.810024+00:00",
   "hero": {
     "apod": {
       "title": "NGC 1365: The Great Barred Spiral Galaxy",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+        "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+        "pubDate": "Mon, 21 Dec 2026 19:57 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+        "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida."
+      },
       {
         "title": "Space Station Festivities",
         "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
@@ -73,16 +80,16 @@
         "pubDate": "Wed, 09 Dec 2026 17:10 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
         "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel)."
-      },
-      {
-        "title": "NASA's Roman Space Telescope First Images Revealed",
-        "link": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-        "pubDate": "Mon, 07 Dec 2026 23:13 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
-        "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA."
       }
     ],
     "earth": [
+      {
+        "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+        "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+        "pubDate": "Mon, 21 Dec 2026 20:28:21 +0000",
+        "image": "https://www.youtube.com/embed/vUQAc0RYjzc",
+        "summary": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040."
+      },
       {
         "title": "A Gold View of the Blue Planet",
         "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
@@ -145,13 +152,6 @@
         "pubDate": "Wed, 09 Dec 2026 17:29:13 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg?w=320&h=180&fit=clip",
         "summary": "Science Photojournal NASA’s Europa Clipper… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s Europa Clipper Captures Crescent Earth"
-      },
-      {
-        "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-        "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-        "pubDate": "Wed, 09 Dec 2026 17:28:00 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png?w=1536&h=900&fit=clip",
-        "summary": "Science Photojournal NASA’s Europa Clipper… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s Europa Clipper Captures Earth in Infrared During Flyby"
       }
     ],
     "astronomy": [
@@ -230,6 +230,20 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Butterflies have a flutter on living | Brief letters",
+        "link": "https://www.theguardian.com/environment/2026/dec/21/butterflies-have-a-flutter-on-living",
+        "pubDate": "Mon, 21 Dec 2026 17:17:36 GMT",
+        "image": "https://i.guim.co.uk/img/media/e264b073b209da842c10963b7deb782165f6f81a/0_0_3539_2832/master/3539.jpg?width=700&quality=85&auto=format&fit=max&s=85575c4f58d032ed8fd38747a18e0fb0",
+        "summary": "Natural selection | Country diary | Courier firms | Batteries not included Birdwing butterflies do not learn to lay their eggs away from the plant ( The plants with ingenious defences against butterfly eggs, 16 December . Those eggs laid away from the plant survive, and over time, as the number of butterflies that do the same increases, that habit becomes a survival trait. No learning, just random behaviour and natural selection. Mike Weaver Bideford, Devon • I enjoyed Mark Cocker’s Country diary ( 15 December ) telling of the past winters of Buxton, although with a sobering future message. The “waste and howling wilderness” just adds to the magic of this place. Jeanette Hamilton Buxton, Derbyshire Continue reading..."
+      },
+      {
+        "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
+        "link": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
+        "pubDate": "Mon, 21 Dec 2026 17:08:38 GMT",
+        "image": "https://i.guim.co.uk/img/media/5be733b78873d324109c38e01cbc52ee32b820e8/397_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=867b821ae7d9b227afc559261d8f3ebe",
+        "summary": "Recent storms have caused the SS Jacob Luckenbach to discharge oil, affecting birds from Monterey to Sonoma Hundreds of seabirds across the northern California coast have been turning up covered in oil released from a freighter vessel that sank in 1953, according to wildlife officials. Recent storms in California have triggered the SS Jacob Luckenbach, which was loaded with 457,000 gallons of fuel when it sank following a collision about 17 miles (27km) off the coast of San Francisco, to discharge large amounts of oil that have covered birds from Monterey to Sonoma. Continue reading..."
+      },
+      {
         "title": "England’s rivers to get 10-year plan to save endangered salmon",
         "link": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
         "pubDate": "Mon, 21 Dec 2026 10:00:33 GMT",
@@ -284,23 +298,65 @@
         "pubDate": "Fri, 18 Dec 2026 05:30:01 GMT",
         "image": "https://i.guim.co.uk/img/media/580afa08e6b70e898b815db3107c72d6c8da1764/120_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=34143f9259f89a49b528fa0c5695a629",
         "summary": "Cranbrook, Kent: Hand-reared as a chick, now semi-wild, he flies free all day with his fellow birds, returning to make sure he’s not forgotten A bright morning; the frigid air feels smooth on the cheek and coarse in the throat. The muddy puddles of the yard are fringed with icy teeth and, beyond the gate, geese chide a young lab, their utterances visible as jets of condensing vapour. There comes a whirl of black feathers, and a jackdaw lands on my shoulder as lightly as a fallen oak leaf. This is Chequer, protagonist in a country tale of rescue, love, betrayal and revenge. Continue reading..."
-      },
-      {
-        "title": "Orcas spotted off Wales coast may have been lured by tuna",
-        "link": "https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales",
-        "pubDate": "Thu, 17 Dec 2026 17:25:29 GMT",
-        "image": "https://i.guim.co.uk/img/media/c1cc0b4eab11692cc058a64fea21c535ffdd1ca8/0_33_992_794/master/992.jpg?width=700&quality=85&auto=format&fit=max&s=91dd8b1a20b5ffb16e67a52f0158d660",
-        "summary": "Marine experts believe pod may have followed bluefin tuna from its home in Iberian waters Killer whales have been spotted off the coast of north Wales twice in the space of a week in “rare and exciting” sightings, a marine wildlife charity has said. Shaun Trenholme Williams, a fisher, filmed two orcas 16 nautical miles off Bardsey Island, at the tip of the Llŷn peninsula, on 4 December. On 11 December, another fisher, Arthur Jones, captured footage of five or six of the apex predators much closer to shore, near the town of Pwllheli. Continue reading..."
-      },
-      {
-        "title": "Spare a thought for Britain’s songbirds as they fight to survive this winter",
-        "link": "https://www.theguardian.com/news/2026/dec/17/britain-songbirds-at-risk-this-winter",
-        "pubDate": "Thu, 17 Dec 2026 06:00:06 GMT",
-        "image": "https://i.guim.co.uk/img/media/b7950049176c1ed408d6c6d3e303a9eae605c8f0/431_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=1275bd0f3bd9ca3ea276feacbb8d1cdc",
-        "summary": "Predictions of a colder winter than usual could spell trouble for small birds, which need to eat a third of their body weight a day to survive We’re not the only creatures that need to keep warm in winter. Spare a thought for Britain’s songbirds, some of which weigh a mere fraction of an ounce, and so can lose heat very rapidly, especially if, as predicted, we get a colder winter than usual. One reason we think robins look cute is that they fluff up their feathers in cold weather, trapping warmer air beneath them. They and other songbirds also increase their body weight during the autumn months, when food sources such as insects and berries are plentiful, as every extra gram of weight reduces heat loss. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
+        "link": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
+        "pubDate": "21 Dec 2026 21:03:42 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21191232/BobbyCharlton6900-1-768x512.jpg",
+        "summary": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant pouched rats (Cricetomys ansorgei) to detect wildlife products at ports and airports. The rats are small and can get into nooks and crannies that are impossible for dogs including “densely packed shipping containers” where they can be trained to sniff out “pangolin scales, elephant ivory, rhinoceros horn, giraffe hide and hair and African blackwood.” Not all giant pouched rats make the final cut to work in the field. Some that didn’t graduate from detection training school now live at the Sacramento Zoo in the U.S. state of California where they help zoo visitors learn about illegal wildlife trafficking. “The work with our African giant pouched rats known as HeroRATs at the Sacramento Zoo builds on training they received at APOPO’s training center in Tanzania,” said animal care specialist and trainer Mike Owyang in an email to Mongabay. Much like training dogs, rat training “is based on positive reinforcement training where the rats are rewarded with their favorite food items when they respond correctly to visual and audible cues such as a hand signal and spoken word,” Owyang said. When the rats complete a task they get “a food reward including baby food, which they receive…This article was originally published on Mongabay"
+      },
+      {
+        "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
+        "link": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+        "pubDate": "21 Dec 2026 19:27:20 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18184716/Restoration-involved-clearing-of-bushes-and-Invasive-plants-which-was-physical-done-by-women.-Image-by-Mathias-Tooko-768x512.jpg",
+        "summary": "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock. It was a moment that spurred her to focus a women’s finance support group she founded on grassland restoration near the famed Serengeti–Mara ecosystem. The loss happened mainly during prolonged dry seasons, when pasture and water became increasingly difficult for pastoralists like her to find. Drought, she says, is not just an environmental concern. “Every animal we lose affects our household. Livestock are our wealth, our source of food and an important part of our family’s security,” Senge tells Mongabay at her home in Sakala village, in northern Tanzania. The Naramat Women’s Group, built by a group of Maasai women for collective savings, loans and investments, now also seeks to restore degraded grazing areas, encourage the regeneration of several native grass species, and develop more dependable livestock-feeding systems. The coalition of 150 women has been granted 100 hectares (about 250 acres) of land by the community under village land management bylaws, with the goal of learning what works, what doesn’t, and possibly expand across the region. For generations, pastoralism has sustained Maasai communities across Tanzania and Kenya. Cattle are more than livestock; they represent cultural identity, economic security, social relationships, and community well-being. And the health of grasslands, which feed cattle, directly underpins this order, members of the group say. However, increasingly unpredictable rainfall, prolonged droughts, shrinking grazing areas, and pressure on natural resources are challenging this traditional livelihood system. As natural pastures deteriorate,…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+        "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+        "pubDate": "21 Dec 2026 18:59:31 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/20204546/Sorex_iNaturalist_130860386b-768x512.jpg",
+        "summary": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here in Colorado,” University of Colorado Boulder ecologist Christy McCain, who described the new species, said in the press release. A team led by McCain described the shrew in the Journal of Mammalogy on Dec. 15. The new critter is called the Miipʉvʉchi shrew (Sorex miipuvuchi). Miipuvuchi (pronounced Me-poo-vooch) means “tiny” in the Indigenous Ute language. Izabella Cloud, from the Southern Ute Cultural Preservation Department, and Ute language manager Stacey Oberly picked the name, according to the paper. The Ute have lived in what is now Colorado longer than anyone else, and the shrew’s two known sites lie within their homelands. “We wanted the name to reflect the history of this place and recognize the Ute people, who have protected the land and the shrew’s habitat for centuries,” McCain said. The shrew’s head and body together span roughly 3 inches (7.6 centimeters), and it weighs less than a U.S. nickel. The press release ranks it among the smallest mammals on Earth. Skull of the new to science shrew species from Colorado Sorex miipuvuchi next to a dime and paperclip for scale. Image courtesy of Nico Goda/CU Boulder. The Miipʉvʉchi shrew is the first new U.S. land mammal described…This article was originally published on Mongabay"
+      },
+      {
+        "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
+        "link": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+        "pubDate": "21 Dec 2026 18:53:54 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181232/01-brujo-galapagos-MaraSpeece-01605-768x512.jpg",
+        "summary": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists and conservationists. Although the results are encouraging, the bird’s survival still depends on protecting the island’s few remaining patches of native Scalesia forest, mostly formed by Scalesia pedunculata giant trees. A species on the brink of extinction The species suffered a sharp decline driven by habitat loss and the spread of the avian vampire fly (Philornis downsi), an invasive parasite whose larvae feed on chicks’ blood until they die. Just a few years ago, spotting a little brujo flycatcher on Santa Cruz was an exceptional sighting. In 2016, experts estimated that about 30 individuals lived on the entire island. “Currently we have nearly 100,” David Anchundia, an ornithologist at the Charles Darwin Foundation (CDF), told Mongabay. “It is a low number, but compared to what was there then, we are on the right track.” The recovery began with a seemingly simple question: What does this species really need to survive? Forest restoration to bring back the brujo flycatcher For a decade, CDF scientists studied the breeding behavior of the brujo flycatcher to identify what it needed to survive. Their research confirmed that restoring the Scalesia forest, its natural habitat, boosts food availability and increases the likelihood of reproductive success. In addition, they developed a self-fumigation technique that harnesses the birds’…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
+        "link": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+        "pubDate": "21 Dec 2026 18:25:45 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21180448/FishingLakeVictoria_1-768x512.jpg",
+        "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guidelines. The complaint targets Utilico Emerging Markets Trust plc (Utilico EMT), a British investment trust. Utilico EMT holds an investment of 5.44 million pounds (around $6.92 million) in the Kenya Electricity Generating Company PLC (KenGen), which is designated as the owner and operator of the proposed facility. “One of the project’s investors is British,” Dickens Ochieng, a lawyer and community member who filed the complaint, told Mongabay on the phone. “We are using this connection to bring the complaint before this body because we know that, in the U.K., attacks on human rights are taken seriously. We hope this will prompt them to take action.” Since the project was announced, local communities have complained that they weren’t consulted and have raised concerns about the potential pollution and environmental damage a 2,000-megawatt nuclear power plant could cause to Lake Victoria. The facility would be sited in Siaya County, on the shores of Africa’s largest lake. The OECD is not a court. It is an organization of 38 member countries, including the U.K., that have committed to upholding guidelines covering several areas of corporate responsibility, including human rights, the environment and anti-corruption. An adverse finding by an OECD NCP could put pressure on funders to withdraw their financial support…This article was originally published on Mongabay"
+      },
+      {
+        "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
+        "link": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/",
+        "pubDate": "21 Dec 2026 17:53:19 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21174904/AP26354681865279-768x512.jpg",
+        "summary": "MONTEVIDEO, Uruguay (AP) — The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. The company, which operates the Los Bronces copper mine, located some 65 kilometers (40 miles) from the Chilean capital, Santiago, blamed the spill on increased water flow from the snowmelt in the Andes Mountains, which overloaded its reservoirs and water discharge systems. “The situation at Los Bronces is extremely serious,” Mining Minister Daniel Mas told journalists after a visit to the site. “The repeated failures in the search for solutions are unacceptable.” Chile is one of the world’s top producers of copper, and the Los Bronces mine accounts for more than 2% of globally known copper resources, according to Anglo American’s website. Authorities declared a health alert in the Santiago metropolitan region, a measure demanded by Gov. Claudio Orrego. “This is extremely dangerous, and polluting a river is not only a crime — in the case of a city of 7.8 million people that also depends on this water for irrigation, agriculture and human consumption, it is a crime against humanity,” Orrego said on Sunday. He accused the government of acting too slowly…This article was originally published on Mongabay"
+      },
+      {
+        "title": "We now know what the Jurassic era sounded like",
+        "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+        "pubDate": "21 Dec 2026 17:28:06 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21172642/Mongabay_Thumbnail_Jurasik_Featured-338x512.jpg",
+        "summary": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.This article was originally published on Mongabay"
+      },
+      {
+        "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
+        "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
+        "pubDate": "21 Dec 2026 07:00:44 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512-1.jpg",
+        "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village association, lives a few minutes’ walk from the coast of San Miguel Bay in the Philippines’ Camarines Sur province. The men were representatives of the San Miguel Offshore Wind Project, a $3 billion undertaking by Danish investment firm Copenhagen Infrastructure Partners (CIP) and Philippines-based minority shareholder ACEN Corporation, meant to generate up to 1 gigawatt (GW) of power. The planned wind farm will span the coasts of four municipalities in Camarines Sur, including Calabanga where Manimba lives, and one in the adjacent province of Camarines Norte, raising fears among the roughly 7,000 fisherfolk who live along the bay. Locals say that during consultations with CIP reps, they’ve been told construction will begin next year. In March, Manimba and other area residents filed a petition with the local government against the project. They say they believe its construction and operation will drastically reduce the available catch and limit access to fishing grounds, and its cables will overrun coastal farmlands. “They want everyone gone,” Manimba told Mongabay. “Each night we sleep in our homes causes them more delay.” The Philippine government is seeking to lead Southeast Asia in offshore wind power, tapping into the country’s 178 GW of potential offshore wind capacity. The Ferdinand Marcos…This article was originally published on Mongabay"
+      },
       {
         "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
         "link": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
@@ -314,62 +370,6 @@
         "pubDate": "21 Dec 2026 05:41:16 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21054105/IMG_2930-scaled-1-768x512.jpeg",
         "summary": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades worked at the historic Ciaotou Sugar Refinery located north of the Kaohsiung city center. She’s also walked in the threatened Ciaotou Woodland surrounding the former refinery complex, which closed in 1999. Local environmentalists report that the area shelters roughly 100,000 trees, including century-old specimens planted during Japanese colonial rule from 1895-1945. “Destroying this forest means destroying my entire life,” Chiang told Mongabay. In September, Chiang decided to run in Taiwan’s local elections in November, contesting a seat in the Kaohsiung City Council. According to green groups, the Ciaotou Woodland provides vital flood protection along the Tienpao River and serves as habitat for fireflies and at least eight protected bird species, including the crested serpent eagle (Spilornis cheela), ring-necked pheasant (Phasianus colchicus), and collared scops owl (Otus lettia). The central government’s “Southern Silicon Valley” initiative, however, plans to convert 227 hectares (561 acres) of land around the refinery, including the woodland, into commercial and residential zones to serve expanding semiconductor operations. A road 60 meters wide (nearly 200 feet) is also planned through the forest. In a statement to Mongabay, the National Land Management Agency (NLMA) said that a significant part of the woodland is considered “artificial” rather than natural forest. While the NLMA did not clarify how many existing trees will…This article was originally published on Mongabay"
-      },
-      {
-        "title": "In memoriam: 94 lives devoted to nature",
-        "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
-        "pubDate": "21 Dec 2026 01:36:55 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21011308/tributes-2026-16x9-1-768x512.jpg",
-        "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona Khalil, and Filip Damen. Some, like Lydia Möcklinghoff and Alexine Keuroghlian spent decades primarily studying a single species or ecosystem. Others, like Norlan Pagal and Delma Olvera, fought to protect forests, rivers, reefs, and wildlife, sometimes at considerable personal risk. Many received little recognition for their work during their lifetimes. The point of writing these tributes is not to wallow in despair. It is to draw attention to what these people accomplished, introduce their work to a wider audience, and help others find ways to carry it forward. In October, I began publishing these pieces on a dedicated site, Lives in Nature, to given them a home of their own. There are, of course, many people missing from this list. If there’s someone who has been overlooked, you are welcome to share via this form. Conservationists, stewards, scientists, and environmental defenders who died in 2026 Aaron Longton saw fishing as both trade and stewardship Aaron Longton, an Oregon fisherman and co-founder of Port Orford Sustainable Seafood, championed marine conservation, science-based fisheries management, and fairer markets for small-scale fishermen. He died on January 12, 2026, aged 64. Alberto Villegas knew Chile’s flowering desert as a herder and protected it as a ranger Alberto Villegas knew Chile’s flowering desert as a herder before becoming…This article was originally published on Mongabay"
-      },
-      {
-        "title": "When the Amazon is your aquarium",
-        "link": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
-        "pubDate": "19 Dec 2026 09:56:31 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/19095133/Mongabay_Thumbnail_FishCatch_Featured-768x512.jpg",
-        "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market estimated to be worth up to $30 billion a year. The practice has not only sustained riverside communities, but also provided a powerful incentive to preserve the rivers and surrounding forests. With a deep understanding of seasonal water cycles, fish behavior, and the dynamics of the rainforest, piabeiros have long relied on healthy ecosystems for their livelihoods. But the expansion of ornamental fish farming in Asia, Europe, and the U.S. has taken a toll on this traditional economy. Now, some fishermen are putting their knowledge of the rivers and the forest to a different use: guiding tourists who want to see these colorful species in the wild, rather than in an aquarium. Mongabay followed two fishing families along the Rio Negro to understand how they’re adapting to this changing reality. Still in its early stages in the region, fish watching could offer a promising way to diversify local incomes while helping protect the rivers and the communities that depend on them. Mongabay’s Video Team wants to cover questions and topics that matter to you. Are there any inspiring people, urgent issues, or local stories that you’d like us to cover? We want to hear from you. Be a part of our…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
-        "link": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
-        "pubDate": "18 Dec 2026 21:16:42 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181128/AP26352422258686-768x512.jpg",
-        "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these trees are crooked, or have branches where you might not expect them. They might even have two trunks. Six years ago brothers Jiri and Vladimir Sedlak came up with the idea of selling weak and poorly developed trees that are cut and left behind in the forests. Each is different, but they are environmentally friendly and they cost just a fraction of what the more perfect, commercially produced trees cost. “It’s our way of boycotting perfection,” said Jiri, a consultant who once ran a zero-waste project that sold goods without packaging. The trees cost 499 Czech koruna ($22), or 449 for customers who order them in advance. The price of commercially grown trees can surpass $100. “You don’t have to try to have a perfect Christmas, everything perfectly cleaned up, perfect presents and even a perfect tree,” said Vladimir, who is a forester. “Imperfection often makes you more happy.” The idea has resonated with many. The brothers and about a dozen friends help select, cut and sell the trees, but they can’t keep up with demand. They prepared some 3,000 spruces, pines and firs for sale this year but plan to reduce the number by about 500 in the future so they can enjoy the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
-        "link": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
-        "pubDate": "18 Dec 2026 21:14:22 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18211242/AP26350757797910-1-768x512.jpg",
-        "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru has recorded nearly 159,000 cases and at least 203 deaths from dengue fever, a viral infection spread by mosquitoes. As of Dec. 5, Ecuador counted 54,363 cases and at least 61 deaths linked to dengue. “We are experiencing an extreme phenomenon,” Cesar Munayco, director of Peru’s National Center for Epidemiology, Prevention and Disease Control, told Reuters. The surge in infections has likely been made worse by extreme heat and flooding linked to a record-breaking El Niño event. El Niño is a natural climate pattern that results in warmer surface temperatures in the Pacific Ocean. On a planet already heated by human-caused climate change, El Niño acts as a climate risk multiplier, according to the World Meteorological Organization. Rain and heat favor the reproduction of the Aedes aegypti mosquito, which spreads the dengue virus. Peru’s worst year for dengue was 2024, with about 280,000 reported cases, which has not been surpassed as of yet. But the current outbreak could be on track to break that record. The number of cases already reported this year is more than 250% higher than the same period last year, the Peruvian government wrote in the emergency decree. Daytime high air temperatures along Peru’s coast averaged 5.5° Celsius (9.9° Fahrenheit) above normal in November, according…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
-        "link": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
-        "pubDate": "18 Dec 2026 18:11:18 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18103006/galerazamba-saltworks-768x512.jpg",
-        "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge; embankments collapse; and the hospital’s abandoned rooms go unused. In the 1940s, after Colombia nationalized its salt production, Galerazamba became one of several towns where salt mines or saltworks were established, sparking a period of local prosperity. But in 1992, a nationwide wave of privatizations reached the town, and since then, “Galerazamba entered a state of stagnation,” said Alberto Tejera Alvarado, the legal representative of the Galerazamba consejo comunitario, or community council, the legally recognized local Afro-Colombian authority. Infrastructure decayed, from schools and pipelines to the saltworks itself. So did job opportunities. “What Galerazamba is like today is about 40 years behind where it was 60 years ago. Instead of moving forward, we moved backwards and became stuck,” Tejera Alvarado told Mongabay by phone. Now, the trade winds that once dried salt from evaporation ponds could sweep Galerazamba out of stagnation. The town sits the center of an 11,000-square-kilometer (about 4,250-square-mile) maritime area the Colombian government has projected will be vital for offshore wind development. The area, off Colombia’s Caribbean coast, has exceptionally strong, steady winds, according to a 2022 strategic road map for the country’s offshore wind development commissioned by the World Bank Group. The road map outlines how Colombia could install up to 9 gigawatts of offshore wind energy…This article was originally published on Mongabay"
-      },
-      {
-        "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
-        "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
-        "pubDate": "18 Dec 2026 16:41:21 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153403/youth-at-COP17-Yerevan-768x512.jpg",
-        "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where the latest U.N. biodiversity conference, COP17, was held. Although I was only there for a week, these questions have stayed with me for much longer than I anticipated, not because they were new or surprising, but because they uncovered a deeper truth. Group photo from an event hosted by the Copenhagen Zoo to support youth participation and discuss progress made at COP17 and the 30×30 conservation target. Image courtesy of Copenhagen Zoo. The involvement of youth in such processes is often treated as “non-essential,” but moving forward, our participation desperately needs to go beyond the bare minimum. When it comes to biodiversity, this is especially vital. Unlike the United Nations Framework Convention on Climate Change (UNFCCC), which convenes annually, its sister convention — the Convention on Biological Diversity (CBD) — only meets every two years. This heightens the stakes to achieve greater progress in less time, and sets delegates up for what can often feel like an impossible task. At COP17, for example, more than 50 action items were to be taken up in a mere 10 days of negotiations! And this year’s conference would mark the first global stocktake of progress made for biodiversity since the adoption of the CBD’s new guiding…This article was originally published on Mongabay"
-      },
-      {
-        "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-        "link": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
-        "pubDate": "18 Dec 2026 15:37:13 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153533/Screenshot-2026-12-17-195750-768x512.png",
-        "summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is expected to subside. The El Niño Explorer, built by French-Brazilian company MORFO, has maps that cover South America, North America, Africa and Europe. It lets users search by municipality or postal code and zoom in or out of the map for more or less detailed scenario projections. “This El Niño is exceptional and, for that reason, for the first time, we have opened [our work] to everyone,” Quentin Franque, MORFO’s product director, told Mongabay Brasil. The tool is part of MORFO Restoration Intelligence, a system that the company usually uses to plan forest restoration projects. The company stressed that the results are regional scenarios, not exact forecasts. In the Amazon, the platform’s scenarios project that there will be 120 millimeters (4.7 inches) less rain than average between December 2026 and February 2027. The states of Pará and Amapá in the eastern Brazilian Amazon showed the largest estimated shortfalls of rain. Several municipalities are expected to receive roughly 25% less rain than usual, the explorer tool shows. Meanwhile, Amazon temperatures are projected to be, on average, 0.9° Celsius (1.6° Fahrenheit) higher than in a year without El Niño. In August, Mongabay reported on warnings from experts that countries need to prepare for a potentially unprecedented El Niño.…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-        "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
-        "pubDate": "18 Dec 2026 14:21:35 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18134459/RS176750_madagascar_lemurs_0018-768x512.jpg",
-        "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son of one of India’s richest men, Mukesh Ambani. The MoU was signed on Nov. 24, 2026, in Antananarivo. The Director General of Environmental Governance at the ministry, Rakotondravoninala Valison Kiady, told Mongabay that the MoU includes establishing a National Wildlife Rescue and Conservation Center in Madagascar, building capacity through training, skills transfer and the exchange of expertise in veterinary care, rehabilitation, animal welfare, conservation and wildlife management. The MoU also included support for the repatriation of Malagasy wild animals and specimens seized or confiscated abroad. Last year, Vantara, which is described as a “global-level animal rescue, care and rehabilitation initiative” on its website, came under fire from animal activists and civil society organizations in India who accused the organization of illegal trade of animals and financial crimes. Vantara was, however, given a clean chit by India’s Supreme Court in September 2025. “Yes, there are animals native to Madagascar at Vantara’s facilities in India, as is the case around the world,” Kiady said in a WhatsApp correspondence with Mongabay on Dec. 2, adding that the MoU involves repatriating animals from India and other parts of the world. He did not clarify if the MoU involves the repatriation of the animals native to Madagascar housed in Vantara. Vantara had not responded to…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,53 +460,60 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "SpaceX successfully catches booster after Starship rocket launch",
+        "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 22:13:31 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+        "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
+      },
+      {
+        "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 19:12:03 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+        "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+      },
+      {
+        "title": "Winter storm threatens holiday travel in US",
+        "link": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 18:03:26 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
+        "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States."
+      },
+      {
+        "title": "How to spot the peak of the Ursid meteor shower this week",
+        "link": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 15:00:51 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a7e/live/ef431410-ee49-11f1-af40-b749afbbc855.jpg",
+        "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week."
+      },
+      {
         "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
         "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 21 Dec 2026 12:47:35 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
         "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
-      },
-      {
-        "title": "US braces for storm that could bring Christmas travel disruption",
-        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 12:46:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
-        "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
-      },
-      {
-        "title": "Storm to cause 'problems with Christmas travel' in the US",
-        "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 20 Dec 2026 18:20:30 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
-        "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US."
-      },
-      {
-        "title": "Discovering birdsong's secret language during my painful year",
-        "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 20 Dec 2026 00:17:49 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
-        "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort."
-      },
-      {
-        "title": "Wales' longest drought in 20 years comes to an end",
-        "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 19 Dec 2026 19:17:14 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f35f/live/140d04c0-fd29-11f1-857b-116d6e26972c.png",
-        "summary": "Parts of the country were under drought status for a total of 148 days."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "China threatens measures against US laws to restrict AI chip exports",
+        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+        "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+        "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix."
+      },
+      {
+        "title": "China vows measures against US laws to restrict AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 14:30:59 GMT",
+        "pubDate": "Mon, 21 Dec 2026 15:54:41 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
         "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
       },
       {
         "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
         "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 10:22:56 GMT",
+        "pubDate": "Mon, 21 Dec 2026 14:53:39 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
         "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
       },
@@ -523,16 +530,23 @@
         "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
         "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
-      },
-      {
-        "title": "007 will return - James Bond game sequel revealed to be in the works",
-        "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 18:08:57 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-        "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
+        "link": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims",
+        "pubDate": "Mon, 21 Dec 2026 19:30:43 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/zGpLGf5NWzs5Rpyi3tkMoY-1920-80.png",
+        "summary": "Two groups of ice age hunters in Wyoming — from cultures once thought to be separated by hundreds of years — may have overlapped at the same time and place, according to the discovery of spearpoints at the same site, a new study claims. The discovery could overturn an almost century-old archaeological timeline — but some researchers who weren't involved in the work are skeptical."
+      },
+      {
+        "title": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
+        "link": "https://www.livescience.com/animals/whales/humpback-whale-moms-heartbreaking-behavior-captured-in-first-of-its-kind-footage",
+        "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/vjWSXx5vZTywZ9Qudpv2Ng-1920-80.jpg",
+        "summary": "This is the first ever footage of a humpback whale grieving its stillborn calf . The researchers started filming underwater after they spotted a membrane from the womb floating at the surface."
+      },
       {
         "title": "'Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope",
         "link": "https://www.livescience.com/space/cosmology/suddenly-everything-seemed-possible-veteran-cosmologist-richard-ellis-on-how-the-james-webb-telescope-could-end-his-50-year-search-for-the-beginning-of-the-universe",
@@ -553,23 +567,16 @@
         "pubDate": "Mon, 21 Dec 2026 10:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/3GsRZf3yP8GwqnLrDaetcd-1920-80.jpg",
         "summary": "From giving gifts and cooking lavish meals to attending religious services and festooning trees with lights and decorations, familiar Christmas traditions are used to celebrate the holiday in many places around the world."
-      },
-      {
-        "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
-        "link": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
-        "pubDate": "Sun, 20 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/Xe2gAHWhy5rCvcx4QJHHB3-1920-80.png",
-        "summary": "Dwarf crocodiles ( Osteolaemus tetraspis ) grow to an average length of 4 to 6 feet (1.2 to 1.8 meters), making them the smallest crocodile species in the world. This unique population of the crocodile species live in the dark caves of Gabon and swim around in bat guano — yes, bat poop — which bleaches their skin orange. Researchers aren't sure when the dwarf crocodiles adopted this subterranean lifestyle, but it's possible they've been living in the caves for thousands of years."
-      },
-      {
-        "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
-        "link": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
-        "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/a4vEaiY4qZ9XQ8nsVSdAb7-1920-80.jpg",
-        "summary": "The Geminids may be December's most prolific meteor shower, but they're not the last. That distinction belongs to the Ursids, which will peak overnight Monday (Dec. 21-22), bringing a chance to see \"shooting stars\" on the longest night of the year in the Northern Hemisphere."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
+      {
+        "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+        "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+        "pubDate": "Fri, 18 Dec 2026 17:30:01 +0000",
+        "image": "https://spectrum.ieee.org/media-library/four-legged-robot-with-dual-arm-manipulators-walks-on-a-roadside-path.jpg?id=68955293&width=980",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis. It is a research platform designed for real-world scenarios such as emergencies and hard-to-reach environments, and both its hardware and software are developed entirely at IIT. [ Istituto Italiano di Tecnologia ] Mini Pupper 4 is now live on Kickstarter! Shame on you for already missing some of the early birds, but plenty of Puppers are still available. [ Kickstarter ] Thanks, Afreez! GENE.01 is now a product: a base, plus applications. The base is the robot, now in batch production. The applications are what each robot can do, like the apps a smartphone ships with. The video follows the first three in one sequence: GENE.01 maps the lab, plans its way out, walks it, then goes outside and runs. [ Generative Bionics ] General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. [ Hybrid Robotics ] Okay fine I’m impressed. [ DEEP Robotics ] Over the course of several weeks in October and November 2026, a multi-institutional team of engineers and technicians performed critical SkyFall rotorcraft wind‑tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. Instead of being delivered to the Martian surface by a lander like the Ingenuity rotorcraft, SkyFall will see three helicopters released during their entry into Mars’ atmosphere, after which they’ll autonomously navigate to the planet’s surface. [ JPL ] UBTECH’s Walker S3 worked shoulder-to-shoulder with human responders. Not a deployment—a capability test for a humanoid robot to keep pace with humans in complex, high-risk environments. [ UBTECH ] We present Coin-Copter, a near-gram helicopter that achieves passive attitude stabilization and sufficient payload capacity to carry an onboard power source and flight control electronics. This opens a new design path toward fully autonomous flight at the near-gram scale. [ Science Advances ] These robot arms that can perform a ‘pit stop’ on autonomous taxis to get them ready for a new passenger have no idea what they’re in for. [ Aseon Labs ] This drone battery swapping station looks overly complicated but we’re told that “the station’s existing doors, which already open and close on every launch and landing, drive most of the swap motion,” and that only one additional actuator is necessary. [ BRINC Drones ] Thanks, David! Meet AI Sapiens K1, the open-source humanoid from ROBOTIS powered by DYNAMIXEL-Q. On a single GPU, we trained one control policy to perform 100 dance motions in just 8 minutes. Our previous training setup took about 10 hours to learn a single motion. With SuperMimic and BlinkMimic, we trained all 100 motions together and deployed the resulting policy on the physical K1. [ ROBOTIS ] This is an interesting video, but without knowing more about how much experience that poor teleoperator has, it’s hard to take much from the comparison. [ Flexion ] Humanoid, the London-based humanoid robotics company, made its HMND 01 ‘Alpha Wheeled’ robot process 44% more items per hour in a manufacturing machine-feeding task, from 412 to 595 rings per hour, on the same hardware. The gain came from physical AI: training in NVIDIA Isaac Sim and Isaac Lab with reinforcement learning, then transferring the improved policy to the real robot (sim-to-real). [ Humanoid ] What keeps Kia Georgia moving is the equipment—with thousands of vehicles moving through the plant every day, equipment uptime is everything. Today, Spots walk inspection routes in the paint shop helping the maintenance team on the ground stay ahead of the problems. Explore what Kia Georgia is doing with Spot today, and where it plans to take the technology next. [ Boston Dynamics ] On December 8, Near Earth successfully demonstrated its Black Hawk at the SAFER Texas Capstone event in Bryan, Texas, showcasing autonomous logistics flights alongside piloted aerial firefighting operations, including water pickup and delivery. [ Near Earth Autonomy ] Thanks, Barry! For Lukas Kaul, a robotics researcher at TRI, the most useful end-effector isn’t always a five-fingered humanoid hand. For certain industrial tasks, like moving sheet metal components, magnetic grippers are the best solution. In this video, Kaul explains how he and his robotics colleagues deploy these magnetic hands for smart manipulation in factory settings. [ Toyota Research Institute ] Atlas recently completed another POC deployment at HMGMA, conducting full end to end sequencing workflows. For this pilot, Atlas was ingesting work from Manufacturing Execution Systems, finding and placing specific parts in the correct locations, scanning bar codes, displaying performance and work metrics through Orbit for operators, and managing exceptions like dropped parts autonomously. Aya Durbin, Director of Product - Atlas and Daniel Martin, Tech Lead - Data Flywheel discuss what’s new in this deployment, how we’re building general purpose robots and AI, and what humanoids need to deliver value for real customers. [ Boston Dynamics ]"
+      },
       {
         "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
         "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
@@ -596,91 +603,54 @@
         "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
         "pubDate": "Tue, 08 Dec 2026 13:00:01 +0000",
         "image": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=980",
-        "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks . According to the Russian newspaper Kommersant , the Ministry of Digital Development’s measures include “physical protection of facilities, data backup and business coordination with law enforcement” at all planned and operating data centers across the country. The new plan divides data centers into three categories: data centers that support key state functions, data centers that support critical infrastructure, and corporate data centers. Each category will have its own protection criteria. IEEE Spectrum asked the ministry for a copy of the rules but received no reply. But experts consulted by Spectrum say Russia’s ambitious plan poses significant engineering challenges and could take longer than anticipated. The Challenges of Protecting Data Centers The most practical option for data-center operators in Russia would be to retrofit existing aboveground facilities. The most vulnerable part of a data center is the essential infrastructure found on the roof, such as cooling equipment, electrical installations, and backup power systems, according to Alex Remennikov , professor of civil engineering at the University of Wollongong, in Australia. “Even relatively limited physical damage can cause major operational disruption if critical power or cooling services are interrupted,” he says. In a September 2026 paper published in the International Journal of Protective Structures , Remennikov argues that a drone armed with an explosive can directly strike roof slabs and openings , which is a structural threat most buildings are not designed for. One option is to install cable or steel nets above or around the data centers to create a protective buffer, Remennikov says. According to a technical paper from the European Commission’s Joint Research Center, such flexible nets can take the energy from a drone attack and distribute it across a greater area, minimizing the damage to the building, Buildings might also need “additional protection against blast and fragmentation” to withstand a detonation even if drone nets are in place, Remennikov says. A lattice of steel and concrete could be integrated into a data center’s structure, according to Joseph Jarnecki , senior research fellow at the Royal United Services Institute, a defense and security think tank in England. One recent study in the journal Thin-Walled Structures found that combining steel plates with high-performance concrete significantly improved a structure’s ability to withstand explosions. Conventional concrete is relatively brittle and known to crack under tension , while high-performance concrete distributes the energy of an explosion into many small cracks. Russia’s plan also calls for “electronic countermeasures and air threat countermeasure systems” to protect data centers from drones. The military could use its existing capabilities to disrupt drones’ radio signals before they reach a facility, Jarnecki says. “[Data centers] are so critical that it will be seen as strategically necessary to deploy certain amounts of counter-drone capabilities to protect them,” he says. Counter-drone teams are in high demand on the frontlines of the war with Ukraine, he adds, but Russia will likely find a way to bring electronic warfare capabilities to its data centers. Engineering Underground Data Centers Moving a data center underground could protect it from drone strikes, but also comes with its own engineering problems. Chief among them is figuring out how to cool the server racks , experts say. Data centers have traditionally relied on air cooling, in which air circulates around servers and absorbs their heat. In a typical cooling system, air-conditioning units transfer that heat to a chilled water system. The heat then passes to another water loop, which carries it to a cooling tower. There, evaporation extracts the heat and dissipates it into the surrounding environment, according to the U.S. Department of Energy. Underground facilities cannot rely on surrounding rock and soil to absorb the heat because they’re usually poor conductors, says Shalabh Maroo , professor of mechanical engineering at Syracuse University in New York. So subterranean data centers need active cooling systems. The most effective approach is liquid cooling , Maroo says, which carries heat away from the server racks and transfers it to an external water source for cooling. Operators could also consider cooling data centers with air, but Maroo says it’s less efficient underground. “You would need like 3,000 times more volume in air compared to water to remove the same amount of heat [at a 10-megawatt underground data center],” he says. Some data center operators, like Bahnhof in Sweden, have found a way to use air cooling in underground spaces. At one site, the company draws air in through one side of the mountain and releases it at the other. It has also installed heat pumps that recover thermal energy from the data center and use it to heat nearby homes through the district-heating network. “The hardest part is cooling,” Per Olovson , infrastructure engineer at Bahnhof, says of the company’s underground operations. One of this system’s risks is that someone could obstruct the air flow of a tunnel used for cooling, he adds. Both aboveground and underground data centers will also have to increasingly design for redundancy, which could include backup power generators. And one generator can cost millions, Jarnecki notes. Russian operators may also have to contend with long wait times for parts, Olovson says. “Today, if you want to buy a decent generator, which is three megawatts, you have somewhere between 15 and 25 months to wait for the production,” he says, which he noted could make Russia’s 12-month target difficult to meet. Both Olovson and Jarnecki suggest that Russian operators could better distribute risk by replacing hyperscale data centers with multiple smaller, interconnected data centers. The Russians could build smaller data centers at existing underground facilities, like bunkers or caves, in approximately six months, Olovson says. “If you lose one data center, it’s not good, of course, but it’s not a big deal compared to you losing a hyperscaler,” he says."
-      },
-      {
-        "title": "The Ups and Downs of Robot Sounds",
-        "link": "https://spectrum.ieee.org/robot-sounds",
-        "pubDate": "Sat, 05 Dec 2026 14:00:01 +0000",
-        "image": "https://spectrum.ieee.org/media-library/pink-robotic-arm-reaching-toward-pixelated-speech-bubble-on-purple-background.jpg?id=68563172&width=980",
-        "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot, such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers. We were even more surprised in our next round of work , when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point that the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter. These early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts. Mad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap, whiny servos that make my ears bleed to something that fills my heart with joy?” Then we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “ character-like ” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied. From Better Sound to ROI Now, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper . And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value . For better or worse, speech-based communication is the norm for many robotic systems, especially humanoids. Is this a good idea? Or do we lose something when we use full-fledged speech rather than character-like nonverbal sound? One might expect that verbal speech could lead to heightened expectations, or conversely, that the clarity of verbal speech offers a major advantage. Our work does support both of these expectations . We showed study participants videos of a Stretch RE2 robot picking up objects with either character-like (nonverbal) sound or added speech . Our findings show that if you look only at the people’s opinions after viewing each video, competence and trust ratings for a verbal robot are best. However, if you look at changes in perception of the robot over time in each respective sound condition, we see more initially inflated views of verbal robots’ competence and trustworthiness. Verbal speech is easy to decode for humans who also use verbal speech to communicate, but there was less disappointment with the nonverbal sound case, perhaps stemming from a better-calibrated impression of robot abilities. All it takes is a little zboop to keep humans from getting disappointed with mediocre robots. Naomi Fitter Whether you’re a robotics professional or simply robo-curious, these robot sound findings can help you consider natural and modified robot sounds in a new light. Nonverbal sound alone, in several different forms, can indeed enhance aspects of robotic systems from social warmth to apparent competence and value. When thinking about the trade-off between nonverbal and verbal robot sound, verbal communication can be great in short-term interactions, especially when one needs to communicate a lot very quickly, but nonverbal robot sound can support more consistent opinions of robots over time. We hope that our findings will help roboticists think twice before defaulting to the verbal communication that is so common for social, personal, and service robots. We are excited for a future with a richer variety of sound in robot design, perhaps even joining our memories of beloved robots of the silver screen with our day-to-day lived experiences with our robot friends."
-      }
-    ],
-    "https://www.therobotreport.com/feed/": [
-      {
-        "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-        "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-        "pubDate": "Fri, 18 Dec 2026 20:44:04 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured-1024x665.jpg",
-        "summary": "Boston Dynamics brought Atlas to Hyundai Motor Group Metaplant America (HMGMA) for a week-long proof-of-concept deployment. | Credit: Boston Dynamics Boston Dynamics’ Atlas humanoid robot completed 98% of an end-to-end automotive parts-sequencing trial at Hyundai’s Georgia facility during a week-long test, but ran roughly 2x slower than full production requires and still needed human interventions about once every 20 minutes."
-      },
-      {
-        "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
-        "link": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
-        "pubDate": "Thu, 17 Dec 2026 19:18:33 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/MeRA-system-overview-1024x683.jpg",
-        "summary": "MeRA gives CreateMe precise control over how fabric is shaped and joined, all without sewing. | Source: CreateMe This week, CreateMe Technologies launched its first direct-to-consumer T-shirt built on its MeRA robotic production line. Instead of being held together by stitches, the shirt is held together with precisely placed adhesives."
-      },
-      {
-        "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
-        "link": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
-        "pubDate": "Thu, 17 Dec 2026 16:27:38 +0000",
-        "image": "https://developer.robotics.intel.com/2026.3/development-stack/_images/sdk_architecture.png",
-        "summary": "This is a transcript from our recent conversation on The Robot Report Podcast with Nagesh Puppala, VP of Robotics at Intel. Listen to the full audio conversation here ."
-      },
-      {
-        "title": "How to win your first customers in robotics",
-        "link": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
-        "pubDate": "Thu, 17 Dec 2026 15:55:53 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/68ad601f5d8bb816f4d4e0dd_Amys-Main-Title-1024x540.png",
-        "summary": "Amy’s Kitchen became Chef Robotics’ first customer in 2022 and subsequently expanded its robot deployments. | Credit: Chef Robotics For a robotics company, the first customers you land are crucial to your success, but convincing them to work with you before you have a track record can be challenging. Here’s what we’ve learned from our first customer relationships, from picking the right problem to solve to ensuring our deployments are successful."
-      },
-      {
-        "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-        "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-        "pubDate": "Wed, 16 Dec 2026 23:35:43 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/agilityrobotics-digit-1024x682.jpg",
-        "summary": "Digit 5 includes Agility’s proprietary human detection software and functional safety behaviors to allow it to work safely around people. | Source: Agility Robotics Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The company said it expects total expenses of $183 million in 2026, with “negligible” revenue."
+        "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data-center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks . According to the Russian newspaper Kommersant , the Ministry of Digital Development’s measures include “physical protection of facilities, data backup and business coordination with law enforcement” at all planned and operating data centers across the country. The new plan divides data centers into three categories: data centers that support key state functions, data centers that support critical infrastructure, and corporate data centers. Each category will have its own protection criteria. IEEE Spectrum asked the ministry for a copy of the rules but received no reply. But experts consulted by Spectrum say Russia’s ambitious plan poses significant engineering challenges and could take longer than anticipated. The Challenges of Protecting Data Centers The most practical option for data-center operators in Russia would be to retrofit existing aboveground facilities. The most vulnerable part of a data center is the essential infrastructure found on the roof, such as cooling equipment, electrical installations, and backup power systems, according to Alex Remennikov , professor of civil engineering at the University of Wollongong, in Australia. “Even relatively limited physical damage can cause major operational disruption if critical power or cooling services are interrupted,” he says. In a September 2026 paper published in the International Journal of Protective Structures , Remennikov argues that a drone armed with an explosive can directly strike roof slabs and openings , which is a structural threat most buildings are not designed for. One option is to install cable or steel nets above or around the data centers to create a protective buffer, Remennikov says. According to a technical paper from the European Commission’s Joint Research Center, such flexible nets can take the energy from a drone attack and distribute it across a greater area, minimizing the damage to the building. Buildings might also need “additional protection against blast and fragmentation” to withstand a detonation even if drone nets are in place, Remennikov says. A lattice of steel and concrete could be integrated into a data center’s structure, according to Joseph Jarnecki , senior research fellow at the Royal United Services Institute, a defense and security think tank in England. One recent study in the journal Thin-Walled Structures found that combining steel plates with high-performance concrete significantly improved a structure’s ability to withstand explosions. Conventional concrete is relatively brittle and known to crack under tension , while high-performance concrete distributes the energy of an explosion into many small cracks. Russia’s plan also calls for “electronic countermeasures and air threat countermeasure systems” to protect data centers from drones. The military could use its existing capabilities to disrupt drones’ radio signals before they reach a facility, Jarnecki says. “[Data centers] are so critical that it will be seen as strategically necessary to deploy certain amounts of counter-drone capabilities to protect them,” he says. Counter-drone teams are in high demand on the front lines of the war with Ukraine, he adds, but Russia will likely find a way to bring electronic warfare capabilities to its data centers. Engineering Underground Data Centers Moving a data center underground could protect it from drone strikes, but it also comes with its own engineering problems. Chief among them is figuring out how to cool the server racks , experts say. Data centers have traditionally relied on air cooling, in which air circulates around servers and absorbs their heat. In a typical cooling system, air-conditioning units transfer that heat to a chilled water system. The heat then passes to another water loop, which carries it to a cooling tower. There, evaporation extracts the heat and dissipates it into the surrounding environment, according to the U.S. Department of Energy. Underground facilities cannot rely on surrounding rock and soil to absorb the heat because they’re usually poor conductors, says Shalabh Maroo , professor of mechanical engineering at Syracuse University in New York. So subterranean data centers need active cooling systems. The most effective approach is liquid cooling , Maroo says, which carries heat away from the server racks and transfers it to an external water source for cooling. Operators could also consider cooling data centers with air, but Maroo says it’s less efficient underground. “You would need, like, 3,000 times more volume in air compared to water to remove the same amount of heat [at a 10-megawatt underground data center],” he says. Some data center operators, like Bahnhof in Sweden, have found a way to use air cooling in underground spaces. At one site, the company draws in air through one side of the mountain and releases it at the other. It has also installed heat pumps that recover thermal energy from the data center and use it to heat nearby homes through the district-heating network. “The hardest part is cooling,” Per Olovson , infrastructure engineer at Bahnhof, says of the company’s underground operations. One of this system’s risks is that someone could obstruct the air flow of a tunnel used for cooling, he adds. Both aboveground and underground data centers will also have to increasingly design for redundancy, which could include backup power generators. And one generator can cost millions, Jarnecki notes. Russian operators may also have to contend with long wait times for parts, Olovson says. “Today, if you want to buy a decent generator, which is 3 MW, you have somewhere between 15 and 25 months to wait for the production,” he says, which he noted could make Russia’s 12-month target difficult to meet. Both Olovson and Jarnecki suggest that Russian operators could better distribute risk by replacing hyperscale data centers with multiple smaller, interconnected data centers. The Russians could build smaller data centers at existing underground facilities, like bunkers or caves, in approximately six months, Olovson says. “If you lose one data center, it’s not good, of course, but it’s not a big deal compared to you losing a hyperscaler,” he says."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Pompeii to a Lost Georgia O'Keeffe Masterpiece",
-        "link": "https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/",
-        "pubDate": "Mon, 21 Dec 2026 12:45:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/IfdQYq5hLO1OAikd8UbvoJDTgy4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/c2/24c26e01-dc03-4925-86c8-6b69f81076ba/fascinating-finds-2026.png",
-        "summary": "The year's most intriguing discoveries included a Viking coin hoard, a rare copy of the Declaration of Independence and what may be the world's oldest shipwreck"
+        "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+        "link": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+        "pubDate": "Mon, 21 Dec 2026 21:38:27 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/in7A2TpHbKKVyZsqog6sOkPtQ3w=/420x240/filters:focal(640x482:641x483)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dc/6d/dc6d7fa8-d394-410b-aead-6e8c0be4947f/tut_3.jfif",
+        "summary": "After a year of restoration, 3D scanning and custom mounting, the fragile ivory and gold accessory has a new home inside a nitrogen-sealed case at the Grand Egyptian Museum in Giza"
       },
       {
-        "title": "Smithsonian Scholars Recommend Their Favorite Books of 2026",
-        "link": "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-scholars-recommend-their-favorite-books-of-2026-180990090/",
-        "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/pz8u5s3x4pZxsmT3R4Yri_t9NXE=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/71/fb/71fbbe68-cc3e-4415-8e70-fd32894f2402/booklist-2026-curators-v2_1.jpg",
-        "summary": "Staff picks include the chronicles of a Disney Imagineer, a groundbreaking conservationist and a historian-activist"
+        "title": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+        "link": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
+        "pubDate": "Mon, 21 Dec 2026 20:11:54 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/vpW996ZgQnOgyKqJWy5Nx8nNg5A=/420x240/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f6/96/f6969c77-310b-4202-b317-763026c182c0/roger-selfie.jpg",
+        "summary": "Earlier this year, experts diagnosed the alpha male chimp with a complete heart block, which can cause cardiac arrest. Now, thanks to medical innovations and a groundbreaking procedure, Roger is back to running the show among his family group at a Florida sanctuary"
       },
       {
-        "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
-        "link": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
-        "pubDate": "Fri, 18 Dec 2026 21:53:20 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/gYFKbLokLUQk-ZaMw2__WRKC7TY=/420x240/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/e5/84e5ceff-922a-4728-8a79-8a621625ef9a/m1.jpg",
-        "summary": "Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country"
+        "title": "The Top Ten Dinosaur Stories of 2026",
+        "link": "https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/",
+        "pubDate": "Mon, 21 Dec 2026 20:00:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/PkOaxa6Gt-xcCfsvVl_n4hQB_qU=/420x240/filters:focal(500x329:501x330)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/07/1b/071b15ce-0fc9-4b25-8b4d-c7e3279cd7c8/smithmag-2026topdinostories.jpg",
+        "summary": "This year, fossil finds revealed a horned dinosaur, a prehistoric fruit-eater and a strange, clawed hand. Meanwhile, people rallied for museums, and a skeleton fetched a record sum at auction"
       },
       {
-        "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
-        "link": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
-        "pubDate": "Fri, 18 Dec 2026 19:36:48 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/N6OBI-QtW6j40QF92t-AT37ZUW0=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/29/5f293eb8-4f12-4407-ac83-1c74e6e5c7af/smithsonian_feature_images_38.png",
-        "summary": "Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados"
+        "title": "'Almost All' the Works at a Picasso Show at This French Chateau Were Fakes, Authorities Say, Pointing to a Vast European Forgery Network",
+        "link": "https://www.smithsonianmag.com/smart-news/almost-all-the-works-at-a-picasso-show-at-this-french-chateau-were-fakes-authorities-say-pointing-to-a-vast-european-forgery-network-180990091/",
+        "pubDate": "Mon, 21 Dec 2026 18:58:31 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/_lbBD-wFN8ADzhxdIqhZXUOjumI=/420x240/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a9/84/a984a598-9f88-41a5-8ad1-273ae9be88de/1280px-chateau_de_kerouzere.jpg",
+        "summary": "During raids at homes and storage facilities this month, Belgian police seized thousands of pieces, as well as tools that could be used to fake provenance. Their investigations are building on intelligence from across the continent"
       },
       {
-        "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
-        "link": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
-        "pubDate": "Fri, 18 Dec 2026 18:52:32 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/LBN5-qWmtgNCxBl-O8YFpmenhD0=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/42/70/4270d7bd-1c7b-4b59-b649-118569d44474/gettyimages-2303996016.jpg",
-        "summary": "The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust"
+        "title": "Meet the Rottweiler of Raptor Dinosaurs: a Stocky, Canadian Cousin of Velociraptor That Sported a Thick, Short Snout",
+        "link": "https://www.smithsonianmag.com/smart-news/meet-the-rottweiler-of-raptor-dinosaurs-a-stocky-canadian-cousin-of-velociraptor-that-sported-a-thick-short-snout-180990085/",
+        "pubDate": "Mon, 21 Dec 2026 16:35:33 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/eymEMed3hLCIfhLWtcvdnVxQLcc=/420x240/filters:focal(1000x800:1001x801)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/05/a9/05a9c745-86fa-4cde-825d-fcc1968a64cb/1_atrociraptor__by_julius_csotonyi.jpg",
+        "summary": "Newly discovered fossils reveal additional details about Atrociraptor marshalli, a carnivore about as big as a medium-size dog that lived in what's now Alberta roughly 70 million years ago"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
+      {
+        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "pubDate": "Mon, 21 Dec 2026 16:25:56 +0000",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+        "summary": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a hypothetical: Suppose OpenAI approached you about a momentous new breakthrough and asked you to “shepherd” it into a readable paper for human beings. What, he asked, would you do? No one was fooled by his talk of…"
+      },
       {
         "title": "Why Does Nature Rhyme?",
         "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
@@ -708,13 +678,6 @@
         "pubDate": "Fri, 11 Dec 2026 16:15:03 +0000",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
         "summary": "In the vast world of mathematics, it now feels as if anything could happen at any time. The pace of AI-generated discovery is so rapid that large companies are releasing significant results without ceremony. Instead of making announcements, both OpenAI and Anthropic frequently and quietly update online code repositories with new proofs. There are so many major results coming out in such quick…"
-      },
-      {
-        "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-        "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-        "pubDate": "Wed, 09 Dec 2026 17:05:25 +0000",
-        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
-        "summary": "Everything you see around you — every speck of matter and every glint of light — is a ripple in a quantum field. Physicists got an early glimpse into the realm of fields in the 1850s, when Michael Faraday saw the effects of one with his own eyes. He placed a magnet beneath a warm, wax-coated sheet of paper and scattered iron filings around it. The filings shifted into a pattern…"
       }
     ]
   }
