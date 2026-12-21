@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:15:45.112330+00:00",
+  "updatedAt": "2026-12-21T04:43:18.573128+00:00",
   "hero": {
     "apod": {
       "title": "Solstice: A Year of California Sunsets",
@@ -10,78 +10,7 @@
       "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
-    "iotd": [
-      {
-        "title": "Space Station Festivities",
-        "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
-        "pubDate": "Fri, 18 Dec 2026 17:10 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-        "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module."
-      },
-      {
-        "title": "Northern Coalsack Nebula",
-        "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
-        "pubDate": "Thu, 17 Dec 2026 17:15 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
-        "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
-      },
-      {
-        "title": "OSIRIS-APEX Sees Earth from a Distance",
-        "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-        "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-        "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
-      },
-      {
-        "title": "Great Egret at NASA Kennedy",
-        "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-        "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-        "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
-      },
-      {
-        "title": "Cyclones Spinning in Opposite Directions",
-        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
-        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
-      },
-      {
-        "title": "Close Black Hole Pair Confirmed by Chandra",
-        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
-        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
-      },
-      {
-        "title": "Replica Spacesuit at Embassy of Italy",
-        "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-        "pubDate": "Thu, 10 Dec 2026 16:13 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-        "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington."
-      },
-      {
-        "title": "A Colorful View from the International Space Station",
-        "link": "https://www.nasa.gov/image-detail/iss075e0292191/",
-        "pubDate": "Wed, 09 Dec 2026 18:52 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
-        "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth."
-      },
-      {
-        "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
-        "link": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
-        "pubDate": "Wed, 09 Dec 2026 17:10 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
-        "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel)."
-      },
-      {
-        "title": "NASA's Roman Space Telescope First Images Revealed",
-        "link": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-        "pubDate": "Mon, 07 Dec 2026 23:13 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
-        "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA."
-      }
-    ],
+    "iotd": [],
     "earth": [
       {
         "title": "A Gold View of the Blue Planet",
@@ -302,6 +231,13 @@
     ],
     "mongabay": [
       {
+        "title": "In memoriam: 94 lives devoted to nature",
+        "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+        "pubDate": "21 Dec 2026 01:36:55 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21011308/tributes-2026-16x9-1-768x512.jpg",
+        "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona Khalil, and Filip Damen. Some, like Lydia Möcklinghoff and Alexine Keuroghlian spent decades primarily studying a single species or ecosystem. Others, like Norlan Pagal and Delma Olvera, fought to protect forests, rivers, reefs, and wildlife, sometimes at considerable personal risk. Many received little recognition for their work during their lifetimes. The point of writing these tributes is not to wallow in despair. It is to draw attention to what these people accomplished, introduce their work to a wider audience, and help others find ways to carry it forward. In October, I began publishing these pieces on a dedicated site, Lives in Nature, to given them a home of their own. There are, of course, many people missing from this list. If there’s someone who has been overlooked, you are welcome to share via this form. Conservationists, stewards, scientists, and environmental defenders who died in 2026 Aaron Longton saw fishing as both trade and stewardship Aaron Longton, an Oregon fisherman and co-founder of Port Orford Sustainable Seafood, championed marine conservation, science-based fisheries management, and fairer markets for small-scale fishermen. He died on January 12, 2026, aged 64. Alberto Villegas knew Chile’s flowering desert as a herder and protected it as a ranger Alberto Villegas knew Chile’s flowering desert as a herder before becoming…This article was originally published on Mongabay"
+      },
+      {
         "title": "When the Amazon is your aquarium",
         "link": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
         "pubDate": "19 Dec 2026 09:56:31 +0000",
@@ -363,13 +299,6 @@
         "pubDate": "18 Dec 2026 13:17:07 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18110816/Thunder_2026_Bush-Baby_UK-Border-Force-768x512.jpeg",
         "summary": "Authorities across 139 countries seized more than 60,000 wildlife specimens — including live animals and birds, as well as rhino horns, pangolin scales and illegally harvested timber — in a single month as part of a coordinated international operation on wildlife trafficking. Led by INTERPOL and the World Customs Organization (WCO), and supported by the International Consortium on Combating Wildlife Crime (ICCWC), “Operation Thunder”, as it is known, has been the largest annual environmental crime crackdown targeting wildlife trafficking for the past 10 years. Enforcement officials made 3,300 seizures from Sep. 15 to Oct. 15, 2026, as part of the 2026 operation, and identified more than 1,000 suspects and 200 companies involved in the illegal wildlife trade, which is estimated to be worth at least $34 billion annually. Significant seizures in 2026 include 14 rhino horns in South Africa, 469 elephant ivory and tusk parts and 1,038 ivory fragments in Thailand, 990 live parrots in Peru, nine live lions in Iraq and 3,260 saiga antelope horns in Mongolia — a species whose export quotas for wild-caught animals from Kazakhstan were relaxed in 2025 after being banned for years. Live Burmese tortoises hidden inside tins of chocolates to evade detection. Image courtesy of German customs. Agents also confiscated some 2,457 square meters (nearly 26,500 square feet) of illegally harvested timber and 378,551 pieces of wood. The operation “demonstrates the power of coordinated Customs and law enforcement efforts,” says WCO secretary general Ian Saunders in a press release. “Over the past decade,…This article was originally published on Mongabay"
-      },
-      {
-        "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
-        "link": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
-        "pubDate": "18 Dec 2026 12:47:59 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17203535/01-Mongabay-Huamachuco-12-scaled-1-768x512.jpg",
-        "summary": "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem, more than 4,200 meters (13,800 feet) above sea level in northern Peru, she keeps her eyes on the ground. She can recognize a plant’s leaves at first glance, even from a long distance. “This is chinchango (Clinopodium nubigenum),” the 46-year-old Quechua farmer says without hesitation. “When we brew it as an infusion, we can drink it, and it takes away the pain of menstrual cramps,” she adds. Since childhood, Polo has watched her mother use plants to ease physical illness. Together they explored the surrounding mountains near Huaylillas Peak, an area covering more than 17,000 hectares (42,000 acres) in the northern department of La Libertad. Her mother taught her the uses of every leaf, flower, stem and root found there. In 2018, the regional government designated the Huaylillas area as a priority site for biological diversity conservation and cultural heritage, recognizing its rich water sources, flora and fauna. But Polo fears that the mountains, lakes, rivers and crop fields she knows could disappear, as authorities have granted mining concessions across the territory. Farmers from the Juan Velasco Alvarado community, living around the Huaylillas area, spent months walking the surrounding mountains to compile an herbarium. Image by Alessandra Rozas. Around Huaylillas, the Geological, Mining and Metallurgical Institute of Peru (INGEMMET) and the Regional Government of La Libertad have granted at least 71 mining concessions that remain active. According to a data analysis from Peru’s Geological and…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,6 +389,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "US braces for storm that could bring Christmas travel disruption",
+        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 02:09:25 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+        "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+      },
+      {
         "title": "Storm to cause 'problems with Christmas travel' in the US",
         "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sun, 20 Dec 2026 18:20:30 GMT",
@@ -486,13 +422,6 @@
         "pubDate": "Fri, 18 Dec 2026 17:01:26 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
         "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks."
-      },
-      {
-        "title": "Eight people die as floods hit Tanzania's main city",
-        "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 12:34:50 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
