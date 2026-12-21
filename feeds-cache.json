@@ -1,16 +1,87 @@
 {
-  "updatedAt": "2026-12-21T04:43:18.573128+00:00",
+  "updatedAt": "2026-12-21T14:36:56.829652+00:00",
   "hero": {
     "apod": {
-      "title": "Solstice: A Year of California Sunsets",
-      "date": "2026-12-20",
-      "explanation": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice , and furthest north of west on the June solstice . Tomorrow is the December solstice , the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere . Solar heating and stored energy in the Earth’s surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.",
+      "title": "NGC 1365: The Great Barred Spiral Galaxy",
+      "date": "2026-12-21",
+      "explanation": "Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it with the Whirlpool Galaxy ), but this could be a double-barred galaxy . The bar drives gas into an accretion disk that feeds and spins up its central supermassive black hole. X-ray observations tell us that this black hole is spinning close to the speed of light. More recently, infrared observations pierced through the dust to show details of intense star formation at a rate 10 times higher than in our Milky Way . This galaxy is roughly 60 million light-years away from us, a faraway island in the cosmic ocean. Tomorrow’s image: what’s next?",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
-    "iotd": [],
+    "iotd": [
+      {
+        "title": "Space Station Festivities",
+        "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
+        "pubDate": "Fri, 18 Dec 2026 17:10 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+        "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module."
+      },
+      {
+        "title": "Northern Coalsack Nebula",
+        "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+        "pubDate": "Thu, 17 Dec 2026 17:15 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+        "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
+      },
+      {
+        "title": "OSIRIS-APEX Sees Earth from a Distance",
+        "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+        "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+        "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
+      },
+      {
+        "title": "Great Egret at NASA Kennedy",
+        "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
+        "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
+        "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
+      },
+      {
+        "title": "Cyclones Spinning in Opposite Directions",
+        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
+      },
+      {
+        "title": "Close Black Hole Pair Confirmed by Chandra",
+        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
+        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
+      },
+      {
+        "title": "Replica Spacesuit at Embassy of Italy",
+        "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
+        "pubDate": "Thu, 10 Dec 2026 16:13 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
+        "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington."
+      },
+      {
+        "title": "A Colorful View from the International Space Station",
+        "link": "https://www.nasa.gov/image-detail/iss075e0292191/",
+        "pubDate": "Wed, 09 Dec 2026 18:52 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+        "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth."
+      },
+      {
+        "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
+        "link": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
+        "pubDate": "Wed, 09 Dec 2026 17:10 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
+        "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel)."
+      },
+      {
+        "title": "NASA's Roman Space Telescope First Images Revealed",
+        "link": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+        "pubDate": "Mon, 07 Dec 2026 23:13 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+        "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA."
+      }
+    ],
     "earth": [
       {
         "title": "A Gold View of the Blue Planet",
@@ -159,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "England’s rivers to get 10-year plan to save endangered salmon",
+        "link": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
+        "pubDate": "Mon, 21 Dec 2026 10:00:33 GMT",
+        "image": "https://i.guim.co.uk/img/media/315d741906301323cb9c7e6fa4f9aeb164ab1955/497_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=8e2a865c74465bf19f8551e910247d73",
+        "summary": "Pollution, poor water quality and low flows have left native species at severe risk of extinction A 10-year plan with a little less fanfare than Andy Burnham’s is to be rolled out across England’s rivers and streams in an attempt to rescue severely endangered native wild salmon. Poor water quality is driving the decline in wild Atlantic salmon, populations of which are at record lows . A cocktail of sewage, farm and road runoff, industrial chemicals, obstructions such as weirs, and low river flows – caused by over-abstraction and human-driven climate breakdown – are responsible. Continue reading..."
+      },
+      {
         "title": "Robins need our help this winter | Letter",
         "link": "https://www.theguardian.com/environment/2026/dec/20/robins-need-our-help-this-winter",
         "pubDate": "Sun, 20 Dec 2026 17:46:42 GMT",
@@ -220,16 +298,23 @@
         "pubDate": "Thu, 17 Dec 2026 06:00:06 GMT",
         "image": "https://i.guim.co.uk/img/media/b7950049176c1ed408d6c6d3e303a9eae605c8f0/431_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=1275bd0f3bd9ca3ea276feacbb8d1cdc",
         "summary": "Predictions of a colder winter than usual could spell trouble for small birds, which need to eat a third of their body weight a day to survive We’re not the only creatures that need to keep warm in winter. Spare a thought for Britain’s songbirds, some of which weigh a mere fraction of an ounce, and so can lose heat very rapidly, especially if, as predicted, we get a colder winter than usual. One reason we think robins look cute is that they fluff up their feathers in cold weather, trapping warmer air beneath them. They and other songbirds also increase their body weight during the autumn months, when food sources such as insects and berries are plentiful, as every extra gram of weight reduces heat loss. Continue reading..."
-      },
-      {
-        "title": "Country diary: Back and forth go the sanderlings, like the Keystone Cops | Lev Parikian",
-        "link": "https://www.theguardian.com/environment/2026/dec/17/country-diary-back-and-forth-go-the-sanderlings-like-the-keystone-cops",
-        "pubDate": "Thu, 17 Dec 2026 05:30:04 GMT",
-        "image": "https://i.guim.co.uk/img/media/064a1715e09b9b7744cafab90f54e893bb235ad7/320_27_2382_1905/master/2382.jpg?width=700&quality=85&auto=format&fit=max&s=ec06abda43acf26cfd7c1829fbd8d4fe",
-        "summary": "Ryde, Isle of Wight: It looks like a game, the way they chase the receding water then retreat in haste – but this is life and death stuff for them There’s a particular flavour to an off-season seafront, and Ryde’s is no exception. Summer’s ghosts hover around the deserted funfair. But the air of melancholy is offset by signs of festivity – twinkling shop fronts, Christmas lights and 40 joggers in Santa suits. There are birds to lift the mood too. A little egret, Persil advert on stilts, lopes around in the marina. A black-headed gull perches on the wall, visibly disgusted at our failure to provide chips. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
+        "link": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
+        "pubDate": "21 Dec 2026 05:43:08 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18113154/AP26337659966188-768x512-1.jpg",
+        "summary": "BANGKOK — When Esther Chit installed solar panels at her family’s home in Mae Sot, a Thai city near the border with Myanmar, in 2022, it was nearly beyond their means. The up-front cost was hefty, she recounted. Without a subsidy, purchasing and installing them were expensive, preventing most of their neighbors from also taking the plunge. But the cost was well worth it, she said, “because the area still has no public electricity supply.” Things have changed since then. Global energy shocks triggered by Russia’s full-scale invasion of Ukraine in 2022, followed by the U.S.-Israeli war on Iran in 2026, have renewed pressure in Thailand to reduce its reliance on fossil fuels. These have given fresh impetus to Thailand’s rooftop solar ambitions. On Oct. 27, the Thai government launched the 50 billion baht ($1.47 billion) People’s Solar program to bring solar energy to a million households within a year. The initiative will effectively turn rooftops across the country into small-scale power generators. It aims to generate 10 gigawatts of solar power, doubling the previous target. Energy Minister Akanat Promphan said the scheme would be financed by a 200 million baht ($5.9 million) energy transition fund, part of the government’s 400 billion baht ($11.8 billion) emergency loan to address the energy crisis and support green energy. Thai Prime Minister Anutin Charnvirakul, center, attends a launch ceremony of the People’s Solar scheme in Bangkok on Oct. 27, 2026. Image courtesy of Thailand’s Foreign Affairs Office, The Government Public Relations Department. Under…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
+        "link": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
+        "pubDate": "21 Dec 2026 05:41:16 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21054105/IMG_2930-scaled-1-768x512.jpeg",
+        "summary": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades worked at the historic Ciaotou Sugar Refinery located north of the Kaohsiung city center. She’s also walked in the threatened Ciaotou Woodland surrounding the former refinery complex, which closed in 1999. Local environmentalists report that the area shelters roughly 100,000 trees, including century-old specimens planted during Japanese colonial rule from 1895-1945. “Destroying this forest means destroying my entire life,” Chiang told Mongabay. In September, Chiang decided to run in Taiwan’s local elections in November, contesting a seat in the Kaohsiung City Council. According to green groups, the Ciaotou Woodland provides vital flood protection along the Tienpao River and serves as habitat for fireflies and at least eight protected bird species, including the crested serpent eagle (Spilornis cheela), ring-necked pheasant (Phasianus colchicus), and collared scops owl (Otus lettia). The central government’s “Southern Silicon Valley” initiative, however, plans to convert 227 hectares (561 acres) of land around the refinery, including the woodland, into commercial and residential zones to serve expanding semiconductor operations. A road 60 meters wide (nearly 200 feet) is also planned through the forest. In a statement to Mongabay, the National Land Management Agency (NLMA) said that a significant part of the woodland is considered “artificial” rather than natural forest. While the NLMA did not clarify how many existing trees will…This article was originally published on Mongabay"
+      },
       {
         "title": "In memoriam: 94 lives devoted to nature",
         "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
@@ -285,23 +370,16 @@
         "pubDate": "18 Dec 2026 14:21:35 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18134459/RS176750_madagascar_lemurs_0018-768x512.jpg",
         "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son of one of India’s richest men, Mukesh Ambani. The MoU was signed on Nov. 24, 2026, in Antananarivo. The Director General of Environmental Governance at the ministry, Rakotondravoninala Valison Kiady, told Mongabay that the MoU includes establishing a National Wildlife Rescue and Conservation Center in Madagascar, building capacity through training, skills transfer and the exchange of expertise in veterinary care, rehabilitation, animal welfare, conservation and wildlife management. The MoU also included support for the repatriation of Malagasy wild animals and specimens seized or confiscated abroad. Last year, Vantara, which is described as a “global-level animal rescue, care and rehabilitation initiative” on its website, came under fire from animal activists and civil society organizations in India who accused the organization of illegal trade of animals and financial crimes. Vantara was, however, given a clean chit by India’s Supreme Court in September 2025. “Yes, there are animals native to Madagascar at Vantara’s facilities in India, as is the case around the world,” Kiady said in a WhatsApp correspondence with Mongabay on Dec. 2, adding that the MoU involves repatriating animals from India and other parts of the world. He did not clarify if the MoU involves the repatriation of the animals native to Madagascar housed in Vantara. Vantara had not responded to…This article was originally published on Mongabay"
-      },
-      {
-        "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals",
-        "link": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
-        "pubDate": "18 Dec 2026 13:54:38 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18132146/image-1-768x512.png",
-        "summary": "COLOMBO — For generations, Sri Lankan households have relied on the traditional lunu polkatta, a salt container made from a coconut shell. The salt pot was a regular item until containers made of glass or plastic found their way into local kitchens. The lunu polkatta carried cultural value, with the layer of salt known as lunu mala, or salt bloom, forming on the outside of the shell said to help remove impurities from the salt. A team of researchers decided to test this long-held belief and to verify whether a scientific explanation supported it. Their study, recently published in the Ceylon Journal of Science, highlights the traditional coconut shell salt container’s ability to mitigate microplastic contamination, something that older generations already knew based on traditional knowledge. Food-grade crystal salt often comes into contact with plastic packaging, and in Sri Lanka, microplastics are routinely detected in samples of commercially available salt. Current removal technologies demand specialized equipment, energy or investment, which aren’t always available. For their study, the researchers stored samples of purified, iodized, food-grade granular salt in coconut-shell pots and in glass containers, under controlled laboratory conditions. Three months later, when measuring for changes in the abundance of microplastics in the samples, they found an approximately 73% reduction in microplastic particles in the lunu polkatta samples.They also found more particles in the salt layer that formed on the outside of the coconut shells, with no comparable change being observed in the glass-container controls. Reduced microplastic abundance The results showed that…This article was originally published on Mongabay"
-      },
-      {
-        "title": "More than 60,000 wildlife specimens seized in annual global operation involving 139 countries",
-        "link": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/",
-        "pubDate": "18 Dec 2026 13:17:07 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18110816/Thunder_2026_Bush-Baby_UK-Border-Force-768x512.jpeg",
-        "summary": "Authorities across 139 countries seized more than 60,000 wildlife specimens — including live animals and birds, as well as rhino horns, pangolin scales and illegally harvested timber — in a single month as part of a coordinated international operation on wildlife trafficking. Led by INTERPOL and the World Customs Organization (WCO), and supported by the International Consortium on Combating Wildlife Crime (ICCWC), “Operation Thunder”, as it is known, has been the largest annual environmental crime crackdown targeting wildlife trafficking for the past 10 years. Enforcement officials made 3,300 seizures from Sep. 15 to Oct. 15, 2026, as part of the 2026 operation, and identified more than 1,000 suspects and 200 companies involved in the illegal wildlife trade, which is estimated to be worth at least $34 billion annually. Significant seizures in 2026 include 14 rhino horns in South Africa, 469 elephant ivory and tusk parts and 1,038 ivory fragments in Thailand, 990 live parrots in Peru, nine live lions in Iraq and 3,260 saiga antelope horns in Mongolia — a species whose export quotas for wild-caught animals from Kazakhstan were relaxed in 2025 after being banned for years. Live Burmese tortoises hidden inside tins of chocolates to evade detection. Image courtesy of German customs. Agents also confiscated some 2,457 square meters (nearly 26,500 square feet) of illegally harvested timber and 378,551 pieces of wood. The operation “demonstrates the power of coordinated Customs and law enforcement efforts,” says WCO secretary general Ian Saunders in a press release. “Over the past decade,…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Golden light on the longest night",
+        "link": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
+        "pubDate": "2026-12-21",
+        "image": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
+      },
       {
         "title": "Warming up the polar night",
         "link": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
@@ -350,19 +428,20 @@
         "pubDate": "2026-12-14",
         "image": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)"
-      },
-      {
-        "title": "Small but sturdy",
-        "link": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
-        "pubDate": "2026-12-13",
-        "image": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "Ring Tailed Lemurs stop often to bask in the Madagascar sun.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21",
+        "pubDate": "21 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18347.ThumbL.jpg",
+        "summary": "Ring Tailed Lemurs stop often to bask in the Madagascar sun. (© iStockPhoto)",
+        "credit": "© iStockPhoto"
+      },
+      {
         "title": "A Ring tailed Lemurs use their tails for balancing in...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21",
         "pubDate": "20 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18345.ThumbL.jpg",
         "summary": "A Ring tailed Lemurs use their tails for balancing in... (© iStockPhoto)",
@@ -370,28 +449,27 @@
       },
       {
         "title": "Wolf pack walking in line across the snow.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21",
         "pubDate": "19 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg",
         "summary": "Wolf pack walking in line across the snow. (National Geographic/Bertie Gregory)",
         "credit": "National Geographic/Bertie Gregory"
-      },
-      {
-        "title": "Intriguing shipwrecks and dark underwater tunnels take...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20",
-        "pubDate": "18 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18341.ThumbL.jpg",
-        "summary": "Intriguing shipwrecks and dark underwater tunnels take... (Jill Heinerth)",
-        "credit": "Jill Heinerth"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+        "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 12:47:35 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
+        "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
+      },
+      {
         "title": "US braces for storm that could bring Christmas travel disruption",
         "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 02:09:25 GMT",
+        "pubDate": "Mon, 21 Dec 2026 12:46:25 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
         "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
       },
@@ -413,18 +491,25 @@
         "title": "Wales' longest drought in 20 years comes to an end",
         "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sat, 19 Dec 2026 19:17:14 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f35f/live/140d04c0-fd29-11f1-857b-116d6e26972c.png",
         "summary": "Parts of the country were under drought status for a total of 148 days."
-      },
-      {
-        "title": "At least 21 killed by mudslide in Peruvian Andes",
-        "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 17:01:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
-        "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "China threatens measures against US laws to restrict AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 14:30:59 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      },
+      {
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 10:22:56 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+      },
       {
         "title": "I asked an AI bot to make my phone calls. Here's what happened",
         "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
@@ -445,23 +530,30 @@
         "pubDate": "Fri, 18 Dec 2026 18:08:57 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
         "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
-      },
-      {
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 16:25:48 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-      },
-      {
-        "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 18 Dec 2026 15:20:54 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "'Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope",
+        "link": "https://www.livescience.com/space/cosmology/suddenly-everything-seemed-possible-veteran-cosmologist-richard-ellis-on-how-the-james-webb-telescope-could-end-his-50-year-search-for-the-beginning-of-the-universe",
+        "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/e7qddJL7HnpNRu9q7qvsm8-1920-80.jpg",
+        "summary": "When Richard Ellis started his career as an undergraduate in 1968, his view of the universe was limited to what he could see in the light-polluted London sky with a rather unimpressive university telescope. But that washed-out view of the universe inspired him to study the ultrabright cores of galaxies, known as quasars — and eventually led to a nearly 50-year quest to travel back in time, hunting for the universe's first galaxies."
+      },
+      {
+        "title": "Marriage ring with scenes from the life of Christ: A 1,300-year-old wedding ring featuring a 'prayer in pictures'",
+        "link": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
+        "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/UZAHoGbb3cCQ8gKwGiwNb9-1920-80.png",
+        "summary": "Name: Marriage ring with scenes from the life of Christ"
+      },
+      {
+        "title": "How did early Christians celebrate Christmas?",
+        "link": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
+        "pubDate": "Mon, 21 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/3GsRZf3yP8GwqnLrDaetcd-1920-80.jpg",
+        "summary": "From giving gifts and cooking lavish meals to attending religious services and festooning trees with lights and decorations, familiar Christmas traditions are used to celebrate the holiday in many places around the world."
+      },
       {
         "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
         "link": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
@@ -475,27 +567,6 @@
         "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/a4vEaiY4qZ9XQ8nsVSdAb7-1920-80.jpg",
         "summary": "The Geminids may be December's most prolific meteor shower, but they're not the last. That distinction belongs to the Ursids, which will peak overnight Monday (Dec. 21-22), bringing a chance to see \"shooting stars\" on the longest night of the year in the Northern Hemisphere."
-      },
-      {
-        "title": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth",
-        "link": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week",
-        "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/HDBdyaBtMpjLwFFS8JKota-1920-80.jpg",
-        "summary": "What it is: Earth, as imaged by NASA's Europa Clipper spacecraft"
-      },
-      {
-        "title": "'Embedded deep within the brainstem': How maternal love reveals the power and dynamism of the brain's most primitive region.",
-        "link": "https://www.livescience.com/health/neuroscience/embedded-deep-within-the-brainstem-how-maternal-love-reveals-the-power-and-dynamism-of-the-brains-most-primitive-region",
-        "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/9GCPJm5jbeUoNm8kLpVoSH-1920-80.jpg",
-        "summary": "Having children alters parents' brains. For mothers, these changes begin at the point of conception , and maternal love is driven by a primitive part of the brain that controls basic survival instincts."
-      },
-      {
-        "title": "What do animals do before going to 'war'?",
-        "link": "https://www.livescience.com/animals/what-do-animals-do-before-going-to-war",
-        "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/NTK5q5cGeev4wcCSPzvmgN-1920-80.jpg",
-        "summary": "When Allied soldiers waded onto the beaches of Normandy on June 6, 1944, they were at the sharp end of an operation that had been planned for many months. D-Day succeeded because of the sophistication of Operation Bodyguard, an Allied deception strategy that used a legion of double agents, lunar forecasting, and the faking of an entire U.S. Army group."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -574,6 +645,20 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
+        "title": "Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Pompeii to a Lost Georgia O'Keeffe Masterpiece",
+        "link": "https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/",
+        "pubDate": "Mon, 21 Dec 2026 12:45:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/IfdQYq5hLO1OAikd8UbvoJDTgy4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/c2/24c26e01-dc03-4925-86c8-6b69f81076ba/fascinating-finds-2026.png",
+        "summary": "The year's most intriguing discoveries included a Viking coin hoard, a rare copy of the Declaration of Independence and what may be the world's oldest shipwreck"
+      },
+      {
+        "title": "Smithsonian Scholars Recommend Their Favorite Books of 2026",
+        "link": "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-scholars-recommend-their-favorite-books-of-2026-180990090/",
+        "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/pz8u5s3x4pZxsmT3R4Yri_t9NXE=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/71/fb/71fbbe68-cc3e-4415-8e70-fd32894f2402/booklist-2026-curators-v2_1.jpg",
+        "summary": "Staff picks include the chronicles of a Disney Imagineer, a groundbreaking conservationist and a historian-activist"
+      },
+      {
         "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
         "link": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
         "pubDate": "Fri, 18 Dec 2026 21:53:20 +0000",
@@ -593,20 +678,6 @@
         "pubDate": "Fri, 18 Dec 2026 18:52:32 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/LBN5-qWmtgNCxBl-O8YFpmenhD0=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/42/70/4270d7bd-1c7b-4b59-b649-118569d44474/gettyimages-2303996016.jpg",
         "summary": "The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust"
-      },
-      {
-        "title": "Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?",
-        "link": "https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/",
-        "pubDate": "Fri, 18 Dec 2026 17:35:54 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/k15wdON9hflGm6YJBtiqhyCV6ng=/420x240/filters:focal(2596x1731:2597x1732)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cd/38/cd3819e3-40ab-45df-af6d-36362fa7e15d/neanderthal.jpg",
-        "summary": "Researchers found major differences between cut marks on Neanderthal and reindeer bones, suggesting the ancient humans may have defleshed their dead as a cultural practice, rather than for nutritional purposes"
-      },
-      {
-        "title": "This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered. It Could Be Key to Revealing Some of the Armored Dinosaur’s Secrets",
-        "link": "https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/",
-        "pubDate": "Fri, 18 Dec 2026 17:00:03 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/niEiEpOxO6zmhnfkJjhqiEWwoL0=/420x240/filters:focal(3900x2600:3901x2601)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7b/b8/7bb8d01e-7d6f-4832-a3f9-e3cfdae4daf2/nmnh-2026-01815.jpg",
-        "summary": "Now on display at the Smithsonian’s National Museum of Natural History, the fossil is only the fourth of its kind to be found. The museum is using 3D modeling of the skull to uncover its mysteries"
       }
     ],
     "https://api.quantamagazine.org/feed/": [

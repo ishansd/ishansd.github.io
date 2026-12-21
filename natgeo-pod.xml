@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 04:43:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:37:06 +0000</lastBuildDate>
+    <item>
+      <title>Ring Tailed Lemurs stop often to bask in the Madagascar sun.</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18347.ThumbL.jpg</guid>
+      <pubDate>21 DECEMBER 2026</pubDate>
+      <description>Ring Tailed Lemurs stop often to bask in the Madagascar sun. (© iStockPhoto)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18347.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>A Ring tailed Lemurs use their tails for balancing in...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18345.ThumbL.jpg</guid>
       <pubDate>20 DECEMBER 2026</pubDate>
       <description>A Ring tailed Lemurs use their tails for balancing in... (© iStockPhoto)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Wolf pack walking in line across the snow.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg</guid>
       <pubDate>19 DECEMBER 2026</pubDate>
       <description>Wolf pack walking in line across the snow. (National Geographic/Bertie Gregory)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Intriguing shipwrecks and dark underwater tunnels take...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/20</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18341.ThumbL.jpg</guid>
-      <pubDate>18 DECEMBER 2026</pubDate>
-      <description>Intriguing shipwrecks and dark underwater tunnels take... (Jill Heinerth)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18341.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
