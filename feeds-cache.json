@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:26:16.810024+00:00",
+  "updatedAt": "2026-12-22T05:58:46.800986+00:00",
   "hero": {
     "apod": {
       "title": "NGC 1365: The Great Barred Spiral Galaxy",
@@ -10,78 +10,7 @@
       "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
-    "iotd": [
-      {
-        "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-        "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-        "pubDate": "Mon, 21 Dec 2026 19:57 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
-        "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida."
-      },
-      {
-        "title": "Space Station Festivities",
-        "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
-        "pubDate": "Fri, 18 Dec 2026 17:10 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-        "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module."
-      },
-      {
-        "title": "Northern Coalsack Nebula",
-        "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
-        "pubDate": "Thu, 17 Dec 2026 17:15 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
-        "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
-      },
-      {
-        "title": "OSIRIS-APEX Sees Earth from a Distance",
-        "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-        "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-        "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
-      },
-      {
-        "title": "Great Egret at NASA Kennedy",
-        "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-        "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-        "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
-      },
-      {
-        "title": "Cyclones Spinning in Opposite Directions",
-        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
-        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
-      },
-      {
-        "title": "Close Black Hole Pair Confirmed by Chandra",
-        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
-        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
-      },
-      {
-        "title": "Replica Spacesuit at Embassy of Italy",
-        "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-        "pubDate": "Thu, 10 Dec 2026 16:13 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-        "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington."
-      },
-      {
-        "title": "A Colorful View from the International Space Station",
-        "link": "https://www.nasa.gov/image-detail/iss075e0292191/",
-        "pubDate": "Wed, 09 Dec 2026 18:52 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
-        "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth."
-      },
-      {
-        "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
-        "link": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
-        "pubDate": "Wed, 09 Dec 2026 17:10 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
-        "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel)."
-      }
-    ],
+    "iotd": [],
     "earth": [
       {
         "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
@@ -230,6 +159,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Country diary: Greenshanks bring to mind the delicacy of Irish lace | Mary Montague",
+        "link": "https://www.theguardian.com/environment/2026/dec/22/country-diary-greenshanks-bring-to-mind-the-delicacy-of-irish-lace",
+        "pubDate": "Tue, 22 Dec 2026 05:30:55 GMT",
+        "image": "https://i.guim.co.uk/img/media/6bc8935ceadb292afe1705e8d0886ac2267b6cdc/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=2f629e981af1e3c760351f49440f42f3",
+        "summary": "Strangford Lough, County Down: I’ve seen these elegant waders before, but this time I saw a humour and grace that I hadn’t previously noticed My earliest sighting of a greenshank was as a child with her nose in a book . In the years since, I’ve seen greenshanks at the edge of marshes and along the sea’s foreshore, but, like that book’s black-and-white plate , they were usually monochrome creatures faded into a greyish background. Recently, however, while walking along a sunlit lane towards Strangford Lough , I heard a fluting three-note call . When I spotted the greenshank snaking across the mudflats, it was as though I were looking at this elegant wader for the first time. Its gleaming white belly had caught my gaze, but when my spotting scope brought the bird closer, I was struck by the tracery of its dorsal plumage – something in the pattern reminded me of the delicate Irish lace that my late mother used to crochet. Continue reading..."
+      },
+      {
         "title": "Butterflies have a flutter on living | Brief letters",
         "link": "https://www.theguardian.com/environment/2026/dec/21/butterflies-have-a-flutter-on-living",
         "pubDate": "Mon, 21 Dec 2026 17:17:36 GMT",
@@ -237,7 +173,7 @@
         "summary": "Natural selection | Country diary | Courier firms | Batteries not included Birdwing butterflies do not learn to lay their eggs away from the plant ( The plants with ingenious defences against butterfly eggs, 16 December . Those eggs laid away from the plant survive, and over time, as the number of butterflies that do the same increases, that habit becomes a survival trait. No learning, just random behaviour and natural selection. Mike Weaver Bideford, Devon • I enjoyed Mark Cocker’s Country diary ( 15 December ) telling of the past winters of Buxton, although with a sobering future message. The “waste and howling wilderness” just adds to the magic of this place. Jeanette Hamilton Buxton, Derbyshire Continue reading..."
       },
       {
-        "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
+        "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
         "link": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
         "pubDate": "Mon, 21 Dec 2026 17:08:38 GMT",
         "image": "https://i.guim.co.uk/img/media/5be733b78873d324109c38e01cbc52ee32b820e8/397_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=867b821ae7d9b227afc559261d8f3ebe",
@@ -291,16 +227,23 @@
         "pubDate": "Fri, 18 Dec 2026 05:48:48 GMT",
         "image": "https://i.guim.co.uk/img/media/cdc83518cc2a46ac0c4478c321469b6797059cbb/526_0_5256_4207/master/5256.jpg?width=700&quality=85&auto=format&fit=max&s=6c9b30a9743121c41bf61dc59290cbda",
         "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , free app or daily news podcast Conservationists have accused the South Australian government of “significantly increasing” the chance of extinction for two native birds after it amended environment regulations to permit clearing for a rocket launch facility on the Eyre peninsula. The South Australian government said first works for the controversial “orbital launch complex” at Whalers Way would begin in 2027. Continue reading..."
-      },
-      {
-        "title": "Country diary: Meet Chequer, the jackdaw who’s become part of the family | Michael White",
-        "link": "https://www.theguardian.com/environment/2026/dec/18/country-diary-meet-chequer-the-jackdaw-whos-become-part-of-the-family",
-        "pubDate": "Fri, 18 Dec 2026 05:30:01 GMT",
-        "image": "https://i.guim.co.uk/img/media/580afa08e6b70e898b815db3107c72d6c8da1764/120_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=34143f9259f89a49b528fa0c5695a629",
-        "summary": "Cranbrook, Kent: Hand-reared as a chick, now semi-wild, he flies free all day with his fellow birds, returning to make sure he’s not forgotten A bright morning; the frigid air feels smooth on the cheek and coarse in the throat. The muddy puddles of the yard are fringed with icy teeth and, beyond the gate, geese chide a young lab, their utterances visible as jets of condensing vapour. There comes a whirl of black feathers, and a jackdaw lands on my shoulder as lightly as a fallen oak leaf. This is Chequer, protagonist in a country tale of rescue, love, betrayal and revenge. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+        "link": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+        "pubDate": "22 Dec 2026 00:11:12 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21093047/Rachophorus-kurniatiae-a-newly-described-species-of-flying-frog-c-Wahyu-Trilaksono-Museum-Zoologicum-Bogorie-768x512.avif",
+        "summary": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was described in a paper published in the journal Zootaxa in November — 15 years after its discovery in the rainforests high in the Mekongga Mountains at an elevation of 1,876 meters (6,155 feet). The scientists suspected the frogs were a new species soon after collecting them in November 2011, but a co-author told Mongabay that the team “didn’t have the manpower to look at it” until recently as describing a species is a time-consuming process. This pond in Indonesia’s Mekongga Mountains is the primary breeding habitat for the newly identified species of Rhacophorus, a flying frog. Image courtesy of UC Davis MWFB Archives/NIH-ICBG Expeditions. The researchers from different institutions, including Museum Zoologicum Bogoriense in Indonesia and the University of California, Davis (UC Davis), in the U.S., surveyed the mountains from 2009 to 2013 to study the area’s biodiversity. It was during this fieldwork that they stumbled upon bright green frogs at a man-made lake. The newly described amphibians are tree-dwelling with large webbed feet that let them glide from branch to branch as if they were flying. The researchers found that this frog species laid its eggs in a jelly-like mass on vegetation above or near water. Eggs and tadpoles develop inside the gel, unlike those of its closest relative, R.…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Caribbean fish conservation must look beyond reefs (commentary)",
+        "link": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
+        "pubDate": "21 Dec 2026 21:54:50 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21145237/1280px-Sergeant_Major_fish_or_pintano_Abudefduf_saxatilis_a_species_of_damselfish_in_Curacao-768x512.jpg",
+        "summary": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal habitats young fish use, the environmental pressures affecting those places, and the connections between shorelines and reef ecosystems. Caribbean marine conservation should give these nearshore environments a more consistent place in monitoring and management priorities. A shallow, rocky pool may not look like a conservation priority, yet watch carefully and juvenile fish may appear between the stones and crevices. Those observations raise an important question: Are we collecting enough information about the habitats that reef fish use before reaching adulthood? The coastline is connected to the reef Many Caribbean reef fish move among habitats as they develop. Mangroves, seagrass beds, shallow reef margins and deeper reefs can all play roles in their life cycles. A landmark Caribbean study found that mangrove availability was associated with substantially greater biomass of certain reef fish on adjacent coral reefs. Studies from the southern Caribbean have also shown that mangroves and seagrass beds are important juvenile habitats for several reef-associated species. Surf over a limestone bench in St. Croix creates rocky pools where juvenile fish gather. Image courtesy of Alan Belt. But habitat use and nursery function are not interchangeable. Seeing juvenile fish in a rocky pool does not prove that the pool produces disproportionate numbers of adults. Demonstrating nursery value requires repeated surveys and evidence about growth, survival, movement or eventual contribution to adult populations. That is an argument for…This article was originally published on Mongabay"
+      },
       {
         "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
         "link": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
@@ -354,22 +297,8 @@
         "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
         "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
         "pubDate": "21 Dec 2026 07:00:44 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512-1.jpg",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512.jpg",
         "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village association, lives a few minutes’ walk from the coast of San Miguel Bay in the Philippines’ Camarines Sur province. The men were representatives of the San Miguel Offshore Wind Project, a $3 billion undertaking by Danish investment firm Copenhagen Infrastructure Partners (CIP) and Philippines-based minority shareholder ACEN Corporation, meant to generate up to 1 gigawatt (GW) of power. The planned wind farm will span the coasts of four municipalities in Camarines Sur, including Calabanga where Manimba lives, and one in the adjacent province of Camarines Norte, raising fears among the roughly 7,000 fisherfolk who live along the bay. Locals say that during consultations with CIP reps, they’ve been told construction will begin next year. In March, Manimba and other area residents filed a petition with the local government against the project. They say they believe its construction and operation will drastically reduce the available catch and limit access to fishing grounds, and its cables will overrun coastal farmlands. “They want everyone gone,” Manimba told Mongabay. “Each night we sleep in our homes causes them more delay.” The Philippine government is seeking to lead Southeast Asia in offshore wind power, tapping into the country’s 178 GW of potential offshore wind capacity. The Ferdinand Marcos…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
-        "link": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
-        "pubDate": "21 Dec 2026 05:43:08 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18113154/AP26337659966188-768x512-1.jpg",
-        "summary": "BANGKOK — When Esther Chit installed solar panels at her family’s home in Mae Sot, a Thai city near the border with Myanmar, in 2022, it was nearly beyond their means. The up-front cost was hefty, she recounted. Without a subsidy, purchasing and installing them were expensive, preventing most of their neighbors from also taking the plunge. But the cost was well worth it, she said, “because the area still has no public electricity supply.” Things have changed since then. Global energy shocks triggered by Russia’s full-scale invasion of Ukraine in 2022, followed by the U.S.-Israeli war on Iran in 2026, have renewed pressure in Thailand to reduce its reliance on fossil fuels. These have given fresh impetus to Thailand’s rooftop solar ambitions. On Oct. 27, the Thai government launched the 50 billion baht ($1.47 billion) People’s Solar program to bring solar energy to a million households within a year. The initiative will effectively turn rooftops across the country into small-scale power generators. It aims to generate 10 gigawatts of solar power, doubling the previous target. Energy Minister Akanat Promphan said the scheme would be financed by a 200 million baht ($5.9 million) energy transition fund, part of the government’s 400 billion baht ($11.8 billion) emergency loan to address the energy crisis and support green energy. Thai Prime Minister Anutin Charnvirakul, center, attends a launch ceremony of the People’s Solar scheme in Bangkok on Oct. 27, 2026. Image courtesy of Thailand’s Foreign Affairs Office, The Government Public Relations Department. Under…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
-        "link": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
-        "pubDate": "21 Dec 2026 05:41:16 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21054105/IMG_2930-scaled-1-768x512.jpeg",
-        "summary": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades worked at the historic Ciaotou Sugar Refinery located north of the Kaohsiung city center. She’s also walked in the threatened Ciaotou Woodland surrounding the former refinery complex, which closed in 1999. Local environmentalists report that the area shelters roughly 100,000 trees, including century-old specimens planted during Japanese colonial rule from 1895-1945. “Destroying this forest means destroying my entire life,” Chiang told Mongabay. In September, Chiang decided to run in Taiwan’s local elections in November, contesting a seat in the Kaohsiung City Council. According to green groups, the Ciaotou Woodland provides vital flood protection along the Tienpao River and serves as habitat for fireflies and at least eight protected bird species, including the crested serpent eagle (Spilornis cheela), ring-necked pheasant (Phasianus colchicus), and collared scops owl (Otus lettia). The central government’s “Southern Silicon Valley” initiative, however, plans to convert 227 hectares (561 acres) of land around the refinery, including the woodland, into commercial and residential zones to serve expanding semiconductor operations. A road 60 meters wide (nearly 200 feet) is also planned through the forest. In a statement to Mongabay, the National Land Management Agency (NLMA) said that a significant part of the woodland is considered “artificial” rather than natural forest. While the NLMA did not clarify how many existing trees will…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,6 +389,27 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 03:36:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
+        "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+      },
+      {
+        "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+        "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 01:03:42 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+        "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
+      },
+      {
+        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+        "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+      },
+      {
         "title": "SpaceX successfully catches booster after Starship rocket launch",
         "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 21 Dec 2026 22:13:31 GMT",
@@ -467,41 +417,34 @@
         "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
       },
       {
-        "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 19:12:03 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
-        "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
-      },
-      {
         "title": "Winter storm threatens holiday travel in US",
         "link": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 21 Dec 2026 18:03:26 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
         "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States."
-      },
-      {
-        "title": "How to spot the peak of the Ursid meteor shower this week",
-        "link": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 15:00:51 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a7e/live/ef431410-ee49-11f1-af40-b749afbbc855.jpg",
-        "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week."
-      },
-      {
-        "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-        "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 12:47:35 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
-        "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "US passes bill to ban prediction market bets on death and war",
+        "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+      },
+      {
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+      },
       {
         "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
         "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-        "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix."
+        "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
       },
       {
         "title": "China vows measures against US laws to restrict AI chip exports",
@@ -511,25 +454,11 @@
         "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
       },
       {
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 14:53:39 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-      },
-      {
         "title": "I asked an AI bot to make my phone calls. Here's what happened",
         "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sun, 20 Dec 2026 00:40:33 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
         "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
-      },
-      {
-        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-        "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-        "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
       }
     ],
     "https://www.livescience.com/feeds/all": [
