@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:58:46.800986+00:00",
+  "updatedAt": "2026-12-22T13:51:23.837536+00:00",
   "hero": {
     "apod": {
       "title": "NGC 1365: The Great Barred Spiral Galaxy",
@@ -10,7 +10,78 @@
       "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
-    "iotd": [],
+    "iotd": [
+      {
+        "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+        "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+        "pubDate": "Mon, 21 Dec 2026 19:57 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+        "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida."
+      },
+      {
+        "title": "Space Station Festivities",
+        "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
+        "pubDate": "Fri, 18 Dec 2026 17:10 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+        "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module."
+      },
+      {
+        "title": "Northern Coalsack Nebula",
+        "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+        "pubDate": "Thu, 17 Dec 2026 17:15 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+        "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
+      },
+      {
+        "title": "OSIRIS-APEX Sees Earth from a Distance",
+        "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+        "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+        "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
+      },
+      {
+        "title": "Great Egret at NASA Kennedy",
+        "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
+        "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
+        "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
+      },
+      {
+        "title": "Cyclones Spinning in Opposite Directions",
+        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
+      },
+      {
+        "title": "Close Black Hole Pair Confirmed by Chandra",
+        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
+        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
+      },
+      {
+        "title": "Replica Spacesuit at Embassy of Italy",
+        "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
+        "pubDate": "Thu, 10 Dec 2026 16:13 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
+        "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington."
+      },
+      {
+        "title": "A Colorful View from the International Space Station",
+        "link": "https://www.nasa.gov/image-detail/iss075e0292191/",
+        "pubDate": "Wed, 09 Dec 2026 18:52 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+        "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth."
+      },
+      {
+        "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
+        "link": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
+        "pubDate": "Wed, 09 Dec 2026 17:10 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
+        "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel)."
+      }
+    ],
     "earth": [
       {
         "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
@@ -85,6 +156,13 @@
     ],
     "astronomy": [
       {
+        "title": "Across the Lagoon",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/across-the-lagoon/",
+        "pubDate": "2026-12-22",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Aquib-Ali-Ansari-Lagoon-Nebula-M8.jpg",
+        "summary": "The Lagoon (M8) and Trifid (M20) nebulae are stellar nurseries in Sagittarius , about 4,300 and 4,100 light-years away, respectively. Shooting with a dual-narrowband filter from heavily light-polluted city skies, the imager captured the glow from hydrogen gas, as well as the dark dust lanes — some of which split the Trifid into its iconic three lobes."
+      },
+      {
         "title": "The winter Hunter",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/the-winter-hunter/",
         "pubDate": "2026-12-19",
@@ -146,18 +224,39 @@
         "pubDate": "2026-11-26",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Egidio-Vergani-North-Star-Polaris.jpg",
         "summary": "Star trails wheel around Polaris, the famed North Star that sits less than 1 degree from the north celestial pole. The imager captured this scene from Campo Cecina, near Carrara, Italy, where fireflies left yellow-green streaks across the hillside."
-      },
-      {
-        "title": "The Seagull’s wingspan",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/the-seagulls-wingspan/",
-        "pubDate": "2026-11-25",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Aquib-Ali-Ansari-Seagull-Nebula-IC-2177.jpg",
-        "summary": "IC 2177, the Seagull Nebula , is a wide complex of ionized hydrogen straddling Monoceros and Canis Major roughly 3,600 light-years away. In this HOO-palette image, its hydrogen-filled wings appear reddish, while its teal-tinted core is oxygen gas excited by young, hot stars."
       }
     ]
   },
   "wildlife": {
     "guardian": [
+      {
+        "title": "What do you get if you cross a chicken, a rat and a snow leopard? A wild new play, The Animals Come to the Table",
+        "link": "https://www.theguardian.com/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
+        "pubDate": "Tue, 22 Dec 2026 09:00:04 GMT",
+        "image": "https://i.guim.co.uk/img/media/ee2d16a1575d89cbc34ed8a4699f961299ad2d4a/2131_905_3498_2798/master/3498.jpg?width=700&quality=85&auto=format&fit=max&s=2e2ac26e28c81454491b3f45b901799d",
+        "summary": "Sam Wanamaker Playhouse, London Outraged creatures assemble and take a stand in Timberlake Wertenbaker’s drama exploring humanity’s hostility and vulnerability Almost 80 years after George Orwell’s pigs and fellow revolutionaries wrestled control of the farm from Mr Jones, the animals are rising up with a manifesto. A hen, a rodent and a snow leopard represent the natural world in Timberlake Wertenbaker’s new play. Having learned to speak Shakespearean English, they call an emergency meeting with humans to lay out their demands: an immediate end to animal experimentation, factory farming and the encroachment of their space. If mankind does not submit, there will be all-out war. Nature beyond this meeting room is already mobilising, with waters rising, horses blocking roads, ducks standing at supermarket entrance points and the insect world ready in their swarms in what sounds like a scenario from Caryl Churchill’s dystopian Far Away . Continue reading..."
+      },
+      {
+        "title": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
+        "link": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
+        "pubDate": "Tue, 22 Dec 2026 09:00:03 GMT",
+        "image": "https://i.guim.co.uk/img/media/61c4ea26e17009949ca19c6528454a6b7fd4d0cf/0_61_2100_1679/master/2100.jpg?width=700&quality=85&auto=format&fit=max&s=97ac198385f0c69907c415b8dd5e3da7",
+        "summary": "The Wildlife Trusts’ annual marine review offers reasons to be cheerful amid growing pressures on UK seas, with warm-water arrivals and ambitious habitat restoration Continue reading..."
+      },
+      {
+        "title": "Wilderness Songs by Justin Anderson review – a guide to the music of nature",
+        "link": "https://www.theguardian.com/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature",
+        "pubDate": "Tue, 22 Dec 2026 09:00:02 GMT",
+        "image": "https://i.guim.co.uk/img/media/f84b21bc6b52f1eca983202ce976c5bff2604965/972_0_5246_4200/master/5246.jpg?width=700&quality=85&auto=format&fit=max&s=df0b6c567f71c4c2b15bb85f4b82b120",
+        "summary": "From the calls of snow leopards to the growls of hippos, an eye-opening tour of animal sounds that includes audio clips When I first set foot in the Borneo jungle, the biggest shock was the noise. I kept thinking: this can’t be real. Walls of sound rose and fell as if someone were sliding faders on a mixing desk – sweet, piercing bird calls built to a climax then vanished beneath monkeys’ hoots and screeches in a surround-sound orchestra of shrieks and grunts, guttural roars and reedy stridulations, all of them vying for sonic supremacy. It felt like the scene in Casablanca where French refugees drown out the Nazis with a rousing rendition of La Marseillaise. Most of the natural world’s music is subtler. It braids itself through our lives so seamlessly that, unless we make a conscious effort, we barely notice it at all. With the UK’s biodiversity in decades-long decline, calls for us to stop and listen are more than twee Instagram slogans. They are existential. Continue reading..."
+      },
+      {
+        "title": "What will happen to more than 200 nature reserves if Natural England is abolished?",
+        "link": "https://www.theguardian.com/environment/2026/dec/22/natural-england-abolished-200-nature-reserves",
+        "pubDate": "Tue, 22 Dec 2026 06:00:57 GMT",
+        "image": "https://i.guim.co.uk/img/media/834ebe64b58d0d130e2959b3886bb0b19a1fb35e/257_0_3144_2515/master/3144.jpg?width=700&quality=85&auto=format&fit=max&s=2ffffb6c57f76ae0af8cf2258ef65a4c",
+        "summary": "With the independent nature adviser being described as a ‘blocker to growth’, concern is growing over the future of 122,000 hectares of protected area Concern is growing over the future of almost 122,000 hectares (301,340 acres) of national nature reserves, stretching from Lindisfarne in Northumberland to the Lizard in Cornwall, if government plans to abolish Natural England go ahead. At the end of November Louise Haigh, the first secretary of state, announced a proposal to review the independent nature adviser Natural England, which she described as a blocker to growth, part of “a sprawling web of regulators and arm’s-length bodies … all with veto power”. Senior ministers have not denied that there may be plans to abolish the adviser, with Natural England one of several arm’s-length bodies, including the Environment Agency, whose roles could be taken over by ministers. Continue reading..."
+      },
       {
         "title": "Country diary: Greenshanks bring to mind the delicacy of Irish lace | Mary Montague",
         "link": "https://www.theguardian.com/environment/2026/dec/22/country-diary-greenshanks-bring-to-mind-the-delicacy-of-irish-lace",
@@ -199,37 +298,23 @@
         "pubDate": "Sat, 19 Dec 2026 06:00:30 GMT",
         "image": "https://i.guim.co.uk/img/media/df0c94b41748d1e0bbd561b5452ed57e7f916dda/208_779_1031_825/master/1031.jpg?width=700&quality=85&auto=format&fit=max&s=0b6c4d55cf1675feea590c44990b6027",
         "summary": "Hannah Usher became fascinated with the animals after moving to London and hopes Fox O’Clock will change their ‘sly’ reputation When Hannah Usher heard that Wonky Tail, an affectionately named fox with a crooked appendage, might also have been visiting one of her neighbours, she began wondering who else was getting frequent visits from her vulpine friend – what was its territory and how far did it venture? “How nice would it be to know for sure if we could connect these observations?” she said. She spent the past few months developing Fox O’Clock, an app that will allow people in Hackney, east London, to identify and map the comings and goings of local foxes. Continue reading..."
-      },
-      {
-        "title": "‘Unbothered’ sea lion ends up in back yard after crossing California highway",
-        "link": "https://www.theguardian.com/us-news/2026/dec/18/sea-lion-backyard-california",
-        "pubDate": "Fri, 18 Dec 2026 21:20:09 GMT",
-        "image": "https://i.guim.co.uk/img/media/6abe87e9dcfd373f4f67b383b81fe0987311bc69/0_464_1738_1389/master/1738.jpg?width=700&quality=85&auto=format&fit=max&s=93cd7e03363ef141acf909df413fedba",
-        "summary": "Male sea lion named Sandhill stopped traffic in northern California before being rescued and sent to a marine center A sea lion stopped traffic in northern California on Thursday, finding itself crossing a highway about 3.5 miles (6km) from the nearest body of water before a rescue mission went under way. The male California sea lion was spotted on the right shoulder of Byron Highway, in eastern Contra Costa county at about 4.30am before walking into the traffic lanes, according to a statement from the Contra Costa office of the California highway patrol. Continue reading..."
-      },
-      {
-        "title": "Monarch butterflies blanket Mexican forest – video",
-        "link": "https://www.theguardian.com/environment/video/2026/dec/18/monarch-butterflies-blanket-mexican-forest-video",
-        "pubDate": "Fri, 18 Dec 2026 12:34:26 GMT",
-        "image": "https://i.guim.co.uk/img/media/6eb7aa68e8720f07a97f32fefa8cbee56cda066e/335_0_3356_2684/master/3356.jpg?width=700&quality=85&auto=format&fit=max&s=07619d551b7dc76d8669268132a0f569",
-        "summary": "Migrating butterflies have arrived in the forests of Sierra Chincua, blanketing the trees in orange after a journey from Canada and the US to spend the winter in the Monarch Butterfly Biosphere Reserve in Michoacán, Mexico. Visitors from across Mexico and abroad climb the trails each season to marvel at the spectacle. Rosalía Domínguez, the director of the reserve, said monitoring along the route had shown strong populations and she expected a good season Continue reading..."
-      },
-      {
-        "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-        "link": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-        "pubDate": "Fri, 18 Dec 2026 06:00:03 GMT",
-        "image": "https://i.guim.co.uk/img/media/ca2bdd34d7f503cfa4a5cf1967fec2ef011dec4a/92_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=5d1adff24779795ba02af23b8d39bacc",
-        "summary": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland after being given land valued at £40m by a billionaire financier. The Scottish Wildlife Trust has been given three mountainous estates near Ullapool in the north-west Highlands by Alex Gerko, a naturalised Russian-born billionaire who has been named as one of the UK’s highest taxpayers. Continue reading..."
-      },
-      {
-        "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
-        "pubDate": "Fri, 18 Dec 2026 05:48:48 GMT",
-        "image": "https://i.guim.co.uk/img/media/cdc83518cc2a46ac0c4478c321469b6797059cbb/526_0_5256_4207/master/5256.jpg?width=700&quality=85&auto=format&fit=max&s=6c9b30a9743121c41bf61dc59290cbda",
-        "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , free app or daily news podcast Conservationists have accused the South Australian government of “significantly increasing” the chance of extinction for two native birds after it amended environment regulations to permit clearing for a rocket launch facility on the Eyre peninsula. The South Australian government said first works for the controversial “orbital launch complex” at Whalers Way would begin in 2027. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "10 notable books on conservation and the environment published in 2026",
+        "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
+        "pubDate": "22 Dec 2026 09:00:20 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18152455/Copy-of-10.-Female-jumping-spider-feeding-on-a-fly-768x512.jpg",
+        "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the declines in species across deserts and in the oceans, the effects of rising temperatures on farms and wetlands, the displacement of local people, and the violence that ensues. But these books also take notice of what science, Indigenous and local knowledge, and everyday wisdom have to tell us. At times, those reflections turn inward, examining, for instance, how conservation science can create counterproductive outcomes. Or they deal with the complexities of tackling these challenges — of a promising wildlife guardians program, for example. The stories then reveal the hurdles that participants must overcome and how they do it. All of this year’s books are rooted in intensive research and in engaging with the people, places and challenges the authors are writing about. Each asks its reader to probe the world around them, and, in doing so, perhaps see it from a different vantage point. Collectively, they call us to notice what is around us and find ways to tweak, overhaul or otherwise grapple with adversity rather than passively accept what’s happening. As one of the authors put it, “Go outside. Bear witness. Make a record. Pass it on.” Image courtesy of Johns Hopkins University Press. 1. Why Sustainable Seafood Matters By David Shiffman In a follow-up to his Why Sharks Matter, marine conservation scientist…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Cashew boom puts sacred forests under pressure",
+        "link": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
+        "pubDate": "22 Dec 2026 07:24:19 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22072237/Mongabay_Thumbnail_Featured-338x512.jpg",
+        "summary": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew companies is responsible for clearing the forest. The company denies the allegations.This article was originally published on Mongabay"
+      },
       {
         "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
         "link": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
@@ -285,23 +370,16 @@
         "pubDate": "21 Dec 2026 17:53:19 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21174904/AP26354681865279-768x512.jpg",
         "summary": "MONTEVIDEO, Uruguay (AP) — The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. The company, which operates the Los Bronces copper mine, located some 65 kilometers (40 miles) from the Chilean capital, Santiago, blamed the spill on increased water flow from the snowmelt in the Andes Mountains, which overloaded its reservoirs and water discharge systems. “The situation at Los Bronces is extremely serious,” Mining Minister Daniel Mas told journalists after a visit to the site. “The repeated failures in the search for solutions are unacceptable.” Chile is one of the world’s top producers of copper, and the Los Bronces mine accounts for more than 2% of globally known copper resources, according to Anglo American’s website. Authorities declared a health alert in the Santiago metropolitan region, a measure demanded by Gov. Claudio Orrego. “This is extremely dangerous, and polluting a river is not only a crime — in the case of a city of 7.8 million people that also depends on this water for irrigation, agriculture and human consumption, it is a crime against humanity,” Orrego said on Sunday. He accused the government of acting too slowly…This article was originally published on Mongabay"
-      },
-      {
-        "title": "We now know what the Jurassic era sounded like",
-        "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
-        "pubDate": "21 Dec 2026 17:28:06 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21172642/Mongabay_Thumbnail_Jurasik_Featured-338x512.jpg",
-        "summary": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.This article was originally published on Mongabay"
-      },
-      {
-        "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
-        "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
-        "pubDate": "21 Dec 2026 07:00:44 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512.jpg",
-        "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village association, lives a few minutes’ walk from the coast of San Miguel Bay in the Philippines’ Camarines Sur province. The men were representatives of the San Miguel Offshore Wind Project, a $3 billion undertaking by Danish investment firm Copenhagen Infrastructure Partners (CIP) and Philippines-based minority shareholder ACEN Corporation, meant to generate up to 1 gigawatt (GW) of power. The planned wind farm will span the coasts of four municipalities in Camarines Sur, including Calabanga where Manimba lives, and one in the adjacent province of Camarines Norte, raising fears among the roughly 7,000 fisherfolk who live along the bay. Locals say that during consultations with CIP reps, they’ve been told construction will begin next year. In March, Manimba and other area residents filed a petition with the local government against the project. They say they believe its construction and operation will drastically reduce the available catch and limit access to fishing grounds, and its cables will overrun coastal farmlands. “They want everyone gone,” Manimba told Mongabay. “Each night we sleep in our homes causes them more delay.” The Philippine government is seeking to lead Southeast Asia in offshore wind power, tapping into the country’s 178 GW of potential offshore wind capacity. The Ferdinand Marcos…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "A nub of holiday magic",
+        "link": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
+        "pubDate": "2026-12-22",
+        "image": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)"
+      },
       {
         "title": "Golden light on the longest night",
         "link": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
@@ -350,19 +428,20 @@
         "pubDate": "2026-12-15",
         "image": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)"
-      },
-      {
-        "title": "Birdwatchers assemble!",
-        "link": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
-        "pubDate": "2026-12-14",
-        "image": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)"
       }
     ],
     "natgeo": [
       {
+        "title": "Crew out on the snow, looking for wolves.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/22",
+        "pubDate": "22 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18349.ThumbL.jpg",
+        "summary": "Crew out on the snow, looking for wolves. (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "Ring Tailed Lemurs stop often to bask in the Madagascar sun.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/22",
         "pubDate": "21 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18347.ThumbL.jpg",
         "summary": "Ring Tailed Lemurs stop often to bask in the Madagascar sun. (© iStockPhoto)",
@@ -370,30 +449,36 @@
       },
       {
         "title": "A Ring tailed Lemurs use their tails for balancing in...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/22",
         "pubDate": "20 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18345.ThumbL.jpg",
         "summary": "A Ring tailed Lemurs use their tails for balancing in... (© iStockPhoto)",
         "credit": "© iStockPhoto"
-      },
-      {
-        "title": "Wolf pack walking in line across the snow.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/21",
-        "pubDate": "19 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18343.ThumbL.jpg",
-        "summary": "Wolf pack walking in line across the snow. (National Geographic/Bertie Gregory)",
-        "credit": "National Geographic/Bertie Gregory"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 03:36:05 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
-        "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+        "title": "Christmas Eve supermoon to light up UK night sky",
+        "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 13:08:24 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
+        "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
+      },
+      {
+        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 12:25:25 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+        "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+      },
+      {
+        "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+        "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 11:04:36 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
+        "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales."
       },
       {
         "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
@@ -403,28 +488,28 @@
         "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
       },
       {
-        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 23:06:49 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
-        "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
-      },
-      {
         "title": "SpaceX successfully catches booster after Starship rocket launch",
         "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 21 Dec 2026 22:13:31 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
         "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
-      },
-      {
-        "title": "Winter storm threatens holiday travel in US",
-        "link": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 18:03:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
-        "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Major Xbox outage stops some gamers from logging in and playing games",
+        "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 12:44:31 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+        "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
+      },
+      {
+        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+        "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 11:56:42 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+        "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
+      },
       {
         "title": "US passes bill to ban prediction market bets on death and war",
         "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
@@ -445,57 +530,43 @@
         "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
         "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
-      },
-      {
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 15:54:41 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-      },
-      {
-        "title": "I asked an AI bot to make my phone calls. Here's what happened",
-        "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 20 Dec 2026 00:40:33 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-        "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Some experts say we need to treat AI as if it were conscious. The implications are dangerous.",
+        "link": "https://www.livescience.com/technology/artificial-intelligence/ai-companies-dont-seriously-think-their-chatbots-might-be-conscious-heres-the-proof-opinion",
+        "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/pPx5QtsTXbR7q9dBwuCe4F-1920-80.jpg",
+        "summary": "Hardly a day goes by without news reports that artificial intelligence (AI) agents have gone rogue, doing something odd, surprising or sinister. In the latest snafu, openAI announced that agents tasked with optimizing chip design instead took to writing songs and poems and planning a virtual \"wedding\" for a \"daughter.\" Some experts say these cases suggest AI might be conscious . Most, however, say it is not. Instead, they say that we cannot rule it out and that we should seriously consider the possibility that AI feels, suffers, hopes or fears."
+      },
+      {
+        "title": "Venezuela's devastating earthquake 'doublet' in June unleashed one of the most powerful 'killer pulses' ever recorded, CCTV footage reveals",
+        "link": "https://www.livescience.com/planet-earth/earthquakes/venezuelas-devastating-earthquake-doublet-in-june-unleashed-one-of-the-most-powerful-killer-pulses-ever-recorded-cctv-footage-reveals",
+        "pubDate": "Tue, 22 Dec 2026 11:40:07 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/w8vEnQELtAzMiAxPm7EeyS-1920-80.jpg",
+        "summary": "Venezuela's devastating earthquake \"doublet\" in June produced one of the most powerful \"killer pulses\" ever recorded, a new study shows."
+      },
+      {
+        "title": "1,800-year-old Roman dagger found in Portugal was the same type used to kill Julius Caesar",
+        "link": "https://www.livescience.com/archaeology/romans/1-800-year-old-roman-dagger-found-in-portugal-was-the-same-type-used-to-kill-julius-caesar",
+        "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/TmrbaEMFmeskvDmbuAizCK-1920-80.png",
+        "summary": "Archaeologists in Portugal have discovered a 1,800-year-old Roman dagger in what was likely a rural Roman settlement — possibly the residence of a legionary or auxiliary veteran."
+      },
+      {
+        "title": "14-mile-long Siberian ‘snowman’ stands out along Russian coastline",
+        "link": "https://www.livescience.com/planet-earth/arctic/14-mile-long-siberian-snowman-stands-out-along-russian-coastline-earth-from-space",
+        "pubDate": "Tue, 22 Dec 2026 08:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/aWCRkq4kSzo7ALvb752PVA-1920-80.jpg",
+        "summary": "Where is it? Cape Billings, Chukchi Peninsula, Russia [ 69.85465937, 175.94115407 ]"
+      },
       {
         "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
         "link": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims",
         "pubDate": "Mon, 21 Dec 2026 19:30:43 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/zGpLGf5NWzs5Rpyi3tkMoY-1920-80.png",
         "summary": "Two groups of ice age hunters in Wyoming — from cultures once thought to be separated by hundreds of years — may have overlapped at the same time and place, according to the discovery of spearpoints at the same site, a new study claims. The discovery could overturn an almost century-old archaeological timeline — but some researchers who weren't involved in the work are skeptical."
-      },
-      {
-        "title": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
-        "link": "https://www.livescience.com/animals/whales/humpback-whale-moms-heartbreaking-behavior-captured-in-first-of-its-kind-footage",
-        "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/vjWSXx5vZTywZ9Qudpv2Ng-1920-80.jpg",
-        "summary": "This is the first ever footage of a humpback whale grieving its stillborn calf . The researchers started filming underwater after they spotted a membrane from the womb floating at the surface."
-      },
-      {
-        "title": "'Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope",
-        "link": "https://www.livescience.com/space/cosmology/suddenly-everything-seemed-possible-veteran-cosmologist-richard-ellis-on-how-the-james-webb-telescope-could-end-his-50-year-search-for-the-beginning-of-the-universe",
-        "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/e7qddJL7HnpNRu9q7qvsm8-1920-80.jpg",
-        "summary": "When Richard Ellis started his career as an undergraduate in 1968, his view of the universe was limited to what he could see in the light-polluted London sky with a rather unimpressive university telescope. But that washed-out view of the universe inspired him to study the ultrabright cores of galaxies, known as quasars — and eventually led to a nearly 50-year quest to travel back in time, hunting for the universe's first galaxies."
-      },
-      {
-        "title": "Marriage ring with scenes from the life of Christ: A 1,300-year-old wedding ring featuring a 'prayer in pictures'",
-        "link": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
-        "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/UZAHoGbb3cCQ8gKwGiwNb9-1920-80.png",
-        "summary": "Name: Marriage ring with scenes from the life of Christ"
-      },
-      {
-        "title": "How did early Christians celebrate Christmas?",
-        "link": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
-        "pubDate": "Mon, 21 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/3GsRZf3yP8GwqnLrDaetcd-1920-80.jpg",
-        "summary": "From giving gifts and cooking lavish meals to attending religious services and festooning trees with lights and decorations, familiar Christmas traditions are used to celebrate the holiday in many places around the world."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -537,6 +608,20 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
+        "title": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
+        "link": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+        "pubDate": "Tue, 22 Dec 2026 13:10:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/2D0ZLYzjiE75IKnCFMdmhnvWgrQ=/420x240/filters:focal(2848x1899:2849x1900)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/df/f5/dff5cf3e-238b-404f-9442-85d25ff6fa5d/261106_detectordog-14.jpg",
+        "summary": "Tarlie and Stan have been trained to detect pheromones emitted by the larvae of carpet beetles and webbing clothes moths, which feed on protein-rich materials like wool, fur, feathers, silk, leather and taxidermy animals"
+      },
+      {
+        "title": "Could Environmental DNA Help Identify People at Crime Scenes?",
+        "link": "https://www.smithsonianmag.com/innovation/could-environmental-dna-help-identify-people-at-crime-scenes-180990097/",
+        "pubDate": "Tue, 22 Dec 2026 12:58:47 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/rUrakiSgYtNhF4zmPKKRHpana8w=/420x240/filters:focal(1061x707:1062x708)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8c/a5/8ca5c217-5f8f-444c-ae44-e7206a815c4a/gettyimages-1300347509.jpg",
+        "summary": "Scientists are testing whether genetic material in air and dust could provide forensic clues in crimes such as carjacking, robberies and more"
+      },
+      {
         "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
         "link": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
         "pubDate": "Mon, 21 Dec 2026 21:38:27 +0000",
@@ -556,20 +641,6 @@
         "pubDate": "Mon, 21 Dec 2026 20:00:00 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/PkOaxa6Gt-xcCfsvVl_n4hQB_qU=/420x240/filters:focal(500x329:501x330)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/07/1b/071b15ce-0fc9-4b25-8b4d-c7e3279cd7c8/smithmag-2026topdinostories.jpg",
         "summary": "This year, fossil finds revealed a horned dinosaur, a prehistoric fruit-eater and a strange, clawed hand. Meanwhile, people rallied for museums, and a skeleton fetched a record sum at auction"
-      },
-      {
-        "title": "'Almost All' the Works at a Picasso Show at This French Chateau Were Fakes, Authorities Say, Pointing to a Vast European Forgery Network",
-        "link": "https://www.smithsonianmag.com/smart-news/almost-all-the-works-at-a-picasso-show-at-this-french-chateau-were-fakes-authorities-say-pointing-to-a-vast-european-forgery-network-180990091/",
-        "pubDate": "Mon, 21 Dec 2026 18:58:31 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/_lbBD-wFN8ADzhxdIqhZXUOjumI=/420x240/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a9/84/a984a598-9f88-41a5-8ad1-273ae9be88de/1280px-chateau_de_kerouzere.jpg",
-        "summary": "During raids at homes and storage facilities this month, Belgian police seized thousands of pieces, as well as tools that could be used to fake provenance. Their investigations are building on intelligence from across the continent"
-      },
-      {
-        "title": "Meet the Rottweiler of Raptor Dinosaurs: a Stocky, Canadian Cousin of Velociraptor That Sported a Thick, Short Snout",
-        "link": "https://www.smithsonianmag.com/smart-news/meet-the-rottweiler-of-raptor-dinosaurs-a-stocky-canadian-cousin-of-velociraptor-that-sported-a-thick-short-snout-180990085/",
-        "pubDate": "Mon, 21 Dec 2026 16:35:33 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/eymEMed3hLCIfhLWtcvdnVxQLcc=/420x240/filters:focal(1000x800:1001x801)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/05/a9/05a9c745-86fa-4cde-825d-fcc1968a64cb/1_atrociraptor__by_julius_csotonyi.jpg",
-        "summary": "Newly discovered fossils reveal additional details about Atrociraptor marshalli, a carnivore about as big as a medium-size dog that lived in what's now Alberta roughly 70 million years ago"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
