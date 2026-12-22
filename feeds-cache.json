@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:51:23.837536+00:00",
+  "updatedAt": "2026-12-22T20:44:06.502536+00:00",
   "hero": {
     "apod": {
       "title": "NGC 1365: The Great Barred Spiral Galaxy",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Space Out in the Large Magellanic Cloud",
+        "link": "https://www.nasa.gov/image-detail/lmc-bar/",
+        "pubDate": "Tue, 22 Dec 2026 15:57 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+        "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way."
+      },
       {
         "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
         "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
@@ -73,13 +80,6 @@
         "pubDate": "Wed, 09 Dec 2026 18:52 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
         "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth."
-      },
-      {
-        "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
-        "link": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
-        "pubDate": "Wed, 09 Dec 2026 17:10 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
-        "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel)."
       }
     ],
     "earth": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+        "link": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+        "pubDate": "Tue, 22 Dec 2026 16:53:01 GMT",
+        "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=700&quality=85&auto=format&fit=max&s=d5d87aee472ed10938d5c19b07de1751",
+        "summary": "Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research finds Mother sea turtles are passing fragments of plastic into their eggs, revealing an intergenerational transfer of contamination that scientists described as “heartbreaking”. Microplastics were found in more than three-quarters of the eggs of olive ridley sea turtles collected at two locations on the Pacific coast of Panama, according to a study published on Tuesday. Continue reading..."
+      },
+      {
         "title": "What do you get if you cross a chicken, a rat and a snow leopard? A wild new play, The Animals Come to the Table",
         "link": "https://www.theguardian.com/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
         "pubDate": "Tue, 22 Dec 2026 09:00:04 GMT",
@@ -291,16 +298,37 @@
         "pubDate": "Sun, 20 Dec 2026 17:46:42 GMT",
         "image": "https://i.guim.co.uk/img/media/1921a38c8401510ec11c25197d0fa68039da8add/266_0_4133_3307/master/4133.jpg?width=700&quality=85&auto=format&fit=max&s=d34d49616e5aed16409b1586c567603e",
         "summary": "Providing food, fresh water and shelter can mean the difference between life and death for robins and other songbirds, says Susan Morgan Stephen Moss is right to remind us of the plight of robins and other songbirds this winter ( Spare a thought for Britain’s songbirds as they fight to survive this winter, 17 December ). But the consequences of a harsh winter extend beyond the immediate struggle for survival, particularly for species whose populations are already in decline. More than half of the UK’s songbirds are threatened or declining, facing complex pressures including habitat loss, diminishing natural food supplies and a changing climate. For songbirds already in decline, surviving winter isn’t just about getting through another cold night. It’s about whether their populations can recover. Continue reading..."
-      },
-      {
-        "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
-        "link": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
-        "pubDate": "Sat, 19 Dec 2026 06:00:30 GMT",
-        "image": "https://i.guim.co.uk/img/media/df0c94b41748d1e0bbd561b5452ed57e7f916dda/208_779_1031_825/master/1031.jpg?width=700&quality=85&auto=format&fit=max&s=0b6c4d55cf1675feea590c44990b6027",
-        "summary": "Hannah Usher became fascinated with the animals after moving to London and hopes Fox O’Clock will change their ‘sly’ reputation When Hannah Usher heard that Wonky Tail, an affectionately named fox with a crooked appendage, might also have been visiting one of her neighbours, she began wondering who else was getting frequent visits from her vulpine friend – what was its territory and how far did it venture? “How nice would it be to know for sure if we could connect these observations?” she said. She spent the past few months developing Fox O’Clock, an app that will allow people in Hackney, east London, to identify and map the comings and goings of local foxes. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+        "link": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+        "pubDate": "22 Dec 2026 18:34:59 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22182801/Maasai-Jump-768x512.png",
+        "summary": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in Kimana, in the Greater Amboseli Ecosystem, a dramatic savannah-scape dotted with acacia trees at the foot of snow-capped Mount Kilimanjaro. “Previously, if a lion had shown up, I could have been the first one to hit it and maybe even kill it. But now we are not hunting lions anymore. We are protecting both lions and cows. All of them are our wealth,” said Benson Leshinka from Olgulului-Ololarashi Group Ranch, who won the rungu (wooden club) throwing competition. According to the event’s organizers, Big Life Foundation, the biennial Maasai Olympics are designed to give young Maasai an alternative way to prove strength, skill and courage, while replacing the traditional ritual lion killing as a rite of passage. Kenya’s 2025 Wildlife Census indicated that there were 2,512 lions in 2025, compared to 2,589 in 2021. Up to 168 of those reported in 2025 lived in Amboseli, according to the report. Globally, lions are marked as “vulnerable” in the IUCN Red List. The event, designed to test warrior strength and agility without harming wildlife, featured Maasai high jump, javelin and rungu throwing, as well as 200-meter, 800-m, and 5,000-m races. There were also women’s track events. Winners were awarded medals, cash prizes and a breeding bull —…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural heritage",
+        "link": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/",
+        "pubDate": "22 Dec 2026 16:01:53 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22153439/Foto-6-768x512-1.jpeg",
+        "summary": "SOUTH SORONG, Indonesia — Devianti Sesa has long moved freely through the forests of her Nafswa community’s customary territory in the Teminabuan area of Southwest Papua province, in eastern Indonesia. But the 37-year-old worries that could change amid tension between state conservation policies and customary forest use in one of Asia’s largest intact rainforests. “For us, noken is a symbol of our culture and tradition,” Devianti told Mongabay Indonesia. “All of our primary sources of noken come from the customary forests that we protect.” Noken, traditional knotted or woven bags made from natural fibers, are an important thread of Papuan culture and connection with local ecology. In the Nafswa community, the fibers are mainly sourced from melinjo trees (Gnetum gnemon) growing in customary forests. Making noken involves processing wood fibers into a sturdy thread, which is then woven into bags used to transport everything from food and firewood to infants. But noken is more than practical: bags also carry family histories and unique identifiers among Papua’s individual societies. Noken marks both prosperity and kinship with local ecology. It can be used as a peace offering between warring parties. It is often present at birth and death. This year, noken was the subject of a touring exhibition in Aotearoa New Zealand co-curated by Veronika Triariyani Kanem, a researcher from South Papua province. “Noken carry our stories, our identity and our relationships,” Kanem told the University of Auckland after receiving her doctorate this year. “They connect generations of knowledge and remind us…This article was originally published on Mongabay"
+      },
+      {
+        "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+        "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+        "pubDate": "22 Dec 2026 15:47:44 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18130052/Rajesh_going_to_middle_river_for_cleaning-768x512.jpg",
+        "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then joins the Mutha River to form the Mula-Mutha River. As the city’s rivers changed over time, so too did the livelihoods of Pune’s fisherfolk. For them, pollution in the Mula-Mutha River means more than contaminated water; it means losing a traditional source of income and finding new ways to earn a living. “I used to get all kinds of fish earlier,” says Rajesh Sahebrav Kanse, a fisherman at Aundh in northwestern Pune, recalling the changes he has observed over the past 10-12 years. “Since the drainage lines started entering the river, those fish are no longer there.” For Kanse, fishing is an occupation he learned from his father and practiced for much of his life, but it is no longer a reliable source of income for him. “No fish at all, what will one catch?” he says. “Earlier we used to get different kinds of fishes like sole, vaam, singhara; these varieties no longer exist in the water. Fish like chilapi, a common Marathi name for tilapia fish, is there, but nobody is interested in buying it,” Kanse adds. Kanse remembers a time when the water from the Mula-Mutha River was used for drinking. He blames the dumping of untreated sewage into the river for the current…This article was originally published on Mongabay"
+      },
+      {
+        "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
+        "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+        "pubDate": "22 Dec 2026 15:08:59 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17115810/swift-parrot-hollow-e1797508706629-768x512.jpg",
+        "summary": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia’s island state, another seasonal marker is observed each year: the return of the migratory swift parrot, the world’s fastest parrot and one of its most threatened birds. After wintering on the Australian mainland, the parrots (Lathamus discolor) fly south to forests dominated by blue and black gum trees (Eucalyptus globulus and E. ovata). The parrots nest only in Tasmania, where forests provide essential tree hollow-bearing habitat. One of these spots is the Wielangta Forest, about 80 kilometers (50 miles) northeast of the state capital, Hobart. Mongabay visited Wielangta with Charley Gros, a campaign scientist with the Tasmanian nonprofit Bob Brown Foundation (BBF), named after and founded by the former leader of the Australian Greens Party. The trail through the forest passed pockets of man fern (Dicksonia antarctica), while through the canopy came the call of yellow-tailed black cockatoos (Zanda funerea) known as oura oura to the Palawa, the First Nations people of Tasmania. After two miles, the forest gave way to a clear-cut area that had been harvested earlier in the year by contractors employed by the state-owned forestry agency, Sustainable Timber Tasmania (STT). Piles of debris scattered the hillside, and tall, individual trees with distinctive hollows dotted the ridge; Gros said they were left by contractors for swift parrots to nest in. However, not all trees of this kind were left standing. Gros navigated to the stump of a blue gum, which…This article was originally published on Mongabay"
+      },
       {
         "title": "10 notable books on conservation and the environment published in 2026",
         "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
@@ -314,6 +342,13 @@
         "pubDate": "22 Dec 2026 07:24:19 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22072237/Mongabay_Thumbnail_Featured-338x512.jpg",
         "summary": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew companies is responsible for clearing the forest. The company denies the allegations.This article was originally published on Mongabay"
+      },
+      {
+        "title": "Hong Kong’s urban sparrow population plunges to historic low, census finds",
+        "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
+        "pubDate": "22 Dec 2026 06:42:36 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22064152/03_Juv_Anson_Tse_4000-768x512.jpg",
+        "summary": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing an 8% single-year drop and a 30% decline over the past decade. The findings stem from the 11th annual Hong Kong Sparrow Census, conducted by nearly 500 volunteer surveyors across 88 predefined kilometer-long (0.6-mile) paths spanning all 18 administrative districts in the city. “This year is the first year since 2016 that we can say there is a declining trend for the Eurasian Tree Sparrow in Hong Kong,” Anson Tse, research officer at HKBWS, told Mongabay over email. Tse noted that Hong Kong has lost roughly 9,000 sparrows per year over the past 11 years. Population declines were recorded across four out of six urban land-use categories. In a press release, conservationists point to major environmental pressures likely driving the population decline: modern urban architecture and rising local temperatures. Smooth glass-walled buildings are steadily replacing traditional facades, eliminating roosting crevices while raising the risk of fatal window collisions — a trend Tse described as creating a severe “housing shortage” for city birds. Concurrently, census analysis reveals that warmer spring temperatures in March and April correlate with low sparrow numbers, likely due to heat stress that impairs the birds’ mobility, energy intake, and breeding success. “The correlation between the decline and average spring temperature is particularly surprising, and…This article was originally published on Mongabay"
       },
       {
         "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
@@ -335,41 +370,6 @@
         "pubDate": "21 Dec 2026 21:03:42 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21191232/BobbyCharlton6900-1-768x512.jpg",
         "summary": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant pouched rats (Cricetomys ansorgei) to detect wildlife products at ports and airports. The rats are small and can get into nooks and crannies that are impossible for dogs including “densely packed shipping containers” where they can be trained to sniff out “pangolin scales, elephant ivory, rhinoceros horn, giraffe hide and hair and African blackwood.” Not all giant pouched rats make the final cut to work in the field. Some that didn’t graduate from detection training school now live at the Sacramento Zoo in the U.S. state of California where they help zoo visitors learn about illegal wildlife trafficking. “The work with our African giant pouched rats known as HeroRATs at the Sacramento Zoo builds on training they received at APOPO’s training center in Tanzania,” said animal care specialist and trainer Mike Owyang in an email to Mongabay. Much like training dogs, rat training “is based on positive reinforcement training where the rats are rewarded with their favorite food items when they respond correctly to visual and audible cues such as a hand signal and spoken word,” Owyang said. When the rats complete a task they get “a food reward including baby food, which they receive…This article was originally published on Mongabay"
-      },
-      {
-        "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
-        "link": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
-        "pubDate": "21 Dec 2026 19:27:20 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18184716/Restoration-involved-clearing-of-bushes-and-Invasive-plants-which-was-physical-done-by-women.-Image-by-Mathias-Tooko-768x512.jpg",
-        "summary": "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock. It was a moment that spurred her to focus a women’s finance support group she founded on grassland restoration near the famed Serengeti–Mara ecosystem. The loss happened mainly during prolonged dry seasons, when pasture and water became increasingly difficult for pastoralists like her to find. Drought, she says, is not just an environmental concern. “Every animal we lose affects our household. Livestock are our wealth, our source of food and an important part of our family’s security,” Senge tells Mongabay at her home in Sakala village, in northern Tanzania. The Naramat Women’s Group, built by a group of Maasai women for collective savings, loans and investments, now also seeks to restore degraded grazing areas, encourage the regeneration of several native grass species, and develop more dependable livestock-feeding systems. The coalition of 150 women has been granted 100 hectares (about 250 acres) of land by the community under village land management bylaws, with the goal of learning what works, what doesn’t, and possibly expand across the region. For generations, pastoralism has sustained Maasai communities across Tanzania and Kenya. Cattle are more than livestock; they represent cultural identity, economic security, social relationships, and community well-being. And the health of grasslands, which feed cattle, directly underpins this order, members of the group say. However, increasingly unpredictable rainfall, prolonged droughts, shrinking grazing areas, and pressure on natural resources are challenging this traditional livelihood system. As natural pastures deteriorate,…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
-        "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
-        "pubDate": "21 Dec 2026 18:59:31 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/20204546/Sorex_iNaturalist_130860386b-768x512.jpg",
-        "summary": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here in Colorado,” University of Colorado Boulder ecologist Christy McCain, who described the new species, said in the press release. A team led by McCain described the shrew in the Journal of Mammalogy on Dec. 15. The new critter is called the Miipʉvʉchi shrew (Sorex miipuvuchi). Miipuvuchi (pronounced Me-poo-vooch) means “tiny” in the Indigenous Ute language. Izabella Cloud, from the Southern Ute Cultural Preservation Department, and Ute language manager Stacey Oberly picked the name, according to the paper. The Ute have lived in what is now Colorado longer than anyone else, and the shrew’s two known sites lie within their homelands. “We wanted the name to reflect the history of this place and recognize the Ute people, who have protected the land and the shrew’s habitat for centuries,” McCain said. The shrew’s head and body together span roughly 3 inches (7.6 centimeters), and it weighs less than a U.S. nickel. The press release ranks it among the smallest mammals on Earth. Skull of the new to science shrew species from Colorado Sorex miipuvuchi next to a dime and paperclip for scale. Image courtesy of Nico Goda/CU Boulder. The Miipʉvʉchi shrew is the first new U.S. land mammal described…This article was originally published on Mongabay"
-      },
-      {
-        "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
-        "link": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
-        "pubDate": "21 Dec 2026 18:53:54 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181232/01-brujo-galapagos-MaraSpeece-01605-768x512.jpg",
-        "summary": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists and conservationists. Although the results are encouraging, the bird’s survival still depends on protecting the island’s few remaining patches of native Scalesia forest, mostly formed by Scalesia pedunculata giant trees. A species on the brink of extinction The species suffered a sharp decline driven by habitat loss and the spread of the avian vampire fly (Philornis downsi), an invasive parasite whose larvae feed on chicks’ blood until they die. Just a few years ago, spotting a little brujo flycatcher on Santa Cruz was an exceptional sighting. In 2016, experts estimated that about 30 individuals lived on the entire island. “Currently we have nearly 100,” David Anchundia, an ornithologist at the Charles Darwin Foundation (CDF), told Mongabay. “It is a low number, but compared to what was there then, we are on the right track.” The recovery began with a seemingly simple question: What does this species really need to survive? Forest restoration to bring back the brujo flycatcher For a decade, CDF scientists studied the breeding behavior of the brujo flycatcher to identify what it needed to survive. Their research confirmed that restoring the Scalesia forest, its natural habitat, boosts food availability and increases the likelihood of reproductive success. In addition, they developed a self-fumigation technique that harnesses the birds’…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
-        "link": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
-        "pubDate": "21 Dec 2026 18:25:45 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21180448/FishingLakeVictoria_1-768x512.jpg",
-        "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) guidelines. The complaint targets Utilico Emerging Markets Trust plc (Utilico EMT), a British investment trust. Utilico EMT holds an investment of 5.44 million pounds (around $6.92 million) in the Kenya Electricity Generating Company PLC (KenGen), which is designated as the owner and operator of the proposed facility. “One of the project’s investors is British,” Dickens Ochieng, a lawyer and community member who filed the complaint, told Mongabay on the phone. “We are using this connection to bring the complaint before this body because we know that, in the U.K., attacks on human rights are taken seriously. We hope this will prompt them to take action.” Since the project was announced, local communities have complained that they weren’t consulted and have raised concerns about the potential pollution and environmental damage a 2,000-megawatt nuclear power plant could cause to Lake Victoria. The facility would be sited in Siaya County, on the shores of Africa’s largest lake. The OECD is not a court. It is an organization of 38 member countries, including the U.K., that have committed to upholding guidelines covering several areas of corporate responsibility, including human rights, the environment and anti-corruption. An adverse finding by an OECD NCP could put pressure on funders to withdraw their financial support…This article was originally published on Mongabay"
-      },
-      {
-        "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
-        "link": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/",
-        "pubDate": "21 Dec 2026 17:53:19 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21174904/AP26354681865279-768x512.jpg",
-        "summary": "MONTEVIDEO, Uruguay (AP) — The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. The company, which operates the Los Bronces copper mine, located some 65 kilometers (40 miles) from the Chilean capital, Santiago, blamed the spill on increased water flow from the snowmelt in the Andes Mountains, which overloaded its reservoirs and water discharge systems. “The situation at Los Bronces is extremely serious,” Mining Minister Daniel Mas told journalists after a visit to the site. “The repeated failures in the search for solutions are unacceptable.” Chile is one of the world’s top producers of copper, and the Los Bronces mine accounts for more than 2% of globally known copper resources, according to Anglo American’s website. Authorities declared a health alert in the Santiago metropolitan region, a measure demanded by Gov. Claudio Orrego. “This is extremely dangerous, and polluting a river is not only a crime — in the case of a city of 7.8 million people that also depends on this water for irrigation, agriculture and human consumption, it is a crime against humanity,” Orrego said on Sunday. He accused the government of acting too slowly…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,46 +460,46 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "SpaceX makes historic double catch of Starship rocket",
+        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+        "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+      },
+      {
+        "title": "Severe storm to cause major holiday disruption in the US",
+        "link": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 19:30:55 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
+        "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period."
+      },
+      {
+        "title": "At least 23 killed in second deadly mudslide in Peru",
+        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 18:26:43 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+        "summary": "It comes just five days after at least 25 people were killed in another landslide in the country."
+      },
+      {
+        "title": "Festive 1p supermarket veg sale causes farmer fury",
+        "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 22 Dec 2026 15:02:11 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+        "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
+      },
+      {
         "title": "Christmas Eve supermoon to light up UK night sky",
         "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Tue, 22 Dec 2026 13:08:24 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
         "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
-      },
-      {
-        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 12:25:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
-        "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
-      },
-      {
-        "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-        "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 11:04:36 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
-        "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales."
-      },
-      {
-        "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-        "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 01:03:42 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
-        "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
-      },
-      {
-        "title": "SpaceX successfully catches booster after Starship rocket launch",
-        "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 21 Dec 2026 22:13:31 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
-        "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
-        "title": "Major Xbox outage stops some gamers from logging in and playing games",
+        "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
         "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 12:44:31 GMT",
+        "pubDate": "Tue, 22 Dec 2026 17:21:29 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
         "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
       },
@@ -534,6 +534,27 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "'I spent the next decade second-guessing myself': How researchers discovered the first new US land mammal in 88 years",
+        "link": "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years",
+        "pubDate": "Tue, 22 Dec 2026 18:58:43 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/XqoMy2PRJ2zjLgyDEkS52X-1920-80.jpg",
+        "summary": "More than a decade after it was first trapped, researchers have identified a previously unknown predator lurking in the Colorado mountains — and it's the size of a house key."
+      },
+      {
+        "title": "Are these the world’s oldest known poison weapons?",
+        "link": "https://www.livescience.com/archaeology/are-these-the-worlds-oldest-known-poison-weapons",
+        "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/x82wXJ8T2euvLYFoH5XzgB-1920-80.png",
+        "summary": "Scientists have discovered the world’s oldest known poison weapons from a South African rock shelter. This discovery pushes back the use of poison weapons by over 50,000 years, with the previous \"oldest poison arrow\" dating to 7,000 years ago."
+      },
+      {
+        "title": "In record-breaking experiment, physicists put the heaviest object yet into a near-quantum state",
+        "link": "https://www.livescience.com/physics-mathematics/quantum-physics/in-record-breaking-experiment-physicists-put-the-heaviest-object-yet-into-a-near-quantum-state",
+        "pubDate": "Tue, 22 Dec 2026 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/F8djEnTuV4QUNGK3FkinC5-1920-80.jpg",
+        "summary": "In a record-breaking experiment, physicists have pushed a mirror large enough to see with the naked eye into a near-quantum state — and they did so simply by watching it."
+      },
+      {
         "title": "Some experts say we need to treat AI as if it were conscious. The implications are dangerous.",
         "link": "https://www.livescience.com/technology/artificial-intelligence/ai-companies-dont-seriously-think-their-chatbots-might-be-conscious-heres-the-proof-opinion",
         "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
@@ -546,36 +567,15 @@
         "pubDate": "Tue, 22 Dec 2026 11:40:07 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/w8vEnQELtAzMiAxPm7EeyS-1920-80.jpg",
         "summary": "Venezuela's devastating earthquake \"doublet\" in June produced one of the most powerful \"killer pulses\" ever recorded, a new study shows."
-      },
-      {
-        "title": "1,800-year-old Roman dagger found in Portugal was the same type used to kill Julius Caesar",
-        "link": "https://www.livescience.com/archaeology/romans/1-800-year-old-roman-dagger-found-in-portugal-was-the-same-type-used-to-kill-julius-caesar",
-        "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/TmrbaEMFmeskvDmbuAizCK-1920-80.png",
-        "summary": "Archaeologists in Portugal have discovered a 1,800-year-old Roman dagger in what was likely a rural Roman settlement — possibly the residence of a legionary or auxiliary veteran."
-      },
-      {
-        "title": "14-mile-long Siberian ‘snowman’ stands out along Russian coastline",
-        "link": "https://www.livescience.com/planet-earth/arctic/14-mile-long-siberian-snowman-stands-out-along-russian-coastline-earth-from-space",
-        "pubDate": "Tue, 22 Dec 2026 08:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/aWCRkq4kSzo7ALvb752PVA-1920-80.jpg",
-        "summary": "Where is it? Cape Billings, Chukchi Peninsula, Russia [ 69.85465937, 175.94115407 ]"
-      },
-      {
-        "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
-        "link": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims",
-        "pubDate": "Mon, 21 Dec 2026 19:30:43 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/zGpLGf5NWzs5Rpyi3tkMoY-1920-80.png",
-        "summary": "Two groups of ice age hunters in Wyoming — from cultures once thought to be separated by hundreds of years — may have overlapped at the same time and place, according to the discovery of spearpoints at the same site, a new study claims. The discovery could overturn an almost century-old archaeological timeline — but some researchers who weren't involved in the work are skeptical."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
       {
-        "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+        "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
         "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
         "pubDate": "Fri, 18 Dec 2026 17:30:01 +0000",
         "image": "https://spectrum.ieee.org/media-library/four-legged-robot-with-dual-arm-manipulators-walks-on-a-roadside-path.jpg?id=68955293&width=980",
-        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis. It is a research platform designed for real-world scenarios such as emergencies and hard-to-reach environments, and both its hardware and software are developed entirely at IIT. [ Istituto Italiano di Tecnologia ] Mini Pupper 4 is now live on Kickstarter! Shame on you for already missing some of the early birds, but plenty of Puppers are still available. [ Kickstarter ] Thanks, Afreez! GENE.01 is now a product: a base, plus applications. The base is the robot, now in batch production. The applications are what each robot can do, like the apps a smartphone ships with. The video follows the first three in one sequence: GENE.01 maps the lab, plans its way out, walks it, then goes outside and runs. [ Generative Bionics ] General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. [ Hybrid Robotics ] Okay fine I’m impressed. [ DEEP Robotics ] Over the course of several weeks in October and November 2026, a multi-institutional team of engineers and technicians performed critical SkyFall rotorcraft wind‑tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. Instead of being delivered to the Martian surface by a lander like the Ingenuity rotorcraft, SkyFall will see three helicopters released during their entry into Mars’ atmosphere, after which they’ll autonomously navigate to the planet’s surface. [ JPL ] UBTECH’s Walker S3 worked shoulder-to-shoulder with human responders. Not a deployment—a capability test for a humanoid robot to keep pace with humans in complex, high-risk environments. [ UBTECH ] We present Coin-Copter, a near-gram helicopter that achieves passive attitude stabilization and sufficient payload capacity to carry an onboard power source and flight control electronics. This opens a new design path toward fully autonomous flight at the near-gram scale. [ Science Advances ] These robot arms that can perform a ‘pit stop’ on autonomous taxis to get them ready for a new passenger have no idea what they’re in for. [ Aseon Labs ] This drone battery swapping station looks overly complicated but we’re told that “the station’s existing doors, which already open and close on every launch and landing, drive most of the swap motion,” and that only one additional actuator is necessary. [ BRINC Drones ] Thanks, David! Meet AI Sapiens K1, the open-source humanoid from ROBOTIS powered by DYNAMIXEL-Q. On a single GPU, we trained one control policy to perform 100 dance motions in just 8 minutes. Our previous training setup took about 10 hours to learn a single motion. With SuperMimic and BlinkMimic, we trained all 100 motions together and deployed the resulting policy on the physical K1. [ ROBOTIS ] This is an interesting video, but without knowing more about how much experience that poor teleoperator has, it’s hard to take much from the comparison. [ Flexion ] Humanoid, the London-based humanoid robotics company, made its HMND 01 ‘Alpha Wheeled’ robot process 44% more items per hour in a manufacturing machine-feeding task, from 412 to 595 rings per hour, on the same hardware. The gain came from physical AI: training in NVIDIA Isaac Sim and Isaac Lab with reinforcement learning, then transferring the improved policy to the real robot (sim-to-real). [ Humanoid ] What keeps Kia Georgia moving is the equipment—with thousands of vehicles moving through the plant every day, equipment uptime is everything. Today, Spots walk inspection routes in the paint shop helping the maintenance team on the ground stay ahead of the problems. Explore what Kia Georgia is doing with Spot today, and where it plans to take the technology next. [ Boston Dynamics ] On December 8, Near Earth successfully demonstrated its Black Hawk at the SAFER Texas Capstone event in Bryan, Texas, showcasing autonomous logistics flights alongside piloted aerial firefighting operations, including water pickup and delivery. [ Near Earth Autonomy ] Thanks, Barry! For Lukas Kaul, a robotics researcher at TRI, the most useful end-effector isn’t always a five-fingered humanoid hand. For certain industrial tasks, like moving sheet metal components, magnetic grippers are the best solution. In this video, Kaul explains how he and his robotics colleagues deploy these magnetic hands for smart manipulation in factory settings. [ Toyota Research Institute ] Atlas recently completed another POC deployment at HMGMA, conducting full end to end sequencing workflows. For this pilot, Atlas was ingesting work from Manufacturing Execution Systems, finding and placing specific parts in the correct locations, scanning bar codes, displaying performance and work metrics through Orbit for operators, and managing exceptions like dropped parts autonomously. Aya Durbin, Director of Product - Atlas and Daniel Martin, Tech Lead - Data Flywheel discuss what’s new in this deployment, how we’re building general purpose robots and AI, and what humanoids need to deliver value for real customers. [ Boston Dynamics ]"
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis. It is a research platform designed for real-world scenarios such as emergencies and hard-to-reach environments, and both its hardware and software are developed entirely at IIT. [ Istituto Italiano di Tecnologia ] Mini Pupper 4 is now live on Kickstarter! Shame on you for already missing some of the early birds, but plenty of Puppers are still available. [ Kickstarter ] Thanks, Afreez! GENE.01 is now a product: a base, plus applications. The base is the robot, now in batch production. The applications are what each robot can do, like the apps a smartphone ships with. The video follows the first three in one sequence: GENE.01 maps the lab, plans its way out, walks it, then goes outside and runs. [ Generative Bionics ] General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe-tracking policy and its candidate forward invariant set as the safety certificate. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. [ Hybrid Robotics ] Okay, fine. I’m impressed. [ DEEP Robotics ] Over the course of several weeks in October and November 2026, a multi-institutional team of engineers and technicians performed critical SkyFall rotorcraft wind‑tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. Instead of being delivered to the Martian surface by a lander like the Ingenuity rotorcraft, SkyFall will see three helicopters released during their entry into Mars’s atmosphere, after which they’ll autonomously navigate to the planet’s surface. [ JPL ] UBTECH’s Walker S3 worked shoulder-to-shoulder with human responders. Not a deployment—a capability test for a humanoid robot to keep pace with humans in complex, high-risk environments. [ UBTECH ] We present Coin-Copter, a near-gram helicopter that achieves passive attitude stabilization and sufficient payload capacity to carry an onboard power source and flight control electronics. This opens a new design path toward fully autonomous flight at the near-gram scale. [ Science Advances ] These robot arms that can perform a “pit stop” on autonomous taxis to get them ready for a new passenger have no idea what they’re in for. [ Aseon Labs ] This drone battery–swapping station looks overly complicated, but we’re told that “the station’s existing doors, which already open and close on every launch and landing, drive most of the swap motion,” and that only one additional actuator is necessary. [ BRINC Drones ] Thanks, David! Meet AI Sapiens K1, the open-source humanoid from ROBOTIS powered by DYNAMIXEL-Q. On a single GPU, we trained one control policy to perform 100 dance motions in just eight minutes. Our previous training setup took about 10 hours to learn a single motion. With SuperMimic and BlinkMimic, we trained all 100 motions together and deployed the resulting policy on the physical K1. [ ROBOTIS ] This is an interesting video, but without knowing more about how much experience that poor teleoperator has, it’s hard to take much from the comparison. [ Flexion ] Humanoid, the London-based humanoid robotics company, made its HMND 01 “Alpha Wheeled” robot process 44 percent more items per hour in a manufacturing machine-feeding task, from 412 to 595 rings per hour, on the same hardware. The gain came from physical AI: training in Nvidia Isaac Sim and Isaac Lab with reinforcement learning, then transferring the improved policy to the real robot (sim-to-real). [ Humanoid ] What keeps Kia Georgia moving is the equipment—with thousands of vehicles moving through the plant every day, equipment uptime is everything. Today, Spots walk inspection routes in the paint shop, helping the maintenance team on the ground stay ahead of the problems. Explore what Kia Georgia is doing with Spot today, and where it plans to take the technology next. [ Boston Dynamics ] On 8 December, Near Earth successfully demonstrated its Black Hawk at the SAFER Texas Capstone event in Bryan, Texas, showcasing autonomous logistics flights alongside piloted aerial firefighting operations, including water pickup and delivery. [ Near Earth Autonomy ] Thanks, Barry! For Lukas Kaul, a robotics researcher at TRI, the most useful end-effector isn’t always a five-fingered humanoid hand. For certain industrial tasks, like moving sheet metal components, magnetic grippers are the best solution. In this video, Kaul explains how he and his robotics colleagues deploy these magnetic hands for smart manipulation in factory settings. [ Toyota Research Institute ] Atlas recently completed another POC deployment at HMGMA, conducting full end-to-end sequencing workflows. For this pilot, Atlas was ingesting work from Manufacturing Execution Systems, finding and placing specific parts in the correct locations, scanning bar codes, displaying performance and work metrics through Orbit for operators, and managing exceptions like dropped parts autonomously. Aya Durbin, Director of Product—Atlas, and Daniel Martin, Tech Lead—Data Flywheel, discuss what’s new in this deployment, how we’re building general-purpose robots and AI, and what humanoids need to deliver value for real customers. [ Boston Dynamics ]"
       },
       {
         "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -608,39 +608,39 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
-        "link": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
-        "pubDate": "Tue, 22 Dec 2026 13:10:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/2D0ZLYzjiE75IKnCFMdmhnvWgrQ=/420x240/filters:focal(2848x1899:2849x1900)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/df/f5/dff5cf3e-238b-404f-9442-85d25ff6fa5d/261106_detectordog-14.jpg",
-        "summary": "Tarlie and Stan have been trained to detect pheromones emitted by the larvae of carpet beetles and webbing clothes moths, which feed on protein-rich materials like wool, fur, feathers, silk, leather and taxidermy animals"
+        "title": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+        "link": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/",
+        "pubDate": "Tue, 22 Dec 2026 19:53:27 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/9VFa8YGHVmzPnmL61mFPiSsfev4=/420x240/filters:focal(3061x2026:3062x2027)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/1e/1c1e8d4b-0f11-442c-861e-54e37f417967/plastic.jpg",
+        "summary": "Researchers created a special substance that, within seconds of being exposed to room-temperature carbon dioxide, can turn into plastic. The resulting material is held together with strong but reversible molecular bonds, so it can be broken down and remade relatively easily"
       },
       {
-        "title": "Could Environmental DNA Help Identify People at Crime Scenes?",
-        "link": "https://www.smithsonianmag.com/innovation/could-environmental-dna-help-identify-people-at-crime-scenes-180990097/",
-        "pubDate": "Tue, 22 Dec 2026 12:58:47 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/rUrakiSgYtNhF4zmPKKRHpana8w=/420x240/filters:focal(1061x707:1062x708)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8c/a5/8ca5c217-5f8f-444c-ae44-e7206a815c4a/gettyimages-1300347509.jpg",
-        "summary": "Scientists are testing whether genetic material in air and dust could provide forensic clues in crimes such as carjacking, robberies and more"
+        "title": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
+        "link": "https://www.smithsonianmag.com/smart-news/as-he-ascended-to-the-presidency-john-f-kennedy-carried-this-crocodile-hermes-briefcase-everywhere-his-constant-companion-could-fetch-over-2-million-at-auction-180990101/",
+        "pubDate": "Tue, 22 Dec 2026 19:18:36 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/wodS7ALlMY0uYlKxQICj4PanpU8=/420x240/filters:focal(960x672:961x673)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dd/19/dd19856c-e7e3-441b-a4b1-5e2846622466/2027_nyr_25185_0024_000president_john_f_kennedys_shiny_black_-5ff5329948761b3fcd926d0c991140c9.jpg",
+        "summary": "The briefcase is thought to have been bought for Kennedy in the 1930s by his father, who served as ambassador to the United Kingdom. For decades, it held the young politician's speeches, memos and confidential documents"
       },
       {
-        "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
-        "link": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
-        "pubDate": "Mon, 21 Dec 2026 21:38:27 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/in7A2TpHbKKVyZsqog6sOkPtQ3w=/420x240/filters:focal(640x482:641x483)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dc/6d/dc6d7fa8-d394-410b-aead-6e8c0be4947f/tut_3.jfif",
-        "summary": "After a year of restoration, 3D scanning and custom mounting, the fragile ivory and gold accessory has a new home inside a nitrogen-sealed case at the Grand Egyptian Museum in Giza"
+        "title": "The Ten Most Significant Science Stories of 2026",
+        "link": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
+        "pubDate": "Tue, 22 Dec 2026 17:00:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/6awrK3ffsMM0oVnNbEN_LNrpXVQ=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/56/d3/56d36a63-2fc3-4c11-a0db-c644101ba830/smithmag-2026sciencestories-v2.jpg",
+        "summary": "From intense weather wrought by a “super El Niño” to a rare new species of wild cat, these were some of the moments that shaped the year in health, research, exploration and discovery"
       },
       {
-        "title": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
-        "link": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
-        "pubDate": "Mon, 21 Dec 2026 20:11:54 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/vpW996ZgQnOgyKqJWy5Nx8nNg5A=/420x240/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f6/96/f6969c77-310b-4202-b317-763026c182c0/roger-selfie.jpg",
-        "summary": "Earlier this year, experts diagnosed the alpha male chimp with a complete heart block, which can cause cardiac arrest. Now, thanks to medical innovations and a groundbreaking procedure, Roger is back to running the show among his family group at a Florida sanctuary"
+        "title": "New Discoveries in Dentistry, Violence and Species Interbreeding Are Among 2026’s Biggest Stories in Human Evolution",
+        "link": "https://www.smithsonianmag.com/smithsonian-institution/new-discoveries-in-dentistry-violence-and-species-interbreeding-are-among-2026s-biggest-stories-in-human-evolution-180990094/",
+        "pubDate": "Tue, 22 Dec 2026 16:07:24 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/c4qN8knKkXBiwQ3Ly7yzf-kfds4=/420x240/filters:focal(960x549:961x550)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d5/24/d524d9c3-7107-4ca6-bc6c-5b1308dd9551/untitled_design.jpg",
+        "summary": "Two scientists from the Smithsonian’s National Museum of Natural History look back on the year in human anthropology"
       },
       {
-        "title": "The Top Ten Dinosaur Stories of 2026",
-        "link": "https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/",
-        "pubDate": "Mon, 21 Dec 2026 20:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/PkOaxa6Gt-xcCfsvVl_n4hQB_qU=/420x240/filters:focal(500x329:501x330)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/07/1b/071b15ce-0fc9-4b25-8b4d-c7e3279cd7c8/smithmag-2026topdinostories.jpg",
-        "summary": "This year, fossil finds revealed a horned dinosaur, a prehistoric fruit-eater and a strange, clawed hand. Meanwhile, people rallied for museums, and a skeleton fetched a record sum at auction"
+        "title": "Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow at Twilight—but Humans Typically Can't See It",
+        "link": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+        "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/75I8I5TK02fv-T52EhfI1q7MPBM=/420x240/filters:focal(800x533:801x534)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a3/87/a387d450-211d-45d9-b1de-f131c5400d43/c355fcaf-c8b1-369c-9e9af9cde84de352original.jpg",
+        "summary": "The crepuscular creatures tend to be most active when it's relatively dark outside. But even in the dim light, the animals may stand out to one another, new research suggests"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
