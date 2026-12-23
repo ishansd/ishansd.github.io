@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T01:08:30.237372+00:00",
+  "updatedAt": "2026-12-23T09:41:30.809100+00:00",
   "hero": {
     "apod": {
-      "title": "NGC 1365: The Great Barred Spiral Galaxy",
-      "date": "2026-12-21",
-      "explanation": "Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it with the Whirlpool Galaxy ), but this could be a double-barred galaxy . The bar drives gas into an accretion disk that feeds and spins up its central supermassive black hole. X-ray observations tell us that this black hole is spinning close to the speed of light. More recently, infrared observations pierced through the dust to show details of intense star formation at a rate 10 times higher than in our Milky Way . This galaxy is roughly 60 million light-years away from us, a faraway island in the cosmic ocean. Tomorrow’s image: what’s next?",
+      "title": "The Missing Corpse in SNR G156.2+5.7",
+      "date": "2026-12-23",
+      "explanation": "What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays . Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova , leaving behind a neutron star or black hole . Neither has been found. Was the central object expelled ? Does this mean SNR G156.2+5.7 comes from a different type of supernova ? Or is there a missing, faint corpse lurking in its center?",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
+        "link": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+        "pubDate": "Wed, 23 Dec 2026 08:00:28 GMT",
+        "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=700&quality=85&auto=format&fit=max&s=d44a123d4f448f26b94c93a5181be37f",
+        "summary": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring. The chiffchaff is a small, migratory, olive-brown bird, named for its distinctive onomatopoetic “chiff chaff, chiff chaff” song. Continue reading..."
+      },
+      {
         "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
         "link": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
         "pubDate": "Tue, 22 Dec 2026 16:53:01 GMT",
@@ -291,16 +298,44 @@
         "pubDate": "Mon, 21 Dec 2026 10:00:33 GMT",
         "image": "https://i.guim.co.uk/img/media/315d741906301323cb9c7e6fa4f9aeb164ab1955/497_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=8e2a865c74465bf19f8551e910247d73",
         "summary": "Pollution, poor water quality and low flows have left native species at severe risk of extinction A 10-year plan with a little less fanfare than Andy Burnham’s is to be rolled out across England’s rivers and streams in an attempt to rescue severely endangered native wild salmon. Poor water quality is driving the decline in wild Atlantic salmon, populations of which are at record lows . A cocktail of sewage, farm and road runoff, industrial chemicals, obstructions such as weirs, and low river flows – caused by over-abstraction and human-driven climate breakdown – are responsible. Continue reading..."
-      },
-      {
-        "title": "Robins need our help this winter | Letter",
-        "link": "https://www.theguardian.com/environment/2026/dec/20/robins-need-our-help-this-winter",
-        "pubDate": "Sun, 20 Dec 2026 17:46:42 GMT",
-        "image": "https://i.guim.co.uk/img/media/1921a38c8401510ec11c25197d0fa68039da8add/266_0_4133_3307/master/4133.jpg?width=700&quality=85&auto=format&fit=max&s=d34d49616e5aed16409b1586c567603e",
-        "summary": "Providing food, fresh water and shelter can mean the difference between life and death for robins and other songbirds, says Susan Morgan Stephen Moss is right to remind us of the plight of robins and other songbirds this winter ( Spare a thought for Britain’s songbirds as they fight to survive this winter, 17 December ). But the consequences of a harsh winter extend beyond the immediate struggle for survival, particularly for species whose populations are already in decline. More than half of the UK’s songbirds are threatened or declining, facing complex pressures including habitat loss, diminishing natural food supplies and a changing climate. For songbirds already in decline, surviving winter isn’t just about getting through another cold night. It’s about whether their populations can recover. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "EU antideforestation law goes into effect — finally",
+        "link": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
+        "pubDate": "23 Dec 2026 08:59:07 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22175644/September-2023_Formosa-do-Rio-Preto-Bahia-Brazil_Rounding-up-cattle_OKExternal_resized-768x512.jpg",
+        "summary": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can already be seen. The European Union Deforestation Regulation (EUDR), first approved in 2023, bans the import into the bloc of commodities sourced from areas deforested after Dec. 31, 2020. Producers who want to sell to EU member states need to prove their products — including beef, soy, cocoa, coffee, timber, palm oil, and rubber — aren’t sourced from recently deforested plots. The law generated a huge rush toward traceability systems, and at least 25 producer countries set up more than 60 EUDR-related initiatives. Colombia passed a law requiring ranchers and meatpacking companies to trace the origin of their cattle. Uganda registered at least 1.9 million farmers in a national drive to trace coffee and cocoa in the lead-up to the EUDR implementation, and expects to reach 4 million by June 2027. Côte d’Ivoire, which grows around 36% of the world’s cocoa, made an electronic producer card mandatory for every cocoa sale, linking each purchase to the farmer’s mapped plot. “In 15 years of working on forest governance, I’ve never seen a single policy drive so much change so quickly,” Tina Schneider, forest governance and policy director at the World Resources Institute, a U.S.-based research nonprofit, said in a statement emailed…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+        "link": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+        "pubDate": "23 Dec 2026 03:00:21 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22061041/Banner-DSC09373-768x512.jpg",
+        "summary": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional conservation playbook — replacing top-down restrictions with trust, partnership, and shared stewardship. Working alongside coastal communities in hotspots like the Alor archipelago, in East Nusa Tenggara province and near Timor, Shidqi pairs field science with grassroots empathy. While his acoustic and satellite tagging research reveals vital secrets about how these whip-tailed sharks navigate Indonesia’s waters, his most transformative impact happens through conversations with local shark fishers. By honoring generational ocean knowledge and co-designing viable, sustainable livelihoods, Shidqi is turning former hunters into frontline guardians of the sea. Currently reading for his PhD at Duke University, Shidqi spoke to Mongabay’s Dilrukshi Handunnetti to share how bridging marine science with human dignity offers a hopeful blueprint for ocean conservation. This email-based interview has been lightly edited for length. Mongabay: What made you focus specifically on thresher sharks — creatures known for their elusive nature and whip-like tails — compared to other more widely publicized marine species in Indonesia? Rafid Shidqi: Our initiative began amid the momentum generated by the IUCN’s reclassification of the pelagic thresher shark (Alopias pelagicus) from vulnerable to endangered [in 2019]. In Indonesia, despite this ranking and being one of the country’s most landed shark species at that time, it had received little research or conservation attention.…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+        "link": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+        "pubDate": "23 Dec 2026 02:41:29 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22185203/3-768x512.jpeg",
+        "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the abundance of doves, but also indicates a conflict between humans and the Columbidae family over paddy. For decades, this negative portrayal, was used as justification for the hunting of doves with traditional bows and arrows and their capture by different locally developed traps, practices which had little impact on the overall population of doves. around 200 years ago, commonly known as airguns, in Bengal, a province under British rule between 1757 and 1947, had far-reaching consequences, as hunters could kill doves, herons, ducks, cranes, cormorants, kingfishers and other birds in large numbers in a single day. Hunting with airguns and locally made guns emerged as a sign of aristocracy and pleasure. Mohammed Mostafa Feeroz, a zoology professor at Jahangirnagar University and wildlife researcher, told Mongabay that in 1999–2000 a social movement grew against the use of airguns in Bangladesh to save birds. “Doves, herons, and martins were the common targets of hunters. Gradually, the number of these birds, especially doves, came down significantly over the years,” he said. In line with the call of individuals and environmental groups, the government on Dec. 14, 2021, banned the use of airguns to “protect biodiversity, save birds, and wild animals.”…This article was originally published on Mongabay"
+      },
+      {
+        "title": "The hazy supply chain behind Chiang Mai’s smoke season",
+        "link": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
+        "pubDate": "23 Dec 2026 02:25:35 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22092312/54855895591_1a59e291c2_o-768x512.jpg",
+        "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. The amoeba-shaped lake swells during the monsoon season and all but disappears during the hot, dry season. But in recent years, Thailand’s northern capital Chiang Mai has added a new season to its calendar. The rainy season, cold season and hot season have been joined by something more unnatural: the smoke season. Ahliang, a 32-year-old ethnic Lisu man, has worked on his family’s farm his entire life. For generations, they grew small amounts of rice and vegetables for personal consumption, selling what little remained at the local markets. Then the mega corporations came in. Billion-dollar agricultural conglomerates began sourcing low-quality corn for animal feed at an industrial scale, prompting farmers like Ahliang to switch crops. But with the corn came fire. Under mounting pressure, the biggest and most well-known of those firms, Charoen Pokphand Group, or CP, introduced policies to combat agricultural burning. Sources told Mongabay these regulations have made it more difficult and expensive to sell corn from farms that practice burning to CP — but not impossible. Meanwhile, CP’s main competitors, such as Betagro, do not appear to have such restrictions, raising questions about whether it’s possible to stem the burning without more concerted government action. Thailand’s agriculture ministry declared a “zero burn” policy in early 2026, but air pollution was worse in 2026 than in 2025, according to air quality data…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
+        "link": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
+        "pubDate": "23 Dec 2026 01:50:33 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22094500/peatland-deforestation-in-west-kalimantan-768x512.jpg",
+        "summary": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time when plantation companies operating in the country are under intense scrutiny for their management of ecologically sensitive areas. Satellite image analysis found that more than 400 hectares (990 acres) of peat were cleared in the concession of Asia Pulp & Paper (APP) supplier PT Daya Tani Kalbar (DTK), an industrial plantation firm that operates in the Kubu Raya and Ketapang districts of West Kalimantan. The satellite imagery also shows widened canals adjacent to the cleared peatland in the southeast of the concession. Canals are dug to drain the peat, as commercial pulpwood species such as Acacia crassicarpa cannot tolerate permanently waterlogged soil. Kubu Raya and Ketapang are part of the larger forest and wetland Mendawak landscape that supports critically endangered Bornean orangutans (Pongo pygmaeus) and other rare wildlife. The region was severely affected by the most intense forest fires in recent memory this El Niño-charged dry season, with 194,000 hectares (479,384 acres) burning in Ketapang alone, according to January-September data from Nusantara Atlas. The peat clearance in DTK’s concession occurred between August and December, a period that overlapped 2026’s fire and haze season in Indonesia, the worst fires of which raged from August to October. The satellite imagery also shows widened canals adjacent to the cleared peatland in the southeast of the concession. Image courtesy of Planet Labs 2026, Mighty Earth. But DTK’s development…This article was originally published on Mongabay"
+      },
       {
         "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
         "link": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
@@ -335,44 +370,16 @@
         "pubDate": "22 Dec 2026 16:01:53 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22153439/Foto-6-768x512-1.jpeg",
         "summary": "SOUTH SORONG, Indonesia — Devianti Sesa has long moved freely through the forests of her Nafswa community’s customary territory in the Teminabuan area of Southwest Papua province, in eastern Indonesia. But the 37-year-old worries that could change amid tension between state conservation policies and customary forest use in one of Asia’s largest intact rainforests. “For us, noken is a symbol of our culture and tradition,” Devianti told Mongabay Indonesia. “All of our primary sources of noken come from the customary forests that we protect.” Noken, traditional knotted or woven bags made from natural fibers, are an important thread of Papuan culture and connection with local ecology. In the Nafswa community, the fibers are mainly sourced from melinjo trees (Gnetum gnemon) growing in customary forests. Making noken involves processing wood fibers into a sturdy thread, which is then woven into bags used to transport everything from food and firewood to infants. But noken is more than practical: bags also carry family histories and unique identifiers among Papua’s individual societies. Noken marks both prosperity and kinship with local ecology. It can be used as a peace offering between warring parties. It is often present at birth and death. This year, noken was the subject of a touring exhibition in Aotearoa New Zealand co-curated by Veronika Triariyani Kanem, a researcher from South Papua province. “Noken carry our stories, our identity and our relationships,” Kanem told the University of Auckland after receiving her doctorate this year. “They connect generations of knowledge and remind us…This article was originally published on Mongabay"
-      },
-      {
-        "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
-        "link": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
-        "pubDate": "22 Dec 2026 15:47:44 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18130052/Rajesh_going_to_middle_river_for_cleaning-768x512.jpg",
-        "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then joins the Mutha River to form the Mula-Mutha River. As the city’s rivers changed over time, so too did the livelihoods of Pune’s fisherfolk. For them, pollution in the Mula-Mutha River means more than contaminated water; it means losing a traditional source of income and finding new ways to earn a living. “I used to get all kinds of fish earlier,” says Rajesh Sahebrav Kanse, a fisherman at Aundh in northwestern Pune, recalling the changes he has observed over the past 10-12 years. “Since the drainage lines started entering the river, those fish are no longer there.” For Kanse, fishing is an occupation he learned from his father and practiced for much of his life, but it is no longer a reliable source of income for him. “No fish at all, what will one catch?” he says. “Earlier we used to get different kinds of fishes like sole, vaam, singhara; these varieties no longer exist in the water. Fish like chilapi, a common Marathi name for tilapia fish, is there, but nobody is interested in buying it,” Kanse adds. Kanse remembers a time when the water from the Mula-Mutha River was used for drinking. He blames the dumping of untreated sewage into the river for the current…This article was originally published on Mongabay"
-      },
-      {
-        "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
-        "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
-        "pubDate": "22 Dec 2026 15:08:59 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17115810/swift-parrot-hollow-e1797508706629-768x512.jpg",
-        "summary": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia’s island state, another seasonal marker is observed each year: the return of the migratory swift parrot, the world’s fastest parrot and one of its most threatened birds. After wintering on the Australian mainland, the parrots (Lathamus discolor) fly south to forests dominated by blue and black gum trees (Eucalyptus globulus and E. ovata). The parrots nest only in Tasmania, where forests provide essential tree hollow-bearing habitat. One of these spots is the Wielangta Forest, about 80 kilometers (50 miles) northeast of the state capital, Hobart. Mongabay visited Wielangta with Charley Gros, a campaign scientist with the Tasmanian nonprofit Bob Brown Foundation (BBF), named after and founded by the former leader of the Australian Greens Party. The trail through the forest passed pockets of man fern (Dicksonia antarctica), while through the canopy came the call of yellow-tailed black cockatoos (Zanda funerea) known as oura oura to the Palawa, the First Nations people of Tasmania. After two miles, the forest gave way to a clear-cut area that had been harvested earlier in the year by contractors employed by the state-owned forestry agency, Sustainable Timber Tasmania (STT). Piles of debris scattered the hillside, and tall, individual trees with distinctive hollows dotted the ridge; Gros said they were left by contractors for swift parrots to nest in. However, not all trees of this kind were left standing. Gros navigated to the stump of a blue gum, which…This article was originally published on Mongabay"
-      },
-      {
-        "title": "10 notable books on conservation and the environment published in 2026",
-        "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
-        "pubDate": "22 Dec 2026 09:00:20 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18152455/Copy-of-10.-Female-jumping-spider-feeding-on-a-fly-768x512.jpg",
-        "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the declines in species across deserts and in the oceans, the effects of rising temperatures on farms and wetlands, the displacement of local people, and the violence that ensues. But these books also take notice of what science, Indigenous and local knowledge, and everyday wisdom have to tell us. At times, those reflections turn inward, examining, for instance, how conservation science can create counterproductive outcomes. Or they deal with the complexities of tackling these challenges — of a promising wildlife guardians program, for example. The stories then reveal the hurdles that participants must overcome and how they do it. All of this year’s books are rooted in intensive research and in engaging with the people, places and challenges the authors are writing about. Each asks its reader to probe the world around them, and, in doing so, perhaps see it from a different vantage point. Collectively, they call us to notice what is around us and find ways to tweak, overhaul or otherwise grapple with adversity rather than passively accept what’s happening. As one of the authors put it, “Go outside. Bear witness. Make a record. Pass it on.” Image courtesy of Johns Hopkins University Press. 1. Why Sustainable Seafood Matters By David Shiffman In a follow-up to his Why Sharks Matter, marine conservation scientist…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Cashew boom puts sacred forests under pressure",
-        "link": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
-        "pubDate": "22 Dec 2026 07:24:19 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22072237/Mongabay_Thumbnail_Featured-338x512.jpg",
-        "summary": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew companies is responsible for clearing the forest. The company denies the allegations.This article was originally published on Mongabay"
-      },
-      {
-        "title": "Hong Kong’s urban sparrow population plunges to historic low, census finds",
-        "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
-        "pubDate": "22 Dec 2026 06:42:36 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22064152/03_Juv_Anson_Tse_4000-768x512.jpg",
-        "summary": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing an 8% single-year drop and a 30% decline over the past decade. The findings stem from the 11th annual Hong Kong Sparrow Census, conducted by nearly 500 volunteer surveyors across 88 predefined kilometer-long (0.6-mile) paths spanning all 18 administrative districts in the city. “This year is the first year since 2016 that we can say there is a declining trend for the Eurasian Tree Sparrow in Hong Kong,” Anson Tse, research officer at HKBWS, told Mongabay over email. Tse noted that Hong Kong has lost roughly 9,000 sparrows per year over the past 11 years. Population declines were recorded across four out of six urban land-use categories. In a press release, conservationists point to major environmental pressures likely driving the population decline: modern urban architecture and rising local temperatures. Smooth glass-walled buildings are steadily replacing traditional facades, eliminating roosting crevices while raising the risk of fatal window collisions — a trend Tse described as creating a severe “housing shortage” for city birds. Concurrently, census analysis reveals that warmer spring temperatures in March and April correlate with low sparrow numbers, likely due to heat stress that impairs the birds’ mobility, energy intake, and breeding success. “The correlation between the decline and average spring temperature is particularly surprising, and…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Wrapped in lights",
+        "link": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
+        "pubDate": "2026-12-23",
+        "image": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)"
+      },
       {
         "title": "A nub of holiday magic",
         "link": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-16",
         "image": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
-      },
-      {
-        "title": "Aglow in the Black Forest",
-        "link": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
-        "pubDate": "2026-12-15",
-        "image": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "Young Ring Tailed Lemurs will ride on their mothers back...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/23",
+        "pubDate": "23 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18351.ThumbL.jpg",
+        "summary": "Young Ring Tailed Lemurs will ride on their mothers back... (© iStockPhoto)",
+        "credit": "© iStockPhoto"
+      },
+      {
         "title": "Crew out on the snow, looking for wolves.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/22",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/23",
         "pubDate": "22 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18349.ThumbL.jpg",
         "summary": "Crew out on the snow, looking for wolves. (National Geographic/Bertie Gregory)",
@@ -441,18 +449,10 @@
       },
       {
         "title": "Ring Tailed Lemurs stop often to bask in the Madagascar sun.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/22",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/23",
         "pubDate": "21 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18347.ThumbL.jpg",
         "summary": "Ring Tailed Lemurs stop often to bask in the Madagascar sun. (© iStockPhoto)",
-        "credit": "© iStockPhoto"
-      },
-      {
-        "title": "A Ring tailed Lemurs use their tails for balancing in...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/22",
-        "pubDate": "20 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18345.ThumbL.jpg",
-        "summary": "A Ring tailed Lemurs use their tails for balancing in... (© iStockPhoto)",
         "credit": "© iStockPhoto"
       }
     ]
@@ -460,39 +460,39 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Final supermoon of 2026 to brighten UK skies tonight",
+        "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 23 Dec 2026 09:18:38 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
+        "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
+      },
+      {
+        "title": "Mistletoe claims world record for its super-sized genome",
+        "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 23 Dec 2026 06:00:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
+        "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
+      },
+      {
+        "title": "Severe weather threatens busy US holiday travel",
+        "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 23 Dec 2026 03:45:09 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+      },
+      {
+        "title": "SpaceX completes first full recovery of Starship rocket",
+        "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 23 Dec 2026 01:19:18 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
+        "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+      },
+      {
         "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
         "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Wed, 23 Dec 2026 00:10:34 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
         "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers."
-      },
-      {
-        "title": "Severe weather threatens busy US holiday travel",
-        "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 23 Dec 2026 00:07:08 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
-        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
-      },
-      {
-        "title": "SpaceX makes historic double catch of Starship rocket",
-        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-        "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-      },
-      {
-        "title": "Severe storm to cause major holiday disruption in the US",
-        "link": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 19:30:55 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
-        "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period."
-      },
-      {
-        "title": "At least 23 killed in second deadly mudslide in Peru",
-        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 18:26:43 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-        "summary": "It comes just five days after at least 25 people were killed in another landslide in the country."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
