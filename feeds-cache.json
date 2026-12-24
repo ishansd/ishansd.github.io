@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T01:14:41.192898+00:00",
+  "updatedAt": "2026-12-24T09:57:21.766500+00:00",
   "hero": {
     "apod": {
-      "title": "The Missing Corpse in SNR G156.2+5.7",
-      "date": "2026-12-23",
-      "explanation": "What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays . Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova , leaving behind a neutron star or black hole . Neither has been found. Was the central object expelled ? Does this mean SNR G156.2+5.7 comes from a different type of supernova ? Or is there a missing, faint corpse lurking in its center?",
+      "title": "A Christmas Tree Star Cluster in X-Rays",
+      "date": "2026-12-24",
+      "explanation": "Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color – green, in this case – interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA ‘s Chandra X-ray Observatory . (For a comparison, our Sun is about 4.5 billion years old .) The more massive and hotter a star is, the faster it evolves. Among the young stars in NGC 2264 , there are B-type stars hotter than 10 thousand kelvins . Some of them change their brightness periodically over a few days in a pattern that can provide information about their internal composition or accretion from a companion star . These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights. Tomorrow’s image: a snow angel",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+        "link": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+        "pubDate": "Thu, 24 Dec 2026 09:00:01 GMT",
+        "image": "https://i.guim.co.uk/img/media/af74c1bc29dd8a43b11189cd7957eaa4a9853faa/73_0_1000_800/master/1000.jpg?width=700&quality=85&auto=format&fit=max&s=c5d47da6e6c0c646a17f29229e641216",
+        "summary": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches When Milan Chabin first heard the cry of a penguin chick, he knew it was a moment he would always remember. “In midwinter, the emperors huddle together so tightly against the cold that the group looks like one solid mass, and the chicks are tucked away under their parents, right in the middle. “You don’t see hatching begin; you hear it,” he says. “[It’s] a tiny, high-pitched peep from somewhere deep inside the huddle. You’re out in the freezing cold, facing a wall of adult penguins, and somewhere in there is a chick just a few hours old that is already calling out.” Continue reading..."
+      },
+      {
         "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
         "link": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
         "pubDate": "Wed, 23 Dec 2026 15:31:30 GMT",
@@ -291,16 +298,23 @@
         "pubDate": "Mon, 21 Dec 2026 17:17:36 GMT",
         "image": "https://i.guim.co.uk/img/media/e264b073b209da842c10963b7deb782165f6f81a/0_0_3539_2832/master/3539.jpg?width=700&quality=85&auto=format&fit=max&s=85575c4f58d032ed8fd38747a18e0fb0",
         "summary": "Natural selection | Country diary | Courier firms | Batteries not included Birdwing butterflies do not learn to lay their eggs away from the plant ( The plants with ingenious defences against butterfly eggs, 16 December . Those eggs laid away from the plant survive, and over time, as the number of butterflies that do the same increases, that habit becomes a survival trait. No learning, just random behaviour and natural selection. Mike Weaver Bideford, Devon • I enjoyed Mark Cocker’s Country diary ( 15 December ) telling of the past winters of Buxton, although with a sobering future message. The “waste and howling wilderness” just adds to the magic of this place. Jeanette Hamilton Buxton, Derbyshire Continue reading..."
-      },
-      {
-        "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
-        "link": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
-        "pubDate": "Mon, 21 Dec 2026 17:08:38 GMT",
-        "image": "https://i.guim.co.uk/img/media/5be733b78873d324109c38e01cbc52ee32b820e8/397_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=867b821ae7d9b227afc559261d8f3ebe",
-        "summary": "Recent storms have caused the SS Jacob Luckenbach to discharge oil, affecting birds from Monterey to Sonoma Hundreds of seabirds across the northern California coast have been turning up covered in oil released from a freighter vessel that sank in 1953, according to wildlife officials. Recent storms in California have triggered the SS Jacob Luckenbach, which was loaded with 457,000 gallons of fuel when it sank following a collision about 17 miles (27km) off the coast of San Francisco, to discharge large amounts of oil that have covered birds from Monterey to Sonoma. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+        "link": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
+        "pubDate": "24 Dec 2026 05:44:08 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22130525/7-Sand-goanna-768x512.jpg",
+        "summary": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard their survival. Despite the country’s near-total ban on commercial exports of native wildlife, these reptiles — some of which are threatened or endangered — have continued to circulate in the global pet trade. To better understand which species are most vulnerable to poaching, a team of researchers sifted through a database of more than 900 squamates — scaled snakes and lizards. They found that 59 species exhibit traits that make them prime targets for the pet trade and obscured the names of highest-risk species to protect them from reptile enthusiasts and pet traders, according to findings published in Conservation Science and Practice. The study leader, Sebastian Chekunov, a herpetologist and conservation biologist at the Wildlife Crime Research Hub at Australia’s Adelaide University, outlined the process. “The first step of my research was just seeing [which] species had already made it out of the country, what was already being traded overseas,” he said. The Wildlife Crime Research Hub partners with Australian practitioners, policymakers and law enforcement agencies to provide research on wildlife crime. It largely focuses on the risk of smuggling nonnative species that could become invasive, animals that proliferate without predators to keep them in check, decimating or extinguishing native species, skewing food webs…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Getting up close and personal with Tasmania’s tallest trees",
+        "link": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+        "pubDate": "24 Dec 2026 01:10:14 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22221217/sleeping-in-canopy-768x512.jpg",
+        "summary": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated forests of the Eastern Tiers are essential habitat for many iconic species, including the Tasmanian devil (Sarcophilus harrisii). None are more imposing, however, than those found in the valleys south of the state capital, Hobart, which house some of the tallest trees on Earth. In October, Mongabay travelled to this region and met with Steve Pearce and Jen Sanger, the co-founders of nonprofit The Tree Projects (TTP). For the last decade, TTP has worked to photograph and document many of the world’s largest trees. In doing so, it has drawn attention to and helped conserve the forest systems in which these trees grow, including a patch of forest called the Grove of Giants, home to more than 150 blue gums (Eucalyptus globulus), each with a diameter of more than 4 meters (13 feet), and standing more than 80 m (262 ft) tall. The Tree Projects staff map and photograph Lathamas Keep. Image by Steve Pearce, The Tree Projects. For Pearce, the need to promote the values of the forest was evident as soon as he saw it. “I bring North Americans, here, even those who have spent time among coast redwoods or the giant sequoias, and they cannot believe their eyes,” he said. “The ferns, the…This article was originally published on Mongabay"
+      },
       {
         "title": "Young people take on the challenges of protecting the natural world in 2026",
         "link": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
@@ -355,24 +369,17 @@
         "link": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
         "pubDate": "23 Dec 2026 02:41:29 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22185203/3-768x512.jpeg",
-        "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the abundance of doves, but also indicates a conflict between humans and the Columbidae family over paddy. For decades, this negative portrayal, was used as justification for the hunting of doves with traditional bows and arrows and their capture by different locally developed traps, practices which had little impact on the overall population of doves. around 200 years ago, commonly known as airguns, in Bengal, a province under British rule between 1757 and 1947, had far-reaching consequences, as hunters could kill doves, herons, ducks, cranes, cormorants, kingfishers and other birds in large numbers in a single day. Hunting with airguns and locally made guns emerged as a sign of aristocracy and pleasure. Mohammed Mostafa Feeroz, a zoology professor at Jahangirnagar University and wildlife researcher, told Mongabay that in 1999–2000 a social movement grew against the use of airguns in Bangladesh to save birds. “Doves, herons, and martins were the common targets of hunters. Gradually, the number of these birds, especially doves, came down significantly over the years,” he said. In line with the call of individuals and environmental groups, the government on Dec. 14, 2021, banned the use of airguns to “protect biodiversity, save birds, and wild animals.”…This article was originally published on Mongabay"
-      },
-      {
-        "title": "The hazy supply chain behind Chiang Mai’s smoke season",
-        "link": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
-        "pubDate": "23 Dec 2026 02:25:35 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22092312/54855895591_1a59e291c2_o-768x512.jpg",
-        "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. The amoeba-shaped lake swells during the monsoon season and all but disappears during the hot, dry season. But in recent years, Thailand’s northern capital Chiang Mai has added a new season to its calendar. The rainy season, cold season and hot season have been joined by something more unnatural: the smoke season. Ahliang, a 32-year-old ethnic Lisu man, has worked on his family’s farm his entire life. For generations, they grew small amounts of rice and vegetables for personal consumption, selling what little remained at the local markets. Then the mega corporations came in. Billion-dollar agricultural conglomerates began sourcing low-quality corn for animal feed at an industrial scale, prompting farmers like Ahliang to switch crops. But with the corn came fire. Under mounting pressure, the biggest and most well-known of those firms, Charoen Pokphand Group, or CP, introduced policies to combat agricultural burning. Sources told Mongabay these regulations have made it more difficult and expensive to sell corn from farms that practice burning to CP — but not impossible. Meanwhile, CP’s main competitors, such as Betagro, do not appear to have such restrictions, raising questions about whether it’s possible to stem the burning without more concerted government action. Thailand’s agriculture ministry declared a “zero burn” policy in early 2026, but air pollution was worse in 2026 than in 2025, according to air quality data…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
-        "link": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
-        "pubDate": "23 Dec 2026 01:50:33 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22094500/peatland-deforestation-in-west-kalimantan-768x512.jpg",
-        "summary": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time when plantation companies operating in the country are under intense scrutiny for their management of ecologically sensitive areas. Satellite image analysis found that more than 400 hectares (990 acres) of peat were cleared in the concession of Asia Pulp & Paper (APP) supplier PT Daya Tani Kalbar (DTK), an industrial plantation firm that operates in the Kubu Raya and Ketapang districts of West Kalimantan. The satellite imagery also shows widened canals adjacent to the cleared peatland in the southeast of the concession. Canals are dug to drain the peat, as commercial pulpwood species such as Acacia crassicarpa cannot tolerate permanently waterlogged soil. Kubu Raya and Ketapang are part of the larger forest and wetland Mendawak landscape that supports critically endangered Bornean orangutans (Pongo pygmaeus) and other rare wildlife. The region was severely affected by the most intense forest fires in recent memory this El Niño-charged dry season, with 194,000 hectares (479,384 acres) burning in Ketapang alone, according to January-September data from Nusantara Atlas. The peat clearance in DTK’s concession occurred between August and December, a period that overlapped 2026’s fire and haze season in Indonesia, the worst fires of which raged from August to October. The satellite imagery also shows widened canals adjacent to the cleared peatland in the southeast of the concession. Image courtesy of Planet Labs 2026, Mighty Earth. But DTK’s development…This article was originally published on Mongabay"
+        "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the abundance of doves, but also indicates a conflict between humans and the Columbidae family over paddy. For decades, this negative portrayal, was used as justification for the hunting of doves with traditional bows and arrows and their capture by different locally developed traps, practices which had little impact on the overall population of doves. Around 200 years ago, commonly known as airguns, in Bengal, a province under British rule between 1757 and 1947, had far-reaching consequences, as hunters could kill doves, herons, ducks, cranes, cormorants, kingfishers and other birds in large numbers in a single day. Hunting with airguns and locally made guns emerged as a sign of aristocracy and pleasure. Mohammed Mostafa Feeroz, a zoology professor at Jahangirnagar University and wildlife researcher, told Mongabay that in 1999–2000 a social movement grew against the use of airguns in Bangladesh to save birds. “Doves, herons, and martins were the common targets of hunters. Gradually, the number of these birds, especially doves, came down significantly over the years,” he said. In line with the call of individuals and environmental groups, the government on Dec. 14, 2021, banned the use of airguns to “protect biodiversity, save birds, and wild animals.”…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "'Twas the night before Christmas",
+        "link": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22",
+        "pubDate": "2026-12-24",
+        "image": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)"
+      },
       {
         "title": "Wrapped in lights",
         "link": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-17",
         "image": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
-      },
-      {
-        "title": "Snow and alpenglow",
-        "link": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22",
-        "pubDate": "2026-12-16",
-        "image": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
       }
     ],
     "natgeo": [
       {
+        "title": "Crew ATVs specks on the landscape of Hudson Bay ahead of...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/24",
+        "pubDate": "24 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18353.ThumbL.jpg",
+        "summary": "Crew ATVs specks on the landscape of Hudson Bay ahead of... (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "Young Ring Tailed Lemurs will ride on their mothers back...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/23",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/24",
         "pubDate": "23 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18351.ThumbL.jpg",
         "summary": "Young Ring Tailed Lemurs will ride on their mothers back... (© iStockPhoto)",
@@ -441,29 +449,28 @@
       },
       {
         "title": "Crew out on the snow, looking for wolves.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/23",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/24",
         "pubDate": "22 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18349.ThumbL.jpg",
         "summary": "Crew out on the snow, looking for wolves. (National Geographic/Bertie Gregory)",
         "credit": "National Geographic/Bertie Gregory"
-      },
-      {
-        "title": "Ring Tailed Lemurs stop often to bask in the Madagascar sun.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/23",
-        "pubDate": "21 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18347.ThumbL.jpg",
-        "summary": "Ring Tailed Lemurs stop often to bask in the Madagascar sun. (© iStockPhoto)",
-        "credit": "© iStockPhoto"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+        "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 24 Dec 2026 02:24:17 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
+        "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018."
+      },
+      {
         "title": "Severe weather sweeps across US on busiest travel day before Christmas",
         "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 23 Dec 2026 23:35:36 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+        "pubDate": "Thu, 24 Dec 2026 01:46:12 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
         "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
       },
       {
@@ -486,13 +493,6 @@
         "pubDate": "Wed, 23 Dec 2026 09:18:38 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
         "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
-      },
-      {
-        "title": "Mistletoe claims world record for its super-sized genome",
-        "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 23 Dec 2026 06:00:05 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
-        "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -500,7 +500,7 @@
         "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
         "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Wed, 23 Dec 2026 23:54:02 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
         "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
       },
       {
