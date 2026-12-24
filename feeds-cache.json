@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:48:58.453753+00:00",
+  "updatedAt": "2026-12-24T01:14:41.192898+00:00",
   "hero": {
     "apod": {
       "title": "The Missing Corpse in SNR G156.2+5.7",
@@ -460,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+        "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 23 Dec 2026 23:35:36 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+        "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+      },
+      {
         "title": "Severe weather threatens busy US holiday travel",
         "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Wed, 23 Dec 2026 12:54:11 GMT",
@@ -486,16 +493,16 @@
         "pubDate": "Wed, 23 Dec 2026 06:00:05 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
         "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
-      },
-      {
-        "title": "SpaceX completes first full recovery of Starship rocket",
-        "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 23 Dec 2026 01:19:18 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
-        "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 23 Dec 2026 23:54:02 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+        "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      },
       {
         "title": "Anthropic's internal AI agents could cheat safety controls, report says",
         "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
@@ -523,16 +530,16 @@
         "pubDate": "Tue, 22 Dec 2026 17:21:29 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
         "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
-      },
-      {
-        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-        "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 22 Dec 2026 11:56:42 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-        "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+        "link": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
+        "pubDate": "Wed, 23 Dec 2026 19:17:32 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/6cWEgoCiWVdjnHkjFHtNSS-1920-80.png",
+        "summary": "Archaeologists in Saqqara, Egypt, have discovered the 3,200-year-old tomb of a famed Egyptian prince who was a son of King Ramesses II."
+      },
       {
         "title": "'The universe is littered': How the James Webb telescope's view of the most gigantic ancient black holes is rewriting cosmology",
         "link": "https://www.livescience.com/space/black-holes/the-universe-is-littered-how-the-james-webb-telescopes-view-of-the-most-gigantic-ancient-black-holes-is-rewriting-cosmology",
@@ -560,13 +567,6 @@
         "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/YFXrp86BQydkV9wrSxRdY6-1920-80.jpg",
         "summary": "The normal rules of chemical bonding collapse with heavy elements as Einstein's theory of relativity takes over. Researchers have captured this effect in action for the first time, showing how different types of chemical bonds appear to blur together in a carbon-bismuth molecule."
-      },
-      {
-        "title": "A man suddenly began seeing visions of his wife after she'd leave a room",
-        "link": "https://www.livescience.com/health/a-man-suddenly-began-seeing-visions-of-his-wife-after-shed-leave-a-room-diagnostic-dilemma",
-        "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/2T9cxSNEpeKZXNe9gjaQcN-1920-80.jpg",
-        "summary": "The symptoms: The man sought medical treatment after two weeks of experiencing visual disturbances, including seeing a lifelike image of his wife appear after she left a room."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -608,6 +608,27 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
+        "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+        "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+        "pubDate": "Wed, 23 Dec 2026 21:24:19 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/bO7uAwd2zyn_Ic7irCyP-90yXXk=/420x240/filters:focal(693x442:694x443)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/46/5d46ab71-1ca1-4063-9f33-6512fd7cfeeb/.jpg",
+        "summary": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
+      },
+      {
+        "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+        "link": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+        "pubDate": "Wed, 23 Dec 2026 19:34:17 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/5Omyh34EeO2hlEmAx5HWEJRBLFo=/420x240/filters:focal(3008x2005:3009x2006)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/28/b42878d7-bd4f-40bb-a618-ece1598212b7/squishy.jpg",
+        "summary": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns"
+      },
+      {
+        "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+        "link": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+        "pubDate": "Wed, 23 Dec 2026 19:00:11 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/7LKPND0pqskRp20dQYPoPeKBRTE=/420x240/filters:focal(1891x1333:1892x1334)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/30/c030bcda-ccb9-4e7f-bb03-1f045b621edb/zavedeni_slovanske_liturgie_na_velke_morave.jpg",
+        "summary": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away"
+      },
+      {
         "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
         "link": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
         "pubDate": "Wed, 23 Dec 2026 16:19:39 +0000",
@@ -620,27 +641,6 @@
         "pubDate": "Wed, 23 Dec 2026 15:00:00 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/o9fN3mHuHP5qXofOJZayQkQTHrE=/420x240/filters:focal(1250x839:1251x840)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dc/aa/dcaa2f86-8785-4c95-bdce-ea00961544e6/lowlands.jpg",
         "summary": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction"
-      },
-      {
-        "title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
-        "link": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
-        "pubDate": "Wed, 23 Dec 2026 13:30:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/sQwmlELssrxzcx1XQKatmC-rAco=/420x240/filters:focal(1431x945:1432x946)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b1/b7/b1b78402-b9ba-4e49-aa3a-91b7c1159de5/werwulf-4251_d053_00127-00135_ff_rgb.jpg",
-        "summary": "From Greek mythology to real-life werewolf trials, stories about the legendary creature are rife with violence, madness and fascination"
-      },
-      {
-        "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleansed",
-        "link": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
-        "pubDate": "Wed, 23 Dec 2026 13:20:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/_Hyyk9vqMsPeYHxFPzqSPWR4bN0=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/bd/00/bd004f36-54c1-4acc-ab36-649931c2f188/gettyimages-2263454624.jpg",
-        "summary": "Restorers at the Vatican are working to determine if the spots are caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls"
-      },
-      {
-        "title": "We Asked Some of the Biggest Fans of ‘It’s a Wonderful Life’ What It Would Be Like if the Movie Never Existed",
-        "link": "https://www.smithsonianmag.com/arts-culture/we-asked-some-big-fans-its-wonderful-lie-what-it-would-be-like-if-movie-never-existed-180990098/",
-        "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/v3pIGqCohSIjBORaPoZ0TsiMPiY=/420x240/filters:focal(640x363:641x364)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/4b/5f4ba1e8-dd37-4383-a654-750807cb3ffd/its-a-wonderful-life-3.jpg",
-        "summary": "With a question inspired by the film’s trip into a dystopian alternative universe without George Bailey, these actors, historians, filmmakers and critics expound on what they love about the Christmas classic"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
