@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25T01:09:03.256702+00:00",
+  "updatedAt": "2026-12-25T09:59:59.748291+00:00",
   "hero": {
     "apod": {
-      "title": "A Christmas Tree Star Cluster in X-Rays",
-      "date": "2026-12-24",
-      "explanation": "Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color – green, in this case – interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA ‘s Chandra X-ray Observatory . (For a comparison, our Sun is about 4.5 billion years old .) The more massive and hotter a star is, the faster it evolves. Among the young stars in NGC 2264 , there are B-type stars hotter than 10 thousand kelvins . Some of them change their brightness periodically over a few days in a pattern that can provide information about their internal composition or accretion from a companion star . These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights. Important Note: Yesterday’s APOD has been updated to correctly attribute the work to Kalecgos He , Moqi Wang , and Venturing into the Stars . Tomorrow’s image: a snow angel",
+      "title": "Star Forming Region S106: The Celestial Snow Angel",
+      "date": "2026-12-25",
+      "explanation": "How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA’s Chandra X-ray Observatory . At the center there is a massive, hot star called IRS4 (Infrared Source 4) . It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and turn into a neutron star or a black hole . For now, the ultraviolet light of this star ionizes the gas around it, which shines as an emission nebula , shaping the wings of the Celestial Snow Angel. Tomorrow’s image: nuit étoilée",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -156,6 +156,13 @@
     ],
     "astronomy": [
       {
+        "title": "Tree topper",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/tree-topper/",
+        "pubDate": "2026-12-25",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Mark-Killion-Christmas-Tree-Cluster-NGC-2264.jpg",
+        "summary": "The Christmas Tree Cluster (NGC 2264) is a group of young stars about 2,350 light-years away in Monoceros the Unicorn, with the dark Cone Nebula at the tree’s top and the Fox Fur Nebula beside the bright star at its base, S Monocerotis. The imager constructed a synthetic green channel from dual-narrowband data to render the scene in a version of the Hubble palette ."
+      },
+      {
         "title": "Smoke-shrouded Snake",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/smoke-shrouded-snake/",
         "pubDate": "2026-12-23",
@@ -217,18 +224,32 @@
         "pubDate": "2026-11-30",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Radoslav-Zboran-Milky-Way-core.jpg",
         "summary": "The core of the Milky Way rises above snowcapped peaks and the Durlassboden reservoir in the Austrian Alps. At right glows the orange star Antares, the heart of Scorpius."
-      },
-      {
-        "title": "Nitrogen boost",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/nitrogen-boost/",
-        "pubDate": "2026-11-27",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Krisztian-Fekete-Pacman-Nebula-NGC-281.jpg",
-        "summary": "The Pacman Nebula (NGC 281) is an emission nebula about 9,600 light-years away in Cassiopeia, lit by the star cluster IC 1590 at its center. Dark dust lanes cut across its glowing gas, shown here primarily in Hubble-palette colors — with a subtle enhancement."
       }
     ]
   },
   "wildlife": {
     "guardian": [
+      {
+        "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
+        "link": "https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise",
+        "pubDate": "Fri, 25 Dec 2026 07:00:46 GMT",
+        "image": "https://i.guim.co.uk/img/media/c9a478af06a3ec5cd0d8863fdb0924cc3819db84/792_0_7920_6336/master/7920.jpg?width=700&quality=85&auto=format&fit=max&s=39c8ee0966e726cb180b270e6e6a3b23",
+        "summary": "Encroachment on urban areas also thought to be driven by food scarcity, climate crisis and decline in bear hunting Volunteer patrols roam the streets at night, drones scan the surrounding terrain for signs of the enemy and people have been warned against venturing out after dark. But the threat to this Siberian town comes not from Ukrainian forces, but from a rather more familiar adversary: the brown bear. Continue reading..."
+      },
+      {
+        "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
+        "link": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+        "pubDate": "Fri, 25 Dec 2026 06:00:46 GMT",
+        "image": "https://i.guim.co.uk/img/media/70f4ee1787db949a7e88db58978584afc729294e/391_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=352456cb104a521ac1ec0b245e0f4ede",
+        "summary": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attached by a sliver of life to its roots. Then move on to the next one. A few hours earlier the overgrown, wild and tangled row of leggy hawthorns and elms, some reaching 9 metres (30 feet) skywards either side of a soil embankment, looked too out of control to tame. Continue reading..."
+      },
+      {
+        "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+        "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+        "pubDate": "Fri, 25 Dec 2026 05:00:46 GMT",
+        "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=700&quality=85&auto=format&fit=max&s=fe944105cf429f64a210515f758b2339",
+        "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading..."
+      },
       {
         "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
         "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
@@ -277,30 +298,30 @@
         "pubDate": "Tue, 22 Dec 2026 16:53:01 GMT",
         "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=700&quality=85&auto=format&fit=max&s=d5d87aee472ed10938d5c19b07de1751",
         "summary": "Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research finds Mother sea turtles are passing fragments of plastic into their eggs, revealing an intergenerational transfer of contamination that scientists described as “heartbreaking”. Microplastics were found in more than three-quarters of the eggs of olive ridley sea turtles collected at two locations on the Pacific coast of Panama, according to a study published on Tuesday. Continue reading..."
-      },
-      {
-        "title": "What do you get if you cross a chicken, a rat and a snow leopard? A wild new play, The Animals Come to the Table",
-        "link": "https://www.theguardian.com/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
-        "pubDate": "Tue, 22 Dec 2026 09:00:04 GMT",
-        "image": "https://i.guim.co.uk/img/media/ee2d16a1575d89cbc34ed8a4699f961299ad2d4a/2131_905_3498_2798/master/3498.jpg?width=700&quality=85&auto=format&fit=max&s=2e2ac26e28c81454491b3f45b901799d",
-        "summary": "Sam Wanamaker Playhouse, London Outraged creatures assemble and take a stand in Timberlake Wertenbaker’s drama exploring humanity’s hostility and vulnerability Almost 80 years after George Orwell’s pigs and fellow revolutionaries wrestled control of the farm from Mr Jones, the animals are rising up with a manifesto. A hen, a rodent and a snow leopard represent the natural world in Timberlake Wertenbaker’s new play. Having learned to speak Shakespearean English, they call an emergency meeting with humans to lay out their demands: an immediate end to animal experimentation, factory farming and the encroachment of their space. If mankind does not submit, there will be all-out war. Nature beyond this meeting room is already mobilising, with waters rising, horses blocking roads, ducks standing at supermarket entrance points and the insect world ready in their swarms in what sounds like a scenario from Caryl Churchill’s dystopian Far Away . Continue reading..."
-      },
-      {
-        "title": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
-        "link": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
-        "pubDate": "Tue, 22 Dec 2026 09:00:03 GMT",
-        "image": "https://i.guim.co.uk/img/media/61c4ea26e17009949ca19c6528454a6b7fd4d0cf/0_61_2100_1679/master/2100.jpg?width=700&quality=85&auto=format&fit=max&s=97ac198385f0c69907c415b8dd5e3da7",
-        "summary": "The Wildlife Trusts’ annual marine review offers reasons to be cheerful amid growing pressures on UK seas, with warm-water arrivals and ambitious habitat restoration Continue reading..."
-      },
-      {
-        "title": "Wilderness Songs by Justin Anderson review – a guide to the music of nature",
-        "link": "https://www.theguardian.com/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature",
-        "pubDate": "Tue, 22 Dec 2026 09:00:02 GMT",
-        "image": "https://i.guim.co.uk/img/media/f84b21bc6b52f1eca983202ce976c5bff2604965/972_0_5246_4200/master/5246.jpg?width=700&quality=85&auto=format&fit=max&s=df0b6c567f71c4c2b15bb85f4b82b120",
-        "summary": "From the calls of snow leopards to the growls of hippos, an eye-opening tour of animal sounds that includes audio clips When I first set foot in the Borneo jungle, the biggest shock was the noise. I kept thinking: this can’t be real. Walls of sound rose and fell as if someone were sliding faders on a mixing desk – sweet, piercing bird calls built to a climax then vanished beneath monkeys’ hoots and screeches in a surround-sound orchestra of shrieks and grunts, guttural roars and reedy stridulations, all of them vying for sonic supremacy. It felt like the scene in Casablanca where French refugees drown out the Nazis with a rousing rendition of La Marseillaise. Most of the natural world’s music is subtler. It braids itself through our lives so seamlessly that, unless we make a conscious effort, we barely notice it at all. With the UK’s biodiversity in decades-long decline, calls for us to stop and listen are more than twee Instagram slogans. They are existential. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
+        "link": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+        "pubDate": "25 Dec 2026 07:04:29 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17075005/image005-scaled-1-768x512.jpg",
+        "summary": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, are a distinct species from similar hyraxes on the slopes of Mount Kilimanjaro. If true, this would raise the stakes for protection of the animals’ threatened forest habitat in Zanzibar. Hyraxes need to retreat into the coolness of caves or cavities in large trees to regulate their body temperature, but in Zanzibar such refuges are scarce. The team of researchers Rosti leads found tree hyraxes sheltering in small caves and cavities in ancient fossilized coral bedrock beneath the remnant regenerated forest in the 5,000-hectare (12,355-acre) Jozani-Chwaka Bay National Park. If Zanzibar’s hyraxes are a distinct species, as the newly published results of Rosti’s research on the islands suggest, the local situation is critical. “The number, size and distribution of caves appear to strongly limit both the distribution and total population size of the animals,” Rosti and her colleagues write in a recent study published in the Finnish zoological journal, Annales Zoologici Fennici. Compared to the 60,000 hectares (more than 148,000 acres) of suitable habitat that eastern tree hyraxes (Dendrohyrax validus) have on Kilimanjaro, the Zanzibar tree hyraxes are found in an area of less than 100 hectares (247 acres) in Jozani forest, the research notes. Rosti said she believes the estimate…This article was originally published on Mongabay"
+      },
+      {
+        "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+        "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+        "pubDate": "25 Dec 2026 07:00:39 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23232847/a.-BANNER-Punta-Frances.-Photo-Credit-CIM-UHe-768x512.jpg",
+        "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean department of Guadeloupe. She was the first free-ranging manatee confirmed in Guadeloupe’s waters in about 100 years. She came with a history. She still wore a tracking belt, and the number “15” was marked on her back. The Caribbean Manatee Conservation Center (CMCC) in Puerto Rico soon confirmed who she was: Taicaraya, a female rescued as a stranded calf who’d spent more than four years in rehabilitation before her release on Jan. 28, 2025. Her satellite tag came off while she was still in Puerto Rican waters, so the route she took across some 500 kilometers (310 miles) of open sea remains a mystery. In Guadeloupe, fishers slowed their boats when they saw her, and children gathered along the shore to watch. Because she appeared healthy, local rules barred anyone from approaching her without special permits, which took months for conservationists to obtain. The plan was to capture her for a health check and, if needed, send her back to Puerto Rico for care. Before that could happen, Taicaraya was found dead on Jan. 2, 2026. Taicaraya, a manatee rehabilitated in Puerto Rico, surfaces to breathe in Guadeloupe in 2025. She was curious about people, which made it easier for volunteers to keep track of her from shore in Guadeloupe. Image courtesy of Valérie Gueit/Capture and Release Guadeloupe. Taicaraya was one of…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+        "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+        "pubDate": "25 Dec 2026 04:37:44 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1-768x512.jpg",
+        "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine caribou (Rangifer tarandus groenlandicus) that seemed healthy at first glance but displayed evidence of a strange disease when they were cut open. Their innards looked discolored, and thick, yellow fluid stuck around them — something the hunters had never seen before. Worried about food safety, they left the carcasses behind and returned from their expensive hunts empty-handed and concerned. “An everyday hunter was worried because there’s only so many [hunting] tags,” Amanda Dumond, manager at the Kugluktuk Hunters and Trappers Organization, told Mongabay in an online interview from her office in the territory of Nunavut, recounting the experience of her community members in 2023. “There was a lot of uncertainty. It was scary.” The diseased caribou were from the Bluenose-East herd, whose numbers have declined from more than 100,000 in 2000 to some 28,700 in 2025. Hunters may harvest under a quota and can take only five of these animals per household in a year, Dumond said. But a disease outbreak — which affected about 25% of all caribou they took in September 2023 — could spell disaster for already-declining caribou numbers and the Indigenous Peoples that depend on them. Barren-ground caribou are assessed as a…This article was originally published on Mongabay"
+      },
       {
         "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
         "link": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
@@ -349,30 +370,16 @@
         "pubDate": "24 Dec 2026 14:47:29 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24052101/O.wuana_-768x512.jpg",
         "summary": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study. Named Orophea wuana, the plant reaches heights of 3-5 meters (10-16 feet) and has leathery leaves alongside distinct flowers, according to the study authors. The species name wuana pays tribute to Wu Zhengyi, a leading figure in Chinese botany who died in 2013, according to the study. Researchers came across the tree, belonging to the custard apple family, near Yongkang in Yongde county, western Yunnan, at an elevation of roughly 1,200 meters (3,900 feet). So far, that’s the only place the species is known from. Physically, O. wuana resembles Thailand’s O. chalermprakiat but has smaller leaves and petals, and differently arranged male and female organs, the authors write. The study authors also note that unlike O. chalermprakiat, when the female organs of O. wuana’s flowers are cut open, they rapidly turn rusty brown from exposure to oxygen — a distinct chemical reaction that researchers say may represent a species-specific trait for identifying the plant in the field. Due to its limited known distribution, the research team recommend caution regarding concluding its conservation status. “In our field surveys across Lincang and adjacent regions, we located only two small occurrences of Orophea wuana comprising a few individuals in Yongde and Yongkang. Given that range-wide assessments are incomplete, we assign a preliminary status of Data Deficient (DD),” study co-author Tan Yunhong, from the Chinese Academy of Sciences’ Xishuangbanna Tropical…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-        "link": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-        "pubDate": "24 Dec 2026 14:13:48 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22230528/BANNER-PanoHoodoos_Pat-Morrow-768x512.jpg",
-        "summary": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense cattails. Columbia spotted frogs call from the marshes and an American beaver cruises the calm waters until it stops at a bank, ready to tinker with the valley’s waterways. It’s home to some 216 species. “These wetlands are absolutely teeming with life,” says Catriona Leven, an ecologist with the Columbia Wetlands Stewardship Partners (CWSP), a 20-year-old partnership supporting conservation in the region. She noted seeing a bear passing through just days earlier. “It really brings home how important this ecosystem is.” The Columbia River feeds these wetlands that stretch 180 kilometers (112 miles) along B.C.’s massive Rocky Mountain Trench, the long valley separating the Rocky Mountains on the east from the Purcell and Columbia mountains on the west. In 2005, it was named a Wetland of International Importance, a Ramsar site, under the Convention on Wetlands, a United Nations treaty. These lands are one of the longest contiguous, undammed floodplain wetland systems in North America. Beyond storing water — holding back spring snowmelt and recharging groundwater — and filtering out sediments and pollutants, these waterways mitigate floods and support the Trench’s vast and diverse assemblage of species, from fish and turtles to bears and elk. Both black bears and grizzlies live in this vast landscape. Image by…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Human-made noise changes 80% of species studied, analysis finds",
-        "link": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
-        "pubDate": "24 Dec 2026 11:41:40 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22224121/a.-Chris-St-Lawrence-Im-Swimmin-Here-768x512.jpg",
-        "summary": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs. In a study published in November in Science, researchers at Queen’s University Belfast in the United Kingdom reviewed the results of 214 noise experiments on 177 species, from songbirds, crickets, frogs, bats and prairie dogs to whales, fish, lobsters and corals. Together, these species’ ranges span six continents and the global ocean. Noise changed at least one aspect of behavior, physiology or development in 80% of the species studied, whether they lived on land, in freshwater or in the ocean, the researchers found. All the studies were experiments that compared animals exposed to noise with animals kept in quiet conditions. What surprised the team most was how far-reaching the effects were, lead author Hansjoerg Kunc told Mongabay in a video interview. “Does noise affect animals? Yes,” he said, adding that he is “quite confident that these effects are really widespread.” Tokay gecko. Image by Reptiles Plus via Flickr. CC BY-NC 2.0. A multitude of impacts A meta-analysis pools the results of many studies and calculates an average effect, revealing patterns that no single experiment can show. Earlier meta-analyses either combined every type of response to noise without grouping them or focused only on animal calls and songs. The new study sorted the effects into 30 categories, including…This article was originally published on Mongabay"
-      },
-      {
-        "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
-        "link": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
-        "pubDate": "24 Dec 2026 05:44:08 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22130525/7-Sand-goanna-768x512.jpg",
-        "summary": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard their survival. Despite the country’s near-total ban on commercial exports of native wildlife, these reptiles — some of which are threatened or endangered — have continued to circulate in the global pet trade. To better understand which species are most vulnerable to poaching, a team of researchers sifted through a database of more than 900 squamates — scaled snakes and lizards. They found that 59 species exhibit traits that make them prime targets for the pet trade and obscured the names of highest-risk species to protect them from reptile enthusiasts and pet traders, according to findings published in Conservation Science and Practice. The study leader, Sebastian Chekunov, a herpetologist and conservation biologist at the Wildlife Crime Research Hub at Australia’s Adelaide University, outlined the process. “The first step of my research was just seeing [which] species had already made it out of the country, what was already being traded overseas,” he said. The Wildlife Crime Research Hub partners with Australian practitioners, policymakers and law enforcement agencies to provide research on wildlife crime. It largely focuses on the risk of smuggling nonnative species that could become invasive, animals that proliferate without predators to keep them in check, decimating or extinguishing native species, skewing food webs…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Happy holidays!",
+        "link": "https://www.bing.com/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0800%22",
+        "pubDate": "2026-12-25",
+        "image": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)"
+      },
       {
         "title": "'Twas the night before Christmas",
         "link": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-18",
         "image": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
-      },
-      {
-        "title": "Taking the scenic route",
-        "link": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
-        "pubDate": "2026-12-17",
-        "image": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
       }
     ],
     "natgeo": [
       {
+        "title": "The Tasmanian devil's body build could be compared to...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25",
+        "pubDate": "25 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18355.ThumbL.jpg",
+        "summary": "The Tasmanian devil's body build could be compared to... (Photo Courtesy of Lucy Cooke)",
+        "credit": "Photo Courtesy of Lucy Cooke"
+      },
+      {
         "title": "Crew ATVs specks on the landscape of Hudson Bay ahead of...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/24",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25",
         "pubDate": "24 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18353.ThumbL.jpg",
         "summary": "Crew ATVs specks on the landscape of Hudson Bay ahead of... (National Geographic/Bertie Gregory)",
@@ -441,28 +449,27 @@
       },
       {
         "title": "Young Ring Tailed Lemurs will ride on their mothers back...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/24",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25",
         "pubDate": "23 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18351.ThumbL.jpg",
         "summary": "Young Ring Tailed Lemurs will ride on their mothers back... (© iStockPhoto)",
         "credit": "© iStockPhoto"
-      },
-      {
-        "title": "Crew out on the snow, looking for wolves.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/24",
-        "pubDate": "22 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18349.ThumbL.jpg",
-        "summary": "Crew out on the snow, looking for wolves. (National Geographic/Bertie Gregory)",
-        "credit": "National Geographic/Bertie Gregory"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+        "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 25 Dec 2026 09:14:22 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
+        "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
+      },
+      {
+        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
         "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 24 Dec 2026 23:14:29 GMT",
+        "pubDate": "Fri, 25 Dec 2026 01:21:15 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
         "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
       },
@@ -470,7 +477,7 @@
         "title": "DR Congo floods kill at least 115 in Kinshasa",
         "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Thu, 24 Dec 2026 23:14:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22d/live/ad377900-ffea-11f1-83aa-1be806eb3ef7.png",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
         "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
       },
       {
@@ -478,7 +485,7 @@
         "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Thu, 24 Dec 2026 22:02:12 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png",
-        "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island."
+        "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island."
       },
       {
         "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
@@ -486,13 +493,6 @@
         "pubDate": "Thu, 24 Dec 2026 21:34:42 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg",
         "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
-      },
-      {
-        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-        "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 24 Dec 2026 20:54:43 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-        "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -548,18 +548,18 @@
         "summary": "The lives of our Neanderthal cousins have fascinated us for nearly two centuries. While early debates about this extinct group focused on whether they were deformed humans or an evolutionary dead-end , research in the past couple of decades has revealed glimpses into a fascinating Neanderthal world full of complex communication , sophisticated hunting strategies and intricate art . Genetic studies, meanwhile, have shown that Neanderthals and Homo sapiens were biologically close enough to reproduce , leaving traces in many of us today."
       },
       {
-        "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-        "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-        "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/VGRswQJKmYy4bUoWTjh3mb-1920-80.jpg",
-        "summary": "We reviewed the birders' favorite Swarovski NL Pure 8x32 binoculars earlier this year, which very quickly made it to the top of our list of best binoculars , and after experiencing all that optical excellence, we wanted to try out some Swarovski binoculars for stargazing, too. It's worth noting that Swarovski doesn't market its binoculars towards astronomy (the \"NL\" literally stands for \"Nature Lovers\"), but by sizing up to the NL Pure 10x52s, we wanted to see if we could find a pair that would work for both birdwatching and stargazing — potentially giving you more bang for your buck as a result."
-      },
-      {
         "title": "Can we mine Earth's hydrogen?",
         "link": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
         "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/odEz6JkHoGeCs2u2MALb9X-1920-80.png",
         "summary": "Hydrogen is a clean source of energy that could replace fossil fuels one day. When combined with oxygen in fuel cells, hydrogen can produce electricity. But the problem is that most of the hydrogen today is made from natural gas, so it has a huge carbon footprint."
+      },
+      {
+        "title": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+        "link": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+        "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/VGRswQJKmYy4bUoWTjh3mb-1920-80.jpg",
+        "summary": "We reviewed the birders' favorite Swarovski NL Pure 8x32 binoculars earlier this year, which very quickly made it to the top of our list of best binoculars , and after experiencing all that optical excellence, we wanted to try out some Swarovski binoculars for stargazing, too. It's worth noting that Swarovski doesn't market its binoculars towards astronomy (the \"NL\" literally stands for \"Nature Lovers\"), but by sizing up to the NL Pure 10x52s, we wanted to see if we could find a pair that would work for both birdwatching and stargazing — potentially giving you more bang for your buck as a result."
       },
       {
         "title": "What does 'Yellowstone' mean?",
