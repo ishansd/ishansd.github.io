@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:29:27.436074+00:00",
+  "updatedAt": "2026-12-26T21:31:53.937384+00:00",
   "hero": {
     "apod": {
       "title": "Starry Night by Jean-François Millet",
@@ -534,6 +534,13 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+        "link": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+        "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/zLBvbVLV4vKFLuYk94FM2U-1920-80.png",
+        "summary": "Archaeologists are always on the lookout for artifacts that can tell us about the past. And while any clue, from pottery sherds to sharpened stone tools, is extraordinary, it's always exciting when a team unearths something sparkly or shiny."
+      },
+      {
         "title": "Have you ever seen a funnier set of animal videos than this?",
         "link": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
         "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
@@ -560,13 +567,6 @@
         "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/Vat8UZwxGhEWhyFV74qWCm-1920-80.jpg",
         "summary": "Smart telescopes can look like the ultimate shortcut to the cosmos. Put one outside, pick out a nebula with an app and the telescope will busy itself finding and focusing on the object. Once it has locked on it'll track and stack exposure after exposure to create a colorful image that you can save to your phone and share far and wide. Having tested every model currently on the market — from the pocket-sized DwarfLab Dwarf Mini to the premium Unistellar eVscope 2 , plus the brand-new ZWO Seestar S30 Plus — we can confirm the concept works well, even (and perhaps especially) from a heavily light-polluted city."
-      },
-      {
-        "title": "'The research positions I would have sought were not even on the table': How being locked out of the most prestigious science jobs led one woman to the top of a US spy agency",
-        "link": "https://www.livescience.com/physics-mathematics/how-being-locked-out-of-the-most-prestigious-science-jobs-led-one-woman-to-the-top-of-a-us-spy-agency",
-        "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/WYZ3BrPtBjH4krqc4hUeCi-1920-80.jpg",
-        "summary": "Nancy K. Welker is a physicist and expert in superconducting electronics with a distinguished 55-year career at the National Security Agency (NSA). Her groundbreaking research in superconducting materials and integrated circuit manufacturing ushered in a new generation of advanced computers."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
