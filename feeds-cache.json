@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T00:58:30.806130+00:00",
+  "updatedAt": "2026-12-26T09:33:10.321758+00:00",
   "hero": {
     "apod": {
-      "title": "Star Forming Region S106: The Celestial Snow Angel",
-      "date": "2026-12-25",
-      "explanation": "How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA’s Chandra X-ray Observatory . At the center there is a massive, hot star called IRS4 (Infrared Source 4) . It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and turn into a neutron star or a black hole . For now, the ultraviolet light of this star ionizes the gas around it, which shines as an emission nebula , shaping the wings of the Celestial Snow Angel. Tomorrow’s image: nuit étoilée",
+      "title": "Starry Night by Jean-François Millet",
+      "date": "2026-12-26",
+      "explanation": "An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His Starry Night was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century light pollution from Paris, the original City of Light . Millet wrote to his brother, “If only you knew how beautiful the night is … the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed.” Later, Dutch artist Vincent van Gogh, an admirer of Millet’s work, painted two moving starry nights .",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,20 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Year in wildlife – in pictures",
+        "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+        "pubDate": "Sat, 26 Dec 2026 08:00:16 GMT",
+        "image": "https://i.guim.co.uk/img/media/7be6ba46c5a3d0a7fbb1c7381fd78256c1168460/893_328_3502_2801/master/3502.jpg?width=700&quality=85&auto=format&fit=max&s=984111bb16f7ca454b07045f43930a36",
+        "summary": "We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world Continue reading..."
+      },
+      {
+        "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
+        "link": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+        "pubDate": "Sat, 26 Dec 2026 06:00:14 GMT",
+        "image": "https://i.guim.co.uk/img/media/8c85fa79ad2ffe763d0e2e23516c6e02c71da676/287_187_1367_1093/master/1367.jpg?width=700&quality=85&auto=format&fit=max&s=8a6001269fc8d4aa6bfe06f6dffdff4f",
+        "summary": "The endemic Mesola deer was reduced to just 300 individuals. But a project to establish a wild population in Calabria is showing signs of success From above, the Mesola forest looks like a green island in a human-made sea of fields, canals and roads. Squeezed between the Adriatic and the geometric lines of farmland, this fenced patch of woodland, just over 10 sq km, is all that remains of the vast forest that once covered the Po Plain. The woodlands of the Alps, the Apennines and the lowlands once formed a continuous ecosystem ideally suited to deer. But by the end of the 16th century the lowland forests had been fragmented by large-scale clearing, and deer survived in scattered groups in the coastal woodlands of the Po delta. The largest of these woods, the Bosco della Prepositura Pomposiana, which survives today as Mesola forest, became the last refuge of a population that was disappearing elsewhere. Mesola forest is a fenced-off, coastal lowland forest spanning 1,058 hectares, and the last remnant of the vast woodlands that once stretched along the Adriatic coast of northeastern Italy. Photograph by Francesco Martinelli Continue reading..."
+      },
+      {
         "title": "Italian town votes on granting rights to bees as sentient beings in European first",
         "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
         "pubDate": "Fri, 25 Dec 2026 14:00:56 GMT",
@@ -284,20 +298,6 @@
         "pubDate": "Thu, 24 Dec 2026 09:00:01 GMT",
         "image": "https://i.guim.co.uk/img/media/af74c1bc29dd8a43b11189cd7957eaa4a9853faa/73_0_1000_800/master/1000.jpg?width=700&quality=85&auto=format&fit=max&s=c5d47da6e6c0c646a17f29229e641216",
         "summary": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches When Milan Chabin first heard the cry of a penguin chick, he knew it was a moment he would always remember. “In midwinter, the emperors huddle together so tightly against the cold that the group looks like one solid mass, and the chicks are tucked away under their parents, right in the middle. “You don’t see hatching begin; you hear it,” he says. “[It’s] a tiny, high-pitched peep from somewhere deep inside the huddle. You’re out in the freezing cold, facing a wall of adult penguins, and somewhere in there is a chick just a few hours old that is already calling out.” Continue reading..."
-      },
-      {
-        "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
-        "pubDate": "Wed, 23 Dec 2026 15:31:30 GMT",
-        "image": "https://i.guim.co.uk/img/media/c28388300bd0107afd7d4be230d6a8c398e40056/428_0_5984_4786/master/5984.jpg?width=700&quality=85&auto=format&fit=max&s=a0d1cfb82291f0f7acbfc05c53b34b63",
-        "summary": "That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand Right, we need to talk about your mum’s festive vol-au-vent because they’ve been sullied. These puffed-pastry pockets of deceit have been a staple of Christmas buffets for decades, not least because they make us feel “posh”. But most of us aren’t aware that the filling of choice depends on pigments to turn it pink, tonnes of antibiotics , and enough formaldehyde to qualify as a Damien Hirst exhibit. I’m talking about smoked salmon – the UK’s top food export last year, generating sales of £828m. Continue reading..."
-      },
-      {
-        "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-        "link": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-        "pubDate": "Wed, 23 Dec 2026 08:00:28 GMT",
-        "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=700&quality=85&auto=format&fit=max&s=d44a123d4f448f26b94c93a5181be37f",
-        "summary": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring. The chiffchaff is a small, migratory, olive-brown bird, named for its distinctive onomatopoetic “chiff chaff, chiff chaff” song. Continue reading..."
       }
     ],
     "mongabay": [
@@ -374,6 +374,13 @@
     ],
     "bing": [
       {
+        "title": "A breath of fresh air",
+        "link": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0800%22",
+        "pubDate": "2026-12-26",
+        "image": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)"
+      },
+      {
         "title": "Happy holidays!",
         "link": "https://www.bing.com/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0800%22",
         "pubDate": "2026-12-25",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-19",
         "image": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)"
-      },
-      {
-        "title": "The glow of inspiration",
-        "link": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
-        "pubDate": "2026-12-18",
-        "image": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "A young lion cub nestled in fork of tree",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26",
+        "pubDate": "26 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18357.ThumbL.jpg",
+        "summary": "A young lion cub nestled in fork of tree (Alexander Braczkowski)",
+        "credit": "Alexander Braczkowski"
+      },
+      {
         "title": "The Tasmanian devil's body build could be compared to...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26",
         "pubDate": "25 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18355.ThumbL.jpg",
         "summary": "The Tasmanian devil's body build could be compared to... (Photo Courtesy of Lucy Cooke)",
@@ -441,19 +449,11 @@
       },
       {
         "title": "Crew ATVs specks on the landscape of Hudson Bay ahead of...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26",
         "pubDate": "24 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18353.ThumbL.jpg",
         "summary": "Crew ATVs specks on the landscape of Hudson Bay ahead of... (National Geographic/Bertie Gregory)",
         "credit": "National Geographic/Bertie Gregory"
-      },
-      {
-        "title": "Young Ring Tailed Lemurs will ride on their mothers back...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25",
-        "pubDate": "23 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18351.ThumbL.jpg",
-        "summary": "Young Ring Tailed Lemurs will ride on their mothers back... (© iStockPhoto)",
-        "credit": "© iStockPhoto"
       }
     ]
   },

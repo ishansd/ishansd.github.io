@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 00:58:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:33:30 +0000</lastBuildDate>
+    <item>
+      <title>A young lion cub nestled in fork of tree</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18357.ThumbL.jpg</guid>
+      <pubDate>26 DECEMBER 2026</pubDate>
+      <description>A young lion cub nestled in fork of tree (Alexander Braczkowski)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18357.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>The Tasmanian devil&#x27;s body build could be compared to...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18355.ThumbL.jpg</guid>
       <pubDate>25 DECEMBER 2026</pubDate>
       <description>The Tasmanian devil&#x27;s body build could be compared to... (Photo Courtesy of Lucy Cooke)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Crew ATVs specks on the landscape of Hudson Bay ahead of...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18353.ThumbL.jpg</guid>
       <pubDate>24 DECEMBER 2026</pubDate>
       <description>Crew ATVs specks on the landscape of Hudson Bay ahead of... (National Geographic/Bertie Gregory)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18353.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Young Ring Tailed Lemurs will ride on their mothers back...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/25</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18351.ThumbL.jpg</guid>
-      <pubDate>23 DECEMBER 2026</pubDate>
-      <description>Young Ring Tailed Lemurs will ride on their mothers back... (© iStockPhoto)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18351.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
