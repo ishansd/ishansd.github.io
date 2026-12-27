@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T04:55:50.754423+00:00",
+  "updatedAt": "2026-12-27T12:51:33.490569+00:00",
   "hero": {
     "apod": {
-      "title": "Starry Night by Jean-François Millet",
-      "date": "2026-12-26",
-      "explanation": "An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His Starry Night was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century light pollution from Paris, the original City of Light . Millet wrote to his brother, “If only you knew how beautiful the night is … the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed.” Later, Dutch artist Vincent van Gogh, an admirer of Millet’s work, painted two moving starry nights .",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "date": "2026-12-27",
+      "explanation": "Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China . The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the radiant toward the bright stars Pollux and Castor near the center of the top of the image center. The Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System . APOD Submissions Gallery: Geminids 2026 Jigsaw Challenge: Astronomy Puzzle of the Day",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
+        "link": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+        "pubDate": "Sun, 27 Dec 2026 10:00:48 GMT",
+        "image": "https://i.guim.co.uk/img/media/06cb55a28910b7be789d303e361437205f585b59/820_164_4092_3275/master/4092.jpg?width=700&quality=85&auto=format&fit=max&s=3eb78510c9ffc8d6e607cbdbe7605c0f",
+        "summary": "Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birds It is a romantic symbol of true love – and a bird immortalised in Christmas song – but what the endangered turtle dove needs to thrive has long puzzled conservationists. Now citizen scientists in the south-east of England are casting new light on the elusive dove, discovering surprising facts about its secretive lifestyle. Volunteers for Marden Wildlife group in the village of Marden in the Low Weald of Kent have tracked turtle doves with satellite tags, leg rings and passive acoustic monitoring . Continue reading..."
+      },
+      {
         "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
         "link": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
         "pubDate": "Sat, 26 Dec 2026 10:00:20 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Thu, 24 Dec 2026 11:45:47 GMT",
         "image": "https://i.guim.co.uk/img/media/6e5deb2e398fca6189465bb631c696abcaf6fe4f/288_0_2880_2304/master/2880.jpg?width=700&quality=85&auto=format&fit=max&s=d5f8691e54680c34d56bb35e8fde95e8",
         "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation. Prof Rolf Anker Ims at the Arctic University of Norway in Tromsø said: “Nobody has been able to estimate the actual number of lemmings, or the proportion of the population that are involved in this behaviour.” But its association with population crashes suggests that a substantial proportion may be involved. Continue reading..."
-      },
-      {
-        "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-        "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-        "pubDate": "Thu, 24 Dec 2026 11:00:04 GMT",
-        "image": "https://i.guim.co.uk/img/media/6b47b0f6ede2a6ee1c339f748e12288849ac681a/0_0_5730_4583/master/5730.jpg?width=700&quality=85&auto=format&fit=max&s=545e0138768f273fee75ee2b75d5962e",
-        "summary": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees A wooded ravine in Exmoor national park could become a temperate rainforest under plans to plant 39,000 native trees and restore one of the rarest and most biodiverse habitats in the UK. Temperate rainforests are lush, wet forests that grow in mild, mid-latitude climates. They once covered much of the UK’s western seaboard but have been destroyed over thousands of years by logging and clearance for farming and development. Continue reading..."
       }
     ],
     "mongabay": [
@@ -374,6 +374,13 @@
     ],
     "bing": [
       {
+        "title": "Where icebergs are born",
+        "link": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261227_0800%22",
+        "pubDate": "2026-12-27",
+        "image": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)"
+      },
+      {
         "title": "A breath of fresh air",
         "link": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0800%22",
         "pubDate": "2026-12-26",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-20",
         "image": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)"
-      },
-      {
-        "title": "A black and white winter",
-        "link": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
-        "pubDate": "2026-12-19",
-        "image": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)"
       }
     ],
     "natgeo": [
       {
+        "title": "A male lion sits in fig tree",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/27",
+        "pubDate": "27 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18359.ThumbL.jpg",
+        "summary": "A male lion sits in fig tree (National Geographic)",
+        "credit": "National Geographic"
+      },
+      {
         "title": "A young lion cub nestled in fork of tree",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/27",
         "pubDate": "26 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18357.ThumbL.jpg",
         "summary": "A young lion cub nestled in fork of tree (Alexander Braczkowski)",
@@ -441,24 +449,23 @@
       },
       {
         "title": "The Tasmanian devil's body build could be compared to...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/27",
         "pubDate": "25 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18355.ThumbL.jpg",
         "summary": "The Tasmanian devil's body build could be compared to... (Photo Courtesy of Lucy Cooke)",
         "credit": "Photo Courtesy of Lucy Cooke"
-      },
-      {
-        "title": "Crew ATVs specks on the landscape of Hudson Bay ahead of...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/26",
-        "pubDate": "24 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18353.ThumbL.jpg",
-        "summary": "Crew ATVs specks on the landscape of Hudson Bay ahead of... (National Geographic/Bertie Gregory)",
-        "credit": "National Geographic/Bertie Gregory"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
+      {
+        "title": "Can putting away digital screens make for a happier life?",
+        "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 27 Dec 2026 06:38:24 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg",
+        "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?"
+      },
       {
         "title": "US storm continues to disrupt holiday travel",
         "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
@@ -486,13 +493,6 @@
         "pubDate": "Thu, 24 Dec 2026 23:14:26 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
         "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
-      },
-      {
-        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-        "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 24 Dec 2026 22:02:12 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png",
-        "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -534,6 +534,27 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
+        "link": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
+        "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/qf5CJ7MgnDgWaJq9ouo6ng-1920-80.gif",
+        "summary": "Humanity's future on other worlds may run through hidden networks of ancient holes, hollowed out by long-dormant volcanoes."
+      },
+      {
+        "title": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week",
+        "link": "https://www.livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
+        "pubDate": "Sun, 27 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/aLZEcPGeAkjBe5dbRcX7Rh-1920-80.png",
+        "summary": "More than 10 million stars sparkle like cosmic fireflies in a spectacular new image of one of the Milky Way's closest galactic neighbors."
+      },
+      {
+        "title": "What sort of contacts did ancient Rome and China have?",
+        "link": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
+        "pubDate": "Sun, 27 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/4HdE73pqjDheMagibpTyGU-1920-80.png",
+        "summary": "Around 2,000 years ago, ancient China and the Roman Empire flourished on opposite sides of Eurasia."
+      },
+      {
         "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
         "link": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
         "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
@@ -546,27 +567,6 @@
         "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/CHWSx3cDeZXxA6sUHBbEiB-1920-80.png",
         "summary": "From a curious burrowing owlet to a real-life roadrunner chase, the 2026 Nikon Comedy Wildlife Awards captured some of nature’s funniest moments that seem like they're straight out of a children’s cartoon. The overall winner in the video category was Barbara Carlson of the U.S., with her humorous clip of an owl."
-      },
-      {
-        "title": "What does 'coelacanth' mean?",
-        "link": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
-        "pubDate": "Sat, 26 Dec 2026 14:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/x3SdkyQsCbDAvwiS37Ewuj-1920-80.jpg",
-        "summary": "What it means: A coelacanth is a lobe-finned deep-sea fish that is considered a \"living fossil.\" In 1836, Swiss-American geologist and biologist Louis Agassiz classified a 260 million-year-old fossil fish as a new genus, Coelacanthus . For 102 years, as more fossils were found, scientists established that they were their own order (Coelacanthiformes), but assumed these fish had gone extinct with the dinosaurs. Then, in 1938, South African museum official Marjorie Courtenay-Latimer got a call to investigate bycatch from a fishing boat. Amid the nets, she found a 5-foot-long (1.5 meters) silvery-blue fish: a living coelacanth."
-      },
-      {
-        "title": "The best space photos of 2026 — from Artemis II to our galaxy's glowing heart",
-        "link": "https://www.livescience.com/space/astronomy/the-best-space-photos-of-2026-from-artemis-ii-to-our-galaxys-glowing-heart",
-        "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/yrf4KwEF7LygybtmpzzipT-1920-80.png",
-        "summary": "No disrespect to the venerable Apollo era, but 2026 was one of the best years for space in human history."
-      },
-      {
-        "title": "5 things you need to know before buying a smart telescope",
-        "link": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-        "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/Vat8UZwxGhEWhyFV74qWCm-1920-80.jpg",
-        "summary": "Smart telescopes can look like the ultimate shortcut to the cosmos. Put one outside, pick out a nebula with an app and the telescope will busy itself finding and focusing on the object. Once it has locked on it'll track and stack exposure after exposure to create a colorful image that you can save to your phone and share far and wide. Having tested every model currently on the market — from the pocket-sized DwarfLab Dwarf Mini to the premium Unistellar eVscope 2 , plus the brand-new ZWO Seestar S30 Plus — we can confirm the concept works well, even (and perhaps especially) from a heavily light-polluted city."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
