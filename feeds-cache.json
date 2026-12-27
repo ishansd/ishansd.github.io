@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:51:33.490569+00:00",
+  "updatedAt": "2026-12-27T19:29:01.907098+00:00",
   "hero": {
     "apod": {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -460,6 +460,20 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "US northeast braces for another powerful winter storm",
+        "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 27 Dec 2026 17:48:06 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+        "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region."
+      },
+      {
+        "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Sun, 27 Dec 2026 13:34:38 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+        "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+      },
+      {
         "title": "Can putting away digital screens make for a happier life?",
         "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sun, 27 Dec 2026 06:38:24 GMT",
@@ -479,20 +493,6 @@
         "pubDate": "Fri, 25 Dec 2026 09:14:22 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
         "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
-      },
-      {
-        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-        "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 25 Dec 2026 01:21:15 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
-      },
-      {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 24 Dec 2026 23:14:26 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
-        "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -534,39 +534,39 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
+        "link": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
+        "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/QvTPQegQwH3gJ85hKguXTX-1920-80.jpg",
+        "summary": "The medical literature is brimming with perplexing case reports that highlight puzzling symptoms and unexpected diagnoses."
+      },
+      {
+        "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
+        "link": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
+        "pubDate": "Sun, 27 Dec 2026 16:05:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/GvdpWRfwcMbTQPLUBYKJ7J-1920-80.png",
+        "summary": "Every Monday, Live Science brings you one astonishing artifact from around the world, with detailed information about when it was made, which culture made it, and what archaeologists think it was used for."
+      },
+      {
+        "title": "Is this our earliest known human relative?",
+        "link": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
+        "pubDate": "Sun, 27 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/TGcbTokNwvEHQdUkKtu5Ta-1920-80.png",
+        "summary": "A 7 million-year-old fossil may hold new clues to one of the biggest questions in human evolution: When did our ancestors start walking upright ?"
+      },
+      {
+        "title": "What does 'Wallace Line' mean?",
+        "link": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
+        "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/9hWdWvxhin2shPnKiki9Kk-1920-80.jpg",
+        "summary": "What it means: The Wallace Line is an imaginary line that runs between the Indonesian islands of Bali and Lombok and then continues northward between Borneo and Sulawesi. Drawn by 19th-century naturalist Alfred Russel Wallace, the line splits the Asian-origin animals of the western islands from the Australian-origin animals of the eastern islands."
+      },
+      {
         "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
         "link": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
         "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/qf5CJ7MgnDgWaJq9ouo6ng-1920-80.gif",
         "summary": "Humanity's future on other worlds may run through hidden networks of ancient holes, hollowed out by long-dormant volcanoes."
-      },
-      {
-        "title": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week",
-        "link": "https://www.livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
-        "pubDate": "Sun, 27 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/aLZEcPGeAkjBe5dbRcX7Rh-1920-80.png",
-        "summary": "More than 10 million stars sparkle like cosmic fireflies in a spectacular new image of one of the Milky Way's closest galactic neighbors."
-      },
-      {
-        "title": "What sort of contacts did ancient Rome and China have?",
-        "link": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-        "pubDate": "Sun, 27 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/4HdE73pqjDheMagibpTyGU-1920-80.png",
-        "summary": "Around 2,000 years ago, ancient China and the Roman Empire flourished on opposite sides of Eurasia."
-      },
-      {
-        "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
-        "link": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-        "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/zLBvbVLV4vKFLuYk94FM2U-1920-80.png",
-        "summary": "Archaeologists are always on the lookout for artifacts that can tell us about the past. And while any clue, from pottery sherds to sharpened stone tools, is extraordinary, it's always exciting when a team unearths something sparkly or shiny."
-      },
-      {
-        "title": "Have you ever seen a funnier set of animal videos than this?",
-        "link": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
-        "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/CHWSx3cDeZXxA6sUHBbEiB-1920-80.png",
-        "summary": "From a curious burrowing owlet to a real-life roadrunner chase, the 2026 Nikon Comedy Wildlife Awards captured some of nature’s funniest moments that seem like they're straight out of a children’s cartoon. The overall winner in the video category was Barbara Carlson of the U.S., with her humorous clip of an owl."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
