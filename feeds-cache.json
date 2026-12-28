@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:59:02.584182+00:00",
+  "updatedAt": "2026-12-28T22:08:39.646909+00:00",
   "hero": {
     "apod": {
       "title": "Moon Corona, Halo, and Arcs over Manitoba",
@@ -10,7 +10,78 @@
       "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
       "copyright": "NASA APOD"
     },
-    "iotd": [],
+    "iotd": [
+      {
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "link": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+        "pubDate": "Mon, 28 Dec 2026 15:33 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+        "summary": "This year’s final NASA/ESA/CSA James Webb Space Telescope Picture of the Month features a glowing cloudscape from 200,000 light-years away."
+      },
+      {
+        "title": "Christmas in Low Earth Orbit",
+        "link": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+        "pubDate": "Wed, 23 Dec 2026 15:55 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
+        "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit....\""
+      },
+      {
+        "title": "Space Out in the Large Magellanic Cloud",
+        "link": "https://www.nasa.gov/image-detail/lmc-bar/",
+        "pubDate": "Tue, 22 Dec 2026 15:57 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+        "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way."
+      },
+      {
+        "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+        "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+        "pubDate": "Mon, 21 Dec 2026 19:57 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+        "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida."
+      },
+      {
+        "title": "Space Station Festivities",
+        "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
+        "pubDate": "Fri, 18 Dec 2026 17:10 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+        "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module."
+      },
+      {
+        "title": "Northern Coalsack Nebula",
+        "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+        "pubDate": "Thu, 17 Dec 2026 17:15 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+        "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
+      },
+      {
+        "title": "OSIRIS-APEX Sees Earth from a Distance",
+        "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+        "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+        "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
+      },
+      {
+        "title": "Great Egret at NASA Kennedy",
+        "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
+        "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
+        "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
+      },
+      {
+        "title": "Cyclones Spinning in Opposite Directions",
+        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
+      },
+      {
+        "title": "Close Black Hole Pair Confirmed by Chandra",
+        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
+        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
+      }
+    ],
     "earth": [
       {
         "title": "Counting Down to 2027: Four",
@@ -166,6 +237,20 @@
         "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged droughts stressed precious woods and parkland. Continue reading..."
       },
       {
+        "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+        "link": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+        "pubDate": "Mon, 28 Dec 2026 13:00:22 GMT",
+        "image": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=700&quality=85&auto=format&fit=max&s=a6dc5f02635f314e50e62b357b7fb30c",
+        "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump administration has continued to roll back a range of environmental protections – including removing safeguards for national forests and opening wildlife habitats, logging and mining , repealing the government’s authority to limit climate-heating pollution – conservationists, lawmakers and researchers have also made significant progress in protecting ecosystems in 2026, on land and at sea. Continue reading..."
+      },
+      {
+        "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+        "link": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+        "pubDate": "Mon, 28 Dec 2026 13:00:21 GMT",
+        "image": "https://i.guim.co.uk/img/media/a7ae6a235069cf914df835070f4d8b2c56e0cd30/0_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=2215e12522cc9e1c6fac80a5f71aad6e",
+        "summary": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeed At Swayambhunath, an ancient Buddhist complex perched on a hill west of Kathmandu, mindfulness comes with a side order of monkeys. Hundreds of rhesus macaques, a species of old world monkey, peer out from behind stupas, feast on temple offerings of rice and swing from prayer flags. The primates are so notorious that Swayambhunath is often better known among tourists as Monkey Temple. The ubiquity of rhesus macaques ( Macaca mulatta ) extends far beyond Nepal. No other primate – besides us – boasts such a sweeping geography. The macaques can be found across a remarkable range of habitats in Asia, from tropical forests to ice-capped mountain ranges reaching heights of more than 4,000 metres (13,000ft), from semi-desert to humid swamps. They call some of the continent’s largest metropolises home , stealing through cities on power lines like tightrope walkers. Widely accepted as a fixture of the environment, people often fail to appreciate the monkeys’ unusual success in a world remade by humans. Continue reading..."
+      },
+      {
         "title": "The photographs that defined 2026 – and the stories behind them",
         "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
         "pubDate": "Mon, 28 Dec 2026 05:00:11 GMT",
@@ -213,29 +298,50 @@
         "pubDate": "Fri, 25 Dec 2026 07:00:46 GMT",
         "image": "https://i.guim.co.uk/img/media/c9a478af06a3ec5cd0d8863fdb0924cc3819db84/792_0_7920_6336/master/7920.jpg?width=700&quality=85&auto=format&fit=max&s=39c8ee0966e726cb180b270e6e6a3b23",
         "summary": "Encroachment on urban areas also thought to be driven by food scarcity, climate crisis and decline in bear hunting Volunteer patrols roam the streets at night, drones scan the surrounding terrain for signs of the enemy and people have been warned against venturing out after dark. But the threat to this Siberian town comes not from Ukrainian forces, but from a rather more familiar adversary: the brown bear. Continue reading..."
-      },
-      {
-        "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
-        "link": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
-        "pubDate": "Fri, 25 Dec 2026 06:00:46 GMT",
-        "image": "https://i.guim.co.uk/img/media/70f4ee1787db949a7e88db58978584afc729294e/391_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=352456cb104a521ac1ec0b245e0f4ede",
-        "summary": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attached by a sliver of life to its roots. Then move on to the next one. A few hours earlier the overgrown, wild and tangled row of leggy hawthorns and elms, some reaching 9 metres (30 feet) skywards either side of a soil embankment, looked too out of control to tame. Continue reading..."
-      },
-      {
-        "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-        "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-        "pubDate": "Fri, 25 Dec 2026 05:00:46 GMT",
-        "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=700&quality=85&auto=format&fit=max&s=fe944105cf429f64a210515f758b2339",
-        "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading..."
       }
     ],
     "mongabay": [
       {
-        "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
-        "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
-        "pubDate": "28 Dec 2026 07:46:41 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24000759/NS118376653_NGSPS2015GALA_EnricSala_UW-2270_caption-768x512.jpg",
-        "summary": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped the migration routes of dozens of likely pregnant scalloped hammerhead sharks (Sphyrna lewini) in the eastern tropical Pacific Ocean, from protected areas in the region’s outer islands to coastal nurseries where they give birth. The research illuminates the marine highways critical to this species, and a regional conundrum: While the sharks are exceptionally shielded by international laws and a multinational network of marine reserves, almost a third of those tracked were likely killed by illegal fishing. “There are still many gaps in spatial ocean protection, and more importantly, there are many gaps in fisheries management,” Pelayo Salinas-de-León, a marine biologist based in the Galápagos Islands and lead author of the study published this month in Conservation Letters, told Mongabay by email. Despite strict trade regulations, scalloped hammerhead fins continue to show up in markets around the world. These sharks are long-distance voyagers in the Atlantic, Indian, and Pacific oceans. The eastern tropical Pacific, the blue expanse off the curving coast of Costa Rica, Panama, Colombia, and Ecuador, is one of the last places where scalloped hammerhead sharks are relatively abundant, Salinas-de-León said. Since the 1970s, the shark’s population has declined anywhere from three-quarters to nearly totally in parts of Costa Rica, Mexico, and Northwest Atlantic waters. That loss landed scalloped hammerheads on the Red List of the IUCN, the global wildlife…This article was originally published on Mongabay"
+        "title": "Four stories of elephants in 2026 and their conservation challenges",
+        "link": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
+        "pubDate": "28 Dec 2026 16:10:56 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/13085309/669648566_1559252276203308_6009203004774138240_n-768x512.jpg",
+        "summary": "In 2026 Mongabay reported extensively on Earth’s largest land mammals across Africa and Asia, with a focus on their conservation challenges and conflicts with people. African elephant genomes reveal ancient mixing — and modern pressures A continent-wide genomic study of savanna and forest elephants in Africa has found that both species of African elephants once roamed widely, exchanging genes throughout their ranges. However, humans have decimated elephant populations for their ivory and fragmented habitats with farms and urban development. These disturbances have resulted in more inbreeding in both species near human settlements. Forest elephants (Loxodonta cyclotis) and savanna elephants (Loxodonta africana) were considered one species until 2021, when genetic studies confirmed they are two distinct evolutionary lineages that diverged 2 million to 5 million years ago. Studying the world’s largest gathering of forest elephants with sound and field observation Forest elephants are among the least visible large mammals in Africa. In closed-canopy rainforest, they move in small groups, often at night, communicating over long distances through low-frequency calls that travel beyond human hearing. However in the far southwest of the Central African Republic, where dense forest gives way to a broad clearing, forest elephants gather in numbers rarely seen elsewhere. The place is known as Dzanga Bai and offers scientists a rare opportunity to observe forest elephant behavior and social interactions. Researcher Ivonne Kienast uses sound recordings and field observations to better understand how the elusive animals communicate, interact and navigate their dense rainforest habitat. Tanzania’s first official wildlife corridor links savanna elephants…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Women farmers in India revive threatened Himalayan medicinal plants",
+        "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+        "pubDate": "28 Dec 2026 13:51:10 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28042705/Distribution-of-Asparagus-racemosus-saplings-to-farmers-in-Rudraprayag-Uttarakhand.-Image-courtesy-of-HRDI-768x512.jpeg",
+        "summary": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza kurroa) grow in alpine meadows (bugyals) at elevations of 2,000 meters (about 6,600 feet) or higher. Unsustainable harvesting, driven by rising global market demand, has threatened these species with extinction. Global exports of medicinal and aromatic plants reached $4.2 billion in 2023. “In the past, people used to bring kutki and other herbs like sugandha bala [Valeriana jatamansi] from the bugyals,” said Guddi Devi, a local farmer. “Since everyone was going there, digging and harvesting, everything was becoming extinct in the alpine meadows … so you won’t easily find [these herbs] there anymore.” To conserve these herbs outside their wild habitats, women in the region have started growing them on farm plots. As men from the Himalayas increasingly migrate to cities for employment, women have stepped up as the cornerstone of conservation agriculture, said K.S. Kanwal, a scientist at the G.B. Pant National Institute of Himalayan Environment, a research institute in Uttarakhand. He added that beyond planting, women act as micro-observers who monitor crop health and immediately alert scientists to diseases or growing issues. Scientific bodies such as the Herbal Research and Development Institute (HRDI) and NGO partner Udyogini provide saplings to the women farmers to plant on high-elevation fields. Beyond farm plots, the organizations have also reintroduced threatened species…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+        "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
+        "pubDate": "28 Dec 2026 13:30:36 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23005414/n.-pexels-anntarazevich-5991456-768x512.jpg",
+        "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review of import records, company websites and corporate sustainability documents shows major brands including Old Navy, Zara, Primark, Hanes, Adidas, H&M and Lululemon maintain supply chains that indirectly source viscose from RGE subsidiaries. RGE and its subsidiaries are key players in a complex supply chain that produces viscose, a fiber made from plant matter, usually wood pulp. It’s commonly referred to as viscose rayon when in fabric form. First created more than 100 years ago, the silky, white fibers had a global, industry-wide annual production volume of around 6.7 million tons in 2024. Since it’s plant-based, viscose has been broadly marketed as a sustainable, durable alternative to synthetic materials like petroleum-derived polyester. According to a 2025 market report from sustainable textile nonprofit Textile Exchange, the market for man-made, plant based fibers like viscose has more than doubled since 1990 and viscose rayon accounts for around 80% of the business. However, the fiber has faced increased scrutiny from environmental groups over the past several years for its harsh chemical manufacturing process and links to deforestation. Traceability also remains a problem — 82% of viscose sourced by reporting brands in Textile Exchange’s report was from an unknown country of origin. RGE, headquartered in Singapore, is a major global supplier of viscose through…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Anglo American avoids class action over alleged lead poisoning at Zambian mine",
+        "link": "https://news.mongabay.com/short-article/2026/12/anglo-american-avoids-class-action-over-alleged-lead-poisoning-at-zambian-mine/",
+        "pubDate": "28 Dec 2026 13:20:28 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28083732/DA7CE200-E06F-47E1-8A94-F088224D6BAD_Elafos-scaled-1-768x512.jpg",
+        "summary": "A South African court has rejected a bid to bring a class action lawsuit against mining giant Anglo American over allegations that its operations in Zambia led to widespread lead poisoning in nearby communities. Anglo American’s South African arm, AASA, was a shareholder in the Broken Hill lead and zinc mine in the town of Kabwe from 1925 to 1974. The mine shut down in 1994. In 2020, South African law firm Mbuyisa Moleele Attorneys and U.K.-based human rights law firm Leigh Day filed a class action lawsuit against AASA in South Africa’s Gauteng High Court. The lawsuit represented a class of an estimated 140,000 Zambian children and women of childbearing age allegedly affected by lead poisoning. In one of its preliminary steps, the court, based in Johannesburg, had to decide if the claims of this large group could be brought together as a single class action lawsuit. In December 2023, the court dismissed the certification. However, in 2024, it allowed the claimants to file an appeal with South Africa’s Supreme Court of Appeal. But that appeal was rejected on Dec. 18, 2026. “We don’t think that the case is over yet until we have explored the final options,” Anele Gcwabe from U.K.-based advocacy group Action for Southern Africa told Mongabay by phone. “[Anglo American] knew that lead poisoning was going on and they didn’t do anything about it. So for Action for Southern Africa it’s a case of moral responsibility.” Gcwabe said the claimants’ attorneys intended to take the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Bolivia’s lithium gamble faces fresh questions over technology and community consent",
+        "link": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/",
+        "pubDate": "28 Dec 2026 11:37:31 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24003634/DSC03067-768x512-1.jpg",
+        "summary": "UYUNI, Bolivia — At daybreak, a blinding sun reflects off Bolivia’s Salar de Uyuni, throwing the sparse life of this vast, empty basin into sharp relief against the salt crust’s pale polygons. At sunset, the blinding white landscape turns pastel pink and orange. Such extraterrestrial beauty once made the world’s largest salt flat a sacred territory for Indigenous communities, then one of Bolivia’s most visited tourist destinations. Now, the world is more interested in what lies beneath it. At an elevation of more than 3,600 meters (11,800 feet) in the Andean Altiplano, Salar de Uyuni sits atop the world’s second-largest deposit of untapped lithium, which successive governments have tried and failed to industrialize. Now, Rodrigo Paz, Bolivia’s first right-wing president in nearly two decades, is taking his turn. In November, his administration released a draft mining code reaffirming lithium’s importance to the economy and promising in early 2026 to pass a new lithium law that would fix the struggling industry. For some experts, that failure primarily comes down to a misguided choice of technology. “Evaporation pond technology does not work [in Uyuni],” Epifanio Mamani Alizares, dean of the mining engineering faculty at Tomás Frías Autonomous University in Potosí and a former Bolivian vice minister of mining and metallurgy, told Mongabay. “The weather and climate conditions are not suitable.” He and others see direct lithium extraction, or DLE, as key to tapping Bolivia’s 23 million metric tons of lithium. Proponents say the technology can recover large amounts of the alkali metal…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Bug splats show large-scale insect decline in the UK",
+        "link": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+        "pubDate": "28 Dec 2026 11:16:37 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23011954/Episyrphus-balteatusMaleSc-Steven-Falk-768x512.jpg",
+        "summary": "For the sixth year in a row, an unusual survey method shows a decline in flying insects across the United Kingdom. Every year, thousands of citizen scientists drive around the U.K. and then stop and count the number of splats on their vehicle plates. Known as Bugs Matter, the survey, headed by NGOs Buglife and Kent Wildlife Trust, shows that flying insects have declined by 18% every year over the past six years across the U.K. “The inspiration for Bugs Matter and our methodology is based on the ‘windscreen phenomenon,’ a term given to the observation that people tend to find fewer insects squashed on the windscreens of their cars compared to several decades ago,” Andrew Whitehouse, head of operations at Buglife, told Mongabay in an email. “We can take this anecdotal evidence and turn it into scientific data.” This year, citizen scientist drivers took 25,000 trips covering over 1.5 million miles from April through September. For the first time, drivers also took part in Ireland and France, establishing vital baselines for those two countries. But why are scientists counting splats on vehicle plates instead of windscreens? “The vehicle licence plates are all of a standard shape and size, angle and position on vehicles —so this gives a standardised sampling method — we have a set area for counting the insect splats,” Whitehouse explained. “Whereas windshields are much more variable.” Whitehouse said Bugs Matter is the only “U.K.-wide monitoring” study of insect abundance. “This is critically important as insects are essential…This article was originally published on Mongabay"
       },
       {
         "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
@@ -264,41 +370,6 @@
         "pubDate": "25 Dec 2026 11:25:47 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-768x512.jpg",
         "summary": "KATHMANDU – In 2026, Mongabay continued its coverage related to the three big cats found in Nepal: tigers, leopards and snow leopards. The main story of 2026 was the announcement of fresh estimates for the country’s tiger population. In July, officials announced that Nepal is now home to an estimated 429 wild tigers (Panthera tigris), up from 355 four years ago and nearly four-fold from 16 years ago. The report highlights that Nepal’s newer national parks have driven nearly all the growth, while the older ones have fewer tigers. This could translate into more conflict with communities that are not habituated to living with the big cats, the report said. A leopard in the Central Zoo. Image by Petr Meissner via Flickr (CC BY 2.0). In April, Mongabay reported on government efforts to establish a “tiger park” to house “problem tigers”. Details of the park were confirmed by Chiranjibi Pokheral, member-secretary at the National Trust for Nature Conservation (NTNC), in an interview published in December. The tiger census could have a direct bearing on the leopard (Panthera pardus) population, especially in and around national parks in the country’s southern plains. The report, citing research from Shuklaphanta National Park in the country’s west and Parsa National park in central Nepal, states that the growing tiger population could push leopards to the fringes of their habitat and bring them closer to human settlements. Talking about snow leopards (Panthera uncia), in June, Mongabay interviewed pioneering researcher Rodney Jackson about his work on the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Congo’s endangered gorillas get a ray of hope",
-        "link": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-        "pubDate": "25 Dec 2026 09:22:07 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured-338x512.jpg",
-        "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth to a baby girl in the wild — the first ever to a re-wilded Grauers gorilla.This article was originally published on Mongabay"
-      },
-      {
-        "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
-        "link": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
-        "pubDate": "25 Dec 2026 07:04:29 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17075005/image005-scaled-1-768x512.jpg",
-        "summary": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, are a distinct species from similar hyraxes on the slopes of Mount Kilimanjaro. If true, this would raise the stakes for protection of the animals’ threatened forest habitat in Zanzibar. Hyraxes need to retreat into the coolness of caves or cavities in large trees to regulate their body temperature, but in Zanzibar such refuges are scarce. The team of researchers Rosti leads found tree hyraxes sheltering in small caves and cavities in ancient fossilized coral bedrock beneath the remnant regenerated forest in the 5,000-hectare (12,355-acre) Jozani-Chwaka Bay National Park. If Zanzibar’s hyraxes are a distinct species, as the newly published results of Rosti’s research on the islands suggest, the local situation is critical. “The number, size and distribution of caves appear to strongly limit both the distribution and total population size of the animals,” Rosti and her colleagues write in a recent study published in the Finnish zoological journal, Annales Zoologici Fennici. Compared to the 60,000 hectares (more than 148,000 acres) of suitable habitat that eastern tree hyraxes (Dendrohyrax validus) have on Kilimanjaro, the Zanzibar tree hyraxes are found in an area of less than 100 hectares (247 acres) in Jozani forest, the research notes. Rosti said she believes the estimate…This article was originally published on Mongabay"
-      },
-      {
-        "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-        "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
-        "pubDate": "25 Dec 2026 07:00:39 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23232847/a.-BANNER-Punta-Frances.-Photo-Credit-CIM-UHe-768x512.jpg",
-        "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean department of Guadeloupe. She was the first free-ranging manatee confirmed in Guadeloupe’s waters in about 100 years. She came with a history. She still wore a tracking belt, and the number “15” was marked on her back. The Caribbean Manatee Conservation Center (CMCC) in Puerto Rico soon confirmed who she was: Taicaraya, a female rescued as a stranded calf who’d spent more than four years in rehabilitation before her release on Jan. 28, 2025. Her satellite tag came off while she was still in Puerto Rican waters, so the route she took across some 500 kilometers (310 miles) of open sea remains a mystery. In Guadeloupe, fishers slowed their boats when they saw her, and children gathered along the shore to watch. Because she appeared healthy, local rules barred anyone from approaching her without special permits, which took months for conservationists to obtain. The plan was to capture her for a health check and, if needed, send her back to Puerto Rico for care. Before that could happen, Taicaraya was found dead on Jan. 2, 2026. Taicaraya, a manatee rehabilitated in Puerto Rico, surfaces to breathe in Guadeloupe in 2025. She was curious about people, which made it easier for volunteers to keep track of her from shore in Guadeloupe. Image courtesy of Valérie Gueit/Capture and Release Guadeloupe. Taicaraya was one of…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-        "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
-        "pubDate": "25 Dec 2026 04:37:44 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1-768x512.jpg",
-        "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine caribou (Rangifer tarandus groenlandicus) that seemed healthy at first glance but displayed evidence of a strange disease when they were cut open. Their innards looked discolored, and thick, yellow fluid stuck around them — something the hunters had never seen before. Worried about food safety, they left the carcasses behind and returned from their expensive hunts empty-handed and concerned. “An everyday hunter was worried because there’s only so many [hunting] tags,” Amanda Dumond, manager at the Kugluktuk Hunters and Trappers Organization, told Mongabay in an online interview from her office in the territory of Nunavut, recounting the experience of her community members in 2023. “There was a lot of uncertainty. It was scary.” The diseased caribou were from the Bluenose-East herd, whose numbers have declined from more than 100,000 in 2000 to some 28,700 in 2025. Hunters may harvest under a quota and can take only five of these animals per household in a year, Dumond said. But a disease outbreak — which affected about 25% of all caribou they took in September 2023 — could spell disaster for already-declining caribou numbers and the Indigenous Peoples that depend on them. Barren-ground caribou are assessed as a…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-        "link": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-        "pubDate": "25 Dec 2026 04:26:48 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg",
-        "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including the giant dung beetle (Heliocopris dianae), carry dung, and sometimes seeds, beneath the soil’s surface to create a store of food for themselves and their larvae. To find out how these dung beetles affect the excreted seeds, the researchers set up an experiment. They collected feces from beneath the sites where some of Taï’s resident western chimpanzees (Pan troglodytes verus) nested, and molded them into 210 identical droppings. Then they pressed 5,880 seeds of four different plant species commonly eaten by the chimps into those droppings and placed them around chimp nests across three territories. “Passion kept us going,” lead author Sylvestre Koffi, from Nangui Abrogoua University in Côte d’Ivoire, told Mongabay by email. The researchers found that beetles moved more than half of the seeds contained in the reconstructed droppings. However, they buried only 12% of the dispersed seeds. In a separate experiment, the researchers compared the germination of seeds they buried at depths of up to 15 centimeters (6 inches). They found that seeds buried at depths of between 2-5 cm (0.8-2 inches) were 55-65 times more likely to germinate than those left on the surface. “Of all the seeds from the four tree species left on the soil surface, only…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -389,6 +460,13 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "'Fireball' meteor shower to end the year and start 2027",
+        "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 28 Dec 2026 14:16:14 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
+        "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January."
+      },
+      {
         "title": "US northeast braces for another powerful winter storm",
         "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sun, 27 Dec 2026 22:04:40 GMT",
@@ -415,13 +493,6 @@
         "pubDate": "Sat, 26 Dec 2026 15:12:08 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
         "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
-      },
-      {
-        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-        "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 25 Dec 2026 09:14:22 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
-        "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -463,39 +534,39 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "Why does time seem to speed up as we age?",
-        "link": "https://www.livescience.com/health/neuroscience/why-does-time-seem-to-speed-up-as-we-age",
-        "pubDate": "Mon, 28 Dec 2026 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/PX3mxm7wBD72N5Cihbhdug-1920-80.jpg",
-        "summary": "Back in elementary school, a single year felt like a major chapter of your life, with the weeks of summer break seeming to stretch on for eternity. Now, as an adult, the weeks and months fly by, and important dates may sneak up on you."
+        "title": "Evolution keeps returning to a simple leaf shape — but it's not why you think",
+        "link": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think",
+        "pubDate": "Mon, 28 Dec 2026 18:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/NT2EnxvzTHUKmJcj258B3T-1920-80.jpg",
+        "summary": "Plant evolution over the last 150 million has favored simple leaf shapes — but it's not necessarily because of natural selection, new research finds."
       },
       {
-        "title": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
-        "link": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
-        "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/QvTPQegQwH3gJ85hKguXTX-1920-80.jpg",
-        "summary": "The medical literature is brimming with perplexing case reports that highlight puzzling symptoms and unexpected diagnoses."
+        "title": "'It was an extremely inactive season': What happened to all the Atlantic hurricanes this year?",
+        "link": "https://www.livescience.com/planet-earth/weather/it-was-an-extremely-inactive-season-what-happened-to-all-the-atlantic-hurricanes-this-year",
+        "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/j6AmZTDzAvV9E93pVtLmXX-1920-80.jpg",
+        "summary": "If you were wondering why there haven't been a bunch of Atlantic hurricanes by now, you're not alone. Monday is the last day of the Atlantic tropical cyclone season, which began back in June, yet in all that time it spawned just one of them . The average is seven a year, two of which we'd expect to become major spinners — Category 3 or greater — like a Katrina or Helene. Scientists know of only two years, 1907 and 1914, that delivered goose eggs, and two others with just one cyclone, 1905 and 1925. (All of these happened before the age of satellite data — more on that later.)"
       },
       {
-        "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
-        "link": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-        "pubDate": "Sun, 27 Dec 2026 16:05:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/GvdpWRfwcMbTQPLUBYKJ7J-1920-80.png",
-        "summary": "Every Monday, Live Science brings you one astonishing artifact from around the world, with detailed information about when it was made, which culture made it, and what archaeologists think it was used for."
+        "title": "These are some of the world's best wildlife photos from 2026",
+        "link": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026",
+        "pubDate": "Mon, 28 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/5XkUpAJSXWTsAh4yV7RVGT-1920-80.png",
+        "summary": "From reproductive behaviors captured on camera for the first time to surreal images that look like they belong in our favorite films, this year's winners of the Wildlife Photographer of the Year competition (hosted by the Natural History Museum in London) tell Live Science the stories behind the shots."
       },
       {
-        "title": "Is this our earliest known human relative?",
-        "link": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
-        "pubDate": "Sun, 27 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/TGcbTokNwvEHQdUkKtu5Ta-1920-80.png",
-        "summary": "A 7 million-year-old fossil may hold new clues to one of the biggest questions in human evolution: When did our ancestors start walking upright ?"
+        "title": "What does 'Sagittarius A*' mean?",
+        "link": "https://www.livescience.com/space/science-word-of-the-day-sagittarius-a",
+        "pubDate": "Mon, 28 Dec 2026 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/z2abLmLSWkprCB6RBVwQVk-1920-80.jpg",
+        "summary": "What it means: Meet Sagittarius A*: the black hole at the center of the Milky Way. This supermassive black hole is about 26,000 light-years from Earth and 4.2 million times more massive than the sun . Nevertheless, it is stable, even sleepy, only rarely pulling in dust and gas."
       },
       {
-        "title": "What does 'Wallace Line' mean?",
-        "link": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
-        "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/9hWdWvxhin2shPnKiki9Kk-1920-80.jpg",
-        "summary": "What it means: The Wallace Line is an imaginary line that runs between the Indonesian islands of Bali and Lombok and then continues northward between Borneo and Sulawesi. Drawn by 19th-century naturalist Alfred Russel Wallace, the line splits the Asian-origin animals of the western islands from the Australian-origin animals of the eastern islands."
+        "title": "The Arctic's 'Ice Silk Road' promises shorter global shipping routes — but at what cost to the planet?",
+        "link": "https://www.livescience.com/planet-earth/arctic/the-arctics-ice-silk-road-promises-shorter-global-shipping-routes-but-at-what-cost-to-the-planet",
+        "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/AJZ9uwWCzRj7c62bc6MUyA-1920-80.jpg",
+        "summary": "With the closure of the Strait of Hormuz nearly six months ago and Houthi attacks on commercial vessels in the Red Sea and the Gulf of Aden close to three years ago, shipping in the Middle East remains a challenge."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -518,7 +589,7 @@
         "link": "https://spectrum.ieee.org/top-robots-stories-2026",
         "pubDate": "Wed, 23 Dec 2026 15:00:02 +0000",
         "image": "https://spectrum.ieee.org/media-library/a-robotic-hand-places-a-block-with-the-number-5-next-to-blocks-that-spell-out-top.jpg?id=68941849&width=980",
-        "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be (and aren’t particularly suitable for) solving, but we’re also starting to see a reaction to all of the ungrounded hype of 2024 and 2025. And there has been a huge amount of progress. Things are a little bit slower, though, and perhaps even a little bit saner, with less of “humanoids will do everything any day now” and more of realistic, targeted applications. Which, after all, is what robots are best at. Still. I promise. So what about 2027? My hope is that the hard questions will get harder, and we’ll be doing our best to keep asking them, and pushing robotics companies for actual answers. We won’t be neglecting our research coverage, either: We’ll be at ICRA in Seoul in May and IROS in Florence, Italy in September and bringing you everything that’s new in robotics in between. Look for more robotics news on IEEE Spectrum ’s social media, as well as a total redesign and relaunch of our robotics newsletter early next year. And I can’t say it enough: Thanks for reading. We’re a team of actual humans who work super hard to source, write, edit, and publish the absolute best stories that we possibly can, and we’re grateful that you put your trust in us. We won’t let you down, and as we get ourselves ready for 2027, have a look at some of our best robotics stories of 2026. 1. Can Agentic Robotics Solve Robotics’ Data-Scaling Problem? Source image: Kaiyuan Chen, Shuangyu Xie, et al. Will data solve robotics in the way that data solved AI ? Nobody is quite sure, but the answer may very well be no—not that this is stopping plenty of companies betting on it in a way that we’re only slightly hesitant to characterize as desperate. There are concerns about whether data volume can really close the reliability gap, especially in the absence of robust tactile data sets . What, then, is the answer? One compelling approach could be agentic robotics , which, as we explain in this November piece, uses AI agents leveraging code and simulation to reliably and understandably solve real-world robotics problems. 2. Digit 5 May Be the First Humanoid Robot Worker That’s Truly Safe Agility Humanoid robotics companies generally do not want to talk about the safety of their robots, because (not to put too fine a point on it) their robots are not really designed for safety. As we wrote in September, Agility Robotics’ Digit 5 is the first industrial robot that’s certifiably safe , detecting approaching humans and putting itself into a low-energy state if they get too close. It’s not an elegant solution, but at least for now, it’s a necessary one. These kinds of compromises are going to be critical for robots to become real-world useful, as Agility Robotics’ co-founder Jonathan Hurst wrote about in his cover story for IEEE Spectrum ’s November issue. 3. How JPL Keeps the 13-Year-Old Curiosity Rover Doing Science JPL-Caltech/MSSS/NASA I am continuously amazed by the not-so-little robots that are even now, as we speak, still doing science on Mars despite being ancient technology as far as robotics is concerned. The Curiosity rover is now a teenager (!), and even as it physically ages , it’s actually getting better at doing science thanks to hard working JPL engineers like Alexandra Holloway , who we interviewed in June. Meanwhile, the Perseverance rover is setting records on Mars, having just passed the distance traveled by another legendary Mars rover, Opportunity , which turned a 3-month mission into 15 years. 4. Walden Robotics Partners With Toyota on Practical Humanoids Walden Robotics Legs are a huge problem for humanoid robots, as much as they are a defining characteristic. But as it turns out, legs may simply not be necessary for all kinds of near-term, high-value applications. As we wrote in August, Walden Robotics , a spinout of the Toyota Research Institute , is one of a handful of companies building humanoid torsos on wheeled bases , which can do (almost) anything a bipedal humanoid robot can do, except longer, more cheaply, and more reliably. This isn’t to say that legs don’t have value, it just takes special circumstances to justify them, like the shipyard welding application being pursued by Persona AI . Meanwhile, for home robots, we still like Stretch 4, which embodies a (so far) utterly unique combination of affordable, capable, and safe . 5. How DARPA Challenged Teams to Bring Robots Into Disaster Triage Paul Flacks/DARPA We’ve been covering battlefield robots in Ukraine this year, in the context of both autonomous drones and ground robots . DARPA has also been interested in battlefield robots, and this year was the conclusion of the DARPA Triage Challenge. Freelancer Max Levy wrote in November about how the competition challenged teams of robots to help efficiently and effectively diagnose and treat wounded humans . Historically, DARPA challenges start to pay off in about 5 or 10 years, so it may not be too long before your next ER nurse is actually a robot."
+        "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be (and aren’t particularly suitable for) solving, but we’re also starting to see a reaction to all of the ungrounded hype of 2024 and 2025. And there has been a huge amount of progress. Things are a little bit slower, though, and perhaps even a little bit saner, with less of “humanoids will do everything any day now” and more of realistic, targeted applications. Which, after all, is what robots are best at. Still. I promise. So what about 2027? My hope is that the hard questions will get harder, and we’ll be doing our best to keep asking them, and pushing robotics companies for actual answers. We won’t be neglecting our research coverage, either: We’ll be at ICRA in Seoul in May and IROS in Florence, Italy, in September and bringing you everything that’s new in robotics in between. Look for more robotics news on IEEE Spectrum ’s social media, as well as a total redesign and relaunch of our robotics newsletter early next year. And I can’t say it enough: Thanks for reading. We’re a team of actual humans who work superhard to source, write, edit, and publish the absolute best stories that we possibly can, and we’re grateful that you put your trust in us. We won’t let you down, and as we get ourselves ready for 2027, have a look at some of our best robotics stories of 2026. 1. Can Agentic Robotics Solve Robotics’ Data-Scaling Problem? Source image: Kaiyuan Chen, Shuangyu Xie, et al. Will data solve robotics in the way that data solved AI ? Nobody is quite sure, but the answer may very well be no—not that this is stopping plenty of companies betting on it in a way that we’re only slightly hesitant to characterize as desperate. There are concerns about whether data volume can really close the reliability gap, especially in the absence of robust tactile datasets . What, then, is the answer? One compelling approach could be agentic robotics , which, as we explain in this November piece, uses AI agents leveraging code and simulation to reliably and understandably solve real-world robotics problems. 2. Digit 5 May Be the First Humanoid Robot Worker That’s Truly Safe Agility Humanoid robotics companies generally do not want to talk about the safety of their robots, because (not to put too fine a point on it) their robots are not really designed for safety. As we wrote in September, Agility Robotics’ Digit 5 is the first industrial robot that’s certifiably safe , detecting approaching humans and putting itself into a low-energy state if they get too close. It’s not an elegant solution, but at least for now, it’s a necessary one. These kinds of compromises are going to be critical for robots to become real-world useful, as Agility Robotics’ cofounder Jonathan Hurst wrote about in his cover story for IEEE Spectrum ’s November issue. 3. How JPL Keeps the 13-Year-Old Curiosity Rover Doing Science JPL-Caltech/MSSS/NASA I am continuously amazed by the not-so-little robots that are even now, as we speak, still doing science on Mars despite being ancient technology as far as robotics is concerned. The Curiosity rover is now a teenager (!), and even as it physically ages , it’s actually getting better at doing science thanks to hard working JPL engineers like Alexandra Holloway , whom we interviewed in June. Meanwhile, the Perseverance rover is setting records on Mars, having just passed the distance traveled by another legendary Mars rover, Opportunity , which turned a 3-month mission into 15 years. 4. Walden Robotics Partners With Toyota on Practical Humanoids Walden Robotics Legs are a huge problem for humanoid robots, as much as they are a defining characteristic. But as it turns out, legs may simply not be necessary for all kinds of near-term, high-value applications. As we wrote in August, Walden Robotics , a spin-off of the Toyota Research Institute , is one of a handful of companies building humanoid torsos on wheeled bases , which can do (almost) anything a bipedal humanoid robot can do, except longer, more cheaply, and more reliably. This isn’t to say that legs don’t have value. It just takes special circumstances to justify them, like the shipyard welding application being pursued by Persona AI . Meanwhile, for home robots, we still like Stretch 4, which embodies a (so far) utterly unique combination of affordable, capable, and safe . 5. How DARPA Challenged Teams to Bring Robots Into Disaster Triage Paul Flacks/DARPA We’ve been covering battlefield robots in Ukraine this year, in the context of both autonomous drones and ground robots . The Defense Advanced Research Projects Agency has also been interested in battlefield robots, and this year was the conclusion of the DARPA Triage Challenge. Freelancer Max Levy wrote in November about how the competition challenged teams of robots to help efficiently and effectively diagnose and treat wounded humans . Historically, DARPA challenges start to pay off in about 5 or 10 years, so it may not be too long before your next ER nurse is actually a robot."
       },
       {
         "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
@@ -535,7 +606,65 @@
         "summary": "In a breakthrough demonstration, the first humanoid robot that plays table tennis relying solely on onboard cameras could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enabling deployments in disaster zones, warehouses, or as household help. Developed by a team of researchers from the University of Hong Kong and the Chinese embodied AI company Kinetix , the SMASH humanoid system is one of many robots to have tried their hand at the world’s most popular indoor sport. But while the earlier robotic ping-pong champions required complex and expensive external motion capture systems to track the ping-pong ball, the robot itself, and the opponent, SMASH is ready to play anywhere and anytime, relying purely on the robot’s onboard cameras. “This is the first work that has achieved that,” Junli Ren, a Ph.D. student at the University of Hong Kong’s Multimedia Laboratory and project lead, tells IEEE Spectrum . “Other teams that made humanoid robots play ping-pong had to put the robot into a motion capture room. But we managed to make the robot play in outdoor environments. Anywhere with just a ping-pong table.” The achievement is not just a technical curiosity. Ping-pong, Ren explains, offers a convenient benchmark to assess robotic ability. The ball is small and zooms across the table in a fraction of a second. Even an intermediate player can easily produce speeds of up to 70 kilometers per hour, challenging the AI algorithms that analyze the ball’s motion and guide the robot’s response in real time. “To react within that tight window, our entire perception-to-action loop runs with sub-20-millisecond end-to-end latency,” Ren says. “Ball detection and 3D localization run at 16.7 ms per frame, ego-localization runs at 8.3 ms, and our whole-body reinforcement learning control policy outputs joint commands every 20 ms.” Ren describes the demonstration as a “foundation system” that would enable any robot to interact with any object using just its onboard systems. The cost savings could be massive. Where a fully-fitted motion capture room uses multiple high-speed infrared cameras typically costing tens of thousands of dollars, the camera setup used on the SMASH system costs less than $2,500. “Table tennis is the most difficult task and we have achieved this,” he says. Eyes on the Ball In the experiment, the researchers used the small Unitree G1 humanoid robot. A head-mounted stereo camera tracks the ball at a 60-hertz frequency, allowing an onboard Nvidia Jetson Orin computer module to triangulate the ball’s position after every frame. Just two or three consecutive ball detections suffice to assess the initial situation in 3D and generate a strike plan. “As the ball flies closer over the next 15 to 30 frames, the planner continuously refines the predicted contact point and adjusts the whole-body swing in real time,” Ren says. An additional stereo camera tracks tags on the table to determine the robot’s position with respect to the table in real time. To make the robot play like a human, the researchers hired a professional ping-pong player and recorded 20 hours of motion capture data. They collected 400 different motion samples, which they then used to train the algorithm. Reinforcement learning techniques were used to predict the ball’s trajectory, coordinate the response of the robot’s body, and bring the racket to the correct position in order to hit the ball at the right moment and at the right speed and angle. In a fraction of a second, the system must choose the correct response from a database of priors—preexisting rules based on human motions—and adjust it to the evolving situation above the ping pong table. “We were able to make the robot perform very precise interactions while obeying the rules of human motion,” Ren says. In addition to the constraints introduced by the requirement for the robot to play like a human, the researchers had to deal with a plethora of challenges that arise in the uncontrolled outdoor environment. “You have to overcome the lighting conditions, wind, noise, and all sorts of other situations the robot may encounter when playing table tennis outside,” Ren says. “We had to develop many filtering algorithms to make the perception system really work.” Learning the Spin There is still room for improvement. Although the robot is prepared to take on a casual opponent, it is not yet ready to face elite-level players. The team is now working on enabling the robot to better detect the spin of the incoming ball and teaching it to return the strike with an unpredictable spin of its own making. Donghyun Kim , an assistant professor in the Dynamic and Autonomous Robotic Systems Lab at the University of Massachusetts Amherst, says the SMASH system is an important step toward enabling fast robotic physical interactions such as catching, handovers, and manipulation during motion. “Table tennis provides a demanding test because errors in perception, balance, timing, and contact all become immediately apparent,” he says. A paper describing the system has been accepted for publication in the journal IEEE Transactions on Robotics ."
       }
     ],
+    "https://www.therobotreport.com/feed/": [
+      {
+        "title": "10 most popular robotics stories of 2026",
+        "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+        "pubDate": "Mon, 28 Dec 2026 20:03:10 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/02/fox-robotics-featured-300x195.jpg",
+        "summary": "As 2026 comes to a close, we’re looking back at the stories our readers couldn’t get enough of this year. Big acquisitions, a humanoid developer going public, and new humanoid trials grabbed our readers’ attention."
+      },
+      {
+        "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+        "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+        "pubDate": "Mon, 28 Dec 2026 17:04:21 +0000",
+        "image": "",
+        "summary": "The Robot Report invites you to submit a session abstract to be considered for presentation at the 2027 Robotics Summit & Expo , which will be on June 2-3 at the Hynes Convention Center in Boston. The Robotics Summit is the leading event focused on the technical issues involved with developing commercial robots."
+      },
+      {
+        "title": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
+        "link": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+        "pubDate": "Wed, 23 Dec 2026 20:26:49 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/intuitive-ion-staff-in-room-featured-1024x683.jpg",
+        "summary": "Dr. Ganesh Krishna, a pulmonologist at El Camino Health, performed the first robotic lung nodule biopsy using Ion in 2019. | Source: Intuitive Surgical When it comes to treating lung cancer, early diagnosis and precise treatment can improve patient outcomes. Dr. Ganesh Krishna, a pulmonologist at El Camino Health in Calif., has been working with Intuitive Surgical’s Ion robotic bronchoscopy system since its inception to help diagnose lung nodules and facilitate lung-sparing surgery."
+      },
+      {
+        "title": "Why scaling robotics in 2027 requires more than AI",
+        "link": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+        "pubDate": "Tue, 22 Dec 2026 19:00:23 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/locusarray-1024x578.png",
+        "summary": "Locus Array is a mobile manipulation robot for production-scale fulfillment. | Source: Locus Robotics With more than 22,000 robots deployed across over 370 customer sites, Locus Robotics sees firsthand how the demands of commercial operations are changing and what it takes for robots to meet them. Looking ahead to 2027, Hamid Montazeri, the company’s senior vice president of software and artificial intelligence, shared his insights into how customer demands will evolve."
+      },
+      {
+        "title": "Five Pillars of Successful Robotics Adoption",
+        "link": "https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/",
+        "pubDate": "Tue, 22 Dec 2026 18:21:20 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/adobestock-468739665-1024x1024.png",
+        "summary": "Demonstrating the ability of a robot to perform a specific task is one thing, but engineering it to perform multiple tasks reliably throughout a manufacturing shift is a very different and complex challenge."
+      }
+    ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
+      {
+        "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
+        "link": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+        "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/1y7kRzNp38E1VApBwOxMqP4mKII=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/df/84df22f3-43fa-4cc0-b894-1df45b92b5ef/shakespeare.jpg",
+        "summary": "The court record sheds new light on the Bard’s early career in London. Found in the archives with the help of A.I. tools, it had been hiding in plain sight for years"
+      },
+      {
+        "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+        "link": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+        "pubDate": "Mon, 28 Dec 2026 12:45:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/CoRfGkB4TwLUyNjEAPP9N61pX3I=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ee/2b/ee2bd2c2-47b9-4c93-b8f2-d1a3ffb510a5/2026-top-ten-3.png",
+        "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a teenage inventor"
+      },
+      {
+        "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With ‘South Park’",
+        "link": "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/",
+        "pubDate": "Mon, 28 Dec 2026 12:30:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/oA-fz9doColqwUSChe5EsD5bzG0=/420x240/filters:focal(4320x2880:4321x2881)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cf/0a/cf0ad589-fa58-407b-8030-5abfb74eed57/south_park_-_early_south_park_merch_1.jpg",
+        "summary": "The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo's other creative endeavors"
+      },
       {
         "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
         "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
@@ -549,27 +678,6 @@
         "pubDate": "Wed, 23 Dec 2026 19:34:17 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/5Omyh34EeO2hlEmAx5HWEJRBLFo=/420x240/filters:focal(3008x2005:3009x2006)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/28/b42878d7-bd4f-40bb-a618-ece1598212b7/squishy.jpg",
         "summary": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns"
-      },
-      {
-        "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
-        "link": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
-        "pubDate": "Wed, 23 Dec 2026 19:00:11 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/7LKPND0pqskRp20dQYPoPeKBRTE=/420x240/filters:focal(1891x1333:1892x1334)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/30/c030bcda-ccb9-4e7f-bb03-1f045b621edb/zavedeni_slovanske_liturgie_na_velke_morave.jpg",
-        "summary": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away"
-      },
-      {
-        "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
-        "link": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
-        "pubDate": "Wed, 23 Dec 2026 16:19:39 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/l6PJw0wi4jgbvUCoXVXcjamehtI=/420x240/filters:focal(750x493:751x494)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ce/92/ce9258cf-38a3-49d9-a62c-15ed8baf8a77/magi.jpg",
-        "summary": "For centuries, astronomers have proposed various explanations for the Christmas Star, including comets, exploding stars and planetary alignments. Now, a physicist is casting doubt on all of them"
-      },
-      {
-        "title": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
-        "link": "https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104/",
-        "pubDate": "Wed, 23 Dec 2026 15:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/o9fN3mHuHP5qXofOJZayQkQTHrE=/420x240/filters:focal(1250x839:1251x840)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dc/aa/dcaa2f86-8785-4c95-bdce-ea00961544e6/lowlands.jpg",
-        "summary": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
