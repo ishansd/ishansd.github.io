@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:29:01.907098+00:00",
+  "updatedAt": "2026-12-28T00:45:22.116638+00:00",
   "hero": {
     "apod": {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -462,7 +462,7 @@
       {
         "title": "US northeast braces for another powerful winter storm",
         "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sun, 27 Dec 2026 17:48:06 GMT",
+        "pubDate": "Sun, 27 Dec 2026 22:04:40 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
         "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region."
       },
@@ -497,6 +497,13 @@
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 28 Dec 2026 00:20:31 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+        "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
+      },
+      {
         "title": "German voice actors who fear being dubbed out of existence by AI",
         "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Sat, 26 Dec 2026 00:15:05 GMT",
@@ -523,13 +530,6 @@
         "pubDate": "Thu, 24 Dec 2026 12:52:12 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
         "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-      },
-      {
-        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 23 Dec 2026 12:36:17 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-        "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
       }
     ],
     "https://www.livescience.com/feeds/all": [
