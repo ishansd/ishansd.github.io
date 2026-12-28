@@ -1,88 +1,24 @@
 {
-  "updatedAt": "2026-12-28T00:45:22.116638+00:00",
+  "updatedAt": "2026-12-28T10:59:02.584182+00:00",
   "hero": {
     "apod": {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "date": "2026-12-27",
-      "explanation": "Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China . The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the radiant toward the bright stars Pollux and Castor near the center of the top of the image center. The Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System . APOD Submissions Gallery: Geminids 2026 Jigsaw Challenge: Astronomy Puzzle of the Day",
+      "title": "Moon Corona, Halo, and Arcs over Manitoba",
+      "date": "2026-12-28",
+      "explanation": "Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction , reflection , and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of our Moon into a menagerie of other-worldly halos and arcs . The featured scene was captured with three combined exposures in 2020 on a cold winter morning in Manitoba , Canada . The colorful rings are a corona caused by diffraction by small drops of water or ice near the direction of the Moon . Outside of that, a 22-degree halo was created by moonlight refracting through six-sided cylindrical ice crystals . To the sides are moon dogs , caused by light refracting through thin, flat, six-sided ice platelets as they flittered toward the ground. Visible at the top and bottom of the 22-degree halo are upper and lower tangent arcs , created by moonlight refracting through nearly horizontal hexagon al ice cylinders. A few minutes later, from a field just off the road to work, the halo and arcs had disappeared , the sky had returned to normal — with the exception of a single faint moon dog . Jigsaw Challenge: Astronomy Puzzle of the Day",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
       "copyright": "NASA APOD"
     },
-    "iotd": [
-      {
-        "title": "Christmas in Low Earth Orbit",
-        "link": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
-        "pubDate": "Wed, 23 Dec 2026 15:55 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
-        "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit....\""
-      },
-      {
-        "title": "Space Out in the Large Magellanic Cloud",
-        "link": "https://www.nasa.gov/image-detail/lmc-bar/",
-        "pubDate": "Tue, 22 Dec 2026 15:57 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
-        "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way."
-      },
-      {
-        "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-        "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-        "pubDate": "Mon, 21 Dec 2026 19:57 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
-        "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida."
-      },
-      {
-        "title": "Space Station Festivities",
-        "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
-        "pubDate": "Fri, 18 Dec 2026 17:10 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-        "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module."
-      },
-      {
-        "title": "Northern Coalsack Nebula",
-        "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
-        "pubDate": "Thu, 17 Dec 2026 17:15 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
-        "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
-      },
-      {
-        "title": "OSIRIS-APEX Sees Earth from a Distance",
-        "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-        "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-        "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
-      },
-      {
-        "title": "Great Egret at NASA Kennedy",
-        "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-        "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-        "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
-      },
-      {
-        "title": "Cyclones Spinning in Opposite Directions",
-        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
-        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
-      },
-      {
-        "title": "Close Black Hole Pair Confirmed by Chandra",
-        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
-        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
-      },
-      {
-        "title": "Replica Spacesuit at Embassy of Italy",
-        "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-        "pubDate": "Thu, 10 Dec 2026 16:13 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-        "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington."
-      }
-    ],
+    "iotd": [],
     "earth": [
+      {
+        "title": "Counting Down to 2027: Four",
+        "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+        "pubDate": "Mon, 28 Dec 2026 05:01:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&h=1600&fit=clip",
+        "summary": "Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat ."
+      },
       {
         "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
         "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
@@ -145,16 +81,16 @@
         "pubDate": "Wed, 09 Dec 2026 17:30:08 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png?w=1536&h=1536&fit=clip",
         "summary": "Science Europa Clipper NASA’s Europa Clipper… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads PIA26825 Animation"
-      },
-      {
-        "title": "NASA’s Europa Clipper Captures Crescent Earth",
-        "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-        "pubDate": "Wed, 09 Dec 2026 17:29:13 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg?w=320&h=180&fit=clip",
-        "summary": "Science Photojournal NASA’s Europa Clipper… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s Europa Clipper Captures Crescent Earth"
       }
     ],
     "astronomy": [
+      {
+        "title": "A hollowed-out Soul",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/a-hollowed-out-soul/",
+        "pubDate": "2026-12-28",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Ron-Brecher-Soul-Nebula-IC-1848.jpg",
+        "summary": "The Soul Nebula (IC 1848) is a star-forming cloud about 6,500 light-years away in Cassiopeia, where radiation and winds from young, massive stars have carved large cavities and sculpted dramatic pillars of gas and dust. This image was processed in the Hubble palette (so named for being popularized by the Hubble Space Telescope’s image processing team) which maps sulfur to red, hydrogen to green, and oxygen to blue. For an RGB image that is truer to the colors the eye would see if it could detect such faint emission, click here ."
+      },
       {
         "title": "Tree topper",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/tree-topper/",
@@ -217,18 +153,25 @@
         "pubDate": "2026-12-03",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Patrick-Cosgrove-Crocs-Eye-Galaxy-M94.jpg",
         "summary": "Messier 94 is sometimes called the Croc’s Eye Galaxy or the Cat’s Eye Galaxy. It’s a spiral galaxy about 16 million light-years away in Canes Venatici with a bright inner ring that blazes with star formation. The faint outer ring is likely two tightly wound spiral arms that only look like one circle from our vantage point."
-      },
-      {
-        "title": "Alpine glow",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/alpine-glow/",
-        "pubDate": "2026-11-30",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/11/Radoslav-Zboran-Milky-Way-core.jpg",
-        "summary": "The core of the Milky Way rises above snowcapped peaks and the Durlassboden reservoir in the Austrian Alps. At right glows the orange star Antares, the heart of Scorpius."
       }
     ]
   },
   "wildlife": {
     "guardian": [
+      {
+        "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
+        "link": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+        "pubDate": "Mon, 28 Dec 2026 06:00:13 GMT",
+        "image": "https://i.guim.co.uk/img/media/590687f6e9f4638123dc677a9a7f7b9f791ae5bf/164_0_1707_1366/master/1707.jpg?width=700&quality=85&auto=format&fit=max&s=582baa107fbeb06a79eb3f47ebcdef9d",
+        "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged droughts stressed precious woods and parkland. Continue reading..."
+      },
+      {
+        "title": "The photographs that defined 2026 – and the stories behind them",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
+        "pubDate": "Mon, 28 Dec 2026 05:00:11 GMT",
+        "image": "https://i.guim.co.uk/img/media/6fbe944bde5279ce5e2da7eb13d3dc0e741cdacb/466_0_2398_1919/master/2398.jpg?width=700&quality=85&auto=format&fit=max&s=f5c316fe6efed2c147997ed127c7b7ec",
+        "summary": "As the fallout from the Epstein files led to arrests, fires raged through Europe and the conflicts in Gaza and Ukraine continued. Still, there was joy and wonder to be found. Here, photographers recall the moments they took these era-defining images A diver hangs suspended in the water among the limestone formations of an underwater cave Álvaro Herrero (Mekan) Continue reading..."
+      },
       {
         "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
         "link": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
@@ -284,23 +227,23 @@
         "pubDate": "Fri, 25 Dec 2026 05:00:46 GMT",
         "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=700&quality=85&auto=format&fit=max&s=fe944105cf429f64a210515f758b2339",
         "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading..."
-      },
-      {
-        "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
-        "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-        "pubDate": "Thu, 24 Dec 2026 14:00:26 GMT",
-        "image": "https://i.guim.co.uk/img/media/ed9b8c58c597afa8ef83850e9eeac70c2db4ac75/0_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=de4c0873eb3e8190c8d4c929d24d5799",
-        "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost all brownfield housing sites from rules designed to ensure developers enhance nature. The chancellor, John Healey, announced in his budget that brownfield sites under 1.5 hectares (3.7 acres) would be exempt from a law that requires developers to leave nature in a measurably better state. According to government data , 86% of brownfield sites currently registered are 1.5 hectares or under. Continue reading..."
-      },
-      {
-        "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-        "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-        "pubDate": "Thu, 24 Dec 2026 11:45:47 GMT",
-        "image": "https://i.guim.co.uk/img/media/6e5deb2e398fca6189465bb631c696abcaf6fe4f/288_0_2880_2304/master/2880.jpg?width=700&quality=85&auto=format&fit=max&s=d5f8691e54680c34d56bb35e8fde95e8",
-        "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation. Prof Rolf Anker Ims at the Arctic University of Norway in Tromsø said: “Nobody has been able to estimate the actual number of lemmings, or the proportion of the population that are involved in this behaviour.” But its association with population crashes suggests that a substantial proportion may be involved. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+        "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+        "pubDate": "28 Dec 2026 07:46:41 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24000759/NS118376653_NGSPS2015GALA_EnricSala_UW-2270_caption-768x512.jpg",
+        "summary": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped the migration routes of dozens of likely pregnant scalloped hammerhead sharks (Sphyrna lewini) in the eastern tropical Pacific Ocean, from protected areas in the region’s outer islands to coastal nurseries where they give birth. The research illuminates the marine highways critical to this species, and a regional conundrum: While the sharks are exceptionally shielded by international laws and a multinational network of marine reserves, almost a third of those tracked were likely killed by illegal fishing. “There are still many gaps in spatial ocean protection, and more importantly, there are many gaps in fisheries management,” Pelayo Salinas-de-León, a marine biologist based in the Galápagos Islands and lead author of the study published this month in Conservation Letters, told Mongabay by email. Despite strict trade regulations, scalloped hammerhead fins continue to show up in markets around the world. These sharks are long-distance voyagers in the Atlantic, Indian, and Pacific oceans. The eastern tropical Pacific, the blue expanse off the curving coast of Costa Rica, Panama, Colombia, and Ecuador, is one of the last places where scalloped hammerhead sharks are relatively abundant, Salinas-de-León said. Since the 1970s, the shark’s population has declined anywhere from three-quarters to nearly totally in parts of Costa Rica, Mexico, and Northwest Atlantic waters. That loss landed scalloped hammerheads on the Red List of the IUCN, the global wildlife…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
+        "link": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
+        "pubDate": "28 Dec 2026 04:37:16 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23083443/Tigernut.Cyperus.esculentus_MarcoSchmidtBYSA3.0-768x512.jpg",
+        "summary": "There’s a type of soil well-known to smallholder farmers in many humid parts of West Africa, like in Nigeria and Cameroon, that really frustrates them. It’s a deep soil that’s accumulated over geological epochs, and that is vexingly incapable of retaining the nutrients needed for healthy harvests. It’s what soil taxonomists call a “paleudult” soil — old, humid, and highly acidic from ancient weathering — and it presents a challenge for farmers cultivating maize, yam, potatoes, and other staples. “Typic Paleudults are found all around the southeast [of Nigeria], because of the natural weather of the southeast,” says soil scientist Martin Anikwe. “Farmers in Enugu State, Ebonyi State, Abia State — most of those soils around the southeast, they have these characteristics, and it’s a general characteristic, and it limits productive agriculture, so to speak.” Farmers can apply fertilizer to remedy this, but this is expensive and, given this soil’s inability to hold nutrients, needs to be repeated every planting season. (Production of synthetic fertilizer is also among the major contributors to greenhouse gas emissions.) Anikwe and colleagues at the agronomy department of the Enugu State University of Science and Technology have been testing an alternative, adding to an existing body of work by researchers exploring biological fertilizers. Over two consecutive planting seasons in 2021 and 2022, they applied Glomus fungus to see if it could improve health and yield of tigernut (Cyperus esculentus L.). A tiger nut plant (Cyperus esculentus). Image © Agnes via iNaturalist (CC BY-SA 4.0). Tigernut…This article was originally published on Mongabay"
+      },
       {
         "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
         "link": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
@@ -356,23 +299,16 @@
         "pubDate": "25 Dec 2026 04:26:48 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg",
         "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including the giant dung beetle (Heliocopris dianae), carry dung, and sometimes seeds, beneath the soil’s surface to create a store of food for themselves and their larvae. To find out how these dung beetles affect the excreted seeds, the researchers set up an experiment. They collected feces from beneath the sites where some of Taï’s resident western chimpanzees (Pan troglodytes verus) nested, and molded them into 210 identical droppings. Then they pressed 5,880 seeds of four different plant species commonly eaten by the chimps into those droppings and placed them around chimp nests across three territories. “Passion kept us going,” lead author Sylvestre Koffi, from Nangui Abrogoua University in Côte d’Ivoire, told Mongabay by email. The researchers found that beetles moved more than half of the seeds contained in the reconstructed droppings. However, they buried only 12% of the dispersed seeds. In a separate experiment, the researchers compared the germination of seeds they buried at depths of up to 15 centimeters (6 inches). They found that seeds buried at depths of between 2-5 cm (0.8-2 inches) were 55-65 times more likely to germinate than those left on the surface. “Of all the seeds from the four tree species left on the soil surface, only…This article was originally published on Mongabay"
-      },
-      {
-        "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-        "link": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
-        "pubDate": "24 Dec 2026 22:55:12 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23231901/IMG_4_-3872-768x512.jpg",
-        "summary": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper way to spot flashpoints before a village loses a season’s income. For those tracking human-elephant coexistence too, there is a takeaway: protecting livelihoods depends as much on mapping elephant appetites as on drawing lines on a map. A recently published study on foraging by Asian elephants (Elephas maximus) leaned heavily into the field experience and traditional ecological knowledge of Sri Lanka’s frontline wildlife rangers, with the researchers considering them a “reliable primary knowledge source” not simply for their insights but also as a means of getting around funding constraints that often hamper field research. Study lead author Supun Lahiru Prakash, from the Guangxi Key Laboratory of Forest Ecology & Conservation at Guangxi University in China, and the research team turned to wildlife rangers as primary data collectors, using their daily field observations to reconstruct how elephant feeding patterns shift across timber stands, scrubland, and farms. Supun Lahiru Prakash during field research in Lunugamvehera National Park. Image courtesy of Bandara Nishantha. “Access to advanced research methods is limited by funding gaps and weak technical capacity across elephant range countries, many of them in the Global South,” Prakash told Mongabay. “The result is uneven coverage of dietary studies, which exist for only about half of Asian elephant range states. This limits inference about…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-        "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-        "pubDate": "24 Dec 2026 21:12:24 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24202749/image004-scaled-1-768x512.jpg",
-        "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated patches, are known to exist. Their rarity likely explains why the orchids, now named Cynorkis ronchiniana, have remained undocumented until now. And their presence in Udzungwa, the largest of the 12 isolated massifs that make up Tanzania’s Eastern Arc Mountains, is yet another reminder of the staggering biodiversity of a region that conservationists are working to protect from the impacts of deforestation and habitat loss. Botanist Andrea Bianchi says the Udzungwa mountains are ‘an incredibly unique and diverse place’. Image courtesy of Andrea Bianchi. In 2025, the late Aloyce Mwakisoma, a local expert in the plants of Udzungwa, was accompanying fellow botanist Andrea Bianchi when they encountered some large patches of the orchids. “We stumbled upon these fantastic populations — the largest population known of the orchid — at the base of a very big waterfall,” Bianchi told Mongabay. It was February, peak flowering time, and the orchids’ magenta flowers created a spectacular display, contrasting with the vivid amber of wild orange begonias (Begonia sutherlandii), Bianchi recalled. “It was one of those rare moments where you feel incredibly, incredibly lucky to be there with a friend, witnessing something absolutely special,” he said. “You’re there…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "Carved in sandstone",
+        "link": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0800%22",
+        "pubDate": "2026-12-28",
+        "image": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)"
+      },
       {
         "title": "Where icebergs are born",
         "link": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261227_0800%22",
@@ -421,19 +357,20 @@
         "pubDate": "2026-12-21",
         "image": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
-      },
-      {
-        "title": "Warming up the polar night",
-        "link": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
-        "pubDate": "2026-12-20",
-        "image": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)"
       }
     ],
     "natgeo": [
       {
+        "title": "Hudson Bay wolf.",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/28",
+        "pubDate": "28 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18361.ThumbL.jpg",
+        "summary": "Hudson Bay wolf. (National Geographic/Bertie Gregory)",
+        "credit": "National Geographic/Bertie Gregory"
+      },
+      {
         "title": "A male lion sits in fig tree",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/27",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/28",
         "pubDate": "27 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18359.ThumbL.jpg",
         "summary": "A male lion sits in fig tree (National Geographic)",
@@ -441,19 +378,11 @@
       },
       {
         "title": "A young lion cub nestled in fork of tree",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/27",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/28",
         "pubDate": "26 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18357.ThumbL.jpg",
         "summary": "A young lion cub nestled in fork of tree (Alexander Braczkowski)",
         "credit": "Alexander Braczkowski"
-      },
-      {
-        "title": "The Tasmanian devil's body build could be compared to...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/27",
-        "pubDate": "25 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18355.ThumbL.jpg",
-        "summary": "The Tasmanian devil's body build could be compared to... (Photo Courtesy of Lucy Cooke)",
-        "credit": "Photo Courtesy of Lucy Cooke"
       }
     ]
   },
@@ -497,6 +426,13 @@
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
       {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Mon, 28 Dec 2026 03:37:58 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      },
+      {
         "title": "Indian courts have more than 50 million pending cases - can AI help?",
         "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
         "pubDate": "Mon, 28 Dec 2026 00:20:31 GMT",
@@ -523,16 +459,16 @@
         "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
         "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-      },
-      {
-        "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-        "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 24 Dec 2026 12:52:12 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-        "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "Why does time seem to speed up as we age?",
+        "link": "https://www.livescience.com/health/neuroscience/why-does-time-seem-to-speed-up-as-we-age",
+        "pubDate": "Mon, 28 Dec 2026 10:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/PX3mxm7wBD72N5Cihbhdug-1920-80.jpg",
+        "summary": "Back in elementary school, a single year felt like a major chapter of your life, with the weeks of summer break seeming to stretch on for eternity. Now, as an adult, the weeks and months fly by, and important dates may sneak up on you."
+      },
       {
         "title": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
         "link": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
@@ -560,13 +496,6 @@
         "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/9hWdWvxhin2shPnKiki9Kk-1920-80.jpg",
         "summary": "What it means: The Wallace Line is an imaginary line that runs between the Indonesian islands of Bali and Lombok and then continues northward between Borneo and Sulawesi. Drawn by 19th-century naturalist Alfred Russel Wallace, the line splits the Asian-origin animals of the western islands from the Australian-origin animals of the eastern islands."
-      },
-      {
-        "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
-        "link": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
-        "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/qf5CJ7MgnDgWaJq9ouo6ng-1920-80.gif",
-        "summary": "Humanity's future on other worlds may run through hidden networks of ancient holes, hollowed out by long-dormant volcanoes."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
