@@ -1,16 +1,23 @@
 {
-  "updatedAt": "2026-12-29T06:28:22.632626+00:00",
+  "updatedAt": "2026-12-29T16:59:47.558883+00:00",
   "hero": {
     "apod": {
       "title": "The Rings and Moons of Uranus",
       "date": "2026-12-29",
-      "explanation": "“ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light . Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope . The moons around Uranus , our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion . These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe ’s observations of the motion of Solar System planets and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?",
+      "explanation": "“ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light . Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope . The moons around Uranus , our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion . These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe ’s observations of the motion of Solar System planets , and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?",
       "media_type": "image",
       "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
       "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Dramatic, Colorful Scene in Orion A",
+        "link": "https://www.nasa.gov/image-detail/chandra-orion-a/",
+        "pubDate": "Tue, 29 Dec 2026 15:25 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
+        "summary": "Orion A is a star-forming region that resembles icicles."
+      },
       {
         "title": "Webb Telescope Brings Hidden Stars to Light",
         "link": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
@@ -73,13 +80,6 @@
         "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
         "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
-      },
-      {
-        "title": "Close Black Hole Pair Confirmed by Chandra",
-        "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-        "pubDate": "Fri, 11 Dec 2026 15:18 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
-        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday."
       }
     ],
     "earth": [
@@ -156,6 +156,13 @@
     ],
     "astronomy": [
       {
+        "title": "Pinwheel of the south",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/pinwheel-of-the-south/",
+        "pubDate": "2026-12-29",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/David-Cowland-Sculptor-Pinwheel-Galaxy-NGC-300.jpg",
+        "summary": "The Sculptor Pinwheel Galaxy (NGC 300) is a spiral about 6.5 million light-years away in the constellation Sculptor , just beyond our Local Group of galaxies. Pink clouds of glowing hydrogen mark the stellar nurseries strung along its loose spiral arms."
+      },
+      {
         "title": "A hollowed-out Soul",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/a-hollowed-out-soul/",
         "pubDate": "2026-12-28",
@@ -217,18 +224,39 @@
         "pubDate": "2026-12-08",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Charles-Pevsner-SNR-G206.92.3-2.png",
         "summary": "Supernova remnant SNR G206.9+2.3 lies about 7,000 light-years away in Monoceros. Its blue arcs mark where the explosion’s blast wave is plowing into surrounding gas, while patches of red hydrogen gas glow nearer its lower edge. THe object spans roughly 50′, meaning it spans a larger region on the sky than the Full Moon."
-      },
-      {
-        "title": "Eye of the croc",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/eye-of-the-croc/",
-        "pubDate": "2026-12-03",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Patrick-Cosgrove-Crocs-Eye-Galaxy-M94.jpg",
-        "summary": "Messier 94 is sometimes called the Croc’s Eye Galaxy or the Cat’s Eye Galaxy. It’s a spiral galaxy about 16 million light-years away in Canes Venatici with a bright inner ring that blazes with star formation. The faint outer ring is likely two tightly wound spiral arms that only look like one circle from our vantage point."
       }
     ]
   },
   "wildlife": {
     "guardian": [
+      {
+        "title": "A ‘plop’ and tiny footprints: water vole scheme brings Ratty back to the Wey",
+        "link": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
+        "pubDate": "Tue, 29 Dec 2026 15:00:00 GMT",
+        "image": "https://i.guim.co.uk/img/media/5e70f2f8858c3c245f76762660f93169c094b8a0/1092_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=876269134ade33ea6cd2a4af9830affe",
+        "summary": "Shy rodent depicted in The Wind in the Willows has returned to Hampshire and Surrey riverbanks – helped by water firm fines The tiny, star-shaped footprints in the riverbank form a little line. It is faint, but evidence enough that a famously shy semi-aquatic rodent is living once more in the banks and waters of the River Wey in Hampshire. For more than two decades, the water vole was effectively extinct in this area – their numbers driven down to nothing by predatory American mink, whose population soared after they were released in large numbers from mink farms. Continue reading..."
+      },
+      {
+        "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
+        "link": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+        "pubDate": "Tue, 29 Dec 2026 13:00:52 GMT",
+        "image": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=700&quality=85&auto=format&fit=max&s=fc1a4a9a6bbb69dc0ac7b91fb0084b12",
+        "summary": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife instead At any point in the last 13 years, if you had asked me what I thought I would be doing in the next instalment of Grand Theft Auto, I would have said robbing banks, stealing cars, planning heists and many other gargantuan criminal acts. But I’ve now clocked about 70 hours in the game, and what have I done? Very few crimes. Instead I have installed new plasterboard in Jason’s house, painted the walls a ghastly shade of green, kayaked to observe shoals of dolphins in the Floridian ocean, lifted weights and drunk copious protein shakes. (In my real life, Strava has sat abandoned for weeks.) I’ve also spent significant time with my virtual binoculars out, trying to spot birds. Continue reading..."
+      },
+      {
+        "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
+        "link": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+        "pubDate": "Tue, 29 Dec 2026 12:41:20 GMT",
+        "image": "https://i.guim.co.uk/img/media/67261c29bf7c4d3827fa8d34b683eb23cf271ca9/541_0_3501_2801/master/3501.jpg?width=700&quality=85&auto=format&fit=max&s=f4814dae817ca1bd9d72bc98b1334a29",
+        "summary": "Owls have caused some US birders to behave unethically in pursuit of the perfect picture to post online, advocates say For the first time in modern history, a family of barn owls took up residence in Manhattan in October, exciting avid birdwatchers, known as birders, and non-birders alike. The nest, located in a water tower on the Upper West Side , drew crowds – often holding up cameras or phones to capture it. Social media pages dedicated to birdwatching in New York City, including the New York Birders Facebook group and Manhattan Bird Alert on X , were flooded with photos of the barn owls. Continue reading..."
+      },
+      {
+        "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+        "link": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+        "pubDate": "Tue, 29 Dec 2026 11:00:51 GMT",
+        "image": "https://i.guim.co.uk/img/media/c28bc263d5e2a4396f34e767a3a781da88a349c9/1199_0_6738_5390/master/6738.jpg?width=700&quality=85&auto=format&fit=max&s=d21849d429a785093b9e912869659773",
+        "summary": "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together A “super-group” of humpback whales, sperm whales helping a mother give birth and beluga whales that click, whistle and squeal. New technology – drones and hydrophones, electronic tagging and the advent of AI – are enabling us to observe, track and even interact with cetaceans, allowing us to enter the extraordinary world of the whale as never before. The lives of these sentient mammals – with a culture that may be millions of years old – have been laid bare by 21st-century science. In the Southern Ocean, super-pods of fin and humpback whales up to 700-strong were spotted in late 2025, suggesting a potential revival of numbers – encouraged by a krill no-take zone – prompting Dr Conor Ryan, a scientist working in the Antarctic, to express cautious optimism. Continue reading..."
+      },
       {
         "title": "It’s been a warm December, and the garden is changed | Nigel Brown",
         "link": "https://www.theguardian.com/environment/2026/dec/29/country-diary-its-been-a-warm-december-and-the-garden-is-changed",
@@ -270,37 +298,65 @@
         "pubDate": "Sun, 27 Dec 2026 10:00:48 GMT",
         "image": "https://i.guim.co.uk/img/media/06cb55a28910b7be789d303e361437205f585b59/820_164_4092_3275/master/4092.jpg?width=700&quality=85&auto=format&fit=max&s=3eb78510c9ffc8d6e607cbdbe7605c0f",
         "summary": "Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birds It is a romantic symbol of true love – and a bird immortalised in Christmas song – but what the endangered turtle dove needs to thrive has long puzzled conservationists. Now citizen scientists in the south-east of England are casting new light on the elusive dove, discovering surprising facts about its secretive lifestyle. Volunteers for Marden Wildlife group in the village of Marden in the Low Weald of Kent have tracked turtle doves with satellite tags, leg rings and passive acoustic monitoring . Continue reading..."
-      },
-      {
-        "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
-        "link": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
-        "pubDate": "Sat, 26 Dec 2026 10:00:20 GMT",
-        "image": "https://i.guim.co.uk/img/media/3c3c21b0a1a74d651da61abaef3fec098d521d67/0_1667_3811_3049/master/3811.jpg?width=700&quality=85&auto=format&fit=max&s=24d26d9b0694eda004026eac291ee0b7",
-        "summary": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourism At dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa River, expecting the familiar safari ritual of dusty four-wheel-drive vehicles, dense sal forests and the thrill of spotting a tiger. What many do not expect is to find they are being driven by a 24-year-old woman, Sangeetha Solanki. Safari work in India’s many national parks has traditionally been considered a man’s job. But a growing number of women like Solanki are challenging these stereotypes and making their way as guides, drivers and naturalists. Continue reading..."
-      },
-      {
-        "title": "Year in wildlife – in pictures",
-        "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
-        "pubDate": "Sat, 26 Dec 2026 08:00:16 GMT",
-        "image": "https://i.guim.co.uk/img/media/7be6ba46c5a3d0a7fbb1c7381fd78256c1168460/893_328_3502_2801/master/3502.jpg?width=700&quality=85&auto=format&fit=max&s=984111bb16f7ca454b07045f43930a36",
-        "summary": "We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world Continue reading..."
-      },
-      {
-        "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
-        "link": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
-        "pubDate": "Sat, 26 Dec 2026 06:00:14 GMT",
-        "image": "https://i.guim.co.uk/img/media/8c85fa79ad2ffe763d0e2e23516c6e02c71da676/287_187_1367_1093/master/1367.jpg?width=700&quality=85&auto=format&fit=max&s=8a6001269fc8d4aa6bfe06f6dffdff4f",
-        "summary": "The endemic Mesola deer was reduced to just 300 individuals. But a project to establish a wild population in Calabria is showing signs of success From above, the Mesola forest looks like a green island in a human-made sea of fields, canals and roads. Squeezed between the Adriatic and the geometric lines of farmland, this fenced patch of woodland, just over 10 sq km, is all that remains of the vast forest that once covered the Po Plain. The woodlands of the Alps, the Apennines and the lowlands once formed a continuous ecosystem ideally suited to deer. But by the end of the 16th century the lowland forests had been fragmented by large-scale clearing, and deer survived in scattered groups in the coastal woodlands of the Po delta. The largest of these woods, the Bosco della Prepositura Pomposiana, which survives today as Mesola forest, became the last refuge of a population that was disappearing elsewhere. Mesola forest is a fenced-off, coastal lowland forest spanning 1,058 hectares, and the last remnant of the vast woodlands that once stretched along the Adriatic coast of northeastern Italy. Photograph by Francesco Martinelli Continue reading..."
-      },
-      {
-        "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-        "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-        "pubDate": "Fri, 25 Dec 2026 14:00:56 GMT",
-        "image": "https://i.guim.co.uk/img/media/fe5d6ddc24e1db48fb4fdcc677b6fed82bbcd27b/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=50043e254e370f2fea4f3734cedda870",
-        "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world. Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people. But its radical ordinance will make it the first place on the continent to recognise bees as sentient beings. Protection and restoration of natural habitats and nesting sites. Creation of flowering ecological corridors connecting urban, agricultural and natural areas. Ecological management of municipal green spaces, favouring native plants and extended flowering periods. Promotion of biological and environmentally sustainable agricultural practices. Installation of bee hotels specifically designed for wild bees. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
+        "link": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
+        "pubDate": "29 Dec 2026 16:44:17 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27215235/Daniella-Fernandez-Realin-2656-768x512.jpg",
+        "summary": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, catching local freshwater species like sábalo, dorado, and boga. Her family is one of 105 that have lived for decades in La Florida, also known as the Fishermen’s Neighborhood, along the northern riverfront of the city of Rosario in east-central Argentina. Córdoba’s home is just a few steps from the Paraná River, where fewer and fewer canoes can be seen. Those that remain are barely visible against the imposing scale of the cargo ships waiting beyond the Rosario-Victoria Bridge for their turn to enter the ports along the industrial corridor. “There’s no sábalo left,” Córdoba says. “The amount of fish we’re catching has dropped dramatically.” She recalls how, four or five years ago, they would cast their nets and pull out 40 to 50 sábalo (Prochilodus lineatus) at once. Today, if they’re lucky, they catch five. Estela’s home is just a few steps from the Paraná River, where fewer and fewer canoes can be seen. Image by Ella Fernández Her brother has gone fishing upriver, to Puerto General San Martín, about 25 kilometers (16 miles) away by river. On other days, he heads across the river to the interior lagoons of the Paraná Delta, in neighboring Entre Ríos province, and returns two or three days later. Not every fisher in the community can afford to do this. Fuel is becoming increasingly expensive, making these trips…This article was originally published on Mongabay"
+      },
+      {
+        "title": "US firm’s copper ambitions put Zambian farmers in the path of a major new mine",
+        "link": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/",
+        "pubDate": "29 Dec 2026 15:15:12 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29120225/IMG_0957-768x512.jpeg",
+        "summary": "MINGOMBA, Zambia — Kasumbalesa, a town on Zambia’s border with the Democratic Republic of Congo, is one of Africa’s busiest and most economically strategic crossing points. A few hundred meters from the town’s bustling market, William Lloyd has built a life growing crops on fertile farmland spanning 8 hectares (20 acres) and naturally irrigated by a stream. Here, he grows a range of crops including sweet potatoes, yellow maize, cassava, and bananas. The bounty of this land extends beyond its fertile topsoil. Beneath it lies what is considered one of the continent’s most significant copper deposits, whose development has pitted farmers like Lloyd against U.S.-based mining company KoBold Metals. “These are the bananas I am going to lose to KoBold,” he says when Mongabay visits his farm and fishponds where he raises mpende, a local breed of tilapia. Lloyd says he doesn’t know how much longer he’ll remain here. He and 40 other farmers in the Momba farm block have been approached by a subsidiary of KoBold Metals to sell their land. Their farms sit above the Mingomba copper and cobalt deposit. Copper is considered a key ingredient of the energy transition as it’s essential to electricity infrastructure and applications including powering grids and electric vehicles. The Mingomba mine’s copper is expected to cater to Western markets, especially the U.S. ‘If we don’t sell now, they will take it anyway’ A sign on the Kasumbalesa main road between Zambia and the DRC, pointing the way to William Lloyd’s farm. Image…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+        "link": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+        "pubDate": "29 Dec 2026 14:27:34 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29003324/98_EUDR_04_beige-768x512.jpg",
+        "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson, then British prime minister. He was enthusiastic as he celebrated the event and pledged billions in funding for the Glasgow Leaders’ Declaration on Forests and Land Use — a historic moment for forest conservation. The public commitment, billed as a turning point, was signed by more than 140 countries, including heavyweights such as China and the United States. But five years on, the numbers tell a more sobering story. Former British Prime Minister Boris Johnson gives a press conference at the COP26 U.N. Climate Summit, in Glasgow, Scotland, Nov. 10, 2021. (AP Photo/Alberto Pezzali) Despite a 15% drop in global deforestation in 2025, the world remains 70% off track to halt deforestation by 2030, according to the Forest Declaration Assessment, an annual analysis by two dozen civil society and research groups. Had the world been on track since 2021, 10.7 million hectares (26.4 million acres) of forest would still be standing — an area larger than Portugal. There is activity. Around the world, supply chain rules are being drafted, due-diligence laws debated, traceability systems multiplied and producer countries are passing their own measures or considering new regulations. Most efforts are young, untested or lack the detailed rules to make them enforceable. Now, meeting the Glasgow deadline looks unlikely. Still, developments in the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
+        "link": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
+        "pubDate": "29 Dec 2026 13:08:51 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28123848/fishing-cat-singapore-zoo-768x512.jpg",
+        "summary": "There may be just a few dozen fishing cats left in Cambodia, according to a study recently published in the journal Oryx. Researchers carried out camera trap surveys out across three sites in Cambodia between 2021 to 2023. Combining their results with data collected during earlier surveys, they estimated a countrywide population of 34 to 67 fishing cats (Prionailurus viverrinus). “The fishing cat should be considered Critically Endangered in Cambodia,” Vanessa Herranz Muñoz, lead author of the study and director of the Fishing Cat Ecological Enterprise (FCEE), told Mongabay in an email. “Unless effective conservation measures are put in place, it could become extinct in the country just like the tiger and (possibly) the leopard before it.” This “worryingly low” number of cats was not unexpected, said Herranz Muñoz, since there are few records of fishing cats in Cambodia. The first confirmed camera trap record dates to 2003 in the country’s Kulen Promtep Wildlife Sanctuary in the north, according to the study. There is still uncertainty about the number of cats, the researchers noted. They reached their estimate by extrapolating from the three sites sampled. Data are still lacking across much of the cat’s potential habitat in Cambodia. “There is hope to find more subpopulations in the priority areas highlighted by the study,”Herranz Muñoz said . Despite these low numbers, modeling suggested that up to 20% of Cambodia could provide habitat for fishing cats, with 4.8% of the country offering “highly suitable habitat”. The researchers also identified 19 protected areas…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
+        "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+        "pubDate": "29 Dec 2026 12:06:25 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29082444/Sao-Cristovao-beach-1-768x512.jpg",
+        "summary": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Brazil’s Rio Grande do Norte state. That encirclement could become complete if offshore wind farms move forward: Three large projects are awaiting environmental licensing to install around 400 turbines out at sea, each encircled by a safety zone that would restrict nearby boat traffic. Some residents are casting a wary eye on the projects, out of concern for the potential effect on the artisanal fisheries that support the struggling local economy. Brazil has invested heavily in the onshore wind industry in recent decades, making it the country’s primary renewable energy option after hydropower, with a total capacity of 35.6 gigawatts, according to data from the National Electric Energy Agency (ANEEL). More than 90% of these wind farms are spinning in the Northeast region where Rio Grande do Norte is located, from the interior semiarid cactus-friendly Caatinga biome to coastal beaches. Now, Brazil aims to expand this industry into the sea. Updated on Dec. 14, records from the federal environmental agency, IBAMA, show 57 proposed offshore wind projects totaling 8,643 turbines with a combined capacity of 129.8 GW — though 31 of the projects overlap. These proposed projects stretch from Maranhão state, in equatorial waters, down to Rio Grande do Sul, near the border with Uruguay. They include zones within 22.2 kilometers (13.8 miles) of the mainland shore — the minimum distance required for wind generation under a…This article was originally published on Mongabay"
+      },
+      {
+        "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+        "link": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+        "pubDate": "29 Dec 2026 10:58:53 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24014516/IMG_6857-768x512.jpg",
+        "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years, washing into homes, swallowing up roads, and leaving cattle trying to stay afloat on the tops of fenceposts. The waters usually recede in the dry season between May and September. But that brings its own set of challenges. Rivers and ponds disappear, and fires tear through natural habitat and pasture. The extremes are part of the natural cycle of the Pantanal, one of the world’s largest wetlands, covering more than 151,000 square kilometers (58,300 square miles), an area larger than England. For the estimated 700,000 people living here, most of them ranchers, responding to the intense seasonal swings has become a part of life, developed over centuries. In more recent years, many of them have struggled to predict how extreme the wet and dry seasons will be, or if they will fluctuate at all. Flooding has declined in the Pantanal since around 2020. The dry seasons have transitioned into the wet seasons with little variation. An aerial view of the Pantanal. Image courtesy of Arnaud Hiltzer While there’s some precedent for this — flooding also declined in the 1960s and early ’70s — researchers are worried that this time might be different. This time, the disappearing wet season could be a more permanent impact of…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+        "link": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+        "pubDate": "29 Dec 2026 09:12:42 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03053019/Foto-3-Rahmi-Carolina-768x512.jpeg",
+        "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on rope and canopy bridges that reconnect fragmented forest patches. In Indonesia, women’s groups planted citrus trees, whose scent elephants avoid, around farms bordering Sumatra’s Tesso Nilo National Park, while their peers in North Sulawesi helped plant 30,000 mangrove trees as shelter for fish and crabs. Meanwhile, an orangutan named Bulan, rescued from traffickers and returned to the forest, gave birth in Aceh, the 10th such birth among released apes at that site. Other rescue-and-release efforts also stood out: Lao villagers have returned 294 Siamese crocodiles to the wild since 2013 after raising them from eggs in village pens until they were large enough to survive predators; Thai veterinarians are treating leopard cat cubs scorched in burned sugarcane fields; and researchers in Bangladesh are using radio transmitters to track two rescued Chinese pangolins. Sobering reports ran alongside them, including an investigation by U.S.-based nonprofit Earth League International alleging that Chinese-run networks are openly selling tiger, rhino, and pangolin products in Cambodia; and a report on how the die-off of seagrass meadows off Thailand’s Koh Libong has affected dugongs that depend on the marine plant. Rounding out the list were a study finding that replanting degraded forest could create wildlife corridors, or strips of connected habitat, for Java’s…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Watch Mongabay’s top videos of 2026",
+        "link": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
+        "pubDate": "29 Dec 2026 08:30:31 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/15034603/Mongabay_Thumbnail_VuduBenin_Featured-768x512.jpg",
+        "summary": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tell stories of people and communities working together to protect nature. Our standout videos took viewers from Patagonia to the forests of Central Africa and the islands of Indonesia, highlighting the people, communities and projects making a difference for wildlife, ecosystems, and the climate. Here are five of our featured stories from the year: Beyond these featured stories, the team also embarked on a range of collaborations and special projects. A collaboration with The Rainforester explored how harvesting non-timber rainforest products sustainably can support livelihoods while helping keep the forests standing. Sound Guardians, a documentary produced in collaboration with Scientific American and Project Multatuli, examined how the construction of Indonesia’s new capital, Nusantara, is changing the soundscape of Borneo’s rainforest. Conservation Entangled, an explainer series on conservation issues hosted by reporter Izzy Sasada, received nominations at the Wildscreen and One World Media awards. The team also had reason to celebrate some major recognition. Stranger Creatures, in which host Romi Castagnino explores the world’s deepest forest to uncover nature’s strangest survivors, won Best Social Media Series at the prestigious Jackson Wild Media Awards. A documentary about a displaced coastal fishing community in Tabasco, Mexico, whose town was swallowed by rising sea levels, won a Covering Climate Now award. Meanwhile, Mongabay’s story about the women saving Mexico’s ancient floating farms garnered a WAN-IFRA Digital Media Americas Award. It’s been…This article was originally published on Mongabay"
+      },
       {
         "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
         "link": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
@@ -314,65 +370,16 @@
         "pubDate": "29 Dec 2026 05:12:19 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24172305/study_map_2026-768x512.png",
         "summary": "Human-caused climate change significantly intensified at least 19 major extreme weather events in 2026, according to a recent analysis. The report was released today by World Weather Attribution (WWA), a global network of researchers who analyze the influence of climate change in extreme weather events. The report noted that 2026 was defined by unprecedented global heat, ranking as among the four warmest years on record. November also marked the first month in recorded history when the average global temperature exceed above 2° Celsius (3.6° Fahrenheit) pre-industrial levels. “2026 has been another year of record-breaking weather and climate extremes, unfolding against a backdrop of continued fossil fuel emissions leading to rising global temperatures,” the authors said in the report. Throughout the year, 142 extreme weather events met the WWA’s criteria for rapid scientific analysis, such as events where more than 100 people died, more than a million people were affected, or a state of emergency was declared. These included 44 flood events, 41 storms, 32 heat waves, 16 wildfires, eight droughts, and one cold spell, according to WWA data. The researchers finally selected 24 events to study in detail based on availability of data, resources, team capacities, and diversity of events. In 19 of those events, the researchers found a definitive human-caused climate signal. “Climate change played a major role in most of the events we studied, making heat, droughts, tropical cyclones and heavy rainfall more likely and more intense, destroying lives and livelihoods of millions, and often uncounted because they…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Mongabay mercury contamination series wins top Brazilian journalism award",
-        "link": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/",
-        "pubDate": "29 Dec 2026 04:59:48 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29045613/Premio-ARI-2026-Coletiva-Dez26-1-768x512.jpg",
-        "summary": "A Mongabay investigation that mapped mercury contamination across three connected Amazonian river systems — the Madeira River in Brazil, Madre de Dios in Peru, and Beni in Bolivia — has won first place at a major journalism prize in Brazil. The 68th ARI/Banrisul Journalism Award ceremony, held Dec. 16, recognized the series “The threat of mercury in the Amazon,” which documented heavy metal contamination along nearly 2,800 kilometers (1,700 miles) of the three Amazon Basin rivers for the first time. The investigation revealed that 951 Amazonian communities across Brazil, Peru, and Bolivia are contaminated with mercury or live at risk of exposure. Led by Alexa Vélez Zuazo, managing editor of Mongabay Latam, the team compiled 39 scientific studies published over 27 years (1997-2024) into a database of 7,725 human hair samples and 5,939 fish tissue samples. The analysis, conducted with advisory support from the Center for Amazonian Scientific Innovation (CINCIA) at Wake Forest University in the U.S., found that 249 Indigenous and riverside communities in the Amazon have been exposed to mercury. In 88% of those communities, contamination exceeded safety limits set by the World Health Organization. Indigenous leaders said the contamination levels amount to a “silent genocide” against native peoples. Mongabay reporters also traveled to the hardest-hit communities across all three countries. The investigation found the highest levels in the database were in Brazil, where contamination was up to 75 times the WHO limit. Accumulation of the toxic heavy metal in fish species central to local diets, such as…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Bali community leaders renew opposition to planned offshore LNG terminal",
-        "link": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal/",
-        "pubDate": "29 Dec 2026 03:42:27 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24074009/Foto-Luh-De-Suriyani-768x512.jpg",
-        "summary": "Community leaders on the Indonesian island of Bali have renewed their opposition to a planned offshore liquefied natural gas terminal, saying the project threatens sacred sites and vital fishing grounds, reports contributor Luh De Suriyani for Mongabay Indonesia. In February 2026, Indonesia’s environment ministry announced it had approved a floating storage and regasification unit (FSRU) — essentially a massive tanker — about 3.5 kilometers (2.2 miles) off southern Bali, near the islet of Serangan. Officials say the facility is needed to stabilize power on Bali, which has about 4.5 million residents and received nearly 7 million foreign visitors in 2025. Bali’s grid electricity comes from a combination of coal- and gas-fired plants, including the Pesanggaran power plant next to a protected mangrove forest in Benoa Bay. Under the new plan, tankers will deliver LNG from outside Bali to the FSRU, where the liquid fuel will be turned back into gas and piped to the Pesanggaran plant. But customary village leaders say the proposed location of the FSRU just off Serangan’s shore places heavy industrial infrastructure dangerously close to cultural and economic lifelines. “We disagree with the 3.5-kilometer distance because the vessel is large, and very close to the village’s sacred point as well as our fishing routes,” said I Nyoman Gede Pariartha, a traditional leader in Serangan. The project has come under opposition previously, having to relocate to Serangan after pushback from residents at its initial planned site near Sidakarya village, which has a long tradition of grassroots environmental resistance.…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
-        "link": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
-        "pubDate": "29 Dec 2026 02:53:44 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27025544/FWS_Directer_Dan_Ashe_visits_Tanzania_18711181066-768x512.jpg",
-        "summary": "Neighboring countries Rwanda and Tanzania look very different from above: Smaller Rwanda is hilly, densely populated and peppered with small farms; Tanzania is larger and flatter, with thick woodlands and vast savannas. Despite these differences, these two countries share an aim: Both are trying to increase the number of trees within their borders in order to restore deforested land and fight the effects of climate change. In a recent paper, researchers turned to artificial intelligence to help these nations’ efforts by figuring out how many trees they already have. The study, published in the Journal of Remote Sensing in October, used machine learning on satellite images to count individual trees — a surprisingly difficult task, given that trees tend to interweave and blur together in a canopy. Trees and farms dot the landscape around the Nyabarongo River in Rwanda. Image by Emmanuel Kwizera via Wikimedia Commons (CC BY-SA 4.0). The authors write that many countries are trying to figure out how many trees they have and where they are located, in order to direct planting efforts to areas where trees would be most helpful. But, they say, satellite imagery-derived tree inventories have previously been more like educated guesses, using national tree inventories, patterns in the landscape, and factors such as rainfall to estimate the number of trees in an area. This can introduce biases, according to study coauthor Maurice Mugabowindekwe, particularly in landscapes that include multiple different ecosystems. “When trees stand close together, they compete for light, water, and nutrients,…This article was originally published on Mongabay"
-      },
-      {
-        "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
-        "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
-        "pubDate": "29 Dec 2026 01:41:18 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16-768x512.jpg",
-        "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging technologies. While efforts to safeguard species and ecosystems have been stymied by ever-dwindling overseas funding that saw national and NGO program budgets slashed, multiple locally led conservation efforts persevered, demonstrating there are many paths to drive positive change. As countries continue to navigate their commitments to the Global Biodiversity Framework’s 30×30 initiative — protecting 30% of Earth’s land and oceans by 2030 — amid surging interest in nature-based climate solutions, grassroots initiatives implemented at a local level have become powerful catalysts, even in the face of inconsistent government recognition and support in many parts of the region. Most of all, the collective local action highlights that conservation can be long-lasting and impactful when it’s deeply rooted in the local cultures of the communities who live and depend on natural ecosystems. Here’s a look at some of the stories from across Southeast Asia in 2026 that show the positive outcomes of community-led conservation: Nursery worker Feli Sundalo, who starts her day at around 4:00am to balance family responsibilities with her work at the nursery. Image by Keith Anthony Fabro for Mongabay. Community- and Indigenous-led forest monitoring Communities launched efforts in many parts of Southeast Asia to…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Mongabay’s 10 most-read stories of 2026",
-        "link": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/",
-        "pubDate": "29 Dec 2026 00:02:21 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/08/29161942/LionFish-768x512.png",
-        "summary": "Mongabay’s 10 most-read English-language stories in 2026 generated a combined 8.27 million sessions. Four were shorts, including an abridged version of another story on the list. Overall, Mongabay’s websites attracted more than 240 million visitors in 2026, more than double last year’s 111 million. We produced nearly 8,500 stories across eight languages. However, readership is at best a crude measure of Mongabay’s success. The most impactful stories are often not the most popular ones. Indeed, some of the most consequential stories we’ve published over the years have attracted relatively modest readership. As a nonprofit committed to having an impact, we’re often more concerned with who reads our stories than with how many people read them. Our readership figures do not include people reading our stories on social media or through publications that republish them. Data are through December 26, 2026. Lionfish captured off the coast of Porto Seguro in Bahia state, northeastern Brazil. Image courtesy of Lecomar/UFSB. Invasive lionfish reach Brazil’s largest coral reefs. Local fishers fight back by Shanna Hanbury — 1,554,818 sessions Mariana Martins, a Y. Eva Tan fellow, originally reported the story in Portuguese for Mongabay Brasil. Fishers off Porto Seguro in northeastern Brazil have caught hundreds of invasive lionfish to slow their spread along the coast, where the species has reached the Abrolhos reefs, home to at least 90 species of coral and 266 species of fish. The fishers receive 10 Brazilian reais (about $1.90) for each lionfish they bring in. Electric fences help farmers and…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Four stories of elephants in 2026 and their conservation challenges",
-        "link": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
-        "pubDate": "28 Dec 2026 16:10:56 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/13085309/669648566_1559252276203308_6009203004774138240_n-768x512.jpg",
-        "summary": "In 2026 Mongabay reported extensively on Earth’s largest land mammals across Africa and Asia, with a focus on their conservation challenges and conflicts with people. African elephant genomes reveal ancient mixing — and modern pressures A continent-wide genomic study of savanna and forest elephants in Africa has found that both species of African elephants once roamed widely, exchanging genes throughout their ranges. However, humans have decimated elephant populations for their ivory and fragmented habitats with farms and urban development. These disturbances have resulted in more inbreeding in both species near human settlements. Forest elephants (Loxodonta cyclotis) and savanna elephants (Loxodonta africana) were considered one species until 2021, when genetic studies confirmed they are two distinct evolutionary lineages that diverged 2 million to 5 million years ago. Studying the world’s largest gathering of forest elephants with sound and field observation Forest elephants are among the least visible large mammals in Africa. In closed-canopy rainforest, they move in small groups, often at night, communicating over long distances through low-frequency calls that travel beyond human hearing. However in the far southwest of the Central African Republic, where dense forest gives way to a broad clearing, forest elephants gather in numbers rarely seen elsewhere. The place is known as Dzanga Bai and offers scientists a rare opportunity to observe forest elephant behavior and social interactions. Researcher Ivonne Kienast uses sound recordings and field observations to better understand how the elusive animals communicate, interact and navigate their dense rainforest habitat. Tanzania’s first official wildlife corridor links savanna elephants…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Women farmers in India revive threatened Himalayan medicinal plants",
-        "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
-        "pubDate": "28 Dec 2026 13:51:10 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28042705/Distribution-of-Asparagus-racemosus-saplings-to-farmers-in-Rudraprayag-Uttarakhand.-Image-courtesy-of-HRDI-768x512.jpeg",
-        "summary": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza kurroa) grow in alpine meadows (bugyals) at elevations of 2,000 meters (about 6,600 feet) or higher. Unsustainable harvesting, driven by rising global market demand, has threatened these species with extinction. Global exports of medicinal and aromatic plants reached $4.2 billion in 2023. “In the past, people used to bring kutki and other herbs like sugandha bala [Valeriana jatamansi] from the bugyals,” said Guddi Devi, a local farmer. “Since everyone was going there, digging and harvesting, everything was becoming extinct in the alpine meadows … so you won’t easily find [these herbs] there anymore.” To conserve these herbs outside their wild habitats, women in the region have started growing them on farm plots. As men from the Himalayas increasingly migrate to cities for employment, women have stepped up as the cornerstone of conservation agriculture, said K.S. Kanwal, a scientist at the G.B. Pant National Institute of Himalayan Environment, a research institute in Uttarakhand. He added that beyond planting, women act as micro-observers who monitor crop health and immediately alert scientists to diseases or growing issues. Scientific bodies such as the Herbal Research and Development Institute (HRDI) and NGO partner Udyogini provide saplings to the women farmers to plant on high-elevation fields. Beyond farm plots, the organizations have also reintroduced threatened species…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
-        "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
-        "pubDate": "28 Dec 2026 13:30:36 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23005414/n.-pexels-anntarazevich-5991456-768x512.jpg",
-        "summary": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review of import records, company websites and corporate sustainability documents shows major brands including Old Navy, Zara, Primark, Hanes, Adidas, H&M and Lululemon maintain supply chains that indirectly source viscose from RGE subsidiaries. RGE and its subsidiaries are key players in a complex supply chain that produces viscose, a fiber made from plant matter, usually wood pulp. It’s commonly referred to as viscose rayon when in fabric form. First created more than 100 years ago, the silky, white fibers had a global, industry-wide annual production volume of around 6.7 million tons in 2024. Since it’s plant-based, viscose has been broadly marketed as a sustainable, durable alternative to synthetic materials like petroleum-derived polyester. According to a 2025 market report from sustainable textile nonprofit Textile Exchange, the market for man-made, plant based fibers like viscose has more than doubled since 1990 and viscose rayon accounts for around 80% of the business. However, the fiber has faced increased scrutiny from environmental groups over the past several years for its harsh chemical manufacturing process and links to deforestation. Traceability also remains a problem — 82% of viscose sourced by reporting brands in Textile Exchange’s report was from an unknown country of origin. RGE, headquartered in Singapore, is a major global supplier of viscose through…This article was originally published on Mongabay"
       }
     ],
     "bing": [
+      {
+        "title": "A taste of the Chocolate Hills",
+        "link": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0800%22",
+        "pubDate": "2026-12-29",
+        "image": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "summary": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)"
+      },
       {
         "title": "Carved in sandstone",
         "link": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0800%22",
@@ -421,19 +428,20 @@
         "pubDate": "2026-12-22",
         "image": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
         "summary": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)"
-      },
-      {
-        "title": "Golden light on the longest night",
-        "link": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
-        "pubDate": "2026-12-21",
-        "image": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-        "summary": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
       }
     ],
     "natgeo": [
       {
+        "title": "One of Jody Potts-Joseph's expedition campsites near...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/29",
+        "pubDate": "29 DECEMBER 2026",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18363.ThumbL.jpg",
+        "summary": "One of Jody Potts-Joseph's expedition campsites near... (Warm Springs Productions/Mason Gertz)",
+        "credit": "Warm Springs Productions/Mason Gertz"
+      },
+      {
         "title": "Hudson Bay wolf.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/28",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/29",
         "pubDate": "28 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18361.ThumbL.jpg",
         "summary": "Hudson Bay wolf. (National Geographic/Bertie Gregory)",
@@ -441,24 +449,23 @@
       },
       {
         "title": "A male lion sits in fig tree",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/28",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/29",
         "pubDate": "27 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18359.ThumbL.jpg",
         "summary": "A male lion sits in fig tree (National Geographic)",
         "credit": "National Geographic"
-      },
-      {
-        "title": "A young lion cub nestled in fork of tree",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/28",
-        "pubDate": "26 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18357.ThumbL.jpg",
-        "summary": "A young lion cub nestled in fork of tree (Alexander Braczkowski)",
-        "credit": "Alexander Braczkowski"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
+      {
+        "title": "Cushendun teenager joins project to save hometown coastline",
+        "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Tue, 29 Dec 2026 06:58:34 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
+        "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun."
+      },
       {
         "title": "'Fireball' meteor shower to end the year and start 2027",
         "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
@@ -486,13 +493,6 @@
         "pubDate": "Sun, 27 Dec 2026 06:38:24 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg",
         "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?"
-      },
-      {
-        "title": "US storm continues to disrupt holiday travel",
-        "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 26 Dec 2026 15:12:08 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-        "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -500,7 +500,7 @@
         "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
         "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
         "pubDate": "Tue, 29 Dec 2026 01:44:59 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
         "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing."
       },
       {
@@ -534,39 +534,39 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
-        "title": "Evolution keeps returning to a simple leaf shape — but it's not why you think",
-        "link": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think",
-        "pubDate": "Mon, 28 Dec 2026 18:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/NT2EnxvzTHUKmJcj258B3T-1920-80.jpg",
-        "summary": "Plant evolution over the last 150 million has favored simple leaf shapes — but it's not necessarily because of natural selection, new research finds."
+        "title": "10 of the biggest findings about the first Americans in 2026",
+        "link": "https://www.livescience.com/archaeology/americas/10-of-the-biggest-findings-about-the-first-americans-in-2026",
+        "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/rQ7YSuCrAVqentrZ28SZd9-1920-80.png",
+        "summary": "The first people to reach the Americas arrived there during the last ice age. They trekked across, and perhaps boated along, the Bering Land Bridge that connected Asia to the Americas. These early explorers were hunter-gatherers, and they left behind clues that tell us about what their lives were like thousands of years ago."
       },
       {
-        "title": "'It was an extremely inactive season': What happened to all the Atlantic hurricanes this year?",
-        "link": "https://www.livescience.com/planet-earth/weather/it-was-an-extremely-inactive-season-what-happened-to-all-the-atlantic-hurricanes-this-year",
-        "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/j6AmZTDzAvV9E93pVtLmXX-1920-80.jpg",
-        "summary": "If you were wondering why there haven't been a bunch of Atlantic hurricanes by now, you're not alone. Monday is the last day of the Atlantic tropical cyclone season, which began back in June, yet in all that time it spawned just one of them . The average is seven a year, two of which we'd expect to become major spinners — Category 3 or greater — like a Katrina or Helene. Scientists know of only two years, 1907 and 1914, that delivered goose eggs, and two others with just one cyclone, 1905 and 1925. (All of these happened before the age of satellite data — more on that later.)"
+        "title": "How China is engineering its way out of a water crisis",
+        "link": "https://www.livescience.com/planet-earth/how-china-is-engineering-its-way-out-of-a-water-crisis",
+        "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/uX5cbUiGUvvXBW9FfN2MED-1920-80.png",
+        "summary": "How do you solve serious problems with water? For China, the solution is to engineer your way out of it."
       },
       {
-        "title": "These are some of the world's best wildlife photos from 2026",
-        "link": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026",
-        "pubDate": "Mon, 28 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/5XkUpAJSXWTsAh4yV7RVGT-1920-80.png",
-        "summary": "From reproductive behaviors captured on camera for the first time to surreal images that look like they belong in our favorite films, this year's winners of the Wildlife Photographer of the Year competition (hosted by the Natural History Museum in London) tell Live Science the stories behind the shots."
+        "title": "What does 'deuterium' mean?",
+        "link": "https://www.livescience.com/chemistry/science-word-of-the-day-deuterium",
+        "pubDate": "Tue, 29 Dec 2026 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/ByAvAQhziwRQmcrKqsiqhj-1920-80.jpg",
+        "summary": "What it means: Deuterium is an isotope, or molecular variation, of hydrogen. Hydrogen consists of one positive particle (a proton) and one negative particle (an electron). So does deuterium, but it also contains a neutral particle: a neutron. The extra atomic mass added by this neutron is why deuterium is sometimes called \" heavy hydrogen .\""
       },
       {
-        "title": "What does 'Sagittarius A*' mean?",
-        "link": "https://www.livescience.com/space/science-word-of-the-day-sagittarius-a",
-        "pubDate": "Mon, 28 Dec 2026 14:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/z2abLmLSWkprCB6RBVwQVk-1920-80.jpg",
-        "summary": "What it means: Meet Sagittarius A*: the black hole at the center of the Milky Way. This supermassive black hole is about 26,000 light-years from Earth and 4.2 million times more massive than the sun . Nevertheless, it is stable, even sleepy, only rarely pulling in dust and gas."
+        "title": "Droughts are syncing up across the world — but why?",
+        "link": "https://www.livescience.com/planet-earth/climate-change/droughts-are-syncing-up-across-the-world-but-why",
+        "pubDate": "Tue, 29 Dec 2026 13:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/dYQxDJUs4hvQ9M7jnKe4uY-1920-80.jpg",
+        "summary": "Severe droughts have been syncing up globally much more often since 2000, according to new research."
       },
       {
-        "title": "The Arctic's 'Ice Silk Road' promises shorter global shipping routes — but at what cost to the planet?",
-        "link": "https://www.livescience.com/planet-earth/arctic/the-arctics-ice-silk-road-promises-shorter-global-shipping-routes-but-at-what-cost-to-the-planet",
-        "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/AJZ9uwWCzRj7c62bc6MUyA-1920-80.jpg",
-        "summary": "With the closure of the Strait of Hormuz nearly six months ago and Houthi attacks on commercial vessels in the Red Sea and the Gulf of Aden close to three years ago, shipping in the Middle East remains a challenge."
+        "title": "13 standout health stories in 2026, from curing diabetes to recording the brain in the 'twilight' between life and death",
+        "link": "https://www.livescience.com/health/13-standout-health-stories-in-2026-from-curing-diabetes-to-recording-the-brain-in-the-twilight-between-life-and-death",
+        "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/hsTW376FtFWeco8ub3s3vj-1920-80.jpg",
+        "summary": "Even as medicine advances and our knowledge of human health deepens, there are always mysteries left to be solved. This year, Live Science covered a variety of exciting, experimental treatments, including anti-aging therapies, a potential cure for diabetes and an innovative transplant procedure that could combat a variety of diseases. We also reported on a number of concerning trends, including upticks in antibiotic-resistant superbugs and the rate of colorectal cancer in young people."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -645,6 +645,27 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
+        "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
+        "link": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+        "pubDate": "Tue, 29 Dec 2026 16:45:12 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/hesWajDBiXSKqHibCo2m3xyIVm4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6f/f4/6ff4102e-59f1-4150-a211-208f5cb0dece/smithmag-publicdomain-2026.jpg",
+        "summary": "On January 1, copyrights will expire for films, books, songs and artworks from 1931, as well as sound recordings from 1926"
+      },
+      {
+        "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+        "link": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
+        "pubDate": "Tue, 29 Dec 2026 14:34:45 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/RM1uMJvDVHeHY9ex2eZa3VYv7HE=/420x240/filters:focal(3000x2000:3001x2001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/81/2c/812ca732-56bc-4935-ac17-4e53ab126cbf/owcn_oiled_american_loon_credit_owcn.jpg",
+        "summary": "Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog"
+      },
+      {
+        "title": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
+        "link": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
+        "pubDate": "Tue, 29 Dec 2026 12:45:00 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/WqlWVdEKMJ71aZ4vdnYunKjXzqU=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/b7/13b74e64-1c91-43c6-9745-09ffd88bf94d/ashtabula.png",
+        "summary": "In December 1876, a luxury train fell into Ohio's Ashtabula River after the bridge it was crossing collapsed. The accident killed around 90 people, including the president-elect's cousin and a popular hymn composer"
+      },
+      {
         "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
         "link": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
         "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
@@ -657,27 +678,6 @@
         "pubDate": "Mon, 28 Dec 2026 12:45:00 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/CoRfGkB4TwLUyNjEAPP9N61pX3I=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ee/2b/ee2bd2c2-47b9-4c93-b8f2-d1a3ffb510a5/2026-top-ten-3.png",
         "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and a profile of a teenage inventor"
-      },
-      {
-        "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With ‘South Park’",
-        "link": "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/",
-        "pubDate": "Mon, 28 Dec 2026 12:30:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/oA-fz9doColqwUSChe5EsD5bzG0=/420x240/filters:focal(4320x2880:4321x2881)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cf/0a/cf0ad589-fa58-407b-8030-5abfb74eed57/south_park_-_early_south_park_merch_1.jpg",
-        "summary": "The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo's other creative endeavors"
-      },
-      {
-        "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
-        "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
-        "pubDate": "Wed, 23 Dec 2026 21:24:19 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/bO7uAwd2zyn_Ic7irCyP-90yXXk=/420x240/filters:focal(693x442:694x443)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/46/5d46ab71-1ca1-4063-9f33-6512fd7cfeeb/.jpg",
-        "summary": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
-      },
-      {
-        "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
-        "link": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
-        "pubDate": "Wed, 23 Dec 2026 19:34:17 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/5Omyh34EeO2hlEmAx5HWEJRBLFo=/420x240/filters:focal(3008x2005:3009x2006)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/28/b42878d7-bd4f-40bb-a618-ece1598212b7/squishy.jpg",
-        "summary": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
