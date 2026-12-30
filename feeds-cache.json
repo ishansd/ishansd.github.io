@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:51:47.595838+00:00",
+  "updatedAt": "2026-12-30T23:24:36.507781+00:00",
   "hero": {
     "apod": {
       "title": "Geminids Above the Road to a New Year",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Snowy Chicago",
+        "link": "https://www.nasa.gov/image-detail/iss075e0327335/",
+        "pubDate": "Wed, 30 Dec 2026 16:36 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+        "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this photograph taken from the International Space Station as it orbited 259 miles above Earth."
+      },
       {
         "title": "Dramatic, Colorful Scene in Orion A",
         "link": "https://www.nasa.gov/image-detail/chandra-orion-a/",
@@ -73,13 +80,6 @@
         "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
         "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
-      },
-      {
-        "title": "Cyclones Spinning in Opposite Directions",
-        "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
-        "pubDate": "Mon, 14 Dec 2026 19:09 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-        "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
       }
     ],
     "earth": [
@@ -156,6 +156,13 @@
     ],
     "astronomy": [
       {
+        "title": "Budding stars",
+        "link": "https://www.astronomy.com/picture-of-the-day/photo/budding-stars/",
+        "pubDate": "2026-12-30",
+        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Patrick-Cosgrove-Flower-Bud-Nebula-NGC-7129.jpg",
+        "summary": "NGC 7129 , sometimes called the Flower Bud Nebula, is a stellar nursery about 3,000 light-years away in Cepheus. A cluster of newborn stars lights up the surrounding dust, which reflects their hot blue hues , while dark lanes of dust wind across the field. At lower left sits the open cluster NGC 7142, some 3 billion years old and more than twice as far away."
+      },
+      {
         "title": "Pinwheel of the south",
         "link": "https://www.astronomy.com/picture-of-the-day/photo/pinwheel-of-the-south/",
         "pubDate": "2026-12-29",
@@ -217,18 +224,25 @@
         "pubDate": "2026-12-10",
         "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Andrei-Pleskatsevich-Lobster-Claw-Nebula-Sh2-157.jpg",
         "summary": "Several famed deep-sky objects fill this wide-field vista straddling the border of Cassiopeia and Cepheus. The Bubble Nebula (NGC 7635), top center, is a shell of gas blown by a hot, massive star’s winds, roughly 9,000 light-years away. The Lobster Claw Nebula (Sharpless 2–157) sprawls at left, while the star cluster M52 (upper right) and compact nebula NGC 7538 (lower right of center) join the scene."
-      },
-      {
-        "title": "A blast site in Monoceros",
-        "link": "https://www.astronomy.com/picture-of-the-day/photo/a-blast-site-in-monoceros/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.astronomy.com/wp-content/uploads/2026/12/Charles-Pevsner-SNR-G206.92.3-2.png",
-        "summary": "Supernova remnant SNR G206.9+2.3 lies about 7,000 light-years away in Monoceros. Its blue arcs mark where the explosion’s blast wave is plowing into surrounding gas, while patches of red hydrogen gas glow nearer its lower edge. THe object spans roughly 50′, meaning it spans a larger region on the sky than the Full Moon."
       }
     ]
   },
   "wildlife": {
     "guardian": [
+      {
+        "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+        "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+        "pubDate": "Wed, 30 Dec 2026 17:59:14 GMT",
+        "image": "https://i.guim.co.uk/img/media/c9d12c4c52e6535104fd84a2aa1e0cb877605512/309_0_1349_1080/master/1349.jpg?width=700&quality=85&auto=format&fit=max&s=af1a7c1dcc944244d90d3f1fe9bce4b3",
+        "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot tub”. Temperatures in the St Johns River plunged to 60.3F (15.7C) on Monday, causing hordes of the marine mammals to move into the warmer environs of Blue Spring state park in Florida’s Volusia county, about 35 miles (56km) north of Orlando. Continue reading..."
+      },
+      {
+        "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
+        "link": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
+        "pubDate": "Wed, 30 Dec 2026 16:00:24 GMT",
+        "image": "https://i.guim.co.uk/img/media/0dfb53b776331add7d8c8110804cb684cf847c40/508_0_5081_4065/master/5081.jpg?width=700&quality=85&auto=format&fit=max&s=55208ceea68cbc01b6b31d5b277797ec",
+        "summary": "Award-winning display of art containing ‘bone china’ from deceased cetaceans with focus on impact of noise pollution White clay sculptures containing bone from a whale stranded on the west coast of Scotland form the focal point of an exhibition highlighting the impact of noise pollution on the world’s oceans. The work, from award winning artist and activist Mella Shaw, highlights the way that whales and other deep-diving marine creatures are affected by the growing underwater cacophony, caused in part by military sonar and corporations scouring the seabed for more oil and gas reserves. Continue reading..."
+      },
       {
         "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
         "link": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
@@ -284,23 +298,30 @@
         "pubDate": "Mon, 28 Dec 2026 13:00:22 GMT",
         "image": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=700&quality=85&auto=format&fit=max&s=a6dc5f02635f314e50e62b357b7fb30c",
         "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump administration has continued to roll back a range of environmental protections – including removing safeguards for national forests and opening wildlife habitats, logging and mining , repealing the government’s authority to limit climate-heating pollution – conservationists, lawmakers and researchers have also made significant progress in protecting ecosystems in 2026, on land and at sea. Continue reading..."
-      },
-      {
-        "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
-        "link": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
-        "pubDate": "Mon, 28 Dec 2026 13:00:21 GMT",
-        "image": "https://i.guim.co.uk/img/media/a7ae6a235069cf914df835070f4d8b2c56e0cd30/0_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=2215e12522cc9e1c6fac80a5f71aad6e",
-        "summary": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeed At Swayambhunath, an ancient Buddhist complex perched on a hill west of Kathmandu, mindfulness comes with a side order of monkeys. Hundreds of rhesus macaques, a species of old world monkey, peer out from behind stupas, feast on temple offerings of rice and swing from prayer flags. The primates are so notorious that Swayambhunath is often better known among tourists as Monkey Temple. The ubiquity of rhesus macaques ( Macaca mulatta ) extends far beyond Nepal. No other primate – besides us – boasts such a sweeping geography. The macaques can be found across a remarkable range of habitats in Asia, from tropical forests to ice-capped mountain ranges reaching heights of more than 4,000 metres (13,000ft), from semi-desert to humid swamps. They call some of the continent’s largest metropolises home , stealing through cities on power lines like tightrope walkers. Widely accepted as a fixture of the environment, people often fail to appreciate the monkeys’ unusual success in a world remade by humans. Continue reading..."
-      },
-      {
-        "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
-        "link": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
-        "pubDate": "Mon, 28 Dec 2026 06:00:13 GMT",
-        "image": "https://i.guim.co.uk/img/media/590687f6e9f4638123dc677a9a7f7b9f791ae5bf/164_0_1707_1366/master/1707.jpg?width=700&quality=85&auto=format&fit=max&s=582baa107fbeb06a79eb3f47ebcdef9d",
-        "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged droughts stressed precious woods and parkland. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+        "link": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+        "pubDate": "30 Dec 2026 21:56:33 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/14032725/p174_p175_MM7666_110121_0717_89344-768x512.jpg",
+        "summary": "The Mongabay Newscast hit a milestone this year by producing 50 interviews. Many episodes resonated with listeners, but downloads alone don’t tell the whole story of how an episode lands. Listener retention was particularly high on many episodes, some of which weren’t the most popular by download numbers. So, with that in mind, this year I’ve decided to highlight some of those conversations that held your attention longer. In no particular order, here are my picks for the episodes I think you should listen to from 2026. Oil has harmed the nature and people of the Niger Delta; human rights may save it Without a doubt, Noo Saro-Wiwa’s account of the harms oil has brought to the people of the Niger Delta — and the women on the frontline of restoration — is one of the most listened-to episodes that may have flown under the radar in terms of downloads. This is my most recommended episode to listen to — and if you’re looking for a book to read, Saro-Wiwa’s The Burning Ground is my most recommended book from this year too. How the ‘wrong story’ ends up harming nature, and how we can change it Tyson Yunkaporta’s explanation of his latest book, Right Story, Wrong Story, and how storytelling and narratives shape nature is one of our most popular episodes of the year and the one that held your attention the longest. If you are looking for an episode that changes your viewpoint on nature and humanity’s relationship with…This article was originally published on Mongabay"
+      },
+      {
+        "title": "What birds teach us about Colombia’s dry forest recovery after fire",
+        "link": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+        "pubDate": "30 Dec 2026 20:46:45 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30202049/01_colibries-polinizadores-bosque-Colombia-768x512.jpg",
+        "summary": "In the tropical dry forest of Honda, department of Tolima, central Colombia, bird songs echo along the trail. If they are not around, vegetation remains silent. Thick-trunked trees shelter mammals such as margays and deer in some areas; in others, fires have left behind hollow, charred trunks and few signs of wildlife. Between Aug. 19 and 28, 2019, one of those blazes spread through the Colombian dry forest, consuming nearly 1,200 hectares (2,965 acres) in one of the ecosystem’s few remaining bastions. Barely 10% of this native forest still stands, fragmented into isolated patches pressured by cattle ranching, agribusiness and urbanization. Biologist Paula Sarmiento returned to the area six years after the fires. She wanted to investigate how bird populations were affected and what kind of footprint was left on the forest. During 2025, Sarmiento compared the burned forest with an area that has not experienced any fires in a decade. Setting up trails, observation points and passive acoustic monitors that collected nearly 2,160 hours of audio recordings, Sarmiento turned to the birds to examine the forest’s health. Her research recorded 171 species from 43 families and 20 orders across two different sites. That is equivalent to 57.57% of all bird species identified in Tolima and nearly 8.7% of Colombia’s entire avifauna. Acoustic recorders installed in trees captured 12,960 audio files, equivalent to nearly 2,160 hours of sound material. Image by Paula Sarmiento. “Normally, one just counts and listens, but we wanted to do something different, taking the habitat into…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+        "link": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+        "pubDate": "30 Dec 2026 17:56:23 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30172234/cacti-flower-2-James-Gaithers-photo-licensed-as-CC-BY-NC-ND-2.0.-768x512-1.jpg",
+        "summary": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant ecology professor at the University of Arizona. The deaths rarely come all at once. One plant dies one season and another the next, until people walking their dogs or hiking notice there used to be more of them. “It’s kind of a silent process that’s happening around us,” Enquist told Mongabay. A new study in Nature, led by Enquist and fellow researchers at the University of South Florida, suggests these losses may be an early warning. To find out how vulnerable cacti are to climate change, the team added projections of severe drought to models of where nearly 1,000 cactus species could live in the future. Once drought was included, most species lost significant areas of suitable habitat. More than a quarter of the cactus species analyzed could lose at least 80% of their suitable habitat by the end of this century, according to the study. A saguaro cactus in the desert of Arizona. Extreme heat is causing die-offs of these drought resistant plants. Image by Elanna via Flickr. (CC BY-NC-SA 4.0) That level of loss would more than double the number of cacti to qualify as critically endangered under the Red List criteria of the IUCN, the global nature conservation authority. “You know, cacti are just like every other…This article was originally published on Mongabay"
+      },
       {
         "title": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
         "link": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
@@ -309,7 +330,7 @@
         "summary": "JAKARTA — The killing this year of an endangered Malayan tapir in southern Sumatra highlighted the threats facing one of South-east Asia’s lesser-known mammals — and the fact that Indonesia still doesn’t have an active conservation action plan for this “forgotten” species. “The tapir is a protected and endangered animal, but it’s been forgotten,” said Supintri Yohar, forestry director at Indonesian conservation NGO Auriga Nusantara, in response to a case in July that left a tapir dead and sent two people to jail. There are four species of tapir in the world, with three in the Americas and only one, the Malayan tapir (Tapirus indicus), found in the forests of Southeast Asia. Tapirs play an important ecological role by dispersing seeds in their droppings, which help regenerate forests and river basins. The most recent assessment by the IUCN, the global wildlife conservation authority, estimated fewer than 2,500 Malayan tapirs remaining in the wild. The IUCN highlighted threats including habitat loss and poaching. However, that assessment, which classified the Malayan tapir as endangered, was conducted in 2014 and published in 2016. Meanwhile, Indonesia, home to a large share of the world’s remaining Malayan tapirs, has not published a renewed species conservation plan, known as an SRAK, for the species since the last one expired in 2022. This year, public awareness of this threatened animal grew after a tapir was killed in July in Mesuji, a district in Sumatra Island’s Lampung province. A short video circulating on social media showed a man…This article was originally published on Mongabay"
       },
       {
-        "title": "Polluted soils release arsenic into water at old mine site on northern Canada’s Indigenous lands",
+        "title": "Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north",
         "link": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/",
         "pubDate": "30 Dec 2026 07:00:18 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28161635/Giant-mine-6-768x512.jpg",
@@ -323,7 +344,7 @@
         "summary": "A combination of warmer ocean temperatures and a super El Niño made for a typhoon season characterized by some monster storms. Thirty-two typhoons wreaked havoc across Asia, causing more than $10 billion in damage and leaving more than 340 dead.This article was originally published on Mongabay"
       },
       {
-        "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+        "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
         "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
         "pubDate": "30 Dec 2026 06:10:50 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27005046/0_Behind-the-scenes_skates_credit-NEPDEP-partners-ROPOS_3-768x512.jpg",
@@ -349,27 +370,6 @@
         "pubDate": "30 Dec 2026 06:00:07 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/16171123/TI-Ituna-Itata-PA_20260903.jpg-1-e1798564367528-768x512.jpeg",
         "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to April 2025, Funai alerted the Ministry of Indigenous Peoples (MPI) of an organized push to reinvade the territory, located in the state of Pará. The agency warned that existing police resources were insufficient and that a withdraw of government protection would lead to reoccupation. The letters do not specify who was behind the invasion threats. Since 2011, a series of temporary land-use restriction orders prohibiting unauthorized individuals from entering the 142,000-hectare (351,000-acre) territory to protect an Indigenous people Funai found “compelling” evidence lives in voluntary isolation, the Igarapé Ipiaçava. Funai’s warnings became a reality nearly 16 months later. The National Public Security Force (FNSP) withdrew from Ituna/Itatá in July 2026 when its deployment expired and was not renewed. In mid-August, around 200 people invaded the territory, smashing through the security gates, tearing down warning signs and setting up camps inside. By early September, federal prosecutors reported that a total of more than 500 people had entered the area, opening illegal roads, deliberately setting fires and threatening federal agents. The MPI, Attorney General’s Office (AGU) and Ministry of Justice and Public Security told Mongabay in an email that one of the conditions for the reinstatement of the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
-        "link": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
-        "pubDate": "30 Dec 2026 05:32:17 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30043037/RS97611_maui_170129-768x512.jpg",
-        "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans had some level of protection. In April, the U.N. Environment Programme’s World Conservation Monitoring Centre announced that the world had crossed the 10% threshold for protected oceans. It was an important milestone but six years behind schedule. “We need to be honest about where we stand: with 2030 approaching, we are falling behind,” Sarah Bedolfe, senior marine scientist with Oceana, a U.S.-based ocean-focused NGO, wrote Mongabay in an email. “Success should be measured not just by how much ocean is protected, but by whether those protections are delivering real benefits for marine biodiversity and the communities that depend on a healthy ocean,” Bedolfe said. A March 2026 report found that just 3.3% of the ocean is fully or highly protected, meaning extractive industries including fishing and mining are entirely prohibited. Many marine protected areas (MPAs) run the risk of being “paper parks,” protected on paper but with little actual enforcement or lax prohibitions. In the U.K., for example, destructive bottom trawl fishing is allowed in some MPAs, and in February, U.S. President Donald Trump signed an proclamation to allow commercial fishing in a MPA off the northeastern U.S. Still, new MPAs are a step in the…This article was originally published on Mongabay"
-      },
-      {
-        "title": "An Australian lizard finds allies in Indigenous rangers",
-        "link": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
-        "pubDate": "30 Dec 2026 04:59:45 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
-        "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When predators approach, the father ventures out to fend them off. Listed as vulnerable under Australian law, the great desert skink (Liopholis kintorei) survives in roughly 20 known localities, nearly all on land managed by Indigenous rangers. Feral cats and foxes, and increasingly frequent wildfires, have reduced its range. Cats and foxes have an easier time catching the lizards after fires have burned away the ground cover. In 2023, rangers and Traditional Owners drew up Australia’s first Indigenous-led recovery plan for a threatened species. The recovery plan includes provisions for passing on cultural traditions, reports Mongabay’s Liz Kimbrough. This year, rangers counted 401 active skink burrows, down from 700 in 2025 — although fewer plots were surveyed and heavy rains may have washed away some evidence of the skinks’ presence. Rangers have discovered populations farther west than the species was recently known to occur. At Uluru-Kata Tjuta National Park, getting rid of just two feral cats more than halved the frequency with which cats visited skink burrows. This year, there was more of an emphasis on teaching children about the skinks. The Wiluna Martu Rangers even dug a burrow in a schoolyard, complete with real skink droppings. In Mutitjulu, children shared stories about…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Giving our journalism a life beyond publication",
-        "link": "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication/",
-        "pubDate": "30 Dec 2026 04:28:04 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/10150256/Proboscis-monkey_RhettAB-768x512.jpg",
-        "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. At Mongabay, we tend to talk about growth in terms of our team, the breadth of our coverage, our impact, and our output. 2026 set records on all four fronts. Our staff grew from 136 to 150, we will have published nearly 8,500 stories across eight languages by the year’s end, and we expect our websites to have attracted 240 million visitors, up from 111 million in 2025. We also made big strides on the product side. In March, we formally launched Mongabay in Swahili at an event in Nairobi to better serve our readers in East Africa. Swahili is our first Indigenous African language, expanding Mongabay Africa/Afrique beyond English and French. We also began assigning digital object identifiers (DOIs) to our articles through Crossref. Common in scientific publishing, DOIs work like permanent URLs that stay the same even if an article moves. That allows academics to cite our reporting the same way they would a journal paper. How readers will find our stories a few years from now is anybody’s guess. In October, we released new versions of our mobile apps, including our first for iOS and a revamp for Android. Readers can choose which subjects, regions, and formats they want to see in their feeds. They can also find stories on a map. In December, we launched a redesigned website with geolocated news, short videos, and audio. It’s now also easier…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,6 +460,20 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+        "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 30 Dec 2026 21:31:57 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
+        "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations."
+      },
+      {
+        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 30 Dec 2026 18:09:22 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+        "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds."
+      },
+      {
         "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
         "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Wed, 30 Dec 2026 12:01:59 GMT",
@@ -479,23 +493,23 @@
         "pubDate": "Wed, 30 Dec 2026 06:05:25 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
         "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
-      },
-      {
-        "title": "Flooding and power outages as storms hit US coasts",
-        "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 29 Dec 2026 18:15:14 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a8/live/428d2ac0-03ad-11f2-83aa-1be806eb3ef7.jpg",
-        "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel."
-      },
-      {
-        "title": "Cushendun teenager joins project to save hometown coastline",
-        "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 29 Dec 2026 06:58:34 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
-        "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 30 Dec 2026 18:02:06 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+        "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+      },
+      {
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Wed, 30 Dec 2026 15:32:19 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+        "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+      },
       {
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
         "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -516,23 +530,30 @@
         "pubDate": "Mon, 28 Dec 2026 03:37:58 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
         "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
-      },
-      {
-        "title": "Indian courts have more than 50 million pending cases - can AI help?",
-        "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 28 Dec 2026 00:20:31 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-        "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
-      },
-      {
-        "title": "German voice actors who fear being dubbed out of existence by AI",
-        "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Sat, 26 Dec 2026 00:15:05 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-        "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
       }
     ],
     "https://www.livescience.com/feeds/all": [
+      {
+        "title": "12 of our most mind-blowing neuroscience stories from 2026",
+        "link": "https://www.livescience.com/health/neuroscience/12-of-our-most-mind-blowing-neuroscience-stories-from-2026",
+        "pubDate": "Wed, 30 Dec 2026 21:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/HCq2mgx2wtp8RyCtLDBBCE-1920-80.jpg",
+        "summary": "The human brain is equal parts complicated and fascinating. The more scientists learn about the organ, the more questions seem to emerge."
+      },
+      {
+        "title": "Do cats meow more at men than women?",
+        "link": "https://www.livescience.com/animals/cats/do-cats-meow-more-at-men-than-women",
+        "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/thVJtG5bZBP8APxJ4URmb5-1920-80.png",
+        "summary": "Scientists in Turkey have found that cats vocalize more at men than at women when they walk through the door."
+      },
+      {
+        "title": "What does 'radioactivity' mean?",
+        "link": "https://www.livescience.com/physics-mathematics/particle-physics/science-word-of-the-day-radioactivity",
+        "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/bUuUDXrckn8zoKPLsKw3gk-1920-80.jpg",
+        "summary": "What it means: Radioactivity is the release of energy from the unstable nuclei of atoms. This process is called radioactive decay, and it is measured in terms of its half-life, or the amount of time it takes for one-half of the substance to decay. Carbon-14, a radioactive isotope of carbon that's used as a \"clock\" for dating organic material, has a half-life of about 5,700 years. It takes 10 half-lives — or more than 57,000 years — before no more carbon-14 can be detected, which means that carbon-14 dating is useful for items less than around 57,000 years old. Other elements can go back much deeper in time . For instance, uranium-lead dating can reveal the ages of rocks going back more than 4.5 billion years — the age of the Earth."
+      },
       {
         "title": "Smallpox is the only disease we’ve ever eradicated — but it could come back, and we're not prepared",
         "link": "https://www.livescience.com/health/viruses-infections-disease/smallpox-is-the-only-disease-weve-ever-eradicated-but-it-could-come-back-and-were-not-prepared",
@@ -546,27 +567,6 @@
         "pubDate": "Wed, 30 Dec 2026 12:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/a2Yb8LTAFXKL7JWB54G3NW-1920-80.png",
         "summary": "The Western Roman Empire fell more than 1,500 years ago, but we're still finding traces of its existence, from forts and mosaics to Roman DNA."
-      },
-      {
-        "title": "Eating undercooked bear meat caused a hunter's respiratory failure — Diagnostic dilemma",
-        "link": "https://www.livescience.com/health/eating-undercooked-bear-meat-caused-a-hunters-respiratory-failure-diagnostic-dilemma",
-        "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/S2Bes9GVkoNgmqxPFH97xV-1920-80.png",
-        "summary": "The symptoms: The man visited the hospital after having fever and muscle pain for five days. Additionally, he told doctors that one week prior to his hospital visit, he had experienced abdominal discomfort, vomiting and watery diarrhea that lasted for five days."
-      },
-      {
-        "title": "Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026",
-        "link": "https://www.livescience.com/animals/orcas-blowing-up-sunfish-and-chimp-civil-war-the-wildest-animal-videos-of-2026",
-        "pubDate": "Tue, 29 Dec 2026 18:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/wG4anCxDBiYp9qJZVYm84f-1920-80.jpg",
-        "summary": "From an orca headbutting a sunfish so hard that it exploded to a wily coyote swimming to Alcatraz, animals proved again this year that nature is full of surprises."
-      },
-      {
-        "title": "10 of the biggest findings about the first Americans in 2026",
-        "link": "https://www.livescience.com/archaeology/americas/10-of-the-biggest-findings-about-the-first-americans-in-2026",
-        "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/rQ7YSuCrAVqentrZ28SZd9-1920-80.png",
-        "summary": "The first people to reach the Americas arrived there during the last ice age. They trekked across, and perhaps boated along, the Bering Land Bridge that connected Asia to the Americas. These early explorers were hunter-gatherers, and they left behind clues that tell us about what their lives were like thousands of years ago."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -608,6 +608,13 @@
     ],
     "https://www.therobotreport.com/feed/": [
       {
+        "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+        "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+        "pubDate": "Wed, 30 Dec 2026 21:19:04 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotics-Palletization-featured-1024x665.jpg",
+        "summary": "Unloading floor-loaded containers is one of the most physically demanding and injury-prone tasks in logistics. | Source: Anyware Robotics Foundation models have given robots capabilities that seemed out of reach just a year ago. But turning those capabilities into reliable industrial labor remains one of physical AI’s biggest challenges."
+      },
+      {
         "title": "10 robotics funding deals worth more than $1B in 2026",
         "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
         "pubDate": "Tue, 29 Dec 2026 22:19:22 +0000",
@@ -634,50 +641,43 @@
         "pubDate": "Wed, 23 Dec 2026 20:26:49 +0000",
         "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/intuitive-ion-staff-in-room-featured-1024x683.jpg",
         "summary": "Dr. Ganesh Krishna, a pulmonologist at El Camino Health, performed the first robotic lung nodule biopsy using Ion in 2019. | Source: Intuitive Surgical When it comes to treating lung cancer, early diagnosis and precise treatment can improve patient outcomes. Dr. Ganesh Krishna, a pulmonologist at El Camino Health in Calif., has been working with Intuitive Surgical’s Ion robotic bronchoscopy system since its inception to help diagnose lung nodules and facilitate lung-sparing surgery."
-      },
-      {
-        "title": "Why scaling robotics in 2027 requires more than AI",
-        "link": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
-        "pubDate": "Tue, 22 Dec 2026 19:00:23 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/locusarray-1024x578.png",
-        "summary": "Locus Array is a mobile manipulation robot for production-scale fulfillment. | Source: Locus Robotics With more than 22,000 robots deployed across over 370 customer sites, Locus Robotics sees firsthand how the demands of commercial operations are changing and what it takes for robots to meet them. Looking ahead to 2027, Hamid Montazeri, the company’s senior vice president of software and artificial intelligence, shared his insights into how customer demands will evolve."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
-        "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
-        "link": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
-        "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/-aHsE_XJc-2IwsgHB3q5yKmk8V4=/420x240/filters:focal(523x374:524x375)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a8/b0/a8b07029-7e6d-46e6-afdc-f461e96a7d1a/pigfootedbandicoot.jpg",
-        "summary": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise"
+        "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+        "link": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+        "pubDate": "Wed, 30 Dec 2026 20:58:49 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/l-MojVapkXEQtGQ0d2t9GGIrkX8=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/74/ca/74cab6db-1db9-45c1-a69e-2083cf47f6ee/apollo_8_explosion_closeup.jpg",
+        "summary": "The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China. The timing coincides with a nuclear weapons test conducted by the Chinese government"
       },
       {
-        "title": "Six Scientific Discoveries From 2026 That Could Lead to New Inventions",
-        "link": "https://www.smithsonianmag.com/innovation/six-scientific-discoveries-from-2026-that-could-lead-to-new-inventions-180990103/",
-        "pubDate": "Wed, 30 Dec 2026 13:00:00 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/2ILEdWBvksMCCt60XYd78IQD5nY=/420x240/filters:focal(800x602:801x603)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/95/5f95ca30-3d9d-4893-b10f-4b47313cb3e7/dionaea_muscipula_pt_20240516_063394.jpg",
-        "summary": "When researchers learn about the natural world, they often find blueprints to innovations with the potential to make us healthier and our lives easier"
+        "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+        "link": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+        "pubDate": "Wed, 30 Dec 2026 19:45:10 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/i74uqZ1send54UEZ-zp81n5W2wo=/420x240/filters:focal(1500x1000:1501x1001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/68/13/68135905-e738-4d3d-aeb7-a26e8393a9f2/3gd5bgm.jpg",
+        "summary": "After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden"
       },
       {
-        "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
-        "link": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
-        "pubDate": "Tue, 29 Dec 2026 20:00:54 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/M7_LsUnnq2P99DfRi3KkRt_bmb4=/420x240/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg",
-        "summary": "The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism"
+        "title": "You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus",
+        "link": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+        "pubDate": "Wed, 30 Dec 2026 16:58:30 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/N5X8uGMKxlpoq4wJG5U-hTfXQrA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/16/2716d0b3-3bcc-4de8-aaab-806b8f4805fb/glowing-wood.jpg",
+        "summary": "When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what's known as \"foxfire.\" Researchers figured out a way to recreate the ghostly green glow"
       },
       {
-        "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
-        "link": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
-        "pubDate": "Tue, 29 Dec 2026 16:45:12 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/hesWajDBiXSKqHibCo2m3xyIVm4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6f/f4/6ff4102e-59f1-4150-a211-208f5cb0dece/smithmag-publicdomain-2026.jpg",
-        "summary": "On January 1, copyrights will expire for films, books, songs and artworks from 1931, as well as sound recordings from 1926"
+        "title": "Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027",
+        "link": "https://www.smithsonianmag.com/science-nature/marvel-at-the-wonder-of-our-solar-system-and-beyond-with-these-11-stunning-celestial-events-in-2027-180990124/",
+        "pubDate": "Wed, 30 Dec 2026 16:41:29 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/bsCx_ePJguzgJzJZGX64e3I1VQs=/420x240/filters:focal(1292x658:1293x659)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d8/91/d891d02e-96c8-44e8-89a7-99f5d26b2518/gettyimages-141276611.jpg",
+        "summary": "From a bright supermoon to the solar “eclipse of the century,” don’t miss these sky phenomena that promise to dazzle all throughout the year"
       },
       {
-        "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
-        "link": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
-        "pubDate": "Tue, 29 Dec 2026 16:38:44 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/F09QwoSSZliCQQ5vfdCi8e50o_c=/420x240/filters:focal(2736x1824:2737x1825)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/39/87/3987f781-4468-4ea9-8c83-2dd94888ca02/pexels-shootkin-41735695.jpg",
-        "summary": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry"
+        "title": "Two Nazi-Looted 14th-Century Masterpieces Were Almost Sold for $214 Each. Now, They Could Fetch Up to $600,000 Apiece",
+        "link": "https://www.smithsonianmag.com/smart-news/almost-auctioned-for-214-each-two-nazi-looted-14th-century-masterpieces-could-now-fetch-up-to-600000-apiece-180990126/",
+        "pubDate": "Wed, 30 Dec 2026 16:12:29 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/FgWDRP2DnJwBXCTcGBLHVG0y0-4=/420x240/filters:focal(2564x1709:2565x1710)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/53/20/532047c1-5613-481c-9adf-9c7db0a8d281/christies_vanni_panels_with_old_masters_specialist_oliver_rordorf_old_masters_feb_27.jpg",
+        "summary": "After a Christie's specialist recognized the misdated panels online, researchers traced them to Sienese master Andrea Vanni and a Jewish family's collection seized during World War II"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
