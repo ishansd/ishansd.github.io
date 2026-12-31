@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:04:39.106276+00:00",
+  "updatedAt": "2026-12-31T21:14:57.001006+00:00",
   "hero": {
     "apod": {
       "title": "A Year of Launches",
@@ -11,6 +11,13 @@
       "copyright": "NASA APOD"
     },
     "iotd": [
+      {
+        "title": "Artemis III SLS Short Stack Rolls Out",
+        "link": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+        "pubDate": "Thu, 31 Dec 2026 15:38 GMT",
+        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+        "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida."
+      },
       {
         "title": "Snowy Chicago",
         "link": "https://www.nasa.gov/image-detail/iss075e0327335/",
@@ -73,13 +80,6 @@
         "pubDate": "Wed, 16 Dec 2026 16:56 GMT",
         "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
         "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface."
-      },
-      {
-        "title": "Great Egret at NASA Kennedy",
-        "link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-        "pubDate": "Tue, 15 Dec 2026 16:33 GMT",
-        "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-        "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida."
       }
     ],
     "earth": [
@@ -237,18 +237,18 @@
         "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats, which were quietly released by a group of landowners near Bruton in Somerset from the end of 2025, produced kittens this summer and appear to be thriving in woods within the ancient hunting Forest of Selwood, with images captured on trailcams. Continue reading..."
       },
       {
+        "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+        "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+        "pubDate": "Thu, 31 Dec 2026 14:43:00 GMT",
+        "image": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=700&quality=85&auto=format&fit=max&s=6dee98e0a963ed55be1519ae204ed0d7",
+        "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding. Flamingos were hunted almost to extinction in Florida by the early part of the 20th century, mostly for their plumage, with their long pink feathers in great demand for women’s hats. Continue reading..."
+      },
+      {
         "title": "A moonshot, a remarkable cow and a real-life Spider-Man: the feel-good moments of 2026 – video",
         "link": "https://www.theguardian.com/science/video/2026/dec/31/a-moonshot-a-remarkable-cow-and-a-real-life-spider-man-the-feel-good-moments-from-2026-video",
         "pubDate": "Thu, 31 Dec 2026 11:07:32 GMT",
         "image": "https://i.guim.co.uk/img/media/0c236321798732ffc05a8ed94eef271856e2eb9a/544_2_1160_928/master/1160.jpg?width=700&quality=85&auto=format&fit=max&s=4c80351be301b706430816b0747ca3ab",
         "summary": "We marvelled at the once-in-a-lifetime eclipse, tuned in to see how big bears got this winter, and looked on as Robert Pattinson claimed the biggest cinematic role of the year. Here are some of the moments that brought us joy in 2026 Continue reading..."
-      },
-      {
-        "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-        "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-        "pubDate": "Thu, 31 Dec 2026 11:00:48 GMT",
-        "image": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=700&quality=85&auto=format&fit=max&s=6dee98e0a963ed55be1519ae204ed0d7",
-        "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding. Flamingos were hunted almost to extinction in Florida by the early part of the 20th century, mostly for their plumage, with their long pink feathers in great demand for women’s hats. Continue reading..."
       },
       {
         "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
@@ -301,6 +301,13 @@
       }
     ],
     "mongabay": [
+      {
+        "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+        "link": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+        "pubDate": "31 Dec 2026 15:54:23 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31154647/IMG_6559-2-768x512.jpg",
+        "summary": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, natural disasters, and a changing climate. Throughout 2026, reports rolled in of conflicts involving a wide range of wildlife: from monkeys and antelopes and boars, to leopards, tigers, and even snow leopards. The government recently formed a committee to assess the scale of the problem and suggest possible solutions. What it found, instead, were gaps related to funding and technology to implement its recommendations. Meanwhile, various research groups worked on testing new technology, including the use of artificial intelligence, to address human-wildlife conflict. Some of them showed promise for affected communities, while others reported limited success. These were some of the stories Mongabay published in 2026 on the use of technology in Nepal’s efforts to secure human-wildlife coexistence: AI builds on local knowledge to help prevent tiger attacks In October, Mongabay reported on a project that aimed to use local Indigenous knowledge about big cats such as leopards and tigers and their movements to train AI models that would eventually alert community members. The project was implemented by international researchers with local collaboration in Bardiya, one of the key tiger and leopard habitats in the country. Ramjan Chaudhary, a co-author of a study linked to the project, told Mongabay about how local community members could read the tell-tale signs in the forest when a tiger or a leopard was present. They picked up on changes in behavior in…This article was originally published on Mongabay"
+      },
       {
         "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
         "link": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
@@ -363,13 +370,6 @@
         "pubDate": "31 Dec 2026 04:29:16 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/13123725/Fig.-1_slightly_modified_and_higher_res-768x512.jpg",
         "summary": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the tropics, a recent study found. Yet most insect research, by far, focuses on the 20% inhabiting temperate regions, primarily the Global North. “Tropical regions harbor a vast array of life, and given ongoing global destruction and climate change, much of this biodiversity could be lost before it is even documented,” co-author of the study Andre Freitas, a professor at the University of Campinas in Brazil, told Mongabay by email. ‘You Belong with Me:’ Taylor Swift has a new genus of bug named after her Scientists at the University of California, Riverside recently described a new genus of plant bugs, they’ve named Swiftiephylus, in honor of the Grammy-winning U.S. singer Taylor Swift. Study author and “Swiftie” Sarah Schroeder said in a press release that she named the insects after Swift’s appearance. “Taylor Swift’s iconic look is her blonde hair and red lips. These insects are pale yellow with accents of red throughout,” Schroeder said. “In the paper I refer to them as blonde.” Unlike their namesake, the Swiftiephylus are silent bugs and have no known musical talent. Dragonflies help protect water and ancestral Indigenous languages in Colombia Researchers investigating Colombia’s remote region of Guainía have identified nearly 120 dragonfly and…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
-        "link": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
-        "pubDate": "31 Dec 2026 03:00:21 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29092721/202403251100290-dolphins-taiwan-768x512.jpg",
-        "summary": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at least 100 individuals lived in Taiwanese waters. According to the latest scientific estimates, only around 50 individuals remain. Classified as “critically endangered” on the International Union for Conservation of Nature (IUCN) Red List, the Taiwanese dolphin is on the brink of extinction. These marine mammals reproduce slowly. Females reach sexual maturity at around 10 years of age and generally give birth to a single calf every three to six years. The bonds between mothers and their calves can last for several years, limiting the ability of the small population to recover. The subspecies, endemic to Taiwan, inhabits the shallow coastal waters along the island’s western shoreline, mainly between Hsinchu and Tainan, in the Taiwan Strait. The population decline has been blamed on marine pollution, declining food resources, coastal habitat degradation, port development and accidental entanglement in fishing nets. “More than half of the dolphins observed have scars associated with fishing gear,” said Robin Winkler, founder of the Wild at Heart Legal Defense Association, Taiwan, a Taipei-based environmental law NGO. Taiwanese white dolphins swim near offshore wind farms in Miaoli county, Taiwan, on Aug. 24, 2023. Image courtesy of Taiwan’s Ocean Conservation Administration. Over the past decade, the development of offshore wind…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,17 +460,31 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+        "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 31 Dec 2026 19:11:20 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
+        "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
+      },
+      {
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 31 Dec 2026 18:59:27 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+        "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+      },
+      {
         "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 31 Dec 2026 13:29:33 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+        "pubDate": "Thu, 31 Dec 2026 17:53:40 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
         "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
       },
       {
         "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
         "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Thu, 31 Dec 2026 12:34:04 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2794/live/055fd330-0508-11f2-b462-6bbda1ac84cb.jpg",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
         "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
       },
       {
@@ -479,20 +493,6 @@
         "pubDate": "Thu, 31 Dec 2026 11:20:21 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3105/live/06aa3820-08ce-11f1-bed4-8368e91e11b3.jpg",
         "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday."
-      },
-      {
-        "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 31 Dec 2026 06:52:41 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg",
-        "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland."
-      },
-      {
-        "title": "California's Rose Parade postponed for first time ever over relentless storm",
-        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 31 Dec 2026 02:19:56 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-        "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -534,6 +534,27 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
+        "link": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+        "pubDate": "Thu, 31 Dec 2026 19:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/Ce8ynYKAvKXBT8LJfTttTe-1920-80.jpg",
+        "summary": "On September 5, 2012, at 8:42 a.m., the ground jolted beneath seismologist Marino Protti 's feet in his office in Heredia, Costa Rica. Instinctively, he began counting the seconds — one, two, three … — to measure the arrival of the seismic waves and estimate the distance to the rupture. He walked to the office across the hall and said to a colleague, \"Quepos,\" pointing toward the country's Central Pacific region."
+      },
+      {
+        "title": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
+        "link": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
+        "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/jaKPEBCYXefAHzbyLGnJNM-1920-80.png",
+        "summary": "Virtually everyone with multiple sclerosis (MS) carries Epstein-Barr virus, the germ behind \"mono,\" leading many scientists to believe the virus is a key cause of MS."
+      },
+      {
+        "title": "Is this how the Milky Way was born?",
+        "link": "https://www.livescience.com/space/is-this-how-the-milky-way-was-born",
+        "pubDate": "Thu, 31 Dec 2026 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/dUbdABEeZ9jdzS5AU8oNAA-1920-80.png",
+        "summary": "The Milky Way is just one galaxy — but it used to be thousands."
+      },
+      {
         "title": "What does 'exothermic' mean?",
         "link": "https://www.livescience.com/chemistry/science-word-of-the-day-exothermic",
         "pubDate": "Thu, 31 Dec 2026 14:00:00 +0000",
@@ -546,27 +567,6 @@
         "pubDate": "Thu, 31 Dec 2026 13:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/QbZdzMksv6SAJFdzMThJ45-1920-80.png",
         "summary": "This student story was published as part of the 2026 NASW Perlman Virtual Mentoring Program organized by the NASW Education Committee, providing science journalism experience for undergraduate and graduate students. This version has been edited by Live Science."
-      },
-      {
-        "title": "10 wild things we learned about our human ancestors in 2026, from a new face for Denisovans to the fact we're part 'ghost'",
-        "link": "https://www.livescience.com/archaeology/human-evolution/10-wild-things-we-learned-about-our-human-ancestors-in-2026-from-a-new-face-for-denisovans-to-the-fact-were-part-ghost",
-        "pubDate": "Thu, 31 Dec 2026 12:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/AsbPKwjLJpXCfmwxBoaEZi-1920-80.jpg",
-        "summary": "This year, anthropologists announced a range of discoveries about some of our earliest ancestors, reaching back over millions of years of human evolution. Like last year , many of the wildest things we learned in 2026 involved cutting-edge analysis of genetic material. From ghost lineages in China to a Neanderthal-human link in Morocco, and to the first people in the Americas, research this year brought an abundance of new information about our long-lost relatives."
-      },
-      {
-        "title": "12 of our most mind-blowing neuroscience stories from 2026",
-        "link": "https://www.livescience.com/health/neuroscience/12-of-our-most-mind-blowing-neuroscience-stories-from-2026",
-        "pubDate": "Wed, 30 Dec 2026 21:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/HCq2mgx2wtp8RyCtLDBBCE-1920-80.jpg",
-        "summary": "The human brain is equal parts complicated and fascinating. The more scientists learn about the organ, the more questions seem to emerge."
-      },
-      {
-        "title": "Do cats meow more at men than at women?",
-        "link": "https://www.livescience.com/animals/cats/do-cats-meow-more-at-men-than-women",
-        "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/thVJtG5bZBP8APxJ4URmb5-1920-80.png",
-        "summary": "Scientists in Turkey have found that cats vocalize more at men than at women when they walk through the door."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
@@ -645,6 +645,27 @@
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
       {
+        "title": "America's Wild Horses Embody the Spirit of the West. These Incredible Photographs Bring Their Beauty and Ways of Life to Light",
+        "link": "https://www.smithsonianmag.com/science-nature/americas-wild-horses-embody-the-spirit-of-the-west-these-incredible-photographs-bring-their-beauty-and-ways-of-life-to-light-180990131/",
+        "pubDate": "Thu, 31 Dec 2026 20:25:07 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/20FUakh2uGBOxhgBJnWAupExqYA=/420x240/filters:focal(746x377:747x378)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/6e/e56ea337-8b25-465d-abf1-13aeb0e15e2b/jamiebaldanza_trnp31.jpg",
+        "summary": "Most Americans likely won't get to directly observe a wild horse. The artists who take pictures of the equines reveal the splendor of these animals to the world and document the challenges they face"
+      },
+      {
+        "title": "Meet Max, the Fluffy White Puppy Who Recently Joined the Pope's Household",
+        "link": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/",
+        "pubDate": "Thu, 31 Dec 2026 16:08:15 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/FfSodkAVtkFUDELCvhyrl1F2YUU=/420x240/filters:focal(540x676:541x677)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f9/8a/f98ada90-331e-446e-adc2-d4ed79b4b36c/989854916_2400814550674880_3060825523852526180_n.png",
+        "summary": "The Vatican emphasized that the 6-month-old chow chow is not the Pope's personal pet and is being cared for by the entire papal team"
+      },
+      {
+        "title": "A 200-Year-Old Crucifix Painting Was Found Hidden Behind a Portrait of Spanish Conquistador Hernán Cortés",
+        "link": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+        "pubDate": "Thu, 31 Dec 2026 15:40:01 +0000",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/alRBF1ersYKi5RKeWtaWRTl-Its=/420x240/filters:focal(700x527:701x528)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/15/4c/154c524e-7cb2-4666-ae5c-62f7d21e80aa/untitled_design_35.png",
+        "summary": "Conservators made the discovery while preparing for the reopening of the Gilcrease Museum in Tulsa, Oklahoma"
+      },
+      {
         "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
         "link": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
         "pubDate": "Wed, 30 Dec 2026 20:58:49 +0000",
@@ -657,27 +678,6 @@
         "pubDate": "Wed, 30 Dec 2026 19:45:10 +0000",
         "image": "https://th-thumbnailer.cdn-si-edu.com/i74uqZ1send54UEZ-zp81n5W2wo=/420x240/filters:focal(1500x1000:1501x1001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/68/13/68135905-e738-4d3d-aeb7-a26e8393a9f2/3gd5bgm.jpg",
         "summary": "After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden"
-      },
-      {
-        "title": "You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus",
-        "link": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
-        "pubDate": "Wed, 30 Dec 2026 16:58:30 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/N5X8uGMKxlpoq4wJG5U-hTfXQrA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/16/2716d0b3-3bcc-4de8-aaab-806b8f4805fb/glowing-wood.jpg",
-        "summary": "When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what's known as \"foxfire.\" Researchers figured out a way to recreate the ghostly green glow"
-      },
-      {
-        "title": "Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027",
-        "link": "https://www.smithsonianmag.com/science-nature/marvel-at-the-wonder-of-our-solar-system-and-beyond-with-these-11-stunning-celestial-events-in-2027-180990124/",
-        "pubDate": "Wed, 30 Dec 2026 16:41:29 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/bsCx_ePJguzgJzJZGX64e3I1VQs=/420x240/filters:focal(1292x658:1293x659)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d8/91/d891d02e-96c8-44e8-89a7-99f5d26b2518/gettyimages-141276611.jpg",
-        "summary": "From a bright supermoon to the solar “eclipse of the century,” don’t miss these sky phenomena that promise to dazzle all throughout the year"
-      },
-      {
-        "title": "Two Nazi-Looted 14th-Century Masterpieces Were Almost Sold for $214 Each. Now, They Could Fetch Up to $600,000 Apiece",
-        "link": "https://www.smithsonianmag.com/smart-news/almost-auctioned-for-214-each-two-nazi-looted-14th-century-masterpieces-could-now-fetch-up-to-600000-apiece-180990126/",
-        "pubDate": "Wed, 30 Dec 2026 16:12:29 +0000",
-        "image": "https://th-thumbnailer.cdn-si-edu.com/FgWDRP2DnJwBXCTcGBLHVG0y0-4=/420x240/filters:focal(2564x1709:2565x1710)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/53/20/532047c1-5613-481c-9adf-9c7db0a8d281/christies_vanni_panels_with_old_masters_specialist_oliver_rordorf_old_masters_feb_27.jpg",
-        "summary": "After a Christie's specialist recognized the misdated panels online, researchers traced them to Sienese master Andrea Vanni and a Jewish family's collection seized during World War II"
       }
     ],
     "https://api.quantamagazine.org/feed/": [
