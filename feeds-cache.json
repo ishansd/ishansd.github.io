@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T23:24:36.507781+00:00",
+  "updatedAt": "2026-12-31T05:36:07.970755+00:00",
   "hero": {
     "apod": {
-      "title": "Geminids Above the Road to a New Year",
-      "date": "2026-12-30",
-      "explanation": "How does the Earth shower? Today’s composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids . For the Geminids, the parent body is asteroid 3200 Phaethon . Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the Carina Nebula and the Milky Way add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles from the Sun , cosmic rays from supernovas and black holes, and heaps of neutrinos from many sources . Look for more meteor showers in the New Year! The Quadrantids will peak around January 3rd with limited interference from moonlight.",
+      "title": "A Year of Launches",
+      "date": "2026-12-31",
+      "explanation": "Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today’s featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando , Florida , USA . There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that protected the equipment from the weather and automatically checked the launch schedule. The foreground view shows Lake Eola , looking toward the Space Coast launch pads, a little over 80 km away. Many of these launches carried communications satellites into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a happy New Year !",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -84,6 +84,13 @@
     ],
     "earth": [
       {
+        "title": "Counting Down to 2027: One",
+        "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+        "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
+        "summary": "Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Rugged terrain on New Zealand’s South Island gives rise to a distinctive lenticular cloud formation on September 7, 2024, captured by the OLI (Operational Land Imager) on Landsat 8 . NASA Earth Observatory/Lauren Dauphin Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat ."
+      },
+      {
         "title": "Counting Down to 2027: Two",
         "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
         "pubDate": "Wed, 30 Dec 2026 05:00:00 +0000",
@@ -145,13 +152,6 @@
         "pubDate": "Mon, 14 Dec 2026 05:01:00 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439&h=1730&fit=clip",
         "summary": "Science Earth Observatory Record Heat in California’s… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems."
-      },
-      {
-        "title": "Twin Cyclones, Opposite Spin",
-        "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-        "pubDate": "Fri, 11 Dec 2026 05:00:00 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&h=1600&fit=clip",
-        "summary": "Science Earth Observatory Twin Cyclones, Opposite Spin Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026. NASA Earth Observatory/Michala Garrison In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise."
       }
     ],
     "astronomy": [
@@ -302,6 +302,34 @@
     ],
     "mongabay": [
       {
+        "title": "The year in insects: New species described and emerging conservation challenges",
+        "link": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
+        "pubDate": "31 Dec 2026 04:29:16 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/13123725/Fig.-1_slightly_modified_and_higher_res-768x512.jpg",
+        "summary": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the tropics, a recent study found. Yet most insect research, by far, focuses on the 20% inhabiting temperate regions, primarily the Global North. “Tropical regions harbor a vast array of life, and given ongoing global destruction and climate change, much of this biodiversity could be lost before it is even documented,” co-author of the study Andre Freitas, a professor at the University of Campinas in Brazil, told Mongabay by email. ‘You Belong with Me:’ Taylor Swift has a new genus of bug named after her Scientists at the University of California, Riverside recently described a new genus of plant bugs, they’ve named Swiftiephylus, in honor of the Grammy-winning U.S. singer Taylor Swift. Study author and “Swiftie” Sarah Schroeder said in a press release that she named the insects after Swift’s appearance. “Taylor Swift’s iconic look is her blonde hair and red lips. These insects are pale yellow with accents of red throughout,” Schroeder said. “In the paper I refer to them as blonde.” Unlike their namesake, the Swiftiephylus are silent bugs and have no known musical talent. Dragonflies help protect water and ancestral Indigenous languages in Colombia Researchers investigating Colombia’s remote region of Guainía have identified nearly 120 dragonfly and…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+        "link": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+        "pubDate": "31 Dec 2026 03:00:21 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29092721/202403251100290-dolphins-taiwan-768x512.jpg",
+        "summary": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at least 100 individuals lived in Taiwanese waters. According to the latest scientific estimates, only around 50 individuals remain. Classified as “critically endangered” on the International Union for Conservation of Nature (IUCN) Red List, the Taiwanese dolphin is on the brink of extinction. These marine mammals reproduce slowly. Females reach sexual maturity at around 10 years of age and generally give birth to a single calf every three to six years. The bonds between mothers and their calves can last for several years, limiting the ability of the small population to recover. The subspecies, endemic to Taiwan, inhabits the shallow coastal waters along the island’s western shoreline, mainly between Hsinchu and Tainan, in the Taiwan Strait. The population decline has been blamed on marine pollution, declining food resources, coastal habitat degradation, port development and accidental entanglement in fishing nets. “More than half of the dolphins observed have scars associated with fishing gear,” said Robin Winkler, founder of the Wild at Heart Legal Defense Association, Taiwan, a Taipei-based environmental law NGO. Taiwanese white dolphins swim near offshore wind farms in Miaoli county, Taiwan, on Aug. 24, 2023. Image courtesy of Taiwan’s Ocean Conservation Administration. Over the past decade, the development of offshore wind…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+        "link": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+        "pubDate": "31 Dec 2026 01:30:52 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24123339/AP25085539227425-nickel-indonesia-768x512.jpg",
+        "summary": "JAKARTA — Indonesia’s Constitutional Court has restricted the use of a fast-track legal mechanism for development projects that the government claims are of strategic national importance, saying this designation cannot be used to override environmental protections, public participation, and the rights of affected communities. Civil society groups have welcomed the ruling, and say the decision could strengthen the legal grounds for challenging such projects that have harmed local people. The ruling, published Dec. 22, partially granted a petition filed by eight civil society organizations and several affected individuals challenging provisions in Indonesia’s 2023 Omnibus Job Creation Law. The suit alleged that these provisions granted special privileges to strategically important projects, known by the Indonesian acronym PSN, in land acquisition and zoning preferences, while weakening safeguards for communities and the environment. The court ruled that several of the provisions could be construed as unconstitutional, and struck down one entirely. It also blocked private companies’ access to an eminent domain mechanism for land acquisition. The development is the latest legal setback for the 2023 law — a sweeping slate of deregulatory measures — several of whose provisions have been quashed or severely restricted following challenges by civil society and affected communities. In the PSN case, the plaintiffs argued the law gives the government and project developers excessive discretion to accelerate development at the expense of public participation, environmental protection, and land rights. The Dec. 22 hearing at which Indonesia’s Constitutional Court delivered its ruling on the national strategic projects case. Image courtesy…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+        "link": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+        "pubDate": "30 Dec 2026 22:00:18 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104542/Kukang-Nycticebus-bancanusyang-berada-di-PPS-Alobi-Kepualauan-Bangka-Belitung.--768x512.jpg",
+        "summary": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of climate negotiations, known as COP 31, failed to reach an agreement. These continued conflicts and technological developments both incur significant environmental costs, making the COP 31 failure all the starker. For Southeast Asia, 2026 has shown how these mostly distant events have real, local consequences. It was a year marked by cross-border crises in the region as pollution spilled out across Southeast Asia, which was already gripped by extreme heat brought on by a stronger than usual El Niño that was further compounded by human-induced climate change. This extreme heat is projected to continue for much of 2027 and experts fear it could wreak havoc on Southeast Asia, one of the world’s most vulnerable regions to climate shocks. It’s expected to place extra strain on food and water security, which already face threats from rapidly spreading river contamination. Meanwhile Southeast Asia’s wildlife — and wildlife habitats — face continued pressure from trafficking and forest loss. Data published in 2026 by Global Nature Watch (GNW) and analyzed by Mongabay found that, in 2025, the rate of forest loss slowed significantly across the Mekong region. However, nearly 750,000 hectares (1.85 million acres) of forest cover were lost collectively across Cambodia, Laos, Myanmar, Thailand and Vietnam in 2025 and experts warned that the perceived slowdown could…This article was originally published on Mongabay"
+      },
+      {
         "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
         "link": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
         "pubDate": "30 Dec 2026 21:56:33 +0000",
@@ -342,34 +370,6 @@
         "pubDate": "30 Dec 2026 06:10:55 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30061011/Mongabay_Thumbnail_JapanLetter_Featured-338x512.jpg",
         "summary": "A combination of warmer ocean temperatures and a super El Niño made for a typhoon season characterized by some monster storms. Thirty-two typhoons wreaked havoc across Asia, causing more than $10 billion in damage and leaving more than 340 dead.This article was originally published on Mongabay"
-      },
-      {
-        "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
-        "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
-        "pubDate": "30 Dec 2026 06:10:50 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27005046/0_Behind-the-scenes_skates_credit-NEPDEP-partners-ROPOS_3-768x512.jpg",
-        "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, has strong opinions about the deep-sea habitat off the Pacific coast of the province of British Columbia. It’s “the best,” she said. “I’m not making this up. We actually have a super volcano which was seven volcanoes that all exploded … It is being ripped in half because it falls where the plates are parting, so there’s this massive chasm where the spreading center has caused a rift valley,” she told Mongabay by video call. “And that’s just one site.” It was near this site, in 2021, on a seamount summit more than 1.5 kilometers deep, or nearly a mile, that Du Preez and colleagues from the NorthEast Pacific Deep-sea Exploration Project (NEPDEP) stumbled upon the largest deep-sea skate nursery ever found. Skates are flat, cartilaginous fish related to sharks and rays. Their purse-like egg cases, as long as a forearm, littered the seamount’s summit and upper slopes; nestled amongst boulders, piled in crevices, strewn among corals. They ranged in color from golden to leathery black. Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, holds a Pacific white skate egg case. Image by Nicole Holman/Fisheries and Oceans Canada. Previously, in the Galápagos,…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
-        "link": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
-        "pubDate": "30 Dec 2026 06:10:41 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28112033/4_Alejandro-Frid-over-Halkett-Bioherm-768x512.jpg",
-        "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about deep-sea nurseries holding millions of skate eggs and how a collaborative project is uncovering the secrets of the deep. When glass sponge reefs were discovered off the coast of British Columbia in 1986 it was akin to “finding a T-rex on a local walk,” says Angela Stevenson, associate professor at the University of Plymouth, in the U.K. Glass sponges are ancient filter feeding animals, typically found in the deep sea, with endoskeletons made of pure silica. There are many different species of glass sponges, but only a few that can fuse their skeletons together to form a solid and enduring structure upon which new larvae settle. Around 200 million years ago, glass sponge reefs fringed the Tethys Sea, creating what researchers have said is the largest known bioconstruction to ever exist. Fossils of these magnificent structures are now found in cliffs in Germany and other places in Europe. The reefs disappeared from the fossil record 40 million years ago, and though glass sponges remain widespread, it was long assumed that they no longer formed reefs. A glass sponge reef in Howe Sound, British Columbia. Image by Adam Taylor/MLSS. Then, in the 1980s, researchers at the Geological Survey of Canada noticed anomalous humps whilst mapping the seafloor in Hecate Strait and Queen Charlotte Sound. Further investigations revealed a large extensive living glass sponge reef about 200 meters (656 feet) down, nearly…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
-        "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
-        "pubDate": "30 Dec 2026 06:10:31 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29100149/6_Behind-the-scenes_2024-expedition_credit-overlaid_29-768x512.jpg",
-        "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple of thousand meters off the side of a ship. Especially off the coast of British Columbia, where fast-moving plates give rise to a phantasmagoric submarine world full of unexpected, surreal forms of life. Every dive starts with a plan, said Cherisse Du Preez, a deep-sea ecologist with Fisheries and Oceans Canada (DFO) — and the plan always changes. “As a deep-sea explorer, you really just have to try to absorb as much as you can,” Du Preez told Mongabay in a video call. “You never know what tidbit of information is going to help you in real time put together the clues on the seafloor … You never know when you’re going to see that phenomena, and then need to chase it down a little bit. Because chances are, if you pass it by, it just becomes the 99% of the seafloor that you don’t know anything about.” Over the past decade, Du Preez and colleagues have mounted numerous expeditions off the Haida Gwaii islands and Vancouver Island, to discover, explore, and monitor the deep sea. From its genesis as DFO’s Deep-sea Ecology Program, the team now works through the NorthEast Pacific Deep-sea Exploration Project…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-        "link": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
-        "pubDate": "30 Dec 2026 06:00:07 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/16171123/TI-Ituna-Itata-PA_20260903.jpg-1-e1798564367528-768x512.jpeg",
-        "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to April 2025, Funai alerted the Ministry of Indigenous Peoples (MPI) of an organized push to reinvade the territory, located in the state of Pará. The agency warned that existing police resources were insufficient and that a withdraw of government protection would lead to reoccupation. The letters do not specify who was behind the invasion threats. Since 2011, a series of temporary land-use restriction orders prohibiting unauthorized individuals from entering the 142,000-hectare (351,000-acre) territory to protect an Indigenous people Funai found “compelling” evidence lives in voluntary isolation, the Igarapé Ipiaçava. Funai’s warnings became a reality nearly 16 months later. The National Public Security Force (FNSP) withdrew from Ituna/Itatá in July 2026 when its deployment expired and was not renewed. In mid-August, around 200 people invaded the territory, smashing through the security gates, tearing down warning signs and setting up camps inside. By early September, federal prosecutors reported that a total of more than 500 people had entered the area, opening illegal roads, deliberately setting fires and threatening federal agents. The MPI, Attorney General’s Office (AGU) and Ministry of Justice and Public Security told Mongabay in an email that one of the conditions for the reinstatement of the…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,18 +460,25 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 31 Dec 2026 02:19:56 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+        "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
+      },
+      {
+        "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+        "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 31 Dec 2026 00:10:50 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg",
+        "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature."
+      },
+      {
         "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
         "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
         "pubDate": "Wed, 30 Dec 2026 21:31:57 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
         "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations."
-      },
-      {
-        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 30 Dec 2026 18:09:22 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-        "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds."
       },
       {
         "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
@@ -486,16 +493,23 @@
         "pubDate": "Wed, 30 Dec 2026 07:25:07 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ef5/live/7f45c970-fe1e-11f1-8a12-ff4890b186c7.png",
         "summary": "How four city school teenagers raised calves and took them to the abattoir"
-      },
-      {
-        "title": "'The space mission that's kept me awake at night'",
-        "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Wed, 30 Dec 2026 06:05:25 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
-        "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 31 Dec 2026 05:26:06 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      },
+      {
+        "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+      },
       {
         "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
         "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
@@ -516,20 +530,6 @@
         "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
         "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-      },
-      {
-        "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-        "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Tue, 29 Dec 2026 01:44:59 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
-        "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing."
-      },
-      {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Mon, 28 Dec 2026 03:37:58 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
       }
     ],
     "https://www.livescience.com/feeds/all": [
