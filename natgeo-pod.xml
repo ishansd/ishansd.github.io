@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 21:15:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:55:55 +0000</lastBuildDate>
+    <item>
+      <title>A Rockhopper penguin sits with its chick on a nest on...</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18425.ThumbL.jpg</guid>
+      <pubDate>1 JANUARY 2027</pubDate>
+      <description>A Rockhopper penguin sits with its chick on a nest on... (National Geographic/Millie Marsden)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18425.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Lone black wolf at Hudson Bay.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/31</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18367.ThumbL.jpg</guid>
       <pubDate>31 DECEMBER 2026</pubDate>
       <description>Lone black wolf at Hudson Bay. (National Geographic/Bertie Gregory)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>A male lion in a fig tree.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/31</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18365.ThumbL.jpg</guid>
       <pubDate>30 DECEMBER 2026</pubDate>
       <description>A male lion in a fig tree. (National Geographic)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18365.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>One of Jody Potts-Joseph&#x27;s expedition campsites near...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2026/december/31</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18363.ThumbL.jpg</guid>
-      <pubDate>29 DECEMBER 2026</pubDate>
-      <description>One of Jody Potts-Joseph&#x27;s expedition campsites near... (Warm Springs Productions/Mason Gertz)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18363.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>

@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T21:14:57.001006+00:00",
+  "updatedAt": "2027-01-01T05:55:36.225588+00:00",
   "hero": {
     "apod": {
-      "title": "A Year of Launches",
-      "date": "2026-12-31",
-      "explanation": "Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today’s featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando , Florida , USA . There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that protected the equipment from the weather and automatically checked the launch schedule. The foreground view shows Lake Eola , looking toward the Space Coast launch pads, a little over 80 km away. Many of these launches carried communications satellites into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a happy New Year !",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "date": "2027-01-01",
+      "explanation": "If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere ’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula , the Carina Nebula , and both Magellanic Clouds . This image was taken over the rocky coastline of Te Arai , in New Zealand , during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the brightest star in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6 light-years away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many “countries” in this “atlas” may be too far to visit , but luckily they are not too far to observe, gracing the night sky with beauty.",
       "media_type": "image",
-      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
-      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
+      "hdurl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
       "copyright": "NASA APOD"
     },
     "iotd": [
@@ -84,6 +84,13 @@
     ],
     "earth": [
       {
+        "title": "2027 and Still Counting",
+        "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+        "pubDate": "Fri, 01 Jan 2027 05:00:00 +0000",
+        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
+        "summary": "Science Earth Observatory 2027 and Still… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat ."
+      },
+      {
         "title": "Counting Down to 2027: One",
         "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
         "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
@@ -145,13 +152,6 @@
         "pubDate": "Tue, 15 Dec 2026 05:01:00 +0000",
         "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
         "summary": "Science Earth Observatory Many Shades of Lake Magadi Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search November 19 December 13 Much of the water in a V-shaped lake appears bright red. Linear structures divide the northern parts of the lake into segments that appear dark blue, pink, or bright green. NASA Earth Observatory / Lauren Dauphin Portions of the lakebed of a V-shaped lake appear light pink to white, while segments along the edges are shades of green. NASA Earth Observatory / Lauren Dauphin November 19 December 13 Much of the water in a V-shaped lake appears bright red. Linear structures divide the northern parts of the lake into segments that appear dark blue, pink, or bright green. NASA Earth Observatory / Lauren Dauphin Portions of the lakebed of a V-shaped lake appear light pink to white, while segments along the edges are shades of green. NASA Earth Observatory / Lauren Dauphin November 19 December 13 Curtain Toggle 2-Up Editor’s Note: Today’s story is the answer to the December Puzzler ."
-      },
-      {
-        "title": "Record Heat in California’s Coastal Waters",
-        "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-        "pubDate": "Mon, 14 Dec 2026 05:01:00 +0000",
-        "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439&h=1730&fit=clip",
-        "summary": "Science Earth Observatory Record Heat in California’s… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems."
       }
     ],
     "astronomy": [
@@ -237,6 +237,13 @@
         "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats, which were quietly released by a group of landowners near Bruton in Somerset from the end of 2025, produced kittens this summer and appear to be thriving in woods within the ancient hunting Forest of Selwood, with images captured on trailcams. Continue reading..."
       },
       {
+        "title": "Country diary: The flight of the fulmar is an antidote to the gloom | Mark Cocker",
+        "link": "https://www.theguardian.com/environment/2027/jan/01/country-diary-the-flight-of-the-fulmar-is-an-antidote-to-the-gloom",
+        "pubDate": "Fri, 01 Jan 2027 05:30:10 GMT",
+        "image": "https://i.guim.co.uk/img/media/61c6fd1c6e42de8275f0f695b068f6c243bba5d2/131_0_8115_6491/master/8115.jpg?width=700&quality=85&auto=format&fit=max&s=a894ab45ae175e289847be3e9f1ea440",
+        "summary": "Crail, Fife: On a slate-grey unforgiving day, a close watch of these hardy gull-like birds is transformative The tide was out at this old fishing port, but the rain was in for the day. Sweeping pulses of dark sky turned the sea a monotone grey and, aside from several resting fulmars, the only lighter colour in this whole rain-sodden slate-coloured scene was where the high tide had heaped up beds of kelp at the foot of the cliff. These uprooted seaweeds, smelling powerfully sulphurous, were strewn in rope-like lengths the colour of bleached bone. Yet I was struck how, for all Crail’s downcast mood, it had no impact on the 10 birds sheltering along its redstone cliff. Fulmars have long grey wings and look vaguely gull-like, but they are members of the family Procellariidae , which includes albatrosses and shearwaters. Their own flight possesses a stiff-winged power and endurance wholly other than that of any gull. Fulmars are ocean-going wanderers, routinely surviving for more than 40 years, and while they were once confined to the remote archipelago of St Kilda , they undertook a prolonged colonisation of the entire British coastline and now number 350,000 pairs. Continue reading..."
+      },
+      {
         "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
         "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
         "pubDate": "Thu, 31 Dec 2026 14:43:00 GMT",
@@ -291,16 +298,44 @@
         "pubDate": "Tue, 29 Dec 2026 13:00:52 GMT",
         "image": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=700&quality=85&auto=format&fit=max&s=fc1a4a9a6bbb69dc0ac7b91fb0084b12",
         "summary": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife instead At any point in the last 13 years, if you had asked me what I thought I would be doing in the next instalment of Grand Theft Auto, I would have said robbing banks, stealing cars, planning heists and many other gargantuan criminal acts. But I’ve now clocked about 70 hours in the game, and what have I done? Very few crimes. Instead I have installed new plasterboard in Jason’s house, painted the walls a ghastly shade of green, kayaked to observe shoals of dolphins in the Floridian ocean, lifted weights and drunk copious protein shakes. (In my real life, Strava has sat abandoned for weeks.) I’ve also spent significant time with my virtual binoculars out, trying to spot birds. Continue reading..."
-      },
-      {
-        "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
-        "link": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
-        "pubDate": "Tue, 29 Dec 2026 12:41:20 GMT",
-        "image": "https://i.guim.co.uk/img/media/67261c29bf7c4d3827fa8d34b683eb23cf271ca9/541_0_3501_2801/master/3501.jpg?width=700&quality=85&auto=format&fit=max&s=f4814dae817ca1bd9d72bc98b1334a29",
-        "summary": "Owls have caused some US birders to behave unethically in pursuit of the perfect picture to post online, advocates say For the first time in modern history, a family of barn owls took up residence in Manhattan in October, exciting avid birdwatchers, known as birders, and non-birders alike. The nest, located in a water tower on the Upper West Side , drew crowds – often holding up cameras or phones to capture it. Social media pages dedicated to birdwatching in New York City, including the New York Birders Facebook group and Manhattan Bird Alert on X , were flooded with photos of the barn owls. Continue reading..."
       }
     ],
     "mongabay": [
+      {
+        "title": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+        "link": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+        "pubDate": "01 Jan 2027 05:28:17 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04190725/04-rare-earths-chile-WhatsApp-Image-2026-11-12-at-13.58.55-768x512.jpeg",
+        "summary": "A growing rush to mine rare earths in southern Chile gained renewed momentum after a March 2026 deal between the United States and right-wing Chilean President José Antonio Kast. The joint declaration aims to identify “actions that promote the resilience and security of critical mineral supply chains.” But the mining push has put locals from the coastal farming and fishing town of Cobquecura on edge, Cristián Ascencio reported for Mongabay. Roughly 5,500 people live in Cobquecura in southern Chile’s Ñuble region, where two companies aim to open a rare-earth mine by 2027 despite local protests. NeoRe SpA and its partner, U.S.-based Chilean Cobalt Corp., applied for a concession in July 2026 to mine 600 hectares (about 1,480 acres) in Cobquecura, though no environmental assessment has been conducted yet. Mining exploration requests now cover a third of the municipality’s land. “I don’t want mining here; I don’t want to leave that behind for my son,” Alexis Castro, a local mining technician, told Ascencio while helping his mother open the family business on Santa Rita beach. “I know the waste it leaves behind.” Most residents farm, fish or work in tourism for a living. Over three days, Mongabay interviewed roughly 30 local people; none of them supported rare-earth mining there. Some Cobquecura residents have even put up signs against the mining companies. Castro has spent much of his career in mines in Chile’s northern desert and fears that the south’s heavy rains could wash mining waste into rivers and groundwater. “In the…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+        "link": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+        "pubDate": "01 Jan 2027 03:03:51 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31125917/Image_1-pig-tailed-macaques-768x512.jpg",
+        "summary": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces has shed light on levels of poaching — and drawn concern from experts. In addition to finding that more than 50 species are hunted, the paper, published in the journal Ecology and Evolution, suggests there’s a shift underway from subsistence to commercial hunting. Researchers interviewed 40 hunters and observed hunting methods in the provinces of Vientiane and Xaisomboun. They also carried out surveys of roadside markets in Khammouan province. Between August and October 2021, the researchers identified nearly 3,300 animals caught from 57 different species. Those comprised 2,146 birds, 1,081 mammals, and 68 reptiles. Their results are likely an underestimate of the true volume of the wildlife trade, they say, as they observed markets for only four hours in total. Though most of the species found were those whose conservation status is considered of least concern on the IUCN Red List, they did identify threatened species such as pangolins (Manis spp.), northern pig-tailed macaques (Macaca leonina), Chinese water dragons (Physignathus cocincinus), and a critically endangered giant Asian pond turtle (Heosemys grandis) up for sale. “Wildlife hunting was expected at these sites because rural communities depend on natural resources and a year-round roadside market,” Amlan Das, a co-author of the paper and professor at the University of Calcutta in India, told Mongabay by email. “However,…This article was originally published on Mongabay"
+      },
+      {
+        "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+        "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+        "pubDate": "01 Jan 2027 01:56:32 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29214055/07_Dahari_Cartier_for_Nature_Ben_Buckland-129_Grand-768x512.png",
+        "summary": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a voice message. “Now I have an additional area where I can plant crops I never expected to be able to grow.” Attoumane is one of more than 6,000 farmers who have planted trees with Dahari, a Comorian nonprofit, since the project piloted in 2016. Together they have planted 388,333 trees, about 48 per farmer each planting season, according to Dahari’s records. Nearly all are on Anjouan, though Dahari began planting on the island of Grande Comore in 2025. Ahmed Attoumane says the trees on his land have stopped erosion and given him room to grow new crops. Image courtesy of Dahari. On Reforestation.app, Mongabay’s public database where tree-planting projects worldwide report their own data, Dahari lists about 390,000 trees across roughly 4,500 hectares (11,100 acres). That area figure is at the low end of Dahari’s estimates. The group says it is waiting on better analysis before claiming more. Anjouan was once covered in forest; today only fragments of natural forest remain, mostly on its steepest slopes, according to a 2020 study. Across the Comoros, forest area has shrunk from about 46,000 hectares in 1990 to about 33,000 in 2020, according to the country’s report to the U.N. Food and Agriculture Organization…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+        "link": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+        "pubDate": "01 Jan 2027 01:37:52 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29193429/AP26204566882635-indonesia-plastic-768x512.jpg",
+        "summary": "JAKARTA — Indonesia is preparing a new regulation that would require companies to take greater responsibility for collecting and managing packaging waste after consumers use their products. It will also offer incentives for businesses that adopt reusable packaging systems. The planned regulation on Extended Producer Responsibility (EPR) could help expand reuse — in which packaging is returned, cleaned and used again — as an alternative to single-use packaging, environmental groups say. But the Indonesian government has yet to establish a measurable reuse target and recycling will remain the main focus of the proposed rules. Indonesia’s waste crisis continues to worsen, with large volumes of garbage left unmanaged, clogging rivers and polluting the ocean. With a population of about 285 million, Indonesia generates an estimated 144,562 tons of waste each day, according to its Ministry of Environment. Only around a quarter is recorded as managed through waste-reduction measures or formal handling and disposal systems, while the remainder is classified as unmanaged. The country has 522 final disposal sites or landfills, about 70% of which still use open dumping. The ministry said 36.59% of waste ends up in the environment. Plastic waste is also a critical issue in Indonesia, as the country produces approximately 7.8 million metric tons of plastic waste each year, with around 4.9 million metric tons of this is mismanaged — either going uncollected, disposed of in open dump sites, or leaked from improperly managed landfills. Up to 1.29 million metric tons end up in the ocean each year,…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Mongabay’s most-read Australia stories of 2026",
+        "link": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026/",
+        "pubDate": "01 Jan 2027 00:30:06 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30061207/Little-Pygmy-Possum-Cercartetus-lepidus-1-768x512.jpg",
+        "summary": "Australia has long been on Mongabay’s radar. In early 2026, we expanded our coverage of the country, focusing on Australia’s unique wildlife, ecosystems and the threats they face, as well as highlighting conservation efforts led by First Nations peoples, scientists, civil society, and government. With more than 80 stories over the past year, we explored diverse topics such as community conservation programs, new species discoveries, wildlife trafficking, and climate change impacts. Uplifting conservation news stories were among readers’ favorites, along with reports on the discovery of a species’ new habitat, and the successful prosecution of a wildlife trafficker. Looking back at 2026, here are the top five most-read stories from Australia. 1. World’s smallest possum may live beyond its known range in Australia By Megan Strauss A pair of pygmy possums in South Australia. Image © Sam Gordon via iNaturalist (CC BY-NC-SA 4.0). A new study found that the rare, locally threatened little pygmy possum (Cercartetus lepidus), the world’s smallest, may live on the Yorke Peninsula, in the state of South Australia. The closest known population of little pygmy possums is on Kangaroo Island, which has been isolated from the Yorke Peninsula for 10,000 years. The recent findings were made after scientists observed photographic data of pygmy possums taken during 2004-2011 wildlife surveys in Dhilba Guuranda–Innes National Park, at the tip of the peninsula, and compared two pictures that showed smaller possums with gray belly fur with specimens kept at the South Australian Museum. The current population status of little…This article was originally published on Mongabay"
+      },
       {
         "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
         "link": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
@@ -335,41 +370,6 @@
         "pubDate": "31 Dec 2026 07:46:24 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31051332/Naturalis_Biodiversity_Center_-_RMNH.AVES_.110066_-_Vanellus_macropterus_Wagler_1827_-_Javan_Wattled_Lapwing_-_specimen_-_lateral_view-768x512.jpeg",
         "summary": "Across the world, species are disappearing. Some may have been long gone. However, it takes decades of surveys and detailed assessments before researchers can officially label a species “extinct” on the IUCN Red List, considered the global authority on species’ conservation status. Below are some species formally categorized as extinct following assessments in 2026. Javan lapwing The Javan lapwing (Vanellus macropterus), a bird only known from marshes and coastal sand dunes of the Indonesian island of Java, hasn’t been recorded since 1939. Its decline was possibly accelerated by habitat loss. The species was listed as extinct in 1994 and 1996, then reclassified to critically endangered following some unconfirmed sightings. In fact, there were intermittent claims of the bird’s sightings until 2010; however, none had supporting evidence, and extensive surveys failed to find an individual. A museum specimen of the Javan lapwing. Image by Huub Veldhuijzen van Zanten/Naturalis Biodiversity Center via Wikimedia Commons (CC BY-SA 3.0). Snail of the rapids The snail of the rapids (Aylacostoma brunneum) was last recorded from just two locations in the rapids of the High Paraná River, on the border between Argentina and Paraguay. It was described by science only in 2014. At the time, the authors wrote that both localities were completely submerged when the Yacyretá Reservoir was built in 2011. Surveys from 2011 until 2024 also didn’t yield any observations of the snail. Australian marsupials Four species of mulgaras, small nocturnal marsupials from Australia’s deserts related to the Tasmanian devil, were officially declared extinct…This article was originally published on Mongabay"
-      },
-      {
-        "title": "The local costs of mining in 2026",
-        "link": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
-        "pubDate": "31 Dec 2026 07:06:58 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/06180359/Territorio-de-Corani-camino-al-nevado-Quelccaya-al-fondo-se-parte-del-nevado-y-las-alpacas-asimismo-un-equipo-de-investigacion-que-van-rumbo-al-glaciar.--768x512.jpg",
-        "summary": "The global energy transition from fossil fuels to renewable energy requires rare earth minerals often found in areas where marginalized communities live. Such minerals are also essential to the development of artificial intelligence, advanced technologies and military systems. Mongabay has reported globally on what the push for those minerals looks like in the communities where they are found. Indonesia’s nickel boom linked to rising illness and conservation concerns Indonesia has the world’s largest nickel reserve and has surged production of the heavy metal to meet demand for electric vehicle batteries. The Indonesian province of Central Sulawesi is home to Southeast Asia’s largest nickel processing estate. In May, Mongabay reported on a study finding that areas of Central Sulawesi have experienced a 26% increase in respiratory infections in just one year, from 2023 to 2024, raising concerns among locals about the growing health impacts of nickel mining. Meanwhile, PT Vale Indonesia, an Indonesian mining and processing company, has plans to expand its operations in the province. Mongabay reported in January that local farmers are concerned about what increased mining could do to their farmland and forests. Peru’s drive for critical minerals threatens a disappearing glacier Peru is home to one of the largest tropical glaciers in the world and significant deposits of uranium and lithium. Scientists and environmental advocates warn that mining pollution could accelerate glacier melt, threaten local biodiversity and jeopardize a vital source of freshwater for surrounding communities, Mongabay reported in November. The glacier supports 56 plant species and…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Maasai women are cleaning up a Kenyan river, but the biggest threats lie beyond their reach",
-        "link": "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach/",
-        "pubDate": "31 Dec 2026 07:00:56 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30143004/0C8A5677-768x512.jpg",
-        "summary": "SEKENANI, Kenya — Among the trash that Indigenous Maasai women pulled from the Sekenani River in 2020 were sacks of used diapers, abandoned clothes and, sometimes, dead dogs. Families depended on the river, part of a vast basin in the famed Serengeti-Mara landscape, for drinking, washing and providing water to their livestock. “When we removed them, we were so shocked because this was the water we were drinking,” says Paranae Kiok, a resident of Embuseli, near Sekenani town in Kenya’s Narok County. Six years later, Mongabay visited women from four villages around Nashulai Maasai Conservancy who continue to organize cleanups and plant trees along the river, hoping to restore water quality and banks. They say rubbish has declined and vegetation has returned in some areas. But without technical assessments of water quality and river health, the extent of the recovery remains uncertain. And the pressures the women describe as the biggest — sand harvesting, construction, waste from camps and buildings — largely begin beyond the stretch they can reach. A narrow stretch of the Sekenani River runs inside Nashulai Maasai Conservancy. Image by Lucas Kasosi/Mongabay. A river with no alternative “This river has been a source of water for us to drink, wash clothes and provide water for our livestock,” Evaline Kesier, one of the participants, tells Mongabay. Kiok says the only alternatives were rain or shallow springs, and the population grew as Sekenani Centre expanded. “The water would flow dirty, carrying litter and abandoned clothes.” Nashulai’s rangers kept reporting…This article was originally published on Mongabay"
-      },
-      {
-        "title": "Satellites are getting better at telling forests from plantations",
-        "link": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
-        "pubDate": "31 Dec 2026 05:54:35 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31045320/jambi_220080-768x512-1.jpg",
-        "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Clear a hectare of rainforest and plant it with oil palms and, within a few years, some satellite-based monitoring systems will register the land as having regained its tree cover. The statistics generated from systems with these limitations tell us little about what happened to the plants and animals that lived there. A recent map released in October is giving us a clearer picture. Google DeepMind and Google Research, working with the World Resources Institute and the International Institute for Applied Systems Analysis (IIASA), have developed a map that distinguishes between five categories of tree cover: primary forests, naturally regenerating forests, planted forests, plantation forests, and agricultural tree crops. The map has a resolution of 10 meters (roughly 33 feet). To produce it, the researchers trained a deep-learning model on some 1.7 million sample images. Global Nature Watch (previously known as Global Forest Watch) has used the map to look at changes in the world’s tree cover over the past quarter-century. Of the land that had tree cover in 2020 but none in 2000, 72% was occupied by naturally regenerating forest. Natural regeneration also accounted for 73% of regrowth in areas where tree cover had been disturbed during those two decades. Primary forests accounted for 38% of global tree cover loss between 2021 and 2025. Another 33% occurred in naturally regenerating forests. The developers put the overall accuracy of the map at 90%.…This article was originally published on Mongabay"
-      },
-      {
-        "title": "As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood",
-        "link": "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood/",
-        "pubDate": "31 Dec 2026 05:37:52 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24051109/Kashmiri_boatman_rows_boat_through_lotus_plants_Dal_Lake_Srinagar_India_Mukhtar_Khan_AP_Photo-768x512.jpg",
-        "summary": "Every March, Mohammad Shafi Guchoo begins preparing for the nadru harvesting season. Along with other harvesters, he starts clearing the upper surface of Dal Lake, which becomes covered with mangol, a local term he uses to describe the foreign material accumulating on the water. Nadru is the edible underwater stem of the lotus plant (Nelumbo nucifera). The harvesting work can take 3-4 months, continuing until around August. By August and September, the lotus plants are almost ready for the harvesting season. The upper part of the plant, which Guchoo calls khaal, starts drying, while the stems develop underwater. Harvesting generally begins in October and November. For Guchoo, 63, who lives in Guchoo Mohalla in Mir Behri area of Dal Lake, central Kashmir, the work is a family tradition. He learned it by watching his father and uncle, gradually acquiring the skills required to harvest the lake’s lotus stems. Harvesting the stems requires experience, he says. Workers must know how to remove them while leaving a small portion of the plant behind so that it can regenerate. Removing the plant incorrectly can affect its ability to regrow. Image of a lotus flower (Nelumbo nucifera). Image by Peripitus via Wikimedia Commons (CC BY-SA 4.0). Guchoo describes nadru harvesting as an art involving practical knowledge passed down through generations. But he worries that fewer young people are interested in continuing the occupation. Families increasingly have to hire outside labor, adding to the cost of harvesting. He says the lake has changed considerably since…This article was originally published on Mongabay"
-      },
-      {
-        "title": "The year in insects: New species described and emerging conservation challenges",
-        "link": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
-        "pubDate": "31 Dec 2026 04:29:16 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/13123725/Fig.-1_slightly_modified_and_higher_res-768x512.jpg",
-        "summary": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the tropics, a recent study found. Yet most insect research, by far, focuses on the 20% inhabiting temperate regions, primarily the Global North. “Tropical regions harbor a vast array of life, and given ongoing global destruction and climate change, much of this biodiversity could be lost before it is even documented,” co-author of the study Andre Freitas, a professor at the University of Campinas in Brazil, told Mongabay by email. ‘You Belong with Me:’ Taylor Swift has a new genus of bug named after her Scientists at the University of California, Riverside recently described a new genus of plant bugs, they’ve named Swiftiephylus, in honor of the Grammy-winning U.S. singer Taylor Swift. Study author and “Swiftie” Sarah Schroeder said in a press release that she named the insects after Swift’s appearance. “Taylor Swift’s iconic look is her blonde hair and red lips. These insects are pale yellow with accents of red throughout,” Schroeder said. “In the paper I refer to them as blonde.” Unlike their namesake, the Swiftiephylus are silent bugs and have no known musical talent. Dragonflies help protect water and ancestral Indigenous languages in Colombia Researchers investigating Colombia’s remote region of Guainía have identified nearly 120 dragonfly and…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -432,8 +432,16 @@
     ],
     "natgeo": [
       {
+        "title": "A Rockhopper penguin sits with its chick on a nest on...",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1",
+        "pubDate": "1 JANUARY 2027",
+        "image": "https://assets-natgeotv.techops.disn.io/POD/18425.ThumbL.jpg",
+        "summary": "A Rockhopper penguin sits with its chick on a nest on... (National Geographic/Millie Marsden)",
+        "credit": "National Geographic/Millie Marsden"
+      },
+      {
         "title": "Lone black wolf at Hudson Bay.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/31",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1",
         "pubDate": "31 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18367.ThumbL.jpg",
         "summary": "Lone black wolf at Hudson Bay. (National Geographic/Bertie Gregory)",
@@ -441,58 +449,50 @@
       },
       {
         "title": "A male lion in a fig tree.",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/31",
+        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1",
         "pubDate": "30 DECEMBER 2026",
         "image": "https://assets-natgeotv.techops.disn.io/POD/18365.ThumbL.jpg",
         "summary": "A male lion in a fig tree. (National Geographic)",
         "credit": "National Geographic"
-      },
-      {
-        "title": "One of Jody Potts-Joseph's expedition campsites near...",
-        "link": "https://www.natgeotv.com/ca/photo-of-the-day/2026/december/31",
-        "pubDate": "29 DECEMBER 2026",
-        "image": "https://assets-natgeotv.techops.disn.io/POD/18363.ThumbL.jpg",
-        "summary": "One of Jody Potts-Joseph's expedition campsites near... (Warm Springs Productions/Mason Gertz)",
-        "credit": "Warm Springs Productions/Mason Gertz"
       }
     ]
   },
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
+        "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+        "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 01 Jan 2027 04:01:24 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+        "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
+      },
+      {
+        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 01 Jan 2027 02:52:11 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+        "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+      },
+      {
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 01 Jan 2027 02:43:08 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+        "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+      },
+      {
+        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 01 Jan 2027 01:43:18 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+        "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+      },
+      {
         "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
         "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Thu, 31 Dec 2026 19:11:20 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
         "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
-      },
-      {
-        "title": "California's Rose Parade postponed for first time ever over relentless storm",
-        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 31 Dec 2026 18:59:27 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-        "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-      },
-      {
-        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-        "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 31 Dec 2026 17:53:40 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-        "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-      },
-      {
-        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-        "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 31 Dec 2026 12:34:04 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-        "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
-      },
-      {
-        "title": "Yellow weather warning for icy surfaces across NI on NYE",
-        "link": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Thu, 31 Dec 2026 11:20:21 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3105/live/06aa3820-08ce-11f1-bed4-8368e91e11b3.jpg",
-        "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -608,6 +608,13 @@
     ],
     "https://www.therobotreport.com/feed/": [
       {
+        "title": "Is your organization ready for robots?",
+        "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+        "pubDate": "Thu, 31 Dec 2026 21:14:21 +0000",
+        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/John-Healy-Headshot.jpg",
+        "summary": "In Episode 276 of The Robot Report Podcast , we talk with John Healy, VP and GM, Industrial Robotics and Automation, Intel"
+      },
+      {
         "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
         "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
         "pubDate": "Wed, 30 Dec 2026 21:19:04 +0000",
@@ -634,13 +641,6 @@
         "pubDate": "Mon, 28 Dec 2026 17:04:21 +0000",
         "image": "",
         "summary": "The Robot Report invites you to submit a session abstract to be considered for presentation at the 2027 Robotics Summit & Expo , which will be on June 2-3 at the Hynes Convention Center in Boston. The Robotics Summit is the leading event focused on the technical issues involved with developing commercial robots."
-      },
-      {
-        "title": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
-        "link": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
-        "pubDate": "Wed, 23 Dec 2026 20:26:49 +0000",
-        "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/intuitive-ion-staff-in-room-featured-1024x683.jpg",
-        "summary": "Dr. Ganesh Krishna, a pulmonologist at El Camino Health, performed the first robotic lung nodule biopsy using Ion in 2019. | Source: Intuitive Surgical When it comes to treating lung cancer, early diagnosis and precise treatment can improve patient outcomes. Dr. Ganesh Krishna, a pulmonologist at El Camino Health in Calif., has been working with Intuitive Surgical’s Ion robotic bronchoscopy system since its inception to help diagnose lung nodules and facilitate lung-sparing surgery."
       }
     ],
     "https://www.smithsonianmag.com/rss/latest_articles/": [
