@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:44:47.764360+00:00",
+  "updatedAt": "2027-01-01T21:38:01.508599+00:00",
   "hero": {
     "apod": {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
@@ -302,13 +302,6 @@
     ],
     "mongabay": [
       {
-        "title": "Why saving South Asia’s pangolins requires cross-border action: Interview with Priyan Perera",
-        "link": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera-2/",
-        "pubDate": "01 Jan 2027 12:52:51 +0000",
-        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2027/01/01124640/P1-female-Indian-pangolin-with-her-cub-768x512.jpeg",
-        "summary": "COLOMBO/KATHMANDU — Dubbed the “world’s most trafficked wild mammal,” the pangolin faces a quiet crisis across South Asia. While global attention frequently zeroes in on mass seizures, native populations of the Indian pangolin (Manis crassicaudata) and Chinese pangolin (Manis pentadactyla) are experiencing relentless poaching pressures driven by international trafficking networks. At a June gathering of pangolin experts in Kathmandu, a 25-year roadmap was put together to pull these nocturnal insectivores back from the brink. Central to these discussions was Priyan Perera, a professor in forestry and environmental sciences at the department of environmental management at Lincoln University, New Zealand, a member of the regional plan drafting committee and a member of the IUCN SSC Pangolin Specialist Group. A pioneer in non-invasive tracking techniques, rehabilitation protocols, scale-conversion forensics and community-driven conservation, his work spans field ecology in Sri Lanka to cross-border enforcement strategy across South Asia. Perera and his team are currently preparing the launch of new pilot conservation models in Sri Lanka, in line with the upcoming South Asian regional conservation plan. Priyan Perera attending the IUCN SSC Pangolin Specialist Group at the South Asia Pangolin Conservation Plan workshop in Budhanilkantha, Nepal. Image courtesy of Greenhood Nepal. In an interview with Mongabay’s Dilrukshi Handunnetti, Perera breaks down the transition from local subsistence hunting to commercial supply chains, the vulnerability of island trade routes, and urgent actions required to ensure regional commitments lead to real protection for pangolins. This interview has been slightly edited for length. Mongabay: Pangolin experts convened in Kathmandu…This article was originally published on Mongabay"
-      },
-      {
         "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
         "link": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
         "pubDate": "01 Jan 2027 11:36:03 +0000",
@@ -370,6 +363,13 @@
         "pubDate": "01 Jan 2027 01:37:52 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29193429/AP26204566882635-indonesia-plastic-768x512.jpg",
         "summary": "JAKARTA — Indonesia is preparing a new regulation that would require companies to take greater responsibility for collecting and managing packaging waste after consumers use their products. It will also offer incentives for businesses that adopt reusable packaging systems. The planned regulation on Extended Producer Responsibility (EPR) could help expand reuse — in which packaging is returned, cleaned and used again — as an alternative to single-use packaging, environmental groups say. But the Indonesian government has yet to establish a measurable reuse target and recycling will remain the main focus of the proposed rules. Indonesia’s waste crisis continues to worsen, with large volumes of garbage left unmanaged, clogging rivers and polluting the ocean. With a population of about 285 million, Indonesia generates an estimated 144,562 tons of waste each day, according to its Ministry of Environment. Only around a quarter is recorded as managed through waste-reduction measures or formal handling and disposal systems, while the remainder is classified as unmanaged. The country has 522 final disposal sites or landfills, about 70% of which still use open dumping. The ministry said 36.59% of waste ends up in the environment. Plastic waste is also a critical issue in Indonesia, as the country produces approximately 7.8 million metric tons of plastic waste each year, with around 4.9 million metric tons of this is mismanaged — either going uncollected, disposed of in open dump sites, or leaked from improperly managed landfills. Up to 1.29 million metric tons end up in the ocean each year,…This article was originally published on Mongabay"
+      },
+      {
+        "title": "Mongabay’s most-read Australia stories of 2026",
+        "link": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026/",
+        "pubDate": "01 Jan 2027 00:30:06 +0000",
+        "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30061207/Little-Pygmy-Possum-Cercartetus-lepidus-1-768x512.jpg",
+        "summary": "Australia has long been on Mongabay’s radar. In early 2026, we expanded our coverage of the country, focusing on Australia’s unique wildlife, ecosystems and the threats they face, as well as highlighting conservation efforts led by First Nations peoples, scientists, civil society, and government. With more than 80 stories over the past year, we explored diverse topics such as community conservation programs, new species discoveries, wildlife trafficking, and climate change impacts. Uplifting conservation news stories were among readers’ favorites, along with reports on the discovery of a species’ new habitat, and the successful prosecution of a wildlife trafficker. Looking back at 2026, here are the top five most-read stories from Australia. 1. World’s smallest possum may live beyond its known range in Australia By Megan Strauss A pair of pygmy possums in South Australia. Image © Sam Gordon via iNaturalist (CC BY-NC-SA 4.0). A new study found that the rare, locally threatened little pygmy possum (Cercartetus lepidus), the world’s smallest, may live on the Yorke Peninsula, in the state of South Australia. The closest known population of little pygmy possums is on Kangaroo Island, which has been isolated from the Yorke Peninsula for 10,000 years. The recent findings were made after scientists observed photographic data of pygmy possums taken during 2004-2011 wildlife surveys in Dhilba Guuranda–Innes National Park, at the tip of the peninsula, and compared two pictures that showed smaller possums with gray belly fur with specimens kept at the South Australian Museum. The current population status of little…This article was originally published on Mongabay"
       }
     ],
     "bing": [
@@ -460,39 +460,39 @@
   "feeds": {
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml": [
       {
-        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-        "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 01 Jan 2027 13:10:09 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-        "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
-      },
-      {
-        "title": "Storm Eric brings snow and ice warnings for parts of UK",
+        "title": "Storm Eric brings snow and ice for parts of the UK",
         "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 01 Jan 2027 12:47:33 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg",
+        "pubDate": "Fri, 01 Jan 2027 19:31:21 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
         "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
       },
       {
-        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+        "title": "Kashmir avalanches kill at least 72 people",
         "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 01 Jan 2027 11:53:42 GMT",
+        "pubDate": "Fri, 01 Jan 2027 18:29:39 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
         "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
       },
       {
-        "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-        "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 01 Jan 2027 09:03:55 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-        "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 01 Jan 2027 17:44:05 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+        "summary": "Search and rescue operations are taking place after avalanches struck a valley."
       },
       {
-        "title": "Meteor shower to light up sky",
-        "link": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
-        "pubDate": "Fri, 01 Jan 2027 06:39:03 GMT",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3351/live/c060e380-f7c1-11f1-8195-9b194497d3ab.jpg",
-        "summary": "Meteor shower lights up sky"
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 01 Jan 2027 17:37:50 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+        "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+      },
+      {
+        "title": "Powerful storm threatens second tornado near Los Angeles",
+        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "Fri, 01 Jan 2027 16:37:30 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+        "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding."
       }
     ],
     "https://feeds.bbci.co.uk/news/technology/rss.xml": [
@@ -534,39 +534,39 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "Trees sway differently when they're thirsty — and footage from ski slopes and roads could finally tell us why",
+        "link": "https://www.livescience.com/planet-earth/plants/trees-sway-differently-when-theyre-thirsty-and-footage-from-ski-slopes-and-roads-could-finally-tell-us-why",
+        "pubDate": "Fri, 01 Jan 2027 19:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/RE3WskcGL9hxuVyEUrT3Vj-1920-80.jpg",
+        "summary": "Water stress can affect the rate at which a tree sways, but the difference is subtle."
+      },
+      {
+        "title": "The 5 biggest mistakes people make when buying their first telescope",
+        "link": "https://www.livescience.com/products/optics/the-5-biggest-mistakes-people-make-when-buying-their-first-telescope",
+        "pubDate": "Fri, 01 Jan 2027 19:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/4KU6qv7ZjcfrBiQqHbany-1920-80.jpg",
+        "summary": "Buying a telescope for someone who’s shown an interest in the night sky can feel like the most natural and thoughtful gift. However, unless you know exactly what you’re buying and for what purpose, it can not only end up gathering dust, but can stifle interest in astronomy altogether."
+      },
+      {
+        "title": "Artemis III to Chang'e-7: The biggest space missions coming in 2027",
+        "link": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027",
+        "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/HHmvZnEcE4D9HT9DtpNTij-1920-80.jpg",
+        "summary": "The new space race is heating up in 2027, with a slew of launches that will pave the way for humanity's return to the moon and take us closer to colonizing the big satellite."
+      },
+      {
+        "title": "Fluffy, elusive, and one of the world's oldest felines",
+        "link": "https://www.livescience.com/animals/cats/fluffy-elusive-and-one-of-the-worlds-oldest-felines",
+        "pubDate": "Fri, 01 Jan 2027 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/Udr6KqMVAVQLxArJECPEec-1920-80.png",
+        "summary": "Meet one of the oldest cats on Earth. This is the Pallas' cat ( Otocolobus manul) also known as a manul. Native to Central Asia's cold grasslands, its coat changes color to blend into rocks and snow. This secretive cat hides in rock crevices during the day and comes out at dawn and dusk to hunt rodents."
+      },
+      {
         "title": "What does 'perihelion' mean?",
         "link": "https://www.livescience.com/space/science-word-of-the-day-perihelion",
         "pubDate": "Fri, 01 Jan 2027 14:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/W8T5GcHjNTjQ8oQhU4yV3k-1920-80.jpg",
         "summary": "What it means: \"Peri\" means \"near,\" and \"helion\" means sun. Put them together, and you've got a big clue to the definition of perihelion — the point in an object's orbit in which it is closest to the sun."
-      },
-      {
-        "title": "Cats always land on their feet — here's the physics behind why",
-        "link": "https://www.livescience.com/physics-mathematics/cats-always-land-on-their-feet-heres-the-physics-behind-why",
-        "pubDate": "Fri, 01 Jan 2027 13:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/TvNcvcqySTkeG4VP88ffBH-1920-80.jpg",
-        "summary": "The old adage says that what goes up must come down, but for cats, the landing is usually one on all four paws. So what is it about cats that makes them particularly adept at always landing on their feet? This question has puzzled scientists and thinkers alike for centuries, and the answer may reveal itself as a matter of angular momentum."
-      },
-      {
-        "title": "Best telescopes 2027: The only telescope buying guide you need",
-        "link": "https://www.livescience.com/products/optics/best-telescopes",
-        "pubDate": "Fri, 01 Jan 2027 11:54:26 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/HVWmTUg7MsVmGsgDwjjr2Z-1920-80.jpg",
-        "summary": "Choosing the best telescope can feel daunting — trust us, we've been there. This is especially true if you're new to stargazing. With hundreds of models, unfamiliar terminology and prices ranging from budget-friendly to serious investments, it's not always obvious where to start."
-      },
-      {
-        "title": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
-        "link": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
-        "pubDate": "Thu, 31 Dec 2026 19:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/Ce8ynYKAvKXBT8LJfTttTe-1920-80.jpg",
-        "summary": "On September 5, 2012, at 8:42 a.m., the ground jolted beneath seismologist Marino Protti 's feet in his office in Heredia, Costa Rica. Instinctively, he began counting the seconds — one, two, three … — to measure the arrival of the seismic waves and estimate the distance to the rupture. He walked to the office across the hall and said to a colleague, \"Quepos,\" pointing toward the country's Central Pacific region."
-      },
-      {
-        "title": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
-        "link": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
-        "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/jaKPEBCYXefAHzbyLGnJNM-1920-80.png",
-        "summary": "Virtually everyone with multiple sclerosis (MS) carries Epstein-Barr virus, the germ behind \"mono,\" leading many scientists to believe the virus is a key cause of MS."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
