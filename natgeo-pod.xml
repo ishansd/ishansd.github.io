@@ -4,10 +4,18 @@
     <title>National Geographic Photo of the Day</title>
     <link>https://www.natgeotv.com/ca/photo-of-the-day</link>
     <description>Auto-generated RSS feed from NatGeo TV Canada Photo of the Day.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 05:25:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:15:51 +0000</lastBuildDate>
+    <item>
+      <title>In Overhalla Raido, Steffen and Hallvar have teamed up...</title>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/2</link>
+      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18427.ThumbL.jpg</guid>
+      <pubDate>2 JANUARY 2027</pubDate>
+      <description>In Overhalla Raido, Steffen and Hallvar have teamed up... (National Geographic)</description>
+      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18427.ThumbL.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>A Rockhopper penguin sits with its chick on a nest on...</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/2</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18425.ThumbL.jpg</guid>
       <pubDate>1 JANUARY 2027</pubDate>
       <description>A Rockhopper penguin sits with its chick on a nest on... (National Geographic/Millie Marsden)</description>
@@ -15,19 +23,11 @@
     </item>
     <item>
       <title>Lone black wolf at Hudson Bay.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1</link>
+      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/2</link>
       <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18367.ThumbL.jpg</guid>
       <pubDate>31 DECEMBER 2026</pubDate>
       <description>Lone black wolf at Hudson Bay. (National Geographic/Bertie Gregory)</description>
       <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18367.ThumbL.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>A male lion in a fig tree.</title>
-      <link>https://www.natgeotv.com/ca/photo-of-the-day/2027/january/1</link>
-      <guid isPermaLink="false">https://assets-natgeotv.techops.disn.io/POD/18365.ThumbL.jpg</guid>
-      <pubDate>30 DECEMBER 2026</pubDate>
-      <description>A male lion in a fig tree. (National Geographic)</description>
-      <enclosure url="https://assets-natgeotv.techops.disn.io/POD/18365.ThumbL.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
