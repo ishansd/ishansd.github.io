@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:15:38.581597+00:00",
+  "updatedAt": "2027-01-02T19:54:35.906136+00:00",
   "hero": {
     "apod": {
       "title": "Galaxies in Space",
@@ -230,6 +230,13 @@
   "wildlife": {
     "guardian": [
       {
+        "title": "Queensland authorised shooting of 600 flying foxes in 2026 as scientist says injured bats ‘left to suffer’",
+        "link": "https://www.theguardian.com/environment/2027/jan/03/queensland-authorised-shooting-of-600-flying-foxes-in-2026",
+        "pubDate": "Sat, 02 Jan 2027 19:00:05 GMT",
+        "image": "https://i.guim.co.uk/img/media/bf75635467efea0fd7ccecbd49ea75c12928d14f/160_0_3983_3188/master/3983.jpg?width=700&quality=85&auto=format&fit=max&s=62b21580a223d6e9a923feddd953c488",
+        "summary": "Ecologist says there is ‘no justification’ for killing of flying foxes, which are ‘critically important’ for ecosystems Get our breaking news email , free app or daily news podcast The Queensland government authorised the shooting of more than 600 flying foxes in 2026, a year after it backtracked on plans to end the controversial practice. Eight flying fox “damage mitigation permits”, which allow farmers to shoot the animals for the purposes of crop protection, were issued in 2026. These sanctioned the killing of 320 black flying foxes, 260 little reds and 32 grey-headed flying foxes, a species listed as vulnerable under federal environment laws, according to state government data. Continue reading..."
+      },
+      {
         "title": "Three little birds, three sisters who seldom see each other: Susan Fowler’s best phone picture",
         "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters",
         "pubDate": "Sat, 02 Jan 2027 11:00:46 GMT",
@@ -291,13 +298,6 @@
         "pubDate": "Wed, 30 Dec 2026 16:00:24 GMT",
         "image": "https://i.guim.co.uk/img/media/0dfb53b776331add7d8c8110804cb684cf847c40/508_0_5081_4065/master/5081.jpg?width=700&quality=85&auto=format&fit=max&s=55208ceea68cbc01b6b31d5b277797ec",
         "summary": "Award-winning display of art containing ‘bone china’ from deceased cetaceans with focus on impact of noise pollution White clay sculptures containing bone from a whale stranded on the west coast of Scotland form the focal point of an exhibition highlighting the impact of noise pollution on the world’s oceans. The work, from award winning artist and activist Mella Shaw, highlights the way that whales and other deep-diving marine creatures are affected by the growing underwater cacophony, caused in part by military sonar and corporations scouring the seabed for more oil and gas reserves. Continue reading..."
-      },
-      {
-        "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-        "link": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
-        "pubDate": "Wed, 30 Dec 2026 13:00:21 GMT",
-        "image": "https://i.guim.co.uk/img/media/ba7256a95bdb350fa4cc3e29946e6c61296ae4dd/878_404_3548_2838/master/3548.jpg?width=700&quality=85&auto=format&fit=max&s=5a055a2faa97e98de6f043991b69f743",
-        "summary": "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survival Officially, 2026 was the year of the horse; in reality it seemed more like the year of the bear. From a record number of black bear sightings in Colorado, to a fatal grizzly attack in Canada, to huge culls in Russia and Japan, bears commanded our attention across the globe as they were driven out of forests by hunger and heat, all too often colliding with humans. Encounters ranged from winsome to deadly. Take, for example, the two young bears that wandered into a Colorado man’s home while he was using the toilet . (Luckily, the bears quickly left via the front door.) But on other occasions, bears seriously injured people – or worse. Continue reading..."
       }
     ],
     "mongabay": [
@@ -313,7 +313,7 @@
         "link": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera/",
         "pubDate": "01 Jan 2027 08:02:59 +0000",
         "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30225951/P5-768x512.jpeg",
-        "summary": "COLOMBO/KATHMANDU — Dubbed the “world’s most trafficked wild mammal,” the pangolin faces a quiet crisis across South Asia. While global attention frequently zeroes in on mass seizures, native populations of the Indian pangolin (Manis crassicaudata) and Chinese pangolin (Manis pentadactyla) are experiencing relentless poaching pressures driven by international trafficking networks. At a June gathering of pangolin experts in Kathmandu, a 25-year roadmap was put together to pull these nocturnal insectivores back from the brink. Central to these discussions was Priyan Perera, a senior lecture at the department of environmental management at Lincoln University, New Zealand, a member of the regional plan drafting committee and a member of the IUCN SSC Pangolin Specialist Group. A pioneer in non-invasive tracking techniques, rehabilitation protocols, scale-conversion forensics and community-driven conservation, his work spans field ecology in Sri Lanka to cross-border enforcement strategy across South Asia. Priyan Perera is an internationally recognized pangolin researcher and conservationist. Image courtesy of Hasitha Karawita. Perera and his team are currently preparing the launch of new pilot conservation models in Sri Lanka, in line with the upcoming South Asian regional conservation plan. In an interview with Mongabay’s Dilrukshi Handunnetti, Perera breaks down the transition from local subsistence hunting to commercial supply chains, the vulnerability of island trade routes, and urgent actions required to ensure regional commitments lead to real protection for pangolins. This interview has been slightly edited for length. Mongabay: Pangolin experts convened in Kathmandu in June to draw up a regional pangolin conservation plan. What were the salient…This article was originally published on Mongabay"
+        "summary": "COLOMBO/KATHMANDU — Dubbed the “world’s most trafficked wild mammal,” the pangolin faces a quiet crisis across South Asia. While global attention frequently zeroes in on mass seizures, native populations of the Indian pangolin (Manis crassicaudata) and Chinese pangolin (Manis pentadactyla) are experiencing relentless poaching pressures driven by international trafficking networks. At a June gathering of pangolin experts in Kathmandu, a 25-year roadmap was put together to pull these nocturnal insectivores back from the brink. Central to these discussions was Priyan Perera, a senior lecturer at the department of environmental management at Lincoln University, New Zealand, a member of the regional plan drafting committee and a member of the IUCN SSC Pangolin Specialist Group. A pioneer in non-invasive tracking techniques, rehabilitation protocols, scale-conversion forensics and community-driven conservation, his work spans field ecology in Sri Lanka to cross-border enforcement strategy across South Asia. Priyan Perera is an internationally recognized pangolin researcher and conservationist. Image courtesy of Hasitha Karawita. Perera and his team are currently preparing the launch of new pilot conservation models in Sri Lanka, in line with the upcoming South Asian regional conservation plan. In an interview with Mongabay’s Dilrukshi Handunnetti, Perera breaks down the transition from local subsistence hunting to commercial supply chains, the vulnerability of island trade routes, and urgent actions required to ensure regional commitments lead to real protection for pangolins. This interview has been slightly edited for length. Mongabay: Pangolin experts convened in Kathmandu in June to draw up a regional pangolin conservation plan. What were the salient…This article was originally published on Mongabay"
       },
       {
         "title": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
@@ -488,7 +488,7 @@
         "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals."
       },
       {
-        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
         "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "pubDate": "Fri, 01 Jan 2027 21:48:47 GMT",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
@@ -534,39 +534,39 @@
     ],
     "https://www.livescience.com/feeds/all": [
       {
+        "title": "A billion years ago, an Earth day was only 19 hours long, Grand Canyon rocks suggest",
+        "link": "https://www.livescience.com/planet-earth/geology/a-billion-years-ago-an-earth-day-was-only-19-hours-long-grand-canyon-rocks-suggest",
+        "pubDate": "Sat, 02 Jan 2027 18:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/7CkuAEASe2urBuxSkaWK8o-1920-80.jpg",
+        "summary": "Thanks to the erosive power of water, the Grand Canyon is an open book when it comes to reading the history of our planet. Researchers doing fieldwork there have studied rocks more than a billion years old with depositional patterns that reflect changes in Earth's orbital parameters. That ancient rock record suggests that a day was just 19 hours long during the Proterozoic and that the Moon was 10% closer than it is today, the team reported in Nature Geoscience ."
+      },
+      {
+        "title": "The story behind the world’s first vaccine isn’t what you thought",
+        "link": "https://www.livescience.com/health/viruses-infections-disease/the-story-behind-the-worlds-first-vaccine-isnt-what-you-thought",
+        "pubDate": "Sat, 02 Jan 2027 16:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/rUCVWXH2mgfAFRpNri2HNj-1920-80.png",
+        "summary": "The commonly told story behind the world's first vaccine goes like this: In 1796, English physician Edward Jenner noticed that milkmaids were immune to smallpox . He wondered if it was because they had previously been exposed to cowpox, a closely related virus. So Jenner took fluid from a cowpox lesion and inoculated an 8-year-old boy with it, and he found that the boy was immune to smallpox when exposed several weeks later."
+      },
+      {
+        "title": "Watch these tattoos disappear and reappear with light",
+        "link": "https://www.livescience.com/technology/watch-these-tattoos-disappear-and-reappear-with-light",
+        "pubDate": "Sat, 02 Jan 2027 15:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/ou7wJt2pNPv7sRzQzKE3oB-1920-80.png",
+        "summary": "Carson Bruns at the University of Colorado Boulder has developed a technology called PhotoTat, where different-colored tattoo inks can be activated or erased by different wavelengths of light ."
+      },
+      {
+        "title": "What does 'Hawking radiation' mean?",
+        "link": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-hawking-radiation",
+        "pubDate": "Sat, 02 Jan 2027 14:00:00 +0000",
+        "image": "https://cdn.mos.cms.futurecdn.net/hEbMnjK7h9SGgwsyBB2zfk-1920-80.jpg",
+        "summary": "What it means: Hawking radiation is a theoretical type of radiation that could \"leak\" mass from a black hole over billions of years. First proposed by physicist Stephen Hawking (thus the name), the idea is that in empty space, pairs of quantum particles pop into existence, cancel each other out, and pop back out again. But at the event horizon of a black hole — the boundary beyond which nothing can escape — this exercise in quantum balance gets disrupted due to the gravitational pull of the black hole itself. If one particle gets dragged past the event horizon, never to escape the black hole, the other is left behind without a partner to pair with and cancel out. These left-behind particles are known as Hawking radiation."
+      },
+      {
         "title": "Full moons of 2027: When to see 3 lunar eclipses and 2 bright 'supermoons' this year",
         "link": "https://www.livescience.com/space/the-moon/full-moons-of-2027-when-to-see-3-lunar-eclipses-and-2-bright-supermoons-this-year",
         "pubDate": "Sat, 02 Jan 2027 13:00:00 +0000",
         "image": "https://cdn.mos.cms.futurecdn.net/ivL8S6pjCrJRirrhQNLMQg-1920-80.jpg",
         "summary": "January's full moon, nicknamed the Wolf Moon, reaches full phase at precisely 7:17 a.m. ET on Friday, Jan. 22 (12:17 UTC). It will also look bright and full on Thursday, Jan. 21, and Saturday, Jan. 23. It is a supermoon and will be the closest full moon of 2027."
-      },
-      {
-        "title": "Will there ever be an eighth row of the periodic table?",
-        "link": "https://www.livescience.com/chemistry/will-there-ever-be-an-eighth-row-of-the-periodic-table",
-        "pubDate": "Sat, 02 Jan 2027 10:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/wPzWndmNtLxSxhZcQGMrs-1920-80.jpg",
-        "summary": "The final element on the periodic table is number 118, oganesson. This short-lived synthetic element sits at the table's bottom right, just underneath radon, to complete its seventh row."
-      },
-      {
-        "title": "Trees sway differently when they're thirsty — and footage from ski slopes and roads could finally tell us why",
-        "link": "https://www.livescience.com/planet-earth/plants/trees-sway-differently-when-theyre-thirsty-and-footage-from-ski-slopes-and-roads-could-finally-tell-us-why",
-        "pubDate": "Fri, 01 Jan 2027 19:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/RE3WskcGL9hxuVyEUrT3Vj-1920-80.jpg",
-        "summary": "Water stress can affect the rate at which a tree sways, but the difference is subtle."
-      },
-      {
-        "title": "The 5 biggest mistakes people make when buying their first telescope",
-        "link": "https://www.livescience.com/products/optics/the-5-biggest-mistakes-people-make-when-buying-their-first-telescope",
-        "pubDate": "Fri, 01 Jan 2027 19:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/4KU6qv7ZjcfrBiQqHbany-1920-80.jpg",
-        "summary": "Buying a telescope for someone who’s shown an interest in the night sky can feel like the most natural and thoughtful gift. However, unless you know exactly what you’re buying and for what purpose, it can not only end up gathering dust, but can stifle interest in astronomy altogether."
-      },
-      {
-        "title": "Artemis III to Chang'e-7: The biggest space missions coming in 2027",
-        "link": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027",
-        "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
-        "image": "https://cdn.mos.cms.futurecdn.net/HHmvZnEcE4D9HT9DtpNTij-1920-80.jpg",
-        "summary": "The new space race is heating up in 2027, with a slew of launches that will pave the way for humanity's return to the moon and take us closer to colonizing the big satellite."
       }
     ],
     "https://spectrum.ieee.org/feeds/topic/robotics.rss": [
